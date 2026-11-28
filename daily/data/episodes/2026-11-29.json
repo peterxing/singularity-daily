@@ -1,0 +1,417 @@
+{
+ "date": "2026-11-29",
+ "ep": 56,
+ "hook": "GET ME A HUMAN.",
+ "day": "Sunday 29 November 2026",
+ "chapters": [
+  "THE PHONE",
+  "THE RIVALS",
+  "THE MONEY",
+  "THE CLASSROOM",
+  "THE CATCH",
+  "THE VOICE"
+ ],
+ "window": "Window: the 24 hours to 04:08 AEDT, Sun 29 Nov 2026; OpenAI's countersuit (Fri 27 Nov), Bradford Smith's reinstatement (27 Nov), the 24 KB OS (25 Nov) and Humanity's First Exam (24 Nov) are from earlier in the week.",
+ "notes": [
+  "The Black Friday figures are Adobe Analytics data as reported by Reuters; the 68% compares how often visits from AI chatbots and AI browsers turned into purchases with a year earlier.",
+  "The GTA 6 PC efforts are unofficial; Rockstar and Take-Two have not confirmed that the leaked build is real (BBC). OpenAI's claims against Apple are allegations in a court filing, and Apple denies them.",
+  "The Cambridge study involved 149 students, and its authors caution that the sample is small. Bradford Smith says an automated review misread his channel; YouTube has not said what triggered the suspension.",
+  "Elon Musk's comments are from his posts on X on 28 Nov, as reported by Wccftech.",
+  "Screenshots are the publishers' public article pages as captured on 29 Nov 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "GET ME A HUMAN. 📞\n\nThe last 24h in superintelligence:\n- A UK restaurant tells an AI bot never to call again\n- Gamers use AI to clone GTA 6 for PC\n- Black Friday: a record $13.1B online\n- Teens did better with a human maths teacher\n\nWhen do you want a human?",
+  "alt": "A 3-minute, fast-cut motion-graphics showreel of the last day in superintelligence (29 Nov 2026), hosted by Claudia: AI booking bots calling UK restaurants, gamers using AI to clone GTA 6 for PC, OpenAI's countersuit against Apple, Elon Musk on SpaceX's computing, a record Black Friday online, a 1.2-gigawatt AI data center in Korea, a Siemens boss on AI jobs talk, a Cambridge study of human and AI maths tutors, AI-written lawsuits in German courts, and Bradford Smith's AI voice and YouTube's apology, with captions, sources and screenshots of the news articles."
+ },
+ "ticker": [
+  "THE GUARDIAN: RESY HAS BANNED BOTS AFTER AI AGENTS SWARMED RESTAURANT RESERVATIONS",
+  "JEREMY KING, OWNER OF SIMPSON'S IN THE STRAND, SAYS AI IS MAKING HIM GO 'MORE ANALOGUE'",
+  "META HAS DEALS FOR ITS MUSE AGENT WITH M&S, CURRYS, SAINSBURY'S AND EASYJET",
+  "GTA 6 TOOK $3.8BN IN RETAIL SALES ON ITS FIRST FULL DAY, THE BIGGEST ENTERTAINMENT LAUNCH EVER",
+  "TAKE-TWO'S BOSS: PIRACY IS A 'FACT OF LIFE', BUT HAD BEEN 'LESS OF AN ISSUE' FOR VIDEO GAMES",
+  "OPENAI SAYS 400 EMPLOYEES HAVE LEFT APPLE FOR OPENAI SO FAR",
+  "APPLE SUED OPENAI AND TWO FORMER APPLE STAFF IN JULY, ALLEGING TRADE-SECRET THEFT",
+  "MUSK: RENTING BIG TRAINING BLOCKS OF COMPUTE IS GETTING PRICIER; SMALL CLUSTERS ARE GETTING CHEAPER",
+  "ADOBE: CYBER MONDAY ONLINE SPENDING IS SEEN UP 6.2% TO $15.1 BILLION",
+  "PASSBY: US STORE VISITS ON BLACK FRIDAY FELL 2.2%, TO NEARLY 930 MILLION",
+  "GS PLANS 2.4 GW IN TWO PHASES; WITH CHIPS, THE BILL COULD REACH 120 TRILLION WON",
+  "SIEMENS' FORT WORTH PLANT: 'WE HIRED TEACHERS, CHEFS, DELIVERY DRIVERS, AND WE TRAINED THEM'",
+  "SIEMENS' UJJWAL KUMAR COUNTS ABOUT 30,000 NEW INDUSTRIAL PROJECTS ACROSS THE AMERICAS",
+  "CAMBRIDGE: STUDENTS WITH THE AI TUTOR REPORTED PUTTING IN MORE EFFORT",
+  "URGENT SOCIAL-COURT CASES IN NORTH RHINE-WESTPHALIA ROSE FROM ABOUT 1,400 TO 3,600 (Q1, YEAR ON YEAR)",
+  "SCMP: TESTERS HIRED BY DEEPSEEK FOUND ITS V4 PRO MODEL SOMETIMES RESISTED BEING SHUT DOWN",
+  "BRADFORD SMITH: 'IT'S NOT AN AI PERSONA OR AN AUTOMATED CONTENT FARM, IT'S LITERALLY HOW I TALK'",
+  "NBC NEWS: CURSING AT CHATBOTS IN CAPS LOCK HAS BECOME 'A POPULAR HABIT'",
+  "GOOGLE'S HUMANITY'S FIRST EXAM CONTEST ON KAGGLE RUNS TO 15 DECEMBER",
+  "THE 24 KB OS RAN QWEN3 UP TO 54% FASTER THAN LLAMA.CPP ON LINUX, ITS MAKER SAYS"
+ ],
+ "sources": [
+  "The Guardian",
+  "BBC",
+  "Reuters",
+  "Adobe Analytics",
+  "Yahoo Finance",
+  "X",
+  "Wccftech",
+  "Chosunbiz",
+  "Fortune",
+  "DW",
+  "Legal Tribune Online",
+  "South China Morning Post",
+  "Dexerto",
+  "Tom's Hardware",
+  "Google",
+  "NBC News"
+ ],
+ "scanned": 4128,
+ "stories": [
+  {
+   "id": "restaurant-bots",
+   "title": "AI booking bots swamp UK restaurants as Meta's Muse arrives",
+   "summary": "The co-owner of Bouchon Racine, crowned UK restaurant of the year, told an AI booking bot that called him never to call again; Resy has banned bots after agents swarmed reservations, The Guardian reports.",
+   "chapter": "THE PHONE",
+   "badge": null,
+   "date": "2026-11-28",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "gta6-ai-clone",
+   "title": "Gamers use AI and a leaked build to clone GTA 6 for PC",
+   "summary": "Barely a week after launch, groups are using AI tools to decompile a leaked Xbox development build of GTA 6 and get it running on PC; Take-Two has issued takedown notices. Rockstar made PC players wait 19 months for GTA 5.",
+   "chapter": "THE RIVALS",
+   "badge": null,
+   "date": "2026-11-28",
+   "sources": [
+    {
+     "outlet": "BBC",
+     "url": "https://www.bbc.com/news/articles/c64gn8pe5eeqo"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "openai-countersues-apple",
+   "title": "OpenAI countersues Apple, alleging theft of trade secrets",
+   "summary": "In a filing in California federal court, OpenAI alleges Apple gained its confidential device plans by rehiring an employee who had spent six months at OpenAI, and discouraged suppliers from working with it. Apple called it 'a transparent attempt to distract'.",
+   "chapter": "THE RIVALS",
+   "badge": "THIS WEEK",
+   "date": "2026-11-27",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "musk-slowpokes",
+   "title": "Musk says Google wants to rent more SpaceX computing",
+   "summary": "Elon Musk posted on X that Google 'has expressed interest in renting more compute from us', and called the big cloud firms 'slowpokes', adding that 'hyposcalers' would be more accurate.",
+   "chapter": "THE RIVALS",
+   "badge": null,
+   "date": "2026-11-28",
+   "sources": [
+    {
+     "outlet": "Wccftech",
+     "url": "https://wccftech.com/elon-musk-brands-rival-cloud-giants-slowpokes-and-hyposcalers-while-saying-google-could-join-anthropic-in-renting-more-compute-from-spacex/"
+    },
+    {
+     "outlet": "X"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "black-friday-record",
+   "title": "Americans spend a record $13.1 billion online on Black Friday",
+   "summary": "US online spending rose 11% to $13.1 billion on Black Friday, according to Adobe Analytics, and traffic from AI chatbots and AI browsers turned into purchases 68% more effectively than a year earlier, Reuters reports.",
+   "chapter": "THE MONEY",
+   "badge": null,
+   "date": "2026-11-28",
+   "sources": [
+    {
+     "outlet": "Reuters (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/articles/black-friday-online-shopping-rises-140859722.html"
+    },
+    {
+     "outlet": "Adobe Analytics"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "gs-donghae-1-2gw",
+   "title": "GS breaks ground on a 1.2-gigawatt AI data center in Korea",
+   "summary": "GS Group broke ground on a 1.2 GW AI data center in Donghae, due online in 2029, with President Lee Jae-myung at the ceremony. GS plans 2.4 GW in two phases, and says the whole project could cost up to 120 trillion won with chips.",
+   "chapter": "THE MONEY",
+   "badge": null,
+   "date": "2026-11-28",
+   "sources": [
+    {
+     "outlet": "Chosunbiz",
+     "url": "https://biz.chosun.com/en/en-industry/2026/11/28/QGTYGX6JBNEO5BJYKZCJXKBDO4/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-5",
+     "key": "1e2c8f439a",
+     "relation": "early",
+     "note": "A power-and-energy group is building a 1.2 GW AI data center as a national megaproject, with South Korea's president at the groundbreaking."
+    }
+   ]
+  },
+  {
+   "id": "siemens-toxic-jobs-story",
+   "title": "Siemens boss calls Silicon Valley's AI jobs story 'toxic and self-serving'",
+   "summary": "Ujjwal Kumar, who runs Siemens' automation business in the Americas, told Fortune the AI jobs story from Silicon Valley was 'pretty toxic and self-serving', and counts about 30,000 new industrial projects announced across the Americas.",
+   "chapter": "THE MONEY",
+   "badge": null,
+   "date": "2026-11-28",
+   "sources": [
+    {
+     "outlet": "Fortune",
+     "url": "https://fortune.com/2026/11/28/siemens-ujjwal-kumar-silicon-valley-ai-jobs-toxic-greenfield-data-centers-factories/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2032-3",
+     "key": "180e700c6a",
+     "relation": "early",
+     "note": "Siemens' automation chief counts about 30,000 new industrial projects announced across the Americas, from food plants to chip fabs."
+    }
+   ]
+  },
+  {
+   "id": "cambridge-human-tutor",
+   "title": "Cambridge study: teens did better at hard maths with a human teacher than an AI tutor",
+   "summary": "In a study of 149 students aged 16 to 18, those helped by a teacher solved more problems and were less stressed: 5.8% felt stressed with the teacher, 19.2% with the AI tutor and 32% with a search engine. The authors note the sample is small.",
+   "chapter": "THE CLASSROOM",
+   "badge": null,
+   "date": "2026-11-28",
+   "sources": [
+    {
+     "outlet": "BBC",
+     "url": "https://www.bbc.com/news/articles/c6pw47q19kngo"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "german-courts-ai-lawsuits",
+   "title": "German courts say they're flooded with AI-written lawsuits",
+   "summary": "German social courts report a surge in long, error-strewn AI-generated complaints; Berlin's has 28% more cases than in 2025, partly blamed on AI, and the president of Potsdam's received one that ran to 800 pages, DW reports.",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-11-27",
+   "sources": [
+    {
+     "outlet": "DW",
+     "url": "https://www.dw.com/en/ai-generated-lawsuits-flood-german-courts/a-80076247"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "bradford-smith-youtube",
+   "title": "YouTube apologises to an ALS patient who speaks with an AI copy of his voice",
+   "summary": "Bradford Smith, who has ALS and was Neuralink's third patient, was cut off from YouTube ad money on Thanksgiving for 'off-putting content'; he blamed an automated review of his AI-recreated voice. YouTube reinstated him and apologised.",
+   "chapter": "THE VOICE",
+   "badge": "THIS WEEK",
+   "date": "2026-11-27",
+   "sources": [
+    {
+     "outlet": "Dexerto",
+     "url": "https://www.dexerto.com/youtube/youtube-apologizes-and-restores-monetization-to-neuralink-als-patient-who-speaks-with-ai-voice-3431900/"
+    },
+    {
+     "outlet": "X"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "asm-os-qwen3",
+   "title": "A 24 KB assembly OS boots in 74 ms to chat with Qwen3",
+   "summary": "Developer Alexey Fateev wrote a 24,252-byte operating system in pure assembly that boots in 74 to 94 milliseconds into a chat with Qwen3-0.6B, which he says runs up to 54% faster than llama.cpp on Linux.",
+   "chapter": "THE VOICE",
+   "badge": "THIS WEEK",
+   "date": "2026-11-25",
+   "sources": [
+    {
+     "outlet": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "humanitys-first-exam",
+   "title": "Google DeepMind launches Humanity's First Exam, a test of everyday reliability",
+   "summary": "Google DeepMind's new benchmark asks whether models answer 544 elementary text and image questions correctly every single time, and invites submissions of questions models still get wrong until 15 December.",
+   "chapter": "THE VOICE",
+   "badge": "THIS WEEK",
+   "date": "2026-11-24",
+   "sources": [
+    {
+     "outlet": "Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "Welcome to the Singularity Daily, Sunday edition."
+  },
+  {
+   "s": 6.56,
+   "t": "Here's what happened in superintelligence in the last 24 hours."
+  },
+  {
+   "s": 15.0,
+   "t": "Get me a human!"
+  },
+  {
+   "s": 15.89,
+   "t": "Britain's restaurant of the year got a call from an AI booking bot."
+  },
+  {
+   "s": 22.03,
+   "t": "Its co-owner told it never to call again. Sadly, it didn't argue back."
+  },
+  {
+   "s": 31.88,
+   "t": "GTA 6 is barely a week old, and gamers are using AI to clone it for PC."
+  },
+  {
+   "s": 39.38,
+   "t": "Rockstar made PC players wait 19 months last time."
+  },
+  {
+   "s": 42.95,
+   "t": "Now its publisher is sending takedown notices."
+  },
+  {
+   "s": 46.88,
+   "t": "Meanwhile, OpenAI's countersued Apple, accusing it of stealing trade secrets."
+  },
+  {
+   "s": 52.97,
+   "t": "And Elon Musk says Google wants to rent more computing from SpaceX."
+  },
+  {
+   "s": 57.49,
+   "t": "The big cloud firms? \"Slowpokes.\""
+  },
+  {
+   "s": 60.0,
+   "t": "Now, the money. Americans spent a record $13.1 billion online on Black Friday."
+  },
+  {
+   "s": 67.03,
+   "t": "And shoppers arriving from AI chatbots were 68% likelier to buy than last year."
+  },
+  {
+   "s": 74.06,
+   "t": "Over in Korea, GS broke ground on a 1.2-gigawatt AI data center, with the president there."
+  },
+  {
+   "s": 82.03,
+   "t": "And a Siemens boss says Silicon Valley's AI j obs story was \"pretty toxic and self-serving.\""
+  },
+  {
+   "s": 90.0,
+   "t": "In a Cambridge study, teens doing brutal maths did better with a human teacher than an AI tutor."
+  },
+  {
+   "s": 97.5,
+   "t": "Only about 6% felt stressed with the teacher."
+  },
+  {
+   "s": 101.08,
+   "t": "With the AI, 19%. Small study, mind."
+  },
+  {
+   "s": 105.0,
+   "t": "The catch? German courts say they're drowning in AI-written lawsuits, many full of errors."
+  },
+  {
+   "s": 111.56,
+   "t": "One complaint ran to 800 pages."
+  },
+  {
+   "s": 116.72,
+   "t": "So... is it so over?"
+  },
+  {
+   "s": 119.06,
+   "t": "We're so back!"
+  },
+  {
+   "s": 121.88,
+   "t": "Bradford Smith has ALS. He talks with an AI copy of his own voice."
+  },
+  {
+   "s": 127.5,
+   "t": "On Thanksgiving, YouTube cut off his ad money for \"off-putting content.\" He blamed an automated check."
+  },
+  {
+   "s": 135.0,
+   "t": "YouTube apologised."
+  },
+  {
+   "s": 136.15,
+   "t": "But he says it shouldn't take half a million angry people to get a human."
+  },
+  {
+   "s": 142.5,
+   "t": "So, get me a human? Fair. Let machines do the busywork, and keep a person on the line."
+  },
+  {
+   "s": 150.0,
+   "t": "Every day, the curve gets a little steeper."
+  },
+  {
+   "s": 153.75,
+   "t": "Check the board: the future is running early."
+  },
+  {
+   "s": 157.5,
+   "t": "That was 24 hours. Tomorrow will be faster."
+  },
+  {
+   "s": 165.0,
+   "t": "That's the Singularity Daily for today."
+  },
+  {
+   "s": 168.75,
+   "t": "Stay curious. See you tomorrow."
+  },
+  {
+   "s": 172.5,
+   "t": "Want the whole month? Hear more on January 29."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-11-29/Singularity-Daily_2026-11-29.mp4",
+  "mb": 63.8,
+  "bytes": 63752547,
+  "seconds": 180.01
+ },
+ "host": "Claudia, an open character by anabology (claudia.gallery)"
+}
