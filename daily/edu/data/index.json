@@ -1,13 +1,37 @@
 {
  "show": "Microsoft for Education Daily",
- "updated": "2026-11-27T18:57:46+00:00",
- "latest": "2026-11-28",
+ "updated": "2026-11-29T12:40:21+00:00",
+ "latest": "2026-11-29",
  "site": "https://peterxing.com/",
  "section": "https://peterxing.com/#/education",
  "share": "https://peterxing.com/daily/education",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2026-11-29",
+   "ep": 34,
+   "hook": "CHOOSE WISELY.",
+   "day": "Sunday 29 November 2026",
+   "name": "Microsoft for Education Daily",
+   "stories": 9,
+   "edu": 2,
+   "titles": [
+    "The UAE's education ministry lists Microsoft Copilot among 12 AI tools for classrooms",
+    "From 1 December, GitHub stops re-subscribing you to threads you've left",
+    "Azure AI Gateway gives campus IT one controlled door to AI models and tools"
+   ],
+   "cover": "daily/edu/media/2026-11-29/cover.webp",
+   "thumb": "daily/edu/media/2026-11-29/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/edu/media/2026-11-29/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-11-29/Microsoft-for-Education-Daily_2026-11-29.mp4",
+    "mb": 55.1,
+    "bytes": 55104112,
+    "seconds": 180.01
+   }
+  },
   {
    "date": "2026-11-28",
    "ep": 33,
@@ -72,7 +96,7 @@
    "cover": "daily/edu/media/2026-11-26/cover.webp",
    "thumb": "daily/edu/media/2026-11-26/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/edu/media/2026-11-26/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-11-26/Microsoft-for-Education-Daily_2026-11-26.mp4",
     "mb": 54.5,

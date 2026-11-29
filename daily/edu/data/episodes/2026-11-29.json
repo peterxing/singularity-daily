@@ -1,0 +1,373 @@
+{
+ "show": "Microsoft for Education Daily",
+ "name": "Microsoft for Education Daily",
+ "date": "2026-11-29",
+ "ep": 34,
+ "hook": "CHOOSE WISELY.",
+ "day": "Sunday 29 November 2026",
+ "note": "FOR EDUCATION · SUNDAY 29 NOVEMBER 2026",
+ "tldr": "The week's best for schools and universities: the UAE reportedly puts Copilot on its classroom AI list, Microsoft's research call on AI and jobs is open, and campus IT gets one door for AI.",
+ "chapters": [
+  "CHOOSE WISELY",
+  "IN CLASS",
+  "CAMPUS BUILDERS",
+  "THE RESEARCH DESK",
+  "THE FINE PRINT",
+  "AFTER HOURS"
+ ],
+ "window": "Window: the week's best, mostly the 80 hours to 05:00 AEDT, Sun 29 Nov 2026 (Wednesday 25 to Saturday 28 Nov in the US, Thanksgiving week).",
+ "notes": [
+  "A thin US Thanksgiving weekend: the week's Microsoft Education posts were covered 24-25 Nov. This week: GitHub's notification change (24 Nov) and Foundry IQ file uploads (23 Nov). Azure AI Gateway's GA was announced at Ignite (17 Nov) and InfoQ covered it on 27 Nov; the AI Economy Institute's call opened 19 Oct and is due 31 Dec.",
+  "Reported: the UAE's list of 12 classroom AI tools (Gulf News) and the Intel NUC driver still offered through Windows Update (Deskmodder, via Neowin and Wccftech). Side-taskbar auto-hide is 'coming soon' per Microsoft's Tali Roth on X, with no date.",
+  "Screenshots are the publishers' public pages as captured on 29 Nov 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "CHOOSE WISELY. 🧭\n\nThe week's best at Microsoft for education:\n- UAE lists Copilot among 12 classroom AI tools (reported)\n- AI Economy Institute: US$75K research gifts, due 31 Dec\n- GitHub notifications get calmer from 1 Dec\n- Azure AI Gateway: 10,000 free requests a month",
+  "alt": "A 3-minute motion-graphics showreel of the week's best Microsoft updates for education (29 Nov 2026): Microsoft Copilot on the UAE education ministry's list of 12 classroom AI tools and the guide's classroom ideas, GitHub's notification change from 1 December, Azure AI Gateway's free tier and January billing, file uploads in Foundry IQ, the AI Economy Institute's US$75,000 research call, an old Intel NUC driver still offered through Windows Update, side-taskbar auto-hide coming to Windows 11, Minecraft Realms' Frankenstein's Map and Hollow Knight: Silksong's Sea of Sorrow, with captions, sources and article screenshots."
+ },
+ "ticker": [
+  "UAE MINISTRY OF EDUCATION: 12 AI TOOLS FOR CLASSROOMS, INCLUDING MICROSOFT COPILOT, CHATGPT 5, GEMINI, CLAUDE AND FALCON, GULF NEWS REPORTS",
+  "UAE GUIDE: ALSO CANVA, IMAGINEART, SUNO, LOVABLE, PERPLEXITY, NOTEBOOKLM AND MANUS AI",
+  "THE UAE GUIDE ALSO SUGGESTS AI FOR STUDY GUIDES, ARABIC GRAMMAR FOR GRADE 6 AND MATHS SUMMARIES FOR GRADE 7",
+  "AI ECONOMY INSTITUTE: UP TO TWO PIS PER PROPOSAL, EACH WITH A PHD OR EQUIVALENT",
+  "AI ECONOMY INSTITUTE: TRAVEL ALLOWANCE OF US$7,500 (US, CANADA, MEXICO) OR US$20,000 ELSEWHERE",
+  "AI ECONOMY INSTITUTE: AWARDS FEBRUARY TO MARCH 2027; RESEARCH BEGINS MAY 2027",
+  "GITHUB: THE SUBSCRIPTIONS PAGE WILL ONLY LIST THREADS YOU SUBSCRIBED TO YOURSELF",
+  "GITHUB'S NOTIFICATION CHANGE DOESN'T APPLY TO GITHUB ENTERPRISE SERVER",
+  "AZURE AI GATEWAY RUNS IN 17 REGIONS, INCLUDING AUSTRALIA EAST AND SOUTHEAST ASIA",
+  "AZURE AI GATEWAY FROM 1 JANUARY: US$500 A MONTH PER GATEWAY FOR UP TO 10 MILLION REQUESTS",
+  "FOUNDRY AGENT SERVICE CAN ROUTE MCP TOOL TRAFFIC THROUGH YOUR OWN AI GATEWAY, IN PREVIEW",
+  "FOUNDRY IQ: ENTERPRISE KNOWLEDGE GRAPH AS A KNOWLEDGE SOURCE, IN PREVIEW",
+  "AZURE SPEECH: HD V3 VOICES GET STYLE AND INSTRUCTION CONTROLS, IN PREVIEW",
+  "MICROSOFT FOUNDRY: HUMAN ANNOTATION FOR AGENT EVALUATIONS, IN PREVIEW",
+  "AZURE FIREWALL: WILDCARD DOMAINS IN NETWORK RULES ARE GENERALLY AVAILABLE",
+  "WINRING0'S FLAW, CVE-2020-14979, CAN LET ATTACKERS RAISE PRIVILEGES ON A PC THEY CAN ALREADY ACCESS",
+  "MICROSOFT SAYS A WINRING0 DETECTION IS LEGITIMATE BUT DOESN'T MEAN A PC HAS BEEN COMPROMISED",
+  "DYNAMICS 365 HUMAN RESOURCES: EMPLOYEE SELF-SERVICE HR CASES, PREVIEW DUE FEBRUARY 2027",
+  "WINDOWS 11: MICROSOFT IS ALSO WORKING ON NOTIFICATIONS AND SEARCH FOLLOWING A MOVED TASKBAR",
+  "MINECRAFT REALMS: IN FOSSIL FRIGHTS, KEEP A LEAKY DINOSAUR MUSEUM RUNNING",
+  "SILKSONG'S SEA OF SORROW: VOYAGE ACROSS ISLANDS, FORTS AND DEEP CAVERNS BENEATH THE WAVES"
+ ],
+ "sources": [
+  "Gulf News",
+  "Nakoda News",
+  "GitHub Changelog",
+  "Microsoft Tech Community",
+  "InfoQ",
+  "Azure Updates",
+  "Microsoft Learn",
+  "Microsoft Research",
+  "Carleton University",
+  "Global South Opportunities",
+  "Wccftech",
+  "Neowin",
+  "Deskmodder",
+  "Microsoft Support",
+  "Windows Central",
+  "Minecraft.net",
+  "Polygon",
+  "Gematsu"
+ ],
+ "scanned": 2098,
+ "stories": [
+  {
+   "id": "uae-ai-tools",
+   "title": "The UAE's education ministry lists Microsoft Copilot among 12 AI tools for classrooms",
+   "summary": "The ministry's new Parent's Guide to AI in Education reportedly names 12 tools for safe, responsible classroom use, including Microsoft Copilot, ChatGPT 5, Gemini, Claude and the UAE's Falcon, for students 13 and up with parental supervision where needed. Its ideas include ten Grade 8 maths questions with answers and a Grade 3 recycling story.",
+   "for": "Teachers, students and school leaders",
+   "status": "Ministry guidance in the UAE (reported)",
+   "edu": true,
+   "chapter": "CHOOSE WISELY",
+   "badge": "REPORTED",
+   "date": "2026-11-28",
+   "sources": [
+    {
+     "outlet": "Gulf News",
+     "url": "https://gulfnews.com/uae/education/ministry-of-education-lists-12-ai-tools-for-safe-and-responsible-classroom-use-1.500764221"
+    },
+    {
+     "outlet": "Nakoda News",
+     "url": "https://news.nakoda.ai/article/uae-education-ministry-12-ai-tools-parents-guide-classrooms"
+    }
+   ]
+  },
+  {
+   "id": "github-notifications",
+   "title": "From 1 December, GitHub stops re-subscribing you to threads you've left",
+   "summary": "GitHub.com migrates notifications over a week from 1 December: after you unsubscribe, commenting, reviewing or changing a thread's state no longer pulls you back in, while mentions, assignments and review requests still do. The Subscriptions page will list only threads you subscribed to yourself. Coding classes and student teams are our example.",
+   "for": "Coding classes, student teams and their teachers",
+   "status": "Rolling out from 1 December 2026",
+   "edu": false,
+   "chapter": "IN CLASS",
+   "badge": "THIS WEEK",
+   "date": "2026-11-24",
+   "sources": [
+    {
+     "outlet": "GitHub Changelog",
+     "url": "https://github.blog/changelog/2026-11-24-more-predictable-notifications-on-github-com"
+    }
+   ]
+  },
+  {
+   "id": "azure-ai-gateway",
+   "title": "Azure AI Gateway gives campus IT one controlled door to AI models and tools",
+   "summary": "Now a standalone, generally available service, Azure AI Gateway puts models from Microsoft Foundry, Azure OpenAI, OpenAI, Anthropic and others behind one controlled path, with Entra ID access, cost tracking and budgets that can stop new requests. Each gateway gets 10,000 free requests a month; paid billing starts 1 January 2027.",
+   "for": "University IT and research computing teams",
+   "status": "Generally available",
+   "edu": false,
+   "chapter": "CAMPUS BUILDERS",
+   "badge": null,
+   "date": "2026-11-27",
+   "sources": [
+    {
+     "outlet": "Microsoft Tech Community",
+     "url": "https://techcommunity.microsoft.com/blog/integrationsonazureblog/azure-ai-gateway-is-now-generally-available-ship-faster-stay-in-control/4572644"
+    },
+    {
+     "outlet": "InfoQ",
+     "url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/"
+    }
+   ]
+  },
+  {
+   "id": "foundry-iq-files",
+   "title": "Foundry IQ now takes files you upload directly, with no storage account to set up",
+   "summary": "File knowledge sources in Foundry IQ are generally available: upload small-to-medium sets of files and Foundry IQ extracts, chunks, embeds and indexes them for an agent's knowledge base, with no storage account or scheduled indexer to manage. A course chatbot is our example.",
+   "for": "Campus developers building course chatbots and agents",
+   "status": "Generally available",
+   "edu": false,
+   "chapter": "CAMPUS BUILDERS",
+   "badge": "THIS WEEK",
+   "date": "2026-11-23",
+   "sources": [
+    {
+     "outlet": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/azure/search/agentic-knowledge-source-how-to-file"
+    },
+    {
+     "outlet": "Azure Updates",
+     "url": "https://azure.microsoft.com/updates?id=581368"
+    }
+   ]
+  },
+  {
+   "id": "aiei-open-call",
+   "title": "Microsoft's AI Economy Institute is funding research on AI and jobs, US$75,000 per project",
+   "summary": "Cohort 4 of Microsoft's AI Economy Institute invites proposals on 'AI and Jobs: designing for augmented work' from researchers at accredited universities and research institutions worldwide, with up to two PIs holding a PhD or equivalent. Each selected proposal gets a US$75,000 research gift plus a travel allowance; proposals are due 31 December 2026.",
+   "for": "University researchers",
+   "status": "Open call, due 31 December 2026",
+   "edu": true,
+   "chapter": "THE RESEARCH DESK",
+   "badge": null,
+   "date": "2026-11-26",
+   "sources": [
+    {
+     "outlet": "Microsoft Research",
+     "url": "https://www.microsoft.com/en-us/research/group/aiei/aiei-open-call-4/"
+    },
+    {
+     "outlet": "Carleton University",
+     "url": "https://research.carleton.ca/2026/microsofts-ai-economy-institute-cohort-4-research-focus-ai-and-jobs-designing-for-augmented-work/"
+    }
+   ]
+  },
+  {
+   "id": "intel-nuc-winring0",
+   "title": "Windows Update still offers an old Intel NUC driver that Defender flags, reports say",
+   "summary": "Deskmodder found Windows Update still offering Intel's Performance Driver Extension 1.0.0.38 from NUC Software Studio, whose WinRing0 component Defender flags as VulnerableDriver:WinNT/Winring0. Intel says the software is out of security support and has advised uninstalling it, so check any Intel NUCs in labs. Microsoft hasn't commented.",
+   "for": "School IT with Intel NUC PCs",
+   "status": "Reported; no Microsoft comment",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": "REPORTED",
+   "date": "2026-11-28",
+   "sources": [
+    {
+     "outlet": "Wccftech",
+     "url": "https://wccftech.com/windows-update-is-still-pushing-a-vulnerable-intel-driver-that-microsofts-own-defender-flags-as-a-security-threat/"
+    },
+    {
+     "outlet": "Microsoft Support",
+     "url": "https://support.microsoft.com/en-us/windows/security/threat-malware-protection/microsoft-defender-antivirus-alert-vulnerabledriver-winnt-winring0"
+    }
+   ]
+  },
+  {
+   "id": "taskbar-autohide",
+   "title": "Auto-hide is coming soon for Windows 11 taskbars on the side of the screen",
+   "summary": "Windows 11's taskbar can now move to other edges but only auto-hides at the bottom. Tali Roth, head of product for the Windows Shell, replied 'Coming soon!' on X to a request for auto-hide on side taskbars, Windows Central reports; there's no date yet.",
+   "for": "Students and staff on Windows 11",
+   "status": "Coming soon (no date)",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-11-25",
+   "sources": [
+    {
+     "outlet": "Windows Central via Yahoo Tech",
+     "url": "https://tech.yahoo.com/articles/windows-11-taskbar-support-auto-150335624.html"
+    }
+   ]
+  },
+  {
+   "id": "realms-frankenstein",
+   "title": "Minecraft Java Realms adds Frankenstein's Map, 26 new community maps",
+   "summary": "Java Realms subscribers can now load 26 new map experiments from community creators, like Fossil Frights, where you keep a leaky dinosaur museum running through light outages while solving puzzles.",
+   "for": "Students and friends, after hours",
+   "status": "Out now (Java Realms subscription)",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-11-27",
+   "sources": [
+    {
+     "outlet": "Minecraft.net",
+     "url": "https://www.minecraft.net/en-us/article/new-on-java-realms--frankenstein-s-map"
+    }
+   ]
+  },
+  {
+   "id": "silksong-sea-of-sorrow",
+   "title": "Hollow Knight: Silksong's free Sea of Sorrow expansion arrives on 11 December",
+   "summary": "Team Cherry's free expansion sends players above and beneath Pharloom's forgotten ocean, across islands, through forts and into deep caverns, on Xbox, Windows PC and other platforms from 11 December.",
+   "for": "Students and gamers, after hours",
+   "status": "Out 11 December",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-11-27",
+   "sources": [
+    {
+     "outlet": "Polygon",
+     "url": "https://www.polygon.com/hollow-knight-silksong-dlc-release-date-sea-of-sorrow/"
+    },
+    {
+     "outlet": "Gematsu",
+     "url": "https://www.gematsu.com/2026/11/hollow-knight-silksong-free-expansion-sea-of-sorrow-launches-december-11"
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "This is the Microsoft for Education Daily, for Sunday."
+  },
+  {
+   "s": 6.56,
+   "t": "Let's catch you up on everything new from Microsoft."
+  },
+  {
+   "s": 15.0,
+   "t": "Choose wisely: the UAE backs 12 AI tools for classrooms, Copilot included, Gulf News reports."
+  },
+  {
+   "s": 22.5,
+   "t": "ChatGPT, Gemini and the UAE's own Falcon made it too."
+  },
+  {
+   "s": 31.88,
+   "t": "The guide suggests ten Grade 8 maths questions with answers, or a recycling story for Grade 3."
+  },
+  {
+   "s": 39.38,
+   "t": "Or have AI check geography essays for language errors, or turn a curriculum into a weekly plan."
+  },
+  {
+   "s": 45.94,
+   "t": "Coding classes on GitHub? From December 1, commenting won't re-subscribe you to threads you've left."
+  },
+  {
+   "s": 52.5,
+   "t": "Mentions, assignments and review requests still bring you back, and the change rolls out over a week."
+  },
+  {
+   "s": 60.0,
+   "t": "Campus IT juggling AI projects?"
+  },
+  {
+   "s": 62.24,
+   "t": "Azure's AI Gateway is one door to your models and tools."
+  },
+  {
+   "s": 67.5,
+   "t": "Each gateway gets 10,000 free requests a month; billing starts January 1, and budgets can cap spending."
+  },
+  {
+   "s": 75.0,
+   "t": "Building a course chatbot?"
+  },
+  {
+   "s": 76.59,
+   "t": "Foundry IQ now takes files you upload directly, no storage account needed."
+  },
+  {
+   "s": 82.5,
+   "t": "It reads and indexes them for your agent's knowledge base, and it's generally available."
+  },
+  {
+   "s": 90.0,
+   "t": "Something calmer, for researchers: Microsoft's AI Economy Institute is funding studies on AI and jobs."
+  },
+  {
+   "s": 97.5,
+   "t": "It's US$75,000 a project, for university researchers anywhere, with proposals due December 31."
+  },
+  {
+   "s": 105.0,
+   "t": "The fine print?"
+  },
+  {
+   "s": 106.02,
+   "t": "Windows Update still offers an old Intel NUC driver that Defender flags, reports say."
+  },
+  {
+   "s": 112.5,
+   "t": "Intel ended support for that software and advises removing it, so check any NUCs in your labs."
+  },
+  {
+   "s": 121.88,
+   "t": "After hours, Microsoft's Tali Roth says side taskbars in Windows 11 will get auto-hide soon."
+  },
+  {
+   "s": 129.38,
+   "t": "On Minecraft Java Realms, 26 new community maps just landed, like running a leaky dinosaur museum."
+  },
+  {
+   "s": 136.88,
+   "t": "And Silksong's free Sea of Sorrow expansion arrives December 11, on Xbox and PC too."
+  },
+  {
+   "s": 143.91,
+   "t": "Pick your tools, check your drivers, then go play: choose wisely."
+  },
+  {
+   "s": 150.0,
+   "t": "Day after day, the updates keep stacking up."
+  },
+  {
+   "s": 153.75,
+   "t": "Check the board: shipped today, and more on the way."
+  },
+  {
+   "s": 157.5,
+   "t": "All of that, in one day. And it keeps on shipping."
+  },
+  {
+   "s": 165.0,
+   "t": "This has been the Microsoft for Education Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Go build something. See you tomorrow."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-11-29/Microsoft-for-Education-Daily_2026-11-29.mp4",
+  "mb": 55.1,
+  "bytes": 55104112,
+  "seconds": 180.01
+ },
+ "links": {}
+}
