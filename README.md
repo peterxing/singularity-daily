@@ -156,7 +156,12 @@ Members of Transhumanism Australia (its A$5-a-month Stripe Payment Link) sign in
 membership, which the API checks with Stripe on every sign-in and post, and add their own dated predictions; once an admin
 approves one it shows on this timeline in green (`#/members/p/<id>`), under the member's chosen name, with "Transhumanism
 Australia members" in the Whose filter. Admins can also edit or delete any member's prediction at `#/members/admin`; an edited
-one says so on its card, and a member whose prediction is already up is emailed how it now reads. Timeline sponsors (a
+one says so on its card, and a member whose prediction is already up is emailed how it now reads. Members can also ask The
+Singularity Daily or The Transhuman Daily to cover a topic (`#/members/topics`; a line under each show's stories links
+there): once an admin approves it, it joins the list everyone sees in the members' section, each show's daily automation
+reads the list (`engine\build\topics.py list` in its project) and covers a topic only when there's real, verified news on it,
+then marks it covered once its story is on this site (`topics.py covered`, with the shows' key), which moves it to "Recently
+covered" with the story's link and emails the member. Timeline sponsors (a
 higher Stripe tier the admin page creates) upload a logo, which shows in the strip at the top of Predictions vs reality once
 approved and comes down if their subscription lapses. Nothing shows until the API reports `live` (its Stripe key, email
 sender and admins set); the index's Content-Security-Policy allows the API's origin for `connect-src` and `img-src`.

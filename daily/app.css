@@ -669,6 +669,8 @@ html.reading { overflow: hidden; }
 .sponsors .more { margin-left: auto; font-size: 13px; align-self: center; }
 .mcta { margin: 0 0 14px; padding: 12px 16px; border-radius: var(--radius); border: 1px solid rgba(127, 216, 166, 0.35); background: rgba(127, 216, 166, 0.07); }
 .mcta p { margin: 0; color: var(--bone); }
+.mtopic { margin: 8px 0 0; font-size: 14px; line-height: 1.5; color: var(--dim); }
+.mtopic a { color: var(--green); white-space: nowrap; }
 .members .mcards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 14px; margin-top: 14px; align-items: start; }
 .mcard { background: var(--ink-2); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; display: grid; gap: 12px; align-content: start; min-width: 0; }
 .mcard h3 { font: 400 24px/1 var(--display); text-transform: uppercase; letter-spacing: 0.01em; margin: 0; }

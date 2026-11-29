@@ -1,10 +1,12 @@
 'use strict';
 // Transhumanism Australia members on the timeline. Members sign in with a one-time link to their email, add their own
-// dated predictions, and timeline sponsors put their logo on the timeline. The members API (the Vercel project
-// peterxing-members) checks membership with Stripe on every sign-in and post, holds predictions and logos for
-// approval, and serves the public feed. app.js draws the approved predictions in "Predictions vs reality"; this file
-// draws the sponsors' strip, the members' section and the admins' page (approve, edit and delete predictions; approve and
-// take down logos). Nothing shows until the API says it's live.
+// dated predictions, ask The Singularity Daily and The Transhuman Daily to cover a topic, and timeline sponsors put their
+// logo on the timeline. The members API (the Vercel project peterxing-members) checks membership with Stripe on every
+// sign-in and post, holds predictions, topics and logos for approval, and serves the public feed; the shows' daily
+// automations read the topics list and mark a topic covered once its story is on the site. app.js draws the approved
+// predictions in "Predictions vs reality"; this file draws the sponsors' strip, the members' section (with the topics
+// members asked for), the shows' "suggest a topic" lines and the admins' page (approve, edit and delete predictions;
+// approve and delete topics; approve and take down logos). Nothing shows until the API says it's live.
 (() => {
   const local = ['localhost', '127.0.0.1'].includes(location.hostname);
   const API = local ? '/api/members' : 'https://peterxing-members.vercel.app/api/members';
@@ -27,6 +29,10 @@
   }
   const safe = u => { try { const x = new URL(u); return x.protocol === 'https:' && !x.username && !x.password ? x.href : null; } catch (e) { return null; } };
   const ext = (href, text, cls) => (safe(href) ? h('a', { href: safe(href), target: '_blank', rel: 'noopener', class: cls, text }) : h('span', { text }));
+  // a link to a page of this site stays in the tab; anywhere else opens a new one
+  const siteLink = (href, text) => (/^https:\/\/(www\.)?peterxing\.com\/#\//.test(safe(href) || '') ? h('a', { href: new URL(href).hash, text }) : ext(href, text));
+  const SHOWS = { either: 'Either show', singularity: 'The Singularity Daily', transhuman: 'The Transhuman Daily' };
+  const showFor = s => (s === 'either' ? 'either show' : SHOWS[s] || s);
   const ymLong = s => `${MONTHS[Number(s.slice(5, 7)) - 1]} ${s.slice(0, 4)}`;
   const dmy = d => new Intl.DateTimeFormat('en-AU', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${d}T00:00:00Z`));
   function money(x) {
@@ -109,9 +115,18 @@
       `Members of Transhumanism Australia can put their own dated predictions on this timeline${n ? `: ${n} so far, in green` : ''}. `,
       h('a', { href: '#/members', text: 'Add yours \u2192' })));
   }
+  // under each show's stories: members can ask the show to cover a topic
+  function paintTopicCtas() {
+    for (const el of document.querySelectorAll('.mtopic[data-show]')) {
+      el.hidden = !S.live;
+      if (!S.live) continue;
+      el.replaceChildren(`Members of Transhumanism Australia can ask ${SHOWS[el.dataset.show] || 'the show'} to cover a topic. `,
+        h('a', { href: '#/members/topics', text: 'Suggest one \u2192' }));
+    }
+  }
 
   // ------------------------------------------------------------------ the members' section
-  function paint() { paintStrip(); paintCta(); paintSection(); }
+  function paint() { paintStrip(); paintCta(); paintTopicCtas(); paintSection(); }
   function paintSection() {
     const sec = $('members');
     if (!sec) return;
@@ -150,10 +165,12 @@
     const cards = [h('article', { class: 'mcard' },
       welcome ? h('p', { class: 'mok', text: 'Thank you! Now sign in with the email you used at checkout.' }) : null,
       h('h3', { text: 'Members, sign in' }),
-      h('p', { text: 'Members of Transhumanism Australia can add their own dated predictions to this timeline, next to the Guide\u2019s and the leading forecasters\u2019. Sign in with the email on your membership and we\u2019ll email you a link: no password needed.' }),
+      h('p', { text: 'Members of Transhumanism Australia can add their own dated predictions to this timeline, next to the Guide\u2019s and the leading forecasters\u2019, and ask The Singularity Daily and The Transhuman Daily to cover a topic. Sign in with the email on your membership and we\u2019ll email you a link: no password needed.' }),
       form, note,
       j.member ? h('p', { class: 'msmall' }, 'Not a member yet? ', ext(j.member.url, 'Join Transhumanism Australia'), `${price}, then come back here and sign in.`) : null)];
     if (j.sponsor) cards.push(sponsorOffer(j.sponsor, false));
+    const board = topicsBoard();
+    if (board) cards.push(board);
     return [h('div', { class: 'mcards' }, cards)];
   }
 
@@ -211,8 +228,11 @@
         h('p', null, 'You can\u2019t add predictions right now. ', j.member ? ext(j.member.url, 'Renew your membership') : 'Renew your membership', ', then sign in again. You can still withdraw yours below.')));
     }
     cards.push(myPredictions());
+    if (me.tier || (me.topics || []).length) cards.push(topicCard());
     if (me.tier === 'sponsor' || me.tier === 'admin') cards.push(sponsorForm());
     else if (j.sponsor) cards.push(sponsorOffer(j.sponsor, true));
+    const board = topicsBoard();
+    if (board) cards.push(board);
     return [head, h('div', { class: 'mcards' }, cards)];
   }
 
@@ -301,6 +321,106 @@
       lim.active ? h('p', { class: 'msmall', text: `Up to ${lim.active} at a time, and ${lim.perDay} new ones a day.` }) : null);
   }
 
+  // ------------------------------------------------------------------ topics for the shows
+  // A member asks The Singularity Daily or The Transhuman Daily to cover something; the shows' automations read the
+  // list each morning and cover a topic only when there's real, verified news on it, then mark it covered (the API
+  // emails the member the story's link).
+  function topicCard() {
+    const me = S.me;
+    const note = h('p', { class: 'mnote', role: 'status' });
+    const show = h('select', { id: 'tShow' }, Object.entries(SHOWS).map(([k, v]) => h('option', { value: k, text: v })));
+    const topic = h('textarea', { id: 'tTopic', rows: '2', maxlength: '160', required: true, placeholder: 'e.g. \u201cWhat the first partial reprogramming trials in people are finding\u201d' });
+    const count = h('small', { class: 'mono cnt', text: '0 / 160' });
+    topic.addEventListener('input', () => { count.textContent = `${topic.value.length} / 160`; });
+    const why = h('textarea', { id: 'tWhy', rows: '2', maxlength: '300', placeholder: 'What you\u2019d like to know about it (optional)' });
+    const name = h('input', { id: 'tName', type: 'text', maxlength: '60', required: true, autocomplete: 'name', value: me.name || '' });
+    const agree = h('input', { id: 'tAgree', type: 'checkbox', required: true });
+    const direct = me.moderation === 'post' || me.admin;
+    const btn = h('button', { class: 'btn primary', type: 'submit', text: direct ? 'Add it to the list' : 'Send it for approval' });
+    const form = me.tier ? h('form', {
+      class: 'mform',
+      onsubmit: async e => {
+        e.preventDefault();
+        btn.disabled = true;
+        note.textContent = 'Sending\u2026';
+        try {
+          const r = await call('suggest', { show: show.value, topic: topic.value, why: why.value, name: name.value, agree: agree.checked });
+          S.me = r.me;
+          if (r.topic.status === 'open') await loadPublic(true);
+          notice = r.topic.status === 'open' ? 'It\u2019s on the shows\u2019 list of topics.' : 'Thank you! Your topic goes on the shows\u2019 list once it\u2019s been checked, usually within a day or two, and we\u2019ll email you when it does.';
+          paint();
+          const sec = $('members');
+          if (sec) sec.scrollIntoView({ block: 'start' });
+        } catch (err) {
+          note.textContent = err.message;
+          btn.disabled = false;
+        }
+      },
+    },
+    h('label', { class: 'field' }, h('span', { text: 'For' }), show),
+    h('label', { class: 'field' }, h('span', { text: 'The topic' }), topic, count),
+    h('label', { class: 'field' }, h('span', { text: 'What you\u2019d like to know (optional)' }), why),
+    h('label', { class: 'field' }, h('span', { text: 'Your name, as shown' }), name),
+    h('label', { class: 'check' }, agree, h('span', { text: 'I\u2019m happy for this topic to appear publicly on peterxing.com under this name.' })),
+    h('div', { class: 'mrow' }, btn)) : null;
+    const mine = (me.topics || []).slice().reverse();
+    const lim = me.limits || {};
+    return h('article', { class: 'mcard', id: 'mTopics' }, h('h3', { text: 'Suggest a topic for the shows' }),
+      h('p', { text: 'Ask The Singularity Daily or The Transhuman Daily to cover something. Each morning the shows look for real, verified news on the topics members have asked for, and cover one when there\u2019s news worth telling. We\u2019ll email you when yours makes an episode.' }),
+      form, form ? note : h('p', { class: 'msmall', text: 'Renew your membership to suggest more topics. You can still withdraw yours below.' }),
+      mine.length ? [h('h4', { text: 'Your topics' }), h('ul', { class: 'mlist' }, mine.map(myTopic))] : null,
+      form && lim.topics ? h('p', { class: 'msmall', text: `Up to ${lim.topics} waiting or on the list at a time, and ${lim.perDay} new ones a day. Keep it on topic and civil: no ads or links.` }) : null);
+  }
+
+  function myTopic(t) {
+    const note = h('span', { class: 'msmall', role: 'status' });
+    const covered = t.status === 'covered' && t.covered;
+    const status = covered
+      ? h('span', null, h('span', { class: 'mstat ok', text: 'Covered' }), ` by ${SHOWS[t.covered.show] || t.covered.show}, ${dmy(t.covered.date)}: `, siteLink(t.covered.url, t.covered.title))
+      : h('span', { class: t.status === 'open' ? 'mstat ok' : 'mstat', text: t.status === 'open' ? 'On the list' : 'Awaiting approval' });
+    const btn = h('button', {
+      class: 'linkish', type: 'button', text: covered ? 'Remove' : 'Withdraw',
+      onclick: async () => {
+        if (!window.confirm(covered ? 'Remove this topic from the list?' : 'Withdraw this topic? It comes off the shows\u2019 list and is deleted.')) return;
+        btn.disabled = true;
+        try {
+          S.me = (await call('withdraw', { kind: 'topic', id: t.id })).me;
+          if (t.status !== 'pending') await loadPublic(true);
+          notice = covered ? 'Removed.' : 'Withdrawn and deleted.';
+          paint();
+        } catch (err) {
+          note.textContent = err.message;
+          btn.disabled = false;
+        }
+      },
+    });
+    return h('li', null,
+      h('div', { class: 'mono mmeta', text: `For ${showFor(t.show)} \u00b7 sent ${dmy(t.suggested)}` }),
+      h('div', { class: 'mclaim', text: t.topic }),
+      t.why ? h('div', { class: 'msmall', text: t.why }) : null,
+      h('div', { class: 'mrow' }, status, btn, note));
+  }
+
+  // Everyone sees the list: what members have asked the shows to cover, and what's been covered lately.
+  function topicsBoard() {
+    const list = S.live ? S.data.topics || [] : [];
+    if (!list.length) return null;
+    const open = list.filter(t => t.status === 'open');
+    const done = list.filter(t => t.status === 'covered' && t.covered).sort((a, b) => b.covered.date.localeCompare(a.covered.date));
+    return h('article', { class: 'mcard', id: 'mBoard' }, h('h3', { text: 'Topics members asked for' }),
+      open.length ? h('ul', { class: 'mlist' }, open.slice(0, 12).map(t => h('li', null,
+        h('div', { class: 'mono mmeta', text: `For ${showFor(t.show)} \u00b7 ${dmy(t.suggested)} \u00b7 from ${t.name}` }),
+        h('div', { class: 'mclaim', text: t.topic }),
+        t.why ? h('div', { class: 'msmall', text: t.why }) : null)))
+        : h('p', { class: 'msmall', text: 'Nothing waiting: the shows have covered every topic on the list.' }),
+      open.length > 12 ? h('p', { class: 'msmall', text: `And ${open.length - 12} more.` }) : null,
+      done.length ? [h('h4', { text: 'Recently covered' }), h('ul', { class: 'mlist' }, done.slice(0, 6).map(t => h('li', null,
+        h('div', { class: 'mono mmeta', text: `${SHOWS[t.covered.show] || t.covered.show} \u00b7 ${dmy(t.covered.date)} \u00b7 asked by ${t.name}` }),
+        h('div', { class: 'mclaim', text: t.topic }),
+        h('div', { class: 'msmall' }, siteLink(t.covered.url, t.covered.title)))))] : null,
+      S.me ? null : h('p', { class: 'msmall', text: 'Members can sign in to suggest one.' }));
+  }
+
   function sponsorForm() {
     const s = S.me.sponsor || {};
     const cur = s.draft || s.live || {};
@@ -386,10 +506,16 @@
       h('div', { class: 'mclaim', text: s.name }),
       h('div', { class: 'msmall' }, ext(s.url, s.url), ` \u00b7 ${s.email} \u00b7 sent ${dmy(s.submitted)}${s.replacing ? ` \u00b7 replaces the live logo for ${s.replacing}` : ''}`),
       h('div', { class: 'mrow' }, act('sponsor', s.key, 'approve', 'Approve'), act('sponsor', s.key, 'reject', 'Reject'))))) : h('p', { class: 'msmall', text: 'Nothing waiting.' }));
+    const tq = queue.topics || [];
+    kids.push(h('h4', { text: `Topics awaiting approval (${tq.length})` }));
+    kids.push(tq.length ? h('ul', { class: 'mlist' }, tq.map(t => topicItem(t, false))) : h('p', { class: 'msmall', text: 'Nothing waiting.' }));
     const live = queue.live || { predictions: [], sponsors: [] };
     const up = live.predictions.slice().sort((a, b) => b.posted.localeCompare(a.posted) || a.by.localeCompare(b.by));
     kids.push(h('h4', { text: `Predictions on the timeline (${up.length})` }));
     kids.push(up.length ? h('ul', { class: 'mlist' }, up.map(p => predItem(p, true))) : h('p', { class: 'msmall', text: 'None yet.' }));
+    const tl = live.topics || [];
+    kids.push(h('h4', { text: `Topics on the shows\u2019 list (${tl.length})` }));
+    kids.push(tl.length ? h('ul', { class: 'mlist' }, tl.map(t => topicItem(t, true))) : h('p', { class: 'msmall', text: 'None yet.' }));
     kids.push(h('h4', { text: `Logos on the timeline (${live.sponsors.length})` }));
     kids.push(live.sponsors.length ? h('ul', { class: 'mlist' }, live.sponsors.map(s => h('li', null,
       h('div', { class: 'mclaim', text: s.name }), h('div', { class: 'msmall' }, ext(s.url, s.url), ` \u00b7 since ${dmy(s.since)}`),
@@ -482,10 +608,23 @@
     return h('li', { id: 'mEdit' }, h('div', { class: 'mono mmeta', text: `Editing ${p.name}\u2019s prediction${live ? ' on the timeline' : ''}` }), form, note);
   }
 
+  // A topic in the admin's lists: awaiting approval (approve or reject), or on the shows' list (delete)
+  function topicItem(t, listed) {
+    const covered = t.status === 'covered' && t.covered;
+    const meta = [`For ${showFor(t.show)}`, `sent ${dmy(t.suggested)}`, covered ? `covered ${dmy(t.covered.date)} by ${SHOWS[t.covered.show] || t.covered.show}` : listed ? 'on the list' : ''].filter(Boolean).join(' \u00b7 ');
+    return h('li', null,
+      h('div', { class: 'mono mmeta', text: meta }),
+      h('div', { class: 'mclaim', text: t.topic }),
+      t.why ? h('div', { class: 'msmall', text: `What they\u2019d like to know: ${t.why}` }) : null,
+      h('div', { class: 'msmall' }, t.name, t.email ? ` \u00b7 ${t.email}` : ''),
+      covered ? h('div', { class: 'msmall' }, siteLink(t.covered.url, t.covered.title)) : null,
+      h('div', { class: 'mrow' }, listed ? act('topic', t.key, 'remove', 'Delete') : [act('topic', t.key, 'approve', 'Approve'), act('topic', t.key, 'reject', 'Reject')]));
+  }
+
   function act(kind, key, action, label) {
     const ask = {
       reject: 'Reject this? It will be deleted.',
-      remove: kind === 'prediction' ? 'Delete this prediction? It comes off the timeline for good.' : 'Take this off the timeline? It will be deleted.',
+      remove: { prediction: 'Delete this prediction? It comes off the timeline for good.', topic: 'Delete this topic? It comes off the shows\u2019 list for good.' }[kind] || 'Take this off the timeline? It will be deleted.',
     }[action];
     const b = h('button', {
       class: action === 'approve' ? 'btn primary' : 'btn', type: 'button', text: label,
@@ -522,7 +661,8 @@
     h('div', { class: 'mrow' }, h('label', { class: 'field narrow' }, h('span', { text: 'Price (A$)' }), amount), h('label', { class: 'field narrow' }, h('span', { text: 'Billed' }), interval), btn));
   }
 
-  // #/members, #/members/signin/<token> (the emailed link), #/members/admin, #/members/sponsor, #/members/welcome (after checkout)
+  // #/members, #/members/signin/<token> (the emailed link), #/members/admin, #/members/sponsor, #/members/topics,
+  // #/members/welcome (after checkout)
   S.route = async parts => {
     shown = true;
     await S.ready;
@@ -532,6 +672,7 @@
     paint();
     if (wantAdmin) return $('mAdmin') || $('members');
     if (parts[0] === 'sponsor') return $('mSponsor') || $('members');
+    if (parts[0] === 'topics') return $('mTopics') || $('mBoard') || $('members');
     return $('members');
   };
   // app.js redraws the timeline on 'sdm:data'; it hands over the Guide's domains for the form

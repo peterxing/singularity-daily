@@ -23,11 +23,11 @@
 <link rel="icon" href="daily/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="daily/fonts/Anton-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="daily/fonts/Inter-700.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="daily/app.css?v=20261128a">
+<link rel="stylesheet" href="daily/app.css?v=20261130a">
 <link rel="stylesheet" href="daily/edu.css?v=20261101c">
 <link rel="stylesheet" href="daily/th.css?v=20261103a">
 <script src="daily/route.js?v=20261101a"></script>
-<script src="daily/members.js?v=20261125a" defer></script>
+<script src="daily/members.js?v=20261130a" defer></script>
 <script src="daily/app.js?v=20261128a" defer></script>
 <script src="daily/th.js?v=20261122a" defer></script>
 <script src="daily/edu.js?v=20261101d" defer></script>
@@ -126,6 +126,7 @@
     <div class="section-head">
       <h2 id="storiesTitle">The stories</h2>
       <p class="section-sub" id="storiesSub">Every story in the episode, with its source and the forecasts it touches.</p>
+      <p class="mtopic" data-show="singularity" hidden></p>
     </div>
     <div id="storyList" class="stories"></div>
     <details class="more" id="more" hidden>
@@ -226,12 +227,12 @@
   <section id="members" class="wrap section members" aria-labelledby="membersTitle" hidden>
     <div class="section-head">
       <p class="mono eyebrow">Transhumanism Australia members</p>
-      <h2 id="membersTitle">Add your prediction</h2>
-      <p class="section-sub">Members of Transhumanism Australia can put their own dated predictions on the timeline above, in green, next to the Guide's and the leading forecasters'. Timeline sponsors put their logo on it.</p>
+      <h2 id="membersTitle">Add your prediction, or suggest a topic</h2>
+      <p class="section-sub">Members of Transhumanism Australia can put their own dated predictions on the timeline above, in green, next to the Guide's and the leading forecasters', and ask The Singularity Daily and The Transhuman Daily to cover a topic. Timeline sponsors put their logo on it.</p>
     </div>
     <div id="membersMain"></div>
     <div id="membersAdmin"></div>
-    <p class="fineprint">Members' predictions are their own, shown under the name they choose once they've been checked for being on topic and civil. They aren't the Guide's, aren't endorsed by it, and aren't judged here, though the site's admins can edit or delete one (an edited one says so). You sign in with a one-time link sent to the email on your Transhumanism Australia membership, which is checked with Stripe each time you sign in or post. We keep your email, the name and link you give and your predictions, and you can withdraw your predictions at any time. Sponsors' logos link to their own sites and are checked before they go up.</p>
+    <p class="fineprint">Members' predictions are their own, shown under the name they choose once they've been checked for being on topic and civil. They aren't the Guide's, aren't endorsed by it, and aren't judged here, though the site's admins can edit or delete one (an edited one says so). You sign in with a one-time link sent to the email on your Transhumanism Australia membership, which is checked with Stripe each time you sign in or post. Topics you suggest are shown under that name once checked too; the shows cover one only when there's real, verified news on it, and we email you the story when yours makes an episode. We keep your email, the name and link you give, your predictions and your topics, and you can withdraw any of them at any time. Sponsors' logos link to their own sites and are checked before they go up.</p>
   </section>
 
   <section id="benchmarks" class="wrap section bench" aria-labelledby="benchTitle" hidden>
@@ -316,6 +317,7 @@
       <p class="mono eyebrow"><span class="th-mark" aria-hidden="true">h+</span>Another show, every morning</p>
       <h2 id="thTitle">The Transhuman Daily</h2>
       <p class="section-sub">The last 24 hours in transhumanism in three minutes: super longevity, super wellbeing, super intelligence and the frontier tech that gets us there. Every story says how strong its evidence is (in mice, in a trial, approved) and where it came from, and is checked against the Guide's forecasts like the Singularity Daily's, so it shows up in <a href="#/forecasts">Predictions vs reality</a> too.</p>
+      <p class="mtopic" data-show="transhuman" hidden></p>
     </div>
     <div class="th-hero">
       <div class="player" id="thPlayer">
