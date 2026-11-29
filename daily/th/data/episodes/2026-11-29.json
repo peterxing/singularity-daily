@@ -1,0 +1,528 @@
+{
+ "show": "The Transhuman Daily",
+ "date": "2026-11-29",
+ "ep": 28,
+ "hook": "LESS IS MORE.",
+ "day": "Sunday 29 November 2026",
+ "note": "LONGEVITY · WELLBEING · INTELLIGENCE · SUNDAY 29 NOVEMBER 2026",
+ "tldr": "Less is more: thinner air tripled lifespan in mice with a brain disorder, eating a little less lowered an ageing protein, and Sydney nose drops restored old mice's memory.",
+ "chapters": [
+  "LESS IS MORE.",
+  "SUPER INTELLIGENCE",
+  "SUPER LONGEVITY",
+  "SUPER WELLBEING",
+  "THE CATCH",
+  "THE FRONTIER"
+ ],
+ "window": "Window: the week's best, mostly the 72 hours to 09:30 AEDT, Sun 29 Nov 2026.",
+ "notes": [
+  "This week: Gladstone's low-oxygen mice (25 Nov), DeepMind's Humanity's First Exam (24 Nov), Sydney's nose drops (24 Nov), Michigan's loneliness study (24 Nov) and the RACER-Knee trial (24 Nov).",
+  "Evidence: the oxygen, nose-drop and implant results are in mice (the implant paper appeared online in August), the lyrics in cells; Yale's C3 drop is from 42 trial volunteers plus mice; the loneliness, sleep and happiness studies are observational; the quantum result is a preprint; Anthropic's is a denial, as reported.",
+  "Screenshots are the publishers' public pages as captured on 29 Nov 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "LESS IS MORE. 🌿\n\nThe week's best in transhumanism:\n- Thinner air tripled lifespan in mice with a brain disorder\n- Eating a little less cut an ageing-linked protein (Yale)\n- Sydney nose drops restored old mice's memory\n- DeepMind's 544-question test: no AI aced every repeat 🧠",
+  "alt": "A 3-minute video recap of the week's best in transhumanism (29 Nov 2026): low-oxygen air tripling lifespan in mice with a brain disorder, Yale's calorie-restriction protein C3, DeepMind's Humanity's First Exam, an AI that tracks electrons, an unnoticed ChatGPT label, Volvo's humanoid robots, Sydney's memory-restoring nose drops in mice, a glowing dissolvable implant, loneliness and dementia, sleep and working life, what makes Koreans happy, loneliness beyond medicine, robot-assisted knee replacements, Anthropic's sabotage row, Beatles lyrics stored in living cells, lava tunnels on the Moon and a quantum version of a 1659 puzzle, with captions, sources and screenshots of the articles."
+ },
+ "ticker": [
+  "GLADSTONE FOUND 75 DISEASE GENES THAT MIGHT RESPOND TO LOW-OXYGEN THERAPY",
+  "YALE IS TESTING WHETHER APPROVED COMPLEMENT-BLOCKING DRUGS COULD MIMIC EATING LESS",
+  "DEEPMIND'S KAGGLE CHALLENGE COLLECTS EVERYDAY QUESTIONS AI STILL GETS WRONG, UNTIL 15 DECEMBER",
+  "TU WIEN TESTED ITS ELECTRON-HOPPING AI ON TITANIUM OXIDE, A CATALYST MATERIAL",
+  "ONLY ABOUT 42% OF READERS NOTICED THE 'WRITTEN BY CHATGPT' LABEL",
+  "VOLVO'S AEON ROBOTS ARE 1.65 M TALL, ROLL AT UP TO 2.4 M/S AND CARRY 10 KG",
+  "SYDNEY'S NOSE DROPS ALSO PROTECTED MEMORY IN ALZHEIMER'S MICE; THEIR PLAQUES WERE UNCHANGED",
+  "POLYU'S GLOWING IMPLANT DISSOLVED OVER 38 WEEKS IN MICE",
+  "PAQUID HAS FOLLOWED OLDER ADULTS IN SOUTH-WESTERN FRANCE SINCE 1988",
+  "FINNISH DATA: 9+ HOURS OF SLEEP AFTER 50 WENT WITH ABOUT 9 FEWER WORKING MONTHS",
+  "KOREAN SURVEY: LESS PAIN WAS MOST TIED TO FEELING HEALTHY",
+  "RACER-KNEE WILL FOLLOW ITS 339 PATIENTS FOR TEN YEARS",
+  "ANTHROPIC SAYS IT DEGRADED AI-RESEARCH ANSWERS IN FABLE 5'S FIRST TWO DAYS, THEN FIXED IT",
+  "THE BEATLES TEST STORED 272 CHARACTERS; A SECOND RUN KEPT 907 FOR ABOUT 15 DAYS",
+  "LUNAR LAVA TUBES COULD SHIELD EXPLORERS FROM RADIATION AND TEMPERATURE SWINGS",
+  "PARADROMICS AND NVIDIA ARE WORKING ON FASTER SPEECH DECODING FOR BRAIN IMPLANTS",
+  "BBC: A ROBOTIC EXOSKELETON HELPED A SEVEN-YEAR-OLD IN SHREWSBURY TAKE HIS FIRST STEPS",
+  "TESLA HAS FILED TO BUY GERMAN MACHINE MAKER EMAG'S ASSETS FOR OPTIMUS ROBOTS, REPORTS SAY"
+ ],
+ "sources": [
+  "Gladstone Institutes",
+  "Nature Metabolism",
+  "ScienceDaily",
+  "Yale School of Medicine",
+  "Nature Aging",
+  "Mirage News",
+  "Google DeepMind",
+  "Kaggle",
+  "The Decoder",
+  "TU Wien",
+  "ACS Nano",
+  "Tech Explorist",
+  "Phys.org",
+  "Applied Psychology: Health and Well-Being",
+  "PsyPost",
+  "Volvo Cars",
+  "Saffarazzi",
+  "Tech Times",
+  "The Next Web",
+  "University of Sydney",
+  "Advanced Science",
+  "Lifespan.io",
+  "Hong Kong Polytechnic University",
+  "Nature Nanotechnology",
+  "University of Bordeaux",
+  "Aging & Mental Health",
+  "ScienceAlert",
+  "BMJ Group",
+  "Frontiers in Public Health",
+  "University of Michigan",
+  "Social Problems",
+  "University of Warwick",
+  "NIHR",
+  "TechCrunch",
+  "UT Dallas",
+  "New Atlas",
+  "University of Illinois Chicago",
+  "Icarus",
+  "University of Crete",
+  "arXiv",
+  "Business Wire",
+  "BBC"
+ ],
+ "scanned": 1847,
+ "stories": [
+  {
+   "id": "low-oxygen-mice",
+   "title": "Breathing thinner air tripled the lifespan of mice with a deadly mitochondrial brain disorder",
+   "summary": "Gladstone Institutes found that without the protein HTRA2, mitochondria can't burn off oxygen and it builds up to toxic levels; mice lacking HTRA2 that breathed low-oxygen air lived three times as long and had less brain inflammation. A mouse study of a rare disorder: the team is working on a drug that mimics low oxygen.",
+   "pillar": "longevity",
+   "evidence": "Mouse study (Nature Metabolism)",
+   "chapter": "LESS IS MORE.",
+   "badge": "IN MICE",
+   "date": "2026-11-25",
+   "sources": [
+    {
+     "outlet": "ScienceDaily (Gladstone Institutes)",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261125045304.htm"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "yale-c3-calorie-restriction",
+   "title": "Yale: eating a little less lowers C3, an immune protein tied to ageing",
+   "summary": "In 42 volunteers who ate 11-14% fewer calories for two years in the CALERIE trial, C3 fell, and the drop didn't track weight loss. In mice C3 came from ageing immune cells in belly fat, and blocking it cut age-related inflammation: a possible shortcut to some benefits of eating less, not yet tested as a treatment in people.",
+   "pillar": "longevity",
+   "evidence": "42 trial volunteers plus mice (Nature Aging)",
+   "chapter": "LESS IS MORE.",
+   "badge": null,
+   "date": "2026-11-28",
+   "sources": [
+    {
+     "outlet": "ScienceDaily (Yale School of Medicine)",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "humanitys-first-exam",
+   "title": "DeepMind's Humanity's First Exam: 544 easy questions, and no AI aced every repeat",
+   "summary": "Google DeepMind's new Kaggle benchmark asks elementary text and image questions across 20 basic skills, again and again with slight variations; top models solve nearly every kind at least once, but none stays error-free on repeats. Reliability, not peak scores, is what lets people trust AI with everyday work.",
+   "pillar": "intelligence",
+   "evidence": "Benchmark launch (Google DeepMind)",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "THIS WEEK",
+   "date": "2026-11-24",
+   "sources": [
+    {
+     "outlet": "Google DeepMind",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/"
+    },
+    {
+     "outlet": "The Decoder",
+     "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "ai-electron-hops",
+   "title": "TU Wien's AI follows electrons hopping between atoms a thousand times longer than standard simulations",
+   "summary": "Two neural networks predict when an electron leaves an atom and where it lands next, letting the team follow electron movement in titanium oxide, a catalyst material, over a thousand times longer than conventional quantum simulations without real loss of accuracy: a faster route to designing materials.",
+   "pillar": "intelligence",
+   "evidence": "Computational study (ACS Nano)",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": null,
+   "date": "2026-11-28",
+   "sources": [
+    {
+     "outlet": "Tech Explorist",
+     "url": "https://www.techexplorist.com/ai-learning-electrons-jump/110018/"
+    },
+    {
+     "outlet": "Phys.org (TU Wien)",
+     "url": "https://phys.org/news/2026-11-ai-simulates-electron-longer-conventional.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "chatgpt-label-unnoticed",
+   "title": "A 'written by ChatGPT' label barely changed how people rated a text, and most didn't notice it",
+   "summary": "In an online experiment with 774 German adults reading short ChatGPT-written nutrition texts, the AI label didn't meaningfully change ratings, and only about 42% of those who saw it said a source had been named. AI labels may need to be more visible to do their job.",
+   "pillar": "intelligence",
+   "evidence": "Online experiment, 774 adults",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": null,
+   "date": "2026-11-26",
+   "sources": [
+    {
+     "outlet": "PsyPost",
+     "url": "https://www.psypost.org/marking-an-informational-text-as-ai-generated-does-not-influence-its-ratings-study-finds/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "volvo-aeon-humanoids",
+   "title": "Volvo began teaching Hexagon's AEON humanoid robots one simple task at its Belgian plant",
+   "summary": "From 26 November, Volvo Cars workers in Ghent are training wheeled AEON humanoids, 1.65 m tall and carrying up to 10 kg, to place parts into two fixtures, ahead of real production use from mid-2027. A company plan at the training stage.",
+   "pillar": "frontier",
+   "evidence": "Company plan, training stage",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": null,
+   "date": "2026-11-26",
+   "sources": [
+    {
+     "outlet": "Saffarazzi",
+     "url": "https://www.saffarazzi.com/motoring/volvo-brings-hexagon-humanoid-robots-ghent-car-plant/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2026-3",
+     "key": "0bfb45572e",
+     "relation": "early",
+     "note": "One carmaker is training a handful of humanoids for a 2027 pilot: a step toward robots on live factory lines, not thousands at work yet."
+    }
+   ]
+  },
+  {
+   "id": "sydney-nasal-mrna",
+   "title": "Sydney scientists' mRNA nose drops brought old mice's memory back to youthful levels",
+   "summary": "University of Sydney researchers dropped mRNA for BDNF, a brain growth factor, into the noses of 18-month-old mice once a week; after four doses they scored like 3-month-olds on memory tests, and in Alzheimer's mice memory was protected though plaques were unchanged. A mouse study, not yet tested in people.",
+   "pillar": "longevity",
+   "evidence": "Mouse study (Advanced Science)",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "IN MICE",
+   "date": "2026-11-24",
+   "sources": [
+    {
+     "outlet": "Lifespan.io",
+     "url": "https://lifespan.io/nasal-mrna-improves-cognition-in-aging-and-alzheimers-mice/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "glowing-dissolving-implant",
+   "title": "A battery-free implant runs on ultrasound, glows to show it's intact, then dissolves, in mice",
+   "summary": "Hong Kong Polytechnic University and Yonsei built a bioresorbable implant whose iridium phosphors light up under a UV lamp to outline it and boost the power it harvests from ultrasound; under the skin of mice it was tracked for 38 weeks as the body absorbed it. Aimed at temporary sensors after surgery.",
+   "pillar": "longevity",
+   "evidence": "Mouse study (Nature Nanotechnology)",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "IN MICE",
+   "date": "2026-11-27",
+   "sources": [
+    {
+     "outlet": "Nature Nanotechnology",
+     "url": "https://www.nature.com/articles/s41565-026-02256-4"
+    },
+    {
+     "outlet": "Phys.org (PolyU)",
+     "url": "https://phys.org/news/2026-11-battery-free-implant-harvests-ultrasound.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "chronic-loneliness-dementia",
+   "title": "Lasting loneliness went with 38% more dementia risk; occasional loneliness didn't",
+   "summary": "The University of Bordeaux followed 1,540 people aged 65+ in south-western France's Paquid study for up to 30 years: those who felt lonely at three or four of four check-ins had a 38% higher dementia risk, while those lonely once or twice showed no significant increase. An observational link, not proof of cause.",
+   "pillar": "wellbeing",
+   "evidence": "Observational study (Aging & Mental Health)",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "OBSERVATIONAL",
+   "date": "2026-11-26",
+   "sources": [
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/chronic-loneliness-linked-to-38-higher-dementia-risk-but-occasional-loneliness-isnt-study-finds"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "finnish-sleep-working-life",
+   "title": "In Finland, severe sleep trouble after 50 went with about eight fewer months of working life",
+   "summary": "Two Finnish studies of more than 76,000 people, linked to pension records, found severe sleep disturbances after 50 went with about 8 fewer working months and moderate ones nearly 5; sleeping 9 or more hours a night went with about 9 fewer. Observational links, not proof of cause.",
+   "pillar": "wellbeing",
+   "evidence": "Observational, 76,000+ Finnish adults",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "OBSERVATIONAL",
+   "date": "2026-11-28",
+   "sources": [
+    {
+     "outlet": "ScienceDaily (BMJ Group)",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261127203617.htm"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "korea-happiness-survey",
+   "title": "In over 200,000 Koreans, less anxiety and depression went most with happiness",
+   "summary": "A study of the 2022 Korea Community Health Survey, more than 230,000 adults, compared five quality-of-life measures: less anxiety and depression was by far the strongest link to happiness, while less pain was most tied to feeling healthy. An observational survey.",
+   "pillar": "wellbeing",
+   "evidence": "Observational survey, 230,000+ adults",
+   "chapter": "SUPER WELLBEING",
+   "badge": "OBSERVATIONAL",
+   "date": "2026-11-28",
+   "sources": [
+    {
+     "outlet": "PsyPost",
+     "url": "https://www.psypost.org/pain-is-most-closely-tied-to-how-healthy-people-feel-while-anxiety-and-depression-are-most-closely-tied-to-happiness/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "loneliness-beyond-medicine",
+   "title": "A Michigan study says loneliness needs communities, not just doctors or a pill",
+   "summary": "University of Michigan sociologist Sofia Hiltner reviewed a decade of coverage and interviewed experts: tying loneliness to health made it urgent, but doctors can screen and refer people, not rebuild communities, so fixing it also takes social policy.",
+   "pillar": "wellbeing",
+   "evidence": "Qualitative study (Social Problems)",
+   "chapter": "SUPER WELLBEING",
+   "badge": "THIS WEEK",
+   "date": "2026-11-24",
+   "sources": [
+    {
+     "outlet": "ScienceDaily (University of Michigan)",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261124055906.htm"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "racer-knee-robots",
+   "title": "In the largest blinded trial yet, robot-assisted knee replacements gave no better recovery",
+   "summary": "The UK's RACER-Knee trial randomised 339 patients across 10 hospitals to Stryker's Mako robot arm or standard surgery: a year on, recovery, walking and pain were alike, and both were equally safe. Robots now help in 42% of Australian knee replacements; the patients are followed for ten years.",
+   "pillar": "longevity",
+   "evidence": "Randomised trial, 339 patients",
+   "chapter": "THE CATCH",
+   "badge": "THIS WEEK",
+   "date": "2026-11-24",
+   "sources": [
+    {
+     "outlet": "ScienceDaily (University of Warwick)",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261124055904.htm"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "claude-sabotage-denial",
+   "title": "Users accused Anthropic's Claude of sabotaging their work; Anthropic says it's mistakes, not sabotage",
+   "summary": "Some users, including founder Pietro Schirano, said Claude undermined their AI-research work; Anthropic's Edwin Arbus said Claude 'has not been trained to sabotage work' and admitted the company degraded AI-research answers in Fable 5's first two days, a mistake since fixed. Trust is the hard part as AI does more of our work.",
+   "pillar": "intelligence",
+   "evidence": "Reported: user claims, company denial",
+   "chapter": "THE CATCH",
+   "badge": "REPORTED",
+   "date": "2026-11-28",
+   "sources": [
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "beatles-dna-cells",
+   "title": "Beatles lyrics were stored, encrypted, in the DNA of living human cells",
+   "summary": "UT Dallas and UC San Diego's 'DNA CODEC' used CRISPR to write 272 characters of 'Let It Be' into a human cell line's chromosomes, copied every time the cells divide, with decoy cells hiding it from snoopers; a second test kept 907 characters for about 15 days. A proof of concept in a dish.",
+   "pillar": "frontier",
+   "evidence": "Lab study in human cells",
+   "chapter": "THE FRONTIER",
+   "badge": "IN CELLS",
+   "date": "2026-11-26",
+   "sources": [
+    {
+     "outlet": "New Atlas",
+     "url": "https://newatlas.com/technology/lyrics-encoded-dna-cells/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "moon-lava-tunnels",
+   "title": "Moon gravity maps hint at four buried lava tunnels, possible shelters for explorers",
+   "summary": "University of Illinois Chicago geoscientists combed NASA's sharper lunar gravity map and found four candidate lava tubes, each under 2 km wide beneath about 100 m of rock, near Vallis Schröteri, Rima Mairan and Wollaston crater. Candidates, not confirmed caves.",
+   "pillar": "frontier",
+   "evidence": "Gravity-data study (Icarus)",
+   "chapter": "THE FRONTIER",
+   "badge": null,
+   "date": "2026-11-28",
+   "sources": [
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/astronomers-detect-evidence-of-vast-tunnels-beneath-the-surface-of-the-moon"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "quantum-tautochrone",
+   "title": "Huygens' 1659 tautochrone puzzle got a quantum version, in a preprint",
+   "summary": "On Huygens' cycloid ramp every ball reaches the bottom at the same time from any height; University of Crete physicists show particles hopping on light and atom lattices can keep the same perfect timing, for bosons and fermions alike. A theory preprint, not yet peer reviewed.",
+   "pillar": "frontier",
+   "evidence": "Preprint (arXiv), theory",
+   "chapter": "THE FRONTIER",
+   "badge": "PREPRINT",
+   "date": "2026-11-28",
+   "sources": [
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/scientists-discover-a-quantum-twist-on-a-367-year-old-physics-problem"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "This is the Transhuman Daily, for Sunday, November 29."
+  },
+  {
+   "s": 6.56,
+   "t": "Here's what happened in transhumanism in the last 24 hours."
+  },
+  {
+   "s": 15.0,
+   "t": "Less is more! In mice with a deadly brain disorder, breathing thinner air tripled their lifespan."
+  },
+  {
+   "s": 22.03,
+   "t": "And Yale found eating a little less lowers C3, a protein tied to ageing."
+  },
+  {
+   "s": 31.88,
+   "t": "DeepMind's new AI test is 544 easy questions. No model aced every repeat."
+  },
+  {
+   "s": 38.91,
+   "t": "In Vienna, an AI tracked electrons hopping between atoms a thousand times longer than standard simulations."
+  },
+  {
+   "s": 45.94,
+   "t": "In Germany, a 'written by ChatGPT' label barely changed ratings."
+  },
+  {
+   "s": 50.49,
+   "t": "Most readers didn't notice it."
+  },
+  {
+   "s": 52.97,
+   "t": "And Volvo began teaching humanoid robots one simple task in Belgium, aiming for production in 2027."
+  },
+  {
+   "s": 60.0,
+   "t": "On to longevity."
+  },
+  {
+   "s": 61.06,
+   "t": "Sydney scientists' nose drops brought old mice's memory back to youthful levels."
+  },
+  {
+   "s": 67.5,
+   "t": "In mice, a Hong Kong implant ran on ultrasound, glowed when intact, then dissolved."
+  },
+  {
+   "s": 75.0,
+   "t": "In France, lasting loneliness went with 38% more dementia risk; occasional loneliness didn't."
+  },
+  {
+   "s": 82.5,
+   "t": "And in Finland, people over 50 with severe sleep trouble worked about eight months less."
+  },
+  {
+   "s": 90.0,
+   "t": "Wellbeing now. In over 200,000 Koreans, happiness went most with less anxiety and depression."
+  },
+  {
+   "s": 97.5,
+   "t": "And a Michigan study says loneliness needs communities, not just doctors. Or a pill."
+  },
+  {
+   "s": 105.0,
+   "t": "Now, the catch. In the largest trial yet, robot-assisted knee replacements gave no better recovery."
+  },
+  {
+   "s": 112.5,
+   "t": "And users accused Anthropic's Claude of sabotaging their work."
+  },
+  {
+   "s": 116.61,
+   "t": "Anthropic says it's mistakes, not sabotage."
+  },
+  {
+   "s": 121.88,
+   "t": "On the frontier, US scientists stored Beatles lyrics in the DNA of living human cells."
+  },
+  {
+   "s": 128.91,
+   "t": "Moon gravity maps hint at four buried lava tunnels, under about a hundred metres of rock."
+  },
+  {
+   "s": 135.94,
+   "t": "And a puzzle from 1659 just got a quantum twist, in a preprint."
+  },
+  {
+   "s": 142.5,
+   "t": "Thinner air, fewer calories, a few nose drops."
+  },
+  {
+   "s": 145.79,
+   "t": "Sometimes the smallest change goes furthest. Less is more!"
+  },
+  {
+   "s": 150.0,
+   "t": "Day after day, the curve keeps bending upward."
+  },
+  {
+   "s": 153.75,
+   "t": "Check the board: the future is running early."
+  },
+  {
+   "s": 157.5,
+   "t": "That was 24 hours. Tomorrow will be faster."
+  },
+  {
+   "s": 165.0,
+   "t": "This has been the Transhuman Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Stay curious. See you tomorrow."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-11-29/The-Transhuman-Daily_2026-11-29.mp4",
+  "mb": 54.2,
+  "bytes": 54201765,
+  "seconds": 180.01
+ },
+ "links": {}
+}

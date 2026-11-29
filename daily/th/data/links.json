@@ -1,8 +1,22 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-11-27T20:18:08+00:00",
- "episodes": 23,
+ "updated": "2026-11-29T12:34:19+00:00",
+ "episodes": 24,
  "links": [
+  {
+   "fid": "2026-3",
+   "key": "0bfb45572e",
+   "relation": "early",
+   "note": "One carmaker is training a handful of humanoids for a 2027 pilot: a step toward robots on live factory lines, not thousands at work yet.",
+   "ep": 28,
+   "on": "2026-11-29",
+   "date": "2026-11-26",
+   "story": "volvo-aeon-humanoids",
+   "title": "Volvo began teaching Hexagon's AEON humanoid robots one simple task at its Belgian plant",
+   "pillar": "frontier",
+   "outlet": "Saffarazzi",
+   "url": "https://www.saffarazzi.com/motoring/volvo-brings-hexagon-humanoid-robots-ghent-car-plant/"
+  },
   {
    "fid": "horizon-implantable-neural-symbiosis",
    "key": "227786f395",
