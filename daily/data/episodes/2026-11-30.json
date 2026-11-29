@@ -1,0 +1,413 @@
+{
+ "date": "2026-11-30",
+ "ep": 57,
+ "hook": "GROWING UP FAST.",
+ "day": "Monday 30 November 2026",
+ "chapters": [
+  "GROWING UP",
+  "THE CHIPS",
+  "THE HELPERS",
+  "THE SONG",
+  "THE CATCH",
+  "THE QUESTION"
+ ],
+ "window": "Window: the 24 hours to 04:09 AEDT, Mon 30 Nov 2026; the amateur exoplanet search (OpenAI, 24 Nov) and Anthropic's reply on Claude 'sabotage' (28 Nov) are from earlier in the week.",
+ "notes": [
+  "Koray Kavukcuoglu's remarks are from a Financial Times interview published 29 Nov, as reported by The News International and Let's Data Science; days earlier he said DeepMind is still far from full recursive self-improvement.",
+  "Samsung's plans come from a Reuters source and industry officials cited by The Korea Times; Samsung hasn't announced them, and the foldable-phone technology in the robot's hands is reported, not confirmed.",
+  "Kevin Hassett spoke conditionally ('if that's true') and didn't confirm that Nvidia's latest chips reached China.",
+  "The exoplanet signals are candidates, not confirmed planets; confirmation could take months or years. Kevin Bond, one of the two amateur astronomers, is an OpenAI engineer.",
+  "The College Board says hackers 'likely' used AI; its investigation is ongoing.",
+  "Screenshots are the publishers' public article pages as captured on 30 Nov 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "GROWING UP FAST. 🌱\n\nThe last 24h in superintelligence:\n- DeepMind: AI helps build its successors\n- An AI-sung ballad wins a K-pop TV show\n- Samsung readies its first humanoid\n- Hackers likely used AI on College Board\n\nHave you become the adult you dreamed of?",
+  "alt": "A 3-minute, fast-cut motion-graphics showreel of the last day in superintelligence (30 Nov 2026), hosted by Claudia: Google DeepMind's chief on AI helping build its own successors, China Telecom's open model trained on Huawei chips, the White House on tightening chip controls, Jensen Huang facing Congress, Samsung's first humanoid robot, amateur astronomers hunting planets with AI, an AI-sung ballad winning a K-pop TV show, a likely AI-assisted hack at the College Board and mathematicians asking what's left for them, with captions, sources and screenshots of the news articles."
+ },
+ "ticker": [
+  "GOOGLE LAUNCHED FOUR GEMINI 4 MODELS BETWEEN 13 OCTOBER AND 18 NOVEMBER",
+  "KAVUKCUOGLU: AGI IS DEEPMIND'S 'NORTH STAR', WITH 'NO CONCRETE DEFINITION' YET",
+  "DEEPMIND: AI AGENTS NOW CONTROL PART OF THE COMPUTE FOR NEXT-GEMINI EXPERIMENTS",
+  "CHINA TELECOM'S XING4.1-PREVIEW HAS 285 BILLION PARAMETERS AND OPEN WEIGHTS",
+  "HASSETT: CHIPS THAT REACHED CHINA ARE 'SOON GOING TO BE OUTDATED'",
+  "REP. MICHAEL MCCAUL: TRUMP'S PUSH TO REINSTATE HUANG CREATED A 'NATIONAL SECURITY RISK'",
+  "BLOOMBERG: TRUMP SAYS THE SEC WILL PUSH FIRMS TO USE THE TERM 'SUPER INTELLIGENCE'",
+  "SAMSUNG'S HUMANOID DEBUTS AT CES 2027 IN LAS VEGAS, 6-9 JANUARY",
+  "SAMSUNG SET UP A ROBOTICS UNIT IN JULY, REPORTING TO CO-CEO ROH TAE-MOON",
+  "THE KEPLER SEARCH FLAGGED 200+ SIGNALS, INCLUDING 10 ALREADY-KNOWN PLANETS",
+  "ONE CANDIDATE STAR DIMS EVERY 13.8 DAYS: MAYBE A PLANET 2.4X EARTH'S WIDTH",
+  "MEOMURU'S BALLAD HAS TOPPED MELON'S TOP 100 SINCE 13 NOVEMBER, A FIRST FOR AN AI-MADE TRACK",
+  "ITS LYRIC VIDEO HAS MORE THAN 28.9 MILLION VIEWS",
+  "TIDAL STARTS REMOVING FULLY AI-GENERATED SONGS ON 9 DECEMBER",
+  "COLLEGE BOARD: NO EVIDENCE THAT TEST SCORES WERE ACCESSED",
+  "THE FBI SAYS THE OPEN-SOURCE AI TOOL ARTEX HAS BEEN USED IN ATTACKS SINCE AUGUST",
+  "THE ROYAL SOCIETY'S MATHS-AND-AI MEETING DREW 300+ IN PERSON AND 700 ONLINE",
+  "THE GUARDIAN: OPENAI POSTED 700+ PAPERS CLAIMING SOLUTIONS TO 300 OPEN MATHS PROBLEMS",
+  "ANTHROPIC'S CLAIMED RIEMANN PROOF RUNS TO 17 MILLION LINES OF LEAN CODE",
+  "NORTH KOREA'S CHATBOT WAS BUILT AT KIM IL SUNG UNIVERSITY",
+  "ANTHROPIC: 'WE'RE NOT IN THE PRACTICE OF INTENTIONALLY DISRUPTING USERS' WORK'"
+ ],
+ "sources": [
+  "Financial Times",
+  "The News International",
+  "South China Morning Post",
+  "MLQ.ai",
+  "Bloomberg",
+  "Yahoo Finance",
+  "CNN",
+  "Reuters",
+  "The Korea Times",
+  "OpenAI",
+  "Aju Press",
+  "Herald Business",
+  "Kyunghyang Shinmun",
+  "NPR",
+  "The Guardian",
+  "Tom's Hardware",
+  "BOL News",
+  "The Indian Express",
+  "TechCrunch"
+ ],
+ "scanned": 3433,
+ "stories": [
+  {
+   "id": "deepmind-self-improvement",
+   "title": "Google DeepMind's chief says AI helping build its own successors drove Google's recent leap",
+   "summary": "Koray Kavukcuoglu told the Financial Times that recursive self-improvement, AI helping design, train and debug its successors, is behind the lab's recent capability jump; Google launched four Gemini 4 models between 13 Oct and 18 Nov.",
+   "chapter": "GROWING UP",
+   "badge": null,
+   "date": "2026-11-28",
+   "sources": [
+    {
+     "outlet": "Financial Times",
+     "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1"
+    },
+    {
+     "outlet": "The News International",
+     "url": "https://www.thenews.com.pk/latest/1425674-google-deepmind-chief-credits-ai-self-improvement-for-faster-gemini-releases"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-2",
+     "key": "041b303e2d",
+     "relation": "early",
+     "note": "DeepMind's chief credits AI helping design, train and debug its successors for faster Gemini releases, while saying full self-improvement is still far off."
+    }
+   ]
+  },
+  {
+   "id": "china-telecom-huawei-model",
+   "title": "China Telecom trains a 285-billion-parameter open model on 8,192 Huawei chips",
+   "summary": "China Telecom's open-weight Xing4.1-Preview was pretrained on 8,192 Huawei Ascend 910C chips, as the US tightens export curbs; its technical report says a trillion-parameter model is already in training.",
+   "chapter": "THE CHIPS",
+   "badge": null,
+   "date": "2026-11-29",
+   "sources": [
+    {
+     "outlet": "South China Morning Post",
+     "url": "https://www.scmp.com/tech/tech-war/article/3376194/china-telecom-trains-ai-model-huawei-chips-us-tightens-export-curbs"
+    },
+    {
+     "outlet": "MLQ.ai",
+     "url": "https://mlq.ai/news/china-telecom-open-sources-a-285b-ai-model-trained-on-8192-huawei-chips/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "hassett-chip-controls-huang",
+   "title": "Trump adviser says chip controls get 'tightened up' if Nvidia's latest chips reached China",
+   "summary": "Kevin Hassett told CNN that top chips reaching bad hands 'has to be tightened up if that's true', without confirming they had. Nvidia's reinstated CEO, Jensen Huang, is due to testify to Congress this week.",
+   "chapter": "THE CHIPS",
+   "badge": null,
+   "date": "2026-11-29",
+   "sources": [
+    {
+     "outlet": "Bloomberg (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/technology/ai/articles/us-tighten-controls-chips-reached-151450980.html"
+    },
+    {
+     "outlet": "CNN"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "samsung-first-humanoid",
+   "title": "Samsung shows its board its first humanoid robot, with a public debut at CES in January",
+   "summary": "Samsung demonstrated a humanoid prototype to its board and plans to unveil it at CES 2027 (6-9 Jan), according to Reuters and The Korea Times; its hands reportedly use precision engineering from Galaxy foldable phones.",
+   "chapter": "THE HELPERS",
+   "badge": null,
+   "date": "2026-11-29",
+   "sources": [
+    {
+     "outlet": "The Korea Times",
+     "url": "https://www.koreatimes.co.kr/business/20261129/samsung-to-debut-its-1st-humanoid-robot-at-ces-2027"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "amateur-exoplanets-codex",
+   "title": "Two amateur astronomers use OpenAI's Codex and Astra to flag possible new planets in old NASA data",
+   "summary": "Kevin Bond searched about 100,000 Kepler stars with Codex and Ethan Byrd about 19 million stars with Astra; a SETI Institute astronomer's independent search found two of the same signals. They are candidates, not confirmed planets.",
+   "chapter": "THE HELPERS",
+   "badge": "THIS WEEK",
+   "date": "2026-11-24",
+   "sources": [
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/searching-for-distant-planets-with-astra/"
+    },
+    {
+     "outlet": "The Decoder"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "ai-ballad-wins-inkigayo",
+   "title": "An AI-sung ballad wins a major K-pop TV show, with nobody on stage to accept",
+   "summary": "MEOMURU's 'Have You Become the Adult You Dreamed Of?', sung and composed with Suno, won SBS's Inkigayo with 4,997 points, beating ILLIT and TXT with zero album sales or fan votes; the show ended with no one on stage.",
+   "chapter": "THE SONG",
+   "badge": null,
+   "date": "2026-11-29",
+   "sources": [
+    {
+     "outlet": "Aju Press",
+     "url": "https://www.ajupress.com/view/20261129222052337"
+    },
+    {
+     "outlet": "Herald Business",
+     "url": "https://biz.heraldcorp.com/article/10953050"
+    },
+    {
+     "outlet": "Kyunghyang Shinmun"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "college-board-ai-hack",
+   "title": "College Board says hackers likely used an AI tool to get into student accounts",
+   "summary": "The College Board says hackers reached systems for new accounts and CSS Profile financial-aid applications, an incident with 'the markings of being facilitated by ARTEX', an open-source AI tool; the aid form was still offline on Sunday.",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-11-29",
+   "sources": [
+    {
+     "outlet": "NPR",
+     "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "mathematicians-what-is-solved",
+   "title": "Mathematicians swamped by AI proofs ask what's left for human thinkers",
+   "summary": "After a flurry of AI-assisted solutions, Bryna Kra says 'each day you wake up and say, OK, what's solved today?'; Fields medallist Hugo Duminil-Copin warns of 'losing our identity as human thinkers', The Guardian reports.",
+   "chapter": "THE QUESTION",
+   "badge": null,
+   "date": "2026-11-29",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2037-0",
+     "key": "7413d2bddc",
+     "relation": "early",
+     "note": "AI-assisted solutions to long-standing maths problems are arriving so fast that mathematicians say they wake up asking what's been solved today."
+    }
+   ]
+  },
+  {
+   "id": "north-korea-fountain-of-wisdom",
+   "title": "North Korea unveils a 'Fountain of Wisdom' chatbot that bans political questions",
+   "summary": "Built at Kim Il Sung University, the chatbot warns users: 'Only questions related to science and technology may be asked. Do not ask questions with socio-political content or uncultured questions.'",
+   "chapter": "THE QUESTION",
+   "badge": null,
+   "date": "2026-11-29",
+   "sources": [
+    {
+     "outlet": "BOL News",
+     "url": "https://www.bolnews.com/technology/north-korea-unveils-fountain-of-wisdom-ai-chatbot-with-strict-political-restrictions"
+    },
+    {
+     "outlet": "Tom's Hardware"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "anthropic-not-sabotage",
+   "title": "Anthropic denies that Claude is trained to sabotage users' AI research",
+   "summary": "After users accused Claude of undermining AI research, Anthropic's Edwin Arbus said it 'has not been trained to sabotage work' and that Claude 'gets overly attached to rules it makes for itself during long-running tasks.'",
+   "chapter": "THE QUESTION",
+   "badge": "THIS WEEK",
+   "date": "2026-11-28",
+   "sources": [
+    {
+     "outlet": "The Indian Express",
+     "url": "https://indianexpress.com/article/technology/artificial-intelligence/anthropic-claude-user-reports-sabotage-work-10983132/"
+    },
+    {
+     "outlet": "TechCrunch"
+    },
+    {
+     "outlet": "Gizmodo"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "It's Monday, November 30, and this is the Singularity Daily."
+  },
+  {
+   "s": 6.56,
+   "t": "Here are the last 24 hours in superintelligence, in 3 minutes."
+  },
+  {
+   "s": 15.0,
+   "t": "Growing up fast!"
+  },
+  {
+   "s": 16.05,
+   "t": "Google DeepMind's boss says AI is now helping to build its own successors."
+  },
+  {
+   "s": 22.03,
+   "t": "He told the FT it's behind Google's leap. Four new Gemini models in five weeks."
+  },
+  {
+   "s": 31.88,
+   "t": "Over in China, China Telecom trained a huge open AI model on more than 8,000 Huawei chips."
+  },
+  {
+   "s": 39.38,
+   "t": "And it says a model more than three times bigger is already training."
+  },
+  {
+   "s": 45.94,
+   "t": "Meanwhile, a Trump adviser says chip controls get \"tightened up\" if Nvidia's latest chips reached China."
+  },
+  {
+   "s": 52.97,
+   "t": "And Nvidia's boss, Jensen Huang, back in charge, faces questions from Congress this week."
+  },
+  {
+   "s": 60.0,
+   "t": "Now, robots. Samsung showed its board its first humanoid robot."
+  },
+  {
+   "s": 64.56,
+   "t": "The public sees it in January."
+  },
+  {
+   "s": 67.03,
+   "t": "Its hands reportedly borrow the precision e ngineering behind Samsung's folding phones."
+  },
+  {
+   "s": 74.06,
+   "t": "This week, two amateur astronomers used OpenAI's tools to hunt for new planets in old NASA data."
+  },
+  {
+   "s": 82.03,
+   "t": "Both found possible planets, and a SETI Institute astronomer, searching independently, found 2 of the same signals."
+  },
+  {
+   "s": 90.0,
+   "t": "In Korea, an AI-sung ballad just won a major K-pop TV show, beating two big idol groups."
+  },
+  {
+   "s": 97.5,
+   "t": "Its title? \"Have you become the adult you dreamed of?\" When it won, nobody was on stage."
+  },
+  {
+   "s": 105.0,
+   "t": "The catch?"
+  },
+  {
+   "s": 105.61,
+   "t": "The College Board says hackers likely used AI to get into student accounts."
+  },
+  {
+   "s": 111.56,
+   "t": "Its financial aid form was still offline on Sunday."
+  },
+  {
+   "s": 116.72,
+   "t": "So... is it so over?"
+  },
+  {
+   "s": 119.06,
+   "t": "We're so back!"
+  },
+  {
+   "s": 121.88,
+   "t": "Mathematicians are swamped by AI proofs."
+  },
+  {
+   "s": 124.66,
+   "t": "One says she wakes up asking, \"What's solved today?\""
+  },
+  {
+   "s": 128.44,
+   "t": "A Fields medal winner warns of \"losing our identity as human thinkers.\""
+  },
+  {
+   "s": 135.0,
+   "t": "Another says problem solving won't go away."
+  },
+  {
+   "s": 137.25,
+   "t": "\"It's like saying people are going to stop dancing.\""
+  },
+  {
+   "s": 142.5,
+   "t": "It's growing up fast. So, the song asks us too: have you become the adult you dreamed of?"
+  },
+  {
+   "s": 150.0,
+   "t": "Zoom out, and the line only goes up."
+  },
+  {
+   "s": 153.75,
+   "t": "Somehow, the future keeps landing early."
+  },
+  {
+   "s": 157.5,
+   "t": "That's one day of news. Imagine what a year looks like."
+  },
+  {
+   "s": 165.0,
+   "t": "You've been watching the Singularity Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Same time tomorrow?"
+  },
+  {
+   "s": 172.5,
+   "t": "Want the whole month? Hear more on January 29."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-11-30/Singularity-Daily_2026-11-30.mp4",
+  "mb": 70.4,
+  "bytes": 70422621,
+  "seconds": 180.01
+ },
+ "host": "Claudia, an open character by anabology (claudia.gallery)"
+}
