@@ -1,0 +1,350 @@
+{
+ "show": "Microsoft for Education Daily",
+ "name": "Microsoft for Education Daily",
+ "date": "2026-11-30",
+ "ep": 35,
+ "hook": "LOOK UNDER THE HOOD.",
+ "day": "Monday 30 November 2026",
+ "note": "FOR EDUCATION · MONDAY 30 NOVEMBER 2026",
+ "tldr": "The week's best for schools and universities: coders who know AI lean less on bad Copilot advice, Elevate brings free AI lessons to drivers, and Copilot runs offline on a Pi.",
+ "chapters": [
+  "UNDER THE HOOD",
+  "LEARN ANYWHERE",
+  "CAMPUS IT",
+  "ASK THE EXPERTS",
+  "THE FINE PRINT",
+  "AFTER HOURS"
+ ],
+ "window": "Window: the week's best, mostly the 80 hours to 08:30 AEDT, Mon 30 Nov 2026 (Thursday 26 to Sunday 29 Nov in the US, Thanksgiving weekend).",
+ "notes": [
+  "A thin US Thanksgiving weekend for Microsoft Education news (the week's Study and Learn and higher-ed posts were covered 24-25 Nov). This week: the Entra AMA (posted 24 Nov). The AI literacy paper was published in May 2026 and Bioengineer.org covered it on 29 Nov; Martin Woodward's Pi guide dates from October and Hackaday and XDA covered it on 28 Nov.",
+  "Reported: why File Explorer froze (Windows Latest, from an Ignite 2026 session; no build named) and PolinRider (Apiiro and SafeDep research, via The Hacker News). Perception's results come from Microsoft's simulated test tenant; The Deep Freeze is in Java pre-release, with no release date given.",
+  "Screenshots are the publishers' public pages as captured on 30 Nov 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "LOOK UNDER THE HOOD. 🔧\n\nThe week's best at Microsoft for education:\n- Study: coders who know AI take less bad Copilot advice\n- Free AI lessons for Bolt drivers via Microsoft Elevate\n- GitHub Copilot CLI runs offline on a Raspberry Pi 5\n- Why File Explorer froze (reported)",
+  "alt": "A 3-minute motion-graphics showreel of the week's best Microsoft updates for education (30 Nov 2026): a study on AI literacy and GitHub Copilot's flawed advice, Microsoft Elevate's free AI lessons for Bolt drivers in South Africa, GitHub Copilot CLI running offline on a Raspberry Pi 5, Microsoft's 10 Azure Local anti-patterns, Microsoft Perception's threat playbook against ARTEX, the Microsoft Entra AMA on 2 December, the PolinRider GitHub malware campaign, why File Explorer froze as reported, and Minecraft's Deep Freeze pre-release, with captions, sources and article screenshots."
+ },
+ "ticker": [
+  "AI LITERACY STUDY: BAD COPILOT ADVICE CUT RELIANCE BY 5.6 POINTS, AND BY 9.4 POINTS ON THE NEXT TASK",
+  "AI LITERACY STUDY: HIGH-LITERACY PROGRAMMERS PUT COPILOT'S MISTAKES DOWN TO THE SITUATION MORE OFTEN (55.4% VS 33.7%)",
+  "THE STUDY'S TASKS CAME FROM UNDERGRADUATE INFORMATION SYSTEMS COURSEWORK, BIOENGINEER.ORG REPORTS",
+  "MICROSOFT ELEVATE AND BOLT PLAN TO TAKE THE DRIVER AI LESSONS TO KENYA, NIGERIA, GHANA AND TANZANIA DURING 2027",
+  "BOLT: 70% OF SOUTH AFRICAN E-HAILING DRIVERS ARE UNDER 35",
+  "BOLT DRIVER LESSONS COVER FUEL BUDGETS, WEEKLY PROFITS, CUSTOMER SERVICE, SAFETY AND CYBERSECURITY AWARENESS",
+  "COPILOT ON A PI: A HAILO-10H ACCELERATOR WITH 40 TOPS AND 8GB OF ITS OWN RAM RUNS A 1.5B CODING MODEL",
+  "COPILOT ON A PI: THE WHOLE KIT TOPS OUT AT 25.5W FROM THE OFFICIAL 27W POWER SUPPLY",
+  "AZURE LOCAL TRAPS: REFS DEDUPLICATION AS A DEFAULT, AND FREE SPACE COUNTED AS ROOM TO REPAIR",
+  "AZURE LOCAL: VIRTUAL DESKTOPS? TEST SESSION HOSTS, IMAGES AND USER PROFILES AT THE RECOVERY SITE",
+  "PERCEPTION ON A WIZ REPORT: EIGHT DETECTIONS COVERING 12 OF 13 TECHNIQUES, IN A TEST TENANT",
+  "MICROSOFT PERCEPTION IS GENERALLY AVAILABLE TO MICROSOFT DEFENDER CUSTOMERS",
+  "ENTRA AMA: TUESDAY 2 DECEMBER, 11AM-12PM PT, WITH YINA ARENAS; POST QUESTIONS AT AKA.MS/ENTRAAMA",
+  "POLINRIDER: SAFEDEP FOUND A PYTHON LOADER IN 375 REPOS FROM 260 ACCOUNTS; NO SIGN IT SPREAD VIA PYPI OR NPM",
+  "POLINRIDER ALSO USES FAKE TAKE-HOME JOB TESTS AND VS CODE AUTO-RUN TASKS, RESEARCHERS SAY",
+  "FILE EXPLORER: RIGHT-CLICK MENU ITEMS THAT SAID 'LOADING' ARE NOW MUCH FASTER, MICROSOFT SAYS",
+  "MINECRAFT 26.4 PRE-RELEASE 2 FIXES A CRASH WHEN COPYING TOO MUCH TEXT"
+ ],
+ "sources": [
+  "Business & Information Systems Engineering",
+  "Bioengineer.org",
+  "Microsoft Source EMEA",
+  "Hackaday",
+  "XDA Developers",
+  "woodwardweb.com",
+  "Microsoft Tech Community",
+  "Microsoft Security Blog",
+  "The Hacker News",
+  "Windows Latest",
+  "Minecraft.net"
+ ],
+ "scanned": 1828,
+ "stories": [
+  {
+   "id": "ai-literacy-copilot",
+   "title": "Study: programmers who understand AI lean less on GitHub Copilot's flawed advice",
+   "summary": "In an experiment with 542 US programmers, those with higher AI literacy relied less on GitHub Copilot's advice, especially when its code was flawed. The open-access paper came out in May 2026 and Bioengineer.org covered it this week; its authors say the findings inform AI education.",
+   "for": "Teachers of coding and AI literacy",
+   "status": "Research",
+   "edu": false,
+   "chapter": "UNDER THE HOOD",
+   "badge": null,
+   "date": "2026-11-29",
+   "sources": [
+    {
+     "outlet": "Business & Information Systems Engineering",
+     "url": "https://link.springer.com/article/10.1007/s12599-026-01000-5"
+    },
+    {
+     "outlet": "Bioengineer.org",
+     "url": "https://bioengineer.org/programmers-with-high-ai-literacy-rely-less-on-flawed-generative-code/"
+    }
+   ]
+  },
+  {
+   "id": "bolt-elevate",
+   "title": "Microsoft Elevate and Bolt give South African drivers free AI lessons in their app",
+   "summary": "Bolt driver-partners in South Africa get free, mobile-first AI and digital skills through the Bolt Driver Rewards app, in self-paced lessons of four to 10 minutes on productivity, money, customer service and safety, with pathways to badges and credentials. Kenya, Nigeria, Ghana and Tanzania are planned during 2027.",
+   "for": "TAFEs, colleges and skilling teams",
+   "status": "Launched in South Africa",
+   "edu": true,
+   "chapter": "LEARN ANYWHERE",
+   "badge": null,
+   "date": "2026-11-26",
+   "sources": [
+    {
+     "outlet": "Microsoft Source EMEA",
+     "url": "https://news.microsoft.com/source/emea/2026/11/bolt-and-microsoft-elevate-put-ai-skills-in-the-drivers-seat-for-south-africas-platform-workforce/"
+    }
+   ]
+  },
+  {
+   "id": "copilot-pi",
+   "title": "GitHub Copilot CLI runs fully offline on a Raspberry Pi 5 with a small local model",
+   "summary": "Martin Woodward's step-by-step guide runs GitHub Copilot CLI on a Raspberry Pi 5 with the AI HAT+ 2, using Copilot's bring-your-own-model support and the 1.5-billion-parameter qwen2.5-coder model, with no cloud calls. It suits quick jobs; bigger tasks still suit cloud models. Coding classes are our example.",
+   "for": "Coding teachers and student makers",
+   "status": "How-to (community build)",
+   "edu": false,
+   "chapter": "LEARN ANYWHERE",
+   "badge": null,
+   "date": "2026-11-28",
+   "sources": [
+    {
+     "outlet": "woodwardweb.com",
+     "url": "https://www.woodwardweb.com/post/2026/10/raspberry-pi-ai-hat-local-models-for-copilot/"
+    },
+    {
+     "outlet": "Hackaday",
+     "url": "https://hackaday.com/2026/11/28/copilot-runs-on-raspberry-pi-and-this-time-its-local/"
+    }
+   ]
+  },
+  {
+   "id": "azure-local-traps",
+   "title": "Azure Local: Microsoft's 10 anti-patterns that quietly break a running cluster",
+   "summary": "An Azure Infrastructure Blog post lists ten choices that look right but erode a running Azure Local cluster, such as keeping backups and their recovery dependencies on the same cluster or treating ReFS deduplication as a default, each with a check for design reviews. For virtual desktops, test session hosts, images and profiles at the recovery site.",
+   "for": "University IT running Azure Local",
+   "status": "How-to",
+   "edu": false,
+   "chapter": "CAMPUS IT",
+   "badge": null,
+   "date": "2026-11-26",
+   "sources": [
+    {
+     "outlet": "Microsoft Tech Community",
+     "url": "https://techcommunity.microsoft.com/blog/azureinfrastructureblog/azure-local-10-anti-patterns-that-quietly-break-a-running-cluster/4577143"
+    }
+   ]
+  },
+  {
+   "id": "perception-artex",
+   "title": "Microsoft Perception turns a threat report into exposure checks, detections and a fix list",
+   "summary": "Microsoft's security blog ran Perception's 'Protect against a threat' playbook on a report about the ARTEX attack tool: four agents checked exposure, proposed nine detections covering all 11 techniques and ranked seven risks, in a simulated test tenant. Perception is generally available to Microsoft Defender customers.",
+   "for": "Campus security teams",
+   "status": "Generally available",
+   "edu": false,
+   "chapter": "CAMPUS IT",
+   "badge": null,
+   "date": "2026-11-29",
+   "sources": [
+    {
+     "outlet": "Microsoft Security Blog",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/"
+    }
+   ]
+  },
+  {
+   "id": "entra-ama",
+   "title": "Ask the Microsoft Entra experts anything, live on 2 December",
+   "summary": "Yina Arenas, Chief Product Officer for Microsoft Identity and Network Access, and Entra product and engineering experts take questions live on Tuesday 2 December, 11am-12pm PT (6am AEDT Wednesday). Post questions now on the Tech Community event page; the recording is on demand as soon as the livestream ends.",
+   "for": "School and university IT",
+   "status": "Live event, 2 December",
+   "edu": false,
+   "chapter": "ASK THE EXPERTS",
+   "badge": "THIS WEEK",
+   "date": "2026-11-24",
+   "sources": [
+    {
+     "outlet": "Microsoft Tech Community",
+     "url": "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/ask-the-microsoft-entra-experts-anything-live-on-december-2/4576043"
+    }
+   ]
+  },
+  {
+   "id": "polinrider",
+   "title": "Researchers say the PolinRider campaign has poisoned over 7,600 GitHub repositories",
+   "summary": "Apiiro counts 7,609 compromised repositories, mostly from established personal accounts, and SafeDep found a Python loader in 375 of them that hides in a small utils package or conftest.py and runs when the code is imported, The Hacker News reports. Check unfamiliar repos before running them; coding classes are our example.",
+   "for": "Coding classes and campus developers",
+   "status": "Security research (reported)",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": "REPORTED",
+   "date": "2026-11-26",
+   "sources": [
+    {
+     "outlet": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html"
+    }
+   ]
+  },
+  {
+   "id": "explorer-hangs",
+   "title": "Microsoft explains why File Explorer froze, and says it now opens much faster",
+   "summary": "In an Ignite 2026 session, Microsoft's Ian LeGrow said File Explorer hung while its window waited on OneDrive, network and disk checks; moving that work to other threads removed about 80% of the hang causes, Windows Latest reports. No build was named, and some hangs remain.",
+   "for": "Students and staff on Windows 11",
+   "status": "Reported; no build named",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": "REPORTED",
+   "date": "2026-11-29",
+   "sources": [
+    {
+     "outlet": "Windows Latest",
+     "url": "https://www.windowslatest.com/2026/11/29/loading-loading-loading-microsoft-reveals-why-windows-11s-file-explorer-kept-hanging-and-says-it-now-opens-substantially-faster/"
+    }
+   ]
+  },
+  {
+   "id": "mc-deep-freeze",
+   "title": "Minecraft's Deep Freeze winter drop gets its second Java pre-release",
+   "summary": "Minecraft: Java Edition 26.4 Pre-Release 2 brings bug fixes and a new data pack tag for The Deep Freeze, one step closer to release; no release date was given.",
+   "for": "Students, after hours",
+   "status": "Java pre-release",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-11-27",
+   "sources": [
+    {
+     "outlet": "Minecraft.net",
+     "url": "https://www.minecraft.net/en-us/article/minecraft-26-4-pre-release-2"
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "Welcome to the Microsoft for Education Daily, Monday edition."
+  },
+  {
+   "s": 6.56,
+   "t": "Here's your day in Microsoft updates, in 3 minutes flat."
+  },
+  {
+   "s": 15.0,
+   "t": "A quiet week, so let's look under the hood, starting with a study on AI and coding."
+  },
+  {
+   "s": 22.03,
+   "t": "Programmers who understand AI took less of Copilot's advice, especially when it was wrong."
+  },
+  {
+   "s": 31.88,
+   "t": "Meanwhile, Microsoft Elevate and Bolt are giving South African drivers free AI lessons, right in their app."
+  },
+  {
+   "s": 39.38,
+   "t": "Each lesson takes 4 to 10 minutes, with a path to badges and credentials."
+  },
+  {
+   "s": 45.94,
+   "t": "Coding offline?"
+  },
+  {
+   "s": 46.93,
+   "t": "Martin Woodward got GitHub's Copilot running on a Raspberry Pi 5, no cloud needed."
+  },
+  {
+   "s": 52.5,
+   "t": "A small coding model runs on its AI add-on board: private, and no cloud bill."
+  },
+  {
+   "s": 60.0,
+   "t": "Running Azure Local on campus?"
+  },
+  {
+   "s": 61.91,
+   "t": "A new Microsoft post lists 10 traps that quietly break a cluster."
+  },
+  {
+   "s": 67.5,
+   "t": "Like keeping your backups on the same cluster they're meant to rescue."
+  },
+  {
+   "s": 71.34,
+   "t": "Each trap comes with a check."
+  },
+  {
+   "s": 75.0,
+   "t": "For campus security teams, Microsoft showed its Perception agents turning a threat report into a fix list."
+  },
+  {
+   "s": 82.5,
+   "t": "Given a report on the ARTEX attack tool, they proposed nine detections and ranked seven risks to fix."
+  },
+  {
+   "s": 90.0,
+   "t": "Now something calmer. On December 2, Microsoft's Entra team takes identity questions live, for an hour."
+  },
+  {
+   "s": 97.5,
+   "t": "School IT can post questions now on the event page, and the recording goes up right after."
+  },
+  {
+   "s": 105.0,
+   "t": "The fine print?"
+  },
+  {
+   "s": 106.07,
+   "t": "Researchers say a malware campaign has poisoned over 7,000 GitHub projects."
+  },
+  {
+   "s": 112.5,
+   "t": "In some, hidden Python code runs as soon as you import it, so check before you run."
+  },
+  {
+   "s": 121.88,
+   "t": "After hours, Microsoft explained why File Explorer froze: it was waiting on OneDrive and network checks."
+  },
+  {
+   "s": 129.38,
+   "t": "Moving that work elsewhere removed about 80% of the hang causes, Windows Latest reports."
+  },
+  {
+   "s": 136.88,
+   "t": "And Minecraft fans, the Deep Freeze winter drop is one step closer: Java's second pre-release is out."
+  },
+  {
+   "s": 143.91,
+   "t": "Learn how it works, check before you run it: look under the hood."
+  },
+  {
+   "s": 150.0,
+   "t": "Every day, the changelog gets a little longer."
+  },
+  {
+   "s": 153.75,
+   "t": "Some of it's shipped. The rest is on its way."
+  },
+  {
+   "s": 157.5,
+   "t": "One day, all of this. Tomorrow, probably more."
+  },
+  {
+   "s": 165.0,
+   "t": "That's the Microsoft for Education Daily for today."
+  },
+  {
+   "s": 168.75,
+   "t": "See you tomorrow."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-11-30/Microsoft-for-Education-Daily_2026-11-30.mp4",
+  "mb": 56.8,
+  "bytes": 56754593,
+  "seconds": 180.01
+ },
+ "links": {}
+}

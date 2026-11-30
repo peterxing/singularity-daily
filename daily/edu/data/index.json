@@ -1,13 +1,37 @@
 {
  "show": "Microsoft for Education Daily",
- "updated": "2026-11-29T12:40:21+00:00",
- "latest": "2026-11-29",
+ "updated": "2026-11-30T03:48:52+00:00",
+ "latest": "2026-11-30",
  "site": "https://peterxing.com/",
  "section": "https://peterxing.com/#/education",
  "share": "https://peterxing.com/daily/education",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2026-11-30",
+   "ep": 35,
+   "hook": "LOOK UNDER THE HOOD.",
+   "day": "Monday 30 November 2026",
+   "name": "Microsoft for Education Daily",
+   "stories": 9,
+   "edu": 1,
+   "titles": [
+    "Study: programmers who understand AI lean less on GitHub Copilot's flawed advice",
+    "Microsoft Elevate and Bolt give South African drivers free AI lessons in their app",
+    "GitHub Copilot CLI runs fully offline on a Raspberry Pi 5 with a small local model"
+   ],
+   "cover": "daily/edu/media/2026-11-30/cover.webp",
+   "thumb": "daily/edu/media/2026-11-30/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/edu/media/2026-11-30/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-11-30/Microsoft-for-Education-Daily_2026-11-30.mp4",
+    "mb": 56.8,
+    "bytes": 56754593,
+    "seconds": 180.01
+   }
+  },
   {
    "date": "2026-11-29",
    "ep": 34,
@@ -72,7 +96,7 @@
    "cover": "daily/edu/media/2026-11-27/cover.webp",
    "thumb": "daily/edu/media/2026-11-27/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/edu/media/2026-11-27/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-11-27/Microsoft-for-Education-Daily_2026-11-27.mp4",
     "mb": 53.1,

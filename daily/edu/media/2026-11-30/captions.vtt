@@ -1,0 +1,121 @@
+WEBVTT
+
+00:00:01.880 --> 00:00:05.790
+Welcome to the Microsoft for Education Daily, Monday edition.
+
+00:00:06.560 --> 00:00:10.180
+Here's your day in Microsoft updates, in 3 minutes flat.
+
+00:00:15.000 --> 00:00:17.490
+A quiet week, so let's look under the hood,
+
+00:00:17.490 --> 00:00:19.810
+starting with a study on AI and coding.
+
+00:00:22.030 --> 00:00:25.430
+Programmers who understand AI took less of Copilot's advice,
+
+00:00:25.430 --> 00:00:27.130
+especially when it was wrong.
+
+00:00:31.880 --> 00:00:36.880
+Meanwhile, Microsoft Elevate and Bolt are giving South African drivers free AI lessons,
+
+00:00:36.880 --> 00:00:38.030
+right in their app.
+
+00:00:39.380 --> 00:00:44.330
+Each lesson takes 4 to 10 minutes, with a path to badges and credentials.
+
+00:00:45.940 --> 00:00:46.930
+Coding offline?
+
+00:00:46.930 --> 00:00:52.440
+Martin Woodward got GitHub's Copilot running on a Raspberry Pi 5, no cloud needed.
+
+00:00:52.500 --> 00:00:57.650
+A small coding model runs on its AI add-on board: private, and no cloud bill.
+
+00:01:00.000 --> 00:01:01.910
+Running Azure Local on campus?
+
+00:01:01.910 --> 00:01:06.100
+A new Microsoft post lists 10 traps that quietly break a cluster.
+
+00:01:07.500 --> 00:01:11.340
+Like keeping your backups on the same cluster they're meant to rescue.
+
+00:01:11.340 --> 00:01:12.990
+Each trap comes with a check.
+
+00:01:15.000 --> 00:01:16.560
+For campus security teams,
+
+00:01:16.560 --> 00:01:21.360
+Microsoft showed its Perception agents turning a threat report into a fix list.
+
+00:01:22.500 --> 00:01:24.850
+Given a report on the ARTEX attack tool,
+
+00:01:24.850 --> 00:01:28.430
+they proposed nine detections and ranked seven risks to fix.
+
+00:01:30.000 --> 00:01:32.400
+Now something calmer. On December 2,
+
+00:01:32.400 --> 00:01:36.870
+Microsoft's Entra team takes identity questions live, for an hour.
+
+00:01:37.500 --> 00:01:40.490
+School IT can post questions now on the event page,
+
+00:01:40.490 --> 00:01:42.770
+and the recording goes up right after.
+
+00:01:45.000 --> 00:01:46.070
+The fine print?
+
+00:01:46.070 --> 00:01:51.470
+Researchers say a malware campaign has poisoned over 7,000 GitHub projects.
+
+00:01:52.500 --> 00:01:56.000
+In some, hidden Python code runs as soon as you import it,
+
+00:01:56.000 --> 00:01:57.500
+so check before you run.
+
+00:02:01.880 --> 00:02:02.650
+After hours,
+
+00:02:02.650 --> 00:02:08.600
+Microsoft explained why File Explorer froze: it was waiting on OneDrive and network checks.
+
+00:02:09.380 --> 00:02:13.460
+Moving that work elsewhere removed about 80% of the hang causes,
+
+00:02:13.460 --> 00:02:15.000
+Windows Latest reports.
+
+00:02:16.880 --> 00:02:18.060
+And Minecraft fans,
+
+00:02:18.060 --> 00:02:23.170
+the Deep Freeze winter drop is one step closer: Java's second pre-release is out.
+
+00:02:23.910 --> 00:02:27.540
+Learn how it works, check before you run it: look under the hood.
+
+00:02:30.000 --> 00:02:32.820
+Every day, the changelog gets a little longer.
+
+00:02:33.750 --> 00:02:36.620
+Some of it's shipped. The rest is on its way.
+
+00:02:37.500 --> 00:02:40.880
+One day, all of this. Tomorrow, probably more.
+
+00:02:45.000 --> 00:02:47.950
+That's the Microsoft for Education Daily for today.
+
+00:02:48.750 --> 00:02:49.940
+See you tomorrow.
