@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T01:02:01+00:00",
+ "updated": "2026-11-30T14:53:59+00:00",
  "base": "https://peterxing.com/daily/forecast/",
  "image_base": "https://peterxing.github.io/singularity-daily/daily/forecast/",
  "items": {
@@ -26,9 +26,9 @@
    "odds": "78%",
    "domain": "Technology",
    "state": "due",
-   "verdict": "open",
+   "verdict": "pending",
    "past": true,
-   "v": "e48e3974c9",
+   "v": "f2cdd31d2c",
    "url": "https://peterxing.com/daily/forecast/2026-1"
   },
   "2026-2": {
