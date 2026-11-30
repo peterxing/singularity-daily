@@ -1,0 +1,461 @@
+{
+ "date": "2026-12-01",
+ "ep": 58,
+ "hook": "SPEED LIMITS.",
+ "day": "Tuesday 1 December 2026",
+ "chapters": [
+  "SPEED LIMITS",
+  "THE BRAKES",
+  "THE CHIPS",
+  "THE LAB",
+  "THE CATCH",
+  "THE MACHINES"
+ ],
+ "window": "Window: the 24 hours to 07:10 AEDT, Tue 1 Dec 2026; Fudan University's Mandarin brain implant (27 Nov) is from earlier in the week.",
+ "notes": [
+  "Anthropic delayed the pretraining (not a release) of its next model until January. Dario Amodei's 60-90 day 'speed limit' is a proposal for lawmakers; Anthropic's own 14-day wait is an experiment.",
+  "OpenAI's quote is from 'People must remain in control of the future' by Sam Altman and Greg Brockman (30 Nov 2026).",
+  "The UK government says the speed and nature of the DWP attack suggest it was enabled by AI tools; investigations are ongoing and there's no evidence yet that personal data was stolen.",
+  "Queensland paused its decision on the Western Downs Digital Park for 60 working days while it sets planning standards; the application wasn't rejected. Nvidia's Fleet Intelligence software doesn't send data to Nvidia itself.",
+  "Reported, not confirmed: Anthropic's planned announcement on post-quantum encryption (Reuters, three sources). Experts told WIRED the research likely concerns lattice-based post-quantum cryptography and would need a working quantum computer to matter.",
+  "Screenshots are the publishers' public article pages as captured on 1 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "SPEED LIMITS. 🚦\n\nThe last 24h in superintelligence:\n- Anthropic wants a speed limit on AI improving itself\n- OpenAI wants limits on superintelligence\n- UK: a pensions hack was likely AI-enabled\n- Nvidia adds chip-tracking rules\n\nShould AI have speed limits?",
+  "alt": "A 3-minute, fast-cut motion-graphics showreel of the last day in superintelligence (1 Dec 2026), hosted by Claudia: Anthropic's proposed speed limit on AI improving itself, OpenAI's call for limits on superintelligence, Nvidia's new chip-tracking rules and compliance chiefs, Israel's 200,000-GPU build-out, Queensland pausing a data centre for Anthropic, an AI and robot lab discovering a new chemical reaction, a likely AI-enabled cyberattack in the UK, China's export licences for legged robots and Amazon's AI office apps, with captions, sources and screenshots of the news articles."
+ },
+ "ticker": [
+  "AMODEI: THE WAIT WOULD WORK AS 'A CONTROL ROD' ON THE AI AUTOMATION LOOP",
+  "ANTHROPIC RELEASED CLAUDE FABLE 5.2 AND CLAUDE MYTHOS 5.2 EARLIER IN NOVEMBER",
+  "AMODEI'S FIVE PRINCIPLES INCLUDE TESTING, AUDITS AND INDEPENDENT EVALUATORS INSIDE LABS",
+  "OPENAI SAYS IT PAUSED TRAINING AND TESTING ITS MOST CAPABLE MODELS IN SEPTEMBER FOR SAFETY WORK",
+  "ALTMAN: 'I LOVE TECHNOLOGICAL ACCELERATION, BUT I LOVE PEOPLE MORE'",
+  "UK PM BURNHAM WANTS A 'MANCHESTER COMPACT' ON AI SAFETY WHEN BRITAIN LEADS THE G20",
+  "BURNHAM SPOKE TO DARIO AMODEI AND DEMIS HASSABIS ON SATURDAY",
+  "UK: 'NO EVIDENCE' YET THAT PERSONAL DATA WAS STOLEN IN THE DWP ATTACK",
+  "JENSEN HUANG MEETS HOUSE COMMITTEES ON TUESDAY, THEN TESTIFIES TO THE SENATE BANKING COMMITTEE ON THURSDAY",
+  "NVIDIA'S FLEET INTELLIGENCE SOFTWARE DOESN'T SEND ITS DATA TO NVIDIA",
+  "SDS AI IS ADDING 30,240 NVIDIA RUBIN GPUS IN ISRAEL THROUGH 2027",
+  "QUEENSLAND'S DATA CENTRE PLAN: 1.44 GIGAWATTS, ABOUT 250 KM WEST OF BRISBANE",
+  "RESERVE BANK OF AUSTRALIA: AI-ENABLED CYBERATTACKS RAISE RISKS FOR THE FINANCIAL SYSTEM",
+  "FORBES: STRIPE SAYS AI AGENT SPENDING THROUGH ITS LINK WALLET ROSE 95% ON BLACK FRIDAY",
+  "MOLECULE.ONE'S LAB IS 'BUILT FOR THE AI MODELS AS A DESIGNATED USER'",
+  "CHINA'S ROBOT RULES ALSO COVER ROBOT OPERATING SYSTEMS AND TRAINING SOFTWARE",
+  "AMAZON'S QUICK DOCS PREVIEW IN DECEMBER; SHEETS AND SLIDES FOLLOW IN JANUARY",
+  "CHATGPT TURNED FOUR ON 30 NOVEMBER"
+ ],
+ "sources": [
+  "darioamodei.com",
+  "CNBC",
+  "Reuters",
+  "OpenAI",
+  "Israel National News",
+  "TechCrunch",
+  "CNA",
+  "Yahoo Finance",
+  "GuruFocus",
+  "GOV.UK",
+  "BBC",
+  "Unite.AI",
+  "China's Ministry of Commerce",
+  "WIRED",
+  "China Daily",
+  "South China Morning Post",
+  "Forbes"
+ ],
+ "scanned": 4262,
+ "stories": [
+  {
+   "id": "anthropic-speed-limit",
+   "title": "Anthropic's Dario Amodei proposes a 'speed limit' on AI improving itself and delays training its next model",
+   "summary": "In a new essay, Amodei proposes barring frontier models from being used to improve the next ones for 60-90 days; Anthropic will trial a 14-day wait and has pushed its next model's pretraining to January. Its shares rose 9% on Monday.",
+   "chapter": "SPEED LIMITS",
+   "badge": null,
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
+    },
+    {
+     "outlet": "darioamodei.com",
+     "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-4",
+     "key": "4266dad71f",
+     "relation": "early",
+     "note": "Anthropic set out five principles for frontier-AI legislation, from testing and audits to a speed limit, ahead of a new Congress: a company proposal, not a law."
+    }
+   ]
+  },
+  {
+   "id": "openai-people-in-control",
+   "title": "OpenAI's Sam Altman and Greg Brockman call for limits on how smart superintelligence gets",
+   "summary": "In 'People must remain in control of the future', OpenAI proposes shared safety standards and limits on how far AI advances beyond human intelligence. 'We would rather never build superintelligence than build it in a way that surrenders humanity's control over its own future.'",
+   "chapter": "THE BRAKES",
+   "badge": null,
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+    },
+    {
+     "outlet": "CNBC"
+    },
+    {
+     "outlet": "Israel National News"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "nvidia-chip-tracking",
+   "title": "Nvidia adds compliance and security chiefs and makes overseas clouds run chip-tracking software",
+   "summary": "Nvidia is creating a chief compliance officer and a chief security officer, and will require non-US neocloud customers to use its Fleet Intelligence software, whose GPU location data US regulators can more easily verify. Jensen Huang faces Congress this week.",
+   "chapter": "THE CHIPS",
+   "badge": null,
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
+    },
+    {
+     "outlet": "Reuters"
+    },
+    {
+     "outlet": "Nvidia",
+     "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2026-5",
+     "key": "26bd2dce18",
+     "relation": "early",
+     "note": "Nvidia will make overseas cloud customers run software whose chip-location data US regulators can check: a company rule, not a government programme."
+    }
+   ]
+  },
+  {
+   "id": "israel-200000-gpus",
+   "title": "Nvidia says more than 200,000 of its GPUs will go into AI factories in Israel by 2030",
+   "summary": "Nvidia said it is working with Crusoe, Highrise AI, Nebius and SDS AI on an AI infrastructure build-out in Israel that will deploy more than 200,000 Nvidia GPUs across AI factories coming online through 2030.",
+   "chapter": "THE CHIPS",
+   "badge": null,
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "outlet": "CNA",
+     "url": "https://www.channelnewsasia.com/business/nvidia-says-more-200000-gpus-be-deployed-ai-sites-in-israel-2030-6593616"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "queensland-pauses-anthropic-datacentre",
+   "title": "Queensland pauses its decision on a giant data centre with Anthropic as anchor tenant until 2027",
+   "summary": "Queensland asked a regional council to put the 1.44-gigawatt Western Downs Digital Park on hold for 60 working days while it sets planning standards on power, water and community concerns. Australia's 163 data centres total about 1.6 GW today.",
+   "chapter": "THE CHIPS",
+   "badge": null,
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "url": "https://www.reuters.com/world/asia-pacific/australian-state-pauses-anthropics-big-data-centre-application-until-2027-2026-11-30/"
+    },
+    {
+     "outlet": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-faces-2027-delay-32-141104987.html"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-5",
+     "key": "1e2c8f439a",
+     "relation": "early",
+     "note": "Queensland paused a 1.44-gigawatt data centre for Anthropic to set rules on its power and water use and community concerns: one state, one project."
+    }
+   ]
+  },
+  {
+   "id": "ai-robot-lab-new-reaction",
+   "title": "Google's Gemini and Molecule.one's robot lab discover a new chemical reaction in about a month",
+   "summary": "Gemini 4 Argon, paired with Molecule.one's Maria platform and an autonomous lab, proposed and tested a commercially relevant reaction, planning 384 experiments in 30 minutes. Human chemists stepped in at several stages.",
+   "chapter": "THE LAB",
+   "badge": null,
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2037-0",
+     "key": "7413d2bddc",
+     "relation": "early",
+     "note": "An AI and a robot lab found a new drug-relevant reaction in about a month, with human help: one demonstration of AI speeding up chemistry research."
+    }
+   ]
+  },
+  {
+   "id": "uk-dwp-ai-cyberattack",
+   "title": "UK prime minister says a cyberattack on the pensions department was likely AI-enabled",
+   "summary": "Andy Burnham told MPs the speed and nature of the attack on the Department for Work and Pensions indicate it was enabled by AI tools, and called on nations to agree that humans must always retain control over AI systems, through a G20 'Manchester Compact'.",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/"
+    },
+    {
+     "outlet": "GOV.UK",
+     "url": "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai"
+    },
+    {
+     "outlet": "BBC"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2028-6",
+     "key": "3f3dfc17f1",
+     "relation": "early",
+     "note": "Britain's prime minister called for a G20 'Manchester Compact' so humans keep control as AI nears self-improvement: a proposal, not negotiations yet."
+    }
+   ]
+  },
+  {
+   "id": "china-legged-robot-export-licences",
+   "title": "China will require export licences for some legged robots, their joints and their software",
+   "summary": "From 29 December, robots with legs that weigh 80 kg or more, move at 20 km/h or more or jump 60 cm or more, among other thresholds, need an export licence, as do some robot software and know-how. Beijing cites military uses.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "outlet": "Unite.AI",
+     "url": "https://www.unite.ai/china-sets-export-controls-on-legged-robots-and-ai-software/"
+    },
+    {
+     "outlet": "Reuters"
+    },
+    {
+     "outlet": "Financial Times"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "amazon-quick-docs-sheets-slides",
+   "title": "Amazon launches AI-native Docs, Sheets and Slides where AI agents get their own cursor",
+   "summary": "AWS Quick adds Quick Docs, Quick Sheets and Quick Slides, where AI agents can edit, comment and make tracked changes with their own cursor. Docs enters preview in December, Sheets and Slides in January.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+    },
+    {
+     "outlet": "The Verge"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "fudan-mandarin-brain-implant",
+   "title": "A wireless brain implant helps a patient with ALS speak again in Mandarin, tones and all",
+   "summary": "A Fudan University-led team says its Mandarin speech brain-computer interface took its first participant, a patient with ALS, from struggling to speak to 'communicating through thought', the first such result in Mandarin speakers.",
+   "chapter": "THE MACHINES",
+   "badge": "THIS WEEK",
+   "date": "2026-11-27",
+   "sources": [
+    {
+     "outlet": "China Daily",
+     "url": "https://www.chinadaily.com.cn/a/202611/27/WS6b0968fbe4b03ebf8519f150.html"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "url": "https://www.scmp.com/business/article/3376249/chinese-language-brain-computer-interface-helps-als-patient-speak-real-time"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "anthropic-encryption-rumours",
+   "title": "Rumours that an AI broke encryption: Anthropic reportedly plans a post-quantum announcement",
+   "summary": "Reuters reports Anthropic plans an announcement on post-quantum encryption security. Experts told WIRED the research likely concerns lattice-based post-quantum schemes and would need a working quantum computer to matter: 'I'm not losing sleep over this one.'",
+   "chapter": "THE MACHINES",
+   "badge": "REPORTED",
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "outlet": "WIRED",
+     "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "This is the Singularity Daily, for Tuesday, December 1."
+  },
+  {
+   "s": 6.56,
+   "t": "Let's catch you up on the last 24 hours in superintelligence."
+  },
+  {
+   "s": 15.0,
+   "t": "Speed limits! Anthropic's boss wants a speed limit on AI improving itself."
+  },
+  {
+   "s": 21.09,
+   "t": "The idea? New models can't help build better ones for 60 to 90 days."
+  },
+  {
+   "s": 31.88,
+   "t": "Anthropic will try a 14-day wait itself, and it's pushed training its next model to January."
+  },
+  {
+   "s": 38.91,
+   "t": "And its shares? Up 9% on Monday, back above $100."
+  },
+  {
+   "s": 45.0,
+   "t": "Later that day, OpenAI's bosses called for limits on how much smarter than us superintelligence gets."
+  },
+  {
+   "s": 52.03,
+   "t": "In their words: \"We would rather never build superintelligenc e than build it in a way that surrenders humanity's control.\""
+  },
+  {
+   "s": 60.0,
+   "t": "Now, the chips."
+  },
+  {
+   "s": 60.97,
+   "t": "Nvidia's creating a chief compliance officer and a chief security officer."
+  },
+  {
+   "s": 67.03,
+   "t": "And overseas cloud customers must now run sof tware that can help prove where its chips are."
+  },
+  {
+   "s": 74.06,
+   "t": "Meanwhile, Israel's getting more than 200,000 Nvidia chips in new AI factories by 2030."
+  },
+  {
+   "s": 82.03,
+   "t": "But Queensland just paused its decision on a giant data centre for Anthropic, until 2027."
+  },
+  {
+   "s": 90.0,
+   "t": "Now, science."
+  },
+  {
+   "s": 90.86,
+   "t": "Google's Gemini and Molecule.one's robot lab found a new chemical reaction in about a month."
+  },
+  {
+   "s": 97.5,
+   "t": "It planned 384 experiments in half an hour. Humans still had to step in."
+  },
+  {
+   "s": 105.0,
+   "t": "The catch?"
+  },
+  {
+   "s": 105.59,
+   "t": "Britain's prime minister says a cyberattack on its pensions department was likely AI-enabled."
+  },
+  {
+   "s": 111.09,
+   "t": "He wants a line in the sand: humans must always retain control."
+  },
+  {
+   "s": 116.72,
+   "t": "So... is it so over?"
+  },
+  {
+   "s": 119.06,
+   "t": "We're so back!"
+  },
+  {
+   "s": 121.88,
+   "t": "Now, the machines."
+  },
+  {
+   "s": 123.17,
+   "t": "China will require export licences for some robots with legs, from December 29."
+  },
+  {
+   "s": 128.91,
+   "t": "Heavy ones, fast ones, or ones that can jump 60 centimetres."
+  },
+  {
+   "s": 133.29,
+   "t": "It says they have military uses."
+  },
+  {
+   "s": 135.94,
+   "t": "And Amazon launched AI docs, sheets and slides, where the AI even gets its own cursor."
+  },
+  {
+   "s": 142.97,
+   "t": "Speed limits don't cancel the road trip. They're how everyone gets home."
+  },
+  {
+   "s": 150.0,
+   "t": "Day after day, the curve keeps bending upward."
+  },
+  {
+   "s": 153.75,
+   "t": "Every day, the future shows up a little earlier."
+  },
+  {
+   "s": 157.5,
+   "t": "All of that, in one day. And the days keep getting bigger."
+  },
+  {
+   "s": 165.0,
+   "t": "This has been the Singularity Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Go build something. See you tomorrow."
+  },
+  {
+   "s": 172.5,
+   "t": "Want the whole month? Hear more on January 29."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-01/Singularity-Daily_2026-12-01.mp4",
+  "mb": 72.0,
+  "bytes": 72000366,
+  "seconds": 180.01
+ },
+ "host": "Claudia, an open character by anabology (claudia.gallery)"
+}

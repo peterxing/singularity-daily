@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T14:53:59+00:00",
- "latest": "2026-11-30",
+ "updated": "2026-11-30T20:58:16+00:00",
+ "latest": "2026-12-01",
  "site": "https://peterxing.com/",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "repo": "https://github.com/peterxing/singularity-daily",
@@ -20,6 +20,34 @@
  },
  "data": "5152e0bfee80",
  "episodes": [
+  {
+   "date": "2026-12-01",
+   "ep": 58,
+   "hook": "SPEED LIMITS.",
+   "day": "Tuesday 1 December 2026",
+   "stories": 11,
+   "forecasts": 5,
+   "links": {
+    "supports": 0,
+    "early": 5,
+    "challenges": 0
+   },
+   "titles": [
+    "Anthropic's Dario Amodei proposes a 'speed limit' on AI improving itself and delays training its next model",
+    "OpenAI's Sam Altman and Greg Brockman call for limits on how smart superintelligence gets",
+    "Nvidia adds compliance and security chiefs and makes overseas clouds run chip-tracking software"
+   ],
+   "cover": "daily/media/2026-12-01/cover.webp",
+   "thumb": "daily/media/2026-12-01/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/media/2026-12-01/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-01/Singularity-Daily_2026-12-01.mp4",
+    "mb": 72.0,
+    "bytes": 72000366,
+    "seconds": 180.01
+   }
+  },
   {
    "date": "2026-11-30",
    "ep": 57,
@@ -208,7 +236,7 @@
    "cover": "daily/media/2026-11-24/cover.webp",
    "thumb": "daily/media/2026-11-24/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/media/2026-11-24/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-11-24/Singularity-Daily_2026-11-24.mp4",
     "mb": 73.3,
