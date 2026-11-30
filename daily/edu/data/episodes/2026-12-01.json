@@ -1,0 +1,355 @@
+{
+ "show": "Microsoft for Education Daily",
+ "name": "Microsoft for Education Daily",
+ "date": "2026-12-01",
+ "ep": 36,
+ "hook": "SHOW YOUR WORK.",
+ "day": "Tuesday 1 December 2026",
+ "note": "FOR EDUCATION · TUESDAY 1 DECEMBER 2026",
+ "tldr": "Show your work: Microsoft's AI economists ask who was the pilot, UVA keeps faculty in charge of AI rules, and Copilot's code review gets more reviewers.",
+ "chapters": [
+  "PILOT OR COPILOT",
+  "THE CLASSROOM",
+  "SECOND OPINIONS",
+  "FORGET ME NOT",
+  "THE FINE PRINT",
+  "AFTER HOURS"
+ ],
+ "window": "Window: the 24 hours to 08:24 AEDT, Tue 1 Dec 2026 (Monday 30 Nov in the US).",
+ "notes": [
+  "A quiet day for Microsoft Education posts: the education stories are the AI Economy Institute's convening findings (its open call was covered on 29 Nov) and UVA's faculty-led AI rules, as reported by EdTech Innovation Hub.",
+  "Status: Foundry's human-in-the-loop evaluation is in preview (since Ignite); Windows 27H2 isn't announced (the timing is Windows Latest's expectation); the printing piece is by PaperCut's Matt Coad, with Microsoft's facts from Microsoft Learn; Gears' Season 2 launches 1 Dec, US time.",
+  "Screenshots are the publishers' public pages as captured on 1 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "SHOW YOUR WORK. ✏️\n\nThe last 24h at Microsoft for education:\n- Microsoft's AI economists: were you the pilot or the copilot?\n- UVA keeps faculty in charge of AI rules\n- Copilot code review: more reviewers, fewer misses\n- Check printers before Windows' protected print mode",
+  "alt": "A 3-minute motion-graphics showreel of Microsoft updates for education (1 Dec 2026): the Microsoft AI Economy Institute's findings on AI, jobs and junior staff, the University of Virginia's faculty-led AI rules, GitHub Copilot code review's new tiers, human feedback in Microsoft Foundry evaluations, Microsoft Research on AI unlearning, Windows protected print mode for schools, the end of Windows Mixed Reality support, Windows 27H2 in a firmware guide and Gears of War: E-Day Season 2, with captions, sources and article screenshots."
+ },
+ "ticker": [
+  "AI ECONOMY INSTITUTE: SENIOR FELLOWS FROM 15 UNIVERSITIES AND INSTITUTIONS IN NINE COUNTRIES MET IN REDMOND",
+  "AI ECONOMY INSTITUTE: 'WELL-DESIGNED AI CAN ALSO ACT AS A TUTOR AND SCAFFOLD'",
+  "AI ECONOMY INSTITUTE: NEW HIRES STILL TURN TO MENTORS AND PEERS BEFORE AI TOOLS, EVIDENCE SUGGESTS",
+  "AI ECONOMY INSTITUTE: ITS THIRD BOOK, 'BEYOND ADOPTION', IS DUE IN EARLY 2027",
+  "AI ECONOMY INSTITUTE: ITS FOURTH CALL FOR UNIVERSITY RESEARCHERS CLOSES 31 DECEMBER, 6PM PACIFIC",
+  "UVA: MORE THAN 100 AI-FOCUSED COURSES A YEAR, AND AI INSTRUCTION IN ALL 12 SCHOOLS",
+  "UVA: FOUR STANDING AI COMMITTEES COVER TEACHING AND LEARNING, RESEARCH, OPERATIONS, AND POLICY AND USE",
+  "SCHOOL PRINTING: PAPERCUT SAYS 18% OF ITS CUSTOMER ENVIRONMENTS INCLUDE SOME WINDOWS ON ARM DEVICES",
+  "WINDOWS PROTECTED PRINT MODE: OVER 120 MILLION PRINTERS ALREADY SOLD ARE MOPRIA CERTIFIED, MICROSOFT SAYS",
+  "COPILOT FOR JETBRAINS: SCHEDULED TASKS IN PREVIEW; JETBRAINS IDES 2025.2 NO LONGER SUPPORTED, SO LABS NEED 2025.3 OR LATER",
+  "COPILOT CODE REVIEW: MEDIAN COST PER REVIEW $0.19 LITE, $1.18 BALANCED, $7.90 MAX",
+  "GITHUB: CLAUDE OPUS 4.8 (FAST) LEFT COPILOT'S MODEL PICKER ON 30 NOVEMBER",
+  "GITHUB: 85,520 PRIVATE VULNERABILITY REPORTS FROM JANUARY TO AUGUST 2026, 8.4 TIMES 2025'S TOTAL",
+  "AZURE DATABASE FOR MYSQL: 8.0-TO-8.4 UPGRADE CHECKS ARE GENERALLY AVAILABLE; 8.0 EXTENDED SUPPORT BILLING STARTS 1 FEB 2027",
+  "AZURE FILE SYNC NOW RUNS IN AUSTRALIA CENTRAL AND AUSTRALIA CENTRAL 2",
+  "AZURE STORAGE: IPV6 ENDPOINTS IN PUBLIC PREVIEW IN ALL PUBLIC REGIONS, AT NO COST TO ENABLE",
+  "AZURE SQL HYPERSCALE: UP TO FOUR GEO-REPLICAS, NOW GENERALLY AVAILABLE",
+  "FOUNDRY: A SECOND HUMAN REVIEWER AGREED 89% OF THE TIME; HUMAN-INFORMED RUBRICS REACHED 81%",
+  "MICROSOFT RESEARCH: ASKING IN SEVEN OTHER LANGUAGES LEAKED 'FORGOTTEN' FACTS ONLY ABOUT 3% OF THE TIME",
+  "WINDOWS 27H2 IS EXPECTED AROUND OCTOBER 2027, WINDOWS LATEST REPORTS",
+  "GEARS OF WAR: E-DAY SEASON 2 ADDS BULWARK, A NEW HORDE SIEGE CLASS"
+ ],
+ "sources": [
+  "Microsoft On the Issues",
+  "EdTech Innovation Hub",
+  "GitHub Blog",
+  "GitHub Changelog",
+  "Microsoft Foundry Blog",
+  "Microsoft Learn",
+  "Microsoft Research Blog",
+  "Education Matters",
+  "Neowin",
+  "Windows Latest",
+  "Azure Updates",
+  "Xbox Wire"
+ ],
+ "scanned": 1437,
+ "stories": [
+  {
+   "id": "aiei-beyond-adoption",
+   "title": "Microsoft's AI economists: managers need to know if you were the pilot or the copilot",
+   "summary": "Microsoft's AI Economy Institute shared seven findings from a convening with researchers from 15 universities and institutions. They heard of junior staff presenting polished work they couldn't explain, discussed learning how to learn as a lasting edge, and asked whether training juniors shifts to schools.",
+   "for": "Teachers, careers staff and university leaders",
+   "status": "Research findings",
+   "edu": true,
+   "chapter": "PILOT OR COPILOT",
+   "badge": null,
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "outlet": "Microsoft On the Issues",
+     "url": "https://blogs.microsoft.com/on-the-issues/2026/11/30/beyond-adoption-how-organizations-shape-ais-effects-on-work/"
+    }
+   ]
+  },
+  {
+   "id": "uva-ai-rules",
+   "title": "University of Virginia keeps faculty in charge of classroom AI rules",
+   "summary": "UVA's president says faculty will keep deciding which AI tools students may use in each course, under the Honor Code, and points to oral exams, blue-book exams and Socratic seminars as ways students can show their reasoning. UVA's IT offers Microsoft Copilot Chat and Google Gemini, EdTech Innovation Hub reports.",
+   "for": "University leaders and faculty",
+   "status": "University policy",
+   "edu": true,
+   "chapter": "THE CLASSROOM",
+   "badge": null,
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "outlet": "EdTech Innovation Hub",
+     "url": "https://www.edtechinnovationhub.com/news/university-of-virginia-keeps-faculty-in-charge-of-classroom-ai-rules"
+    }
+   ]
+  },
+  {
+   "id": "copilot-code-review",
+   "title": "GitHub Copilot code review now runs several AI reviewers at once, with a new Max tier",
+   "summary": "GitHub rebuilt Copilot code review's Lite and Balanced tiers and added a Max tier that combines eight reviewers on three models. In GitHub's ReviewBench test, mixing two models caught 66.2% of critical bugs at $3 per pull request, up from 61.3% with one. Coding classes are our example.",
+   "for": "Coding classes and campus dev teams",
+   "status": "Live in Copilot code review",
+   "edu": false,
+   "chapter": "SECOND OPINIONS",
+   "badge": null,
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "outlet": "GitHub Blog",
+     "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+    }
+   ]
+  },
+  {
+   "id": "foundry-human-feedback",
+   "title": "Microsoft Foundry turns reviewers' feedback on AI agents into reusable tests",
+   "summary": "Human-in-the-loop for evaluation in Microsoft Foundry lets reviewers rate, tag and correct real agent conversations, then turns them into golden datasets and task-level scoring rubrics. In Microsoft's test, rubrics built from human feedback matched human preferences 81% of the time, up from 65%. A student help bot is our example.",
+   "for": "University teams building AI agents",
+   "status": "Public preview",
+   "edu": false,
+   "chapter": "SECOND OPINIONS",
+   "badge": null,
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "outlet": "Microsoft Foundry Blog",
+     "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/turn-human-feedback-into-a-reusable-quality-bar-for-ai-agents/4574554"
+    },
+    {
+     "outlet": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/human-in-the-loop-golden-datasets"
+    }
+   ]
+  },
+  {
+   "id": "msr-unlearning",
+   "title": "Microsoft Research: AI models told to forget can still be made to remember",
+   "summary": "Microsoft Research and UMass Amherst stress-tested six 'unlearning' methods on an open model. The ones that looked best at forgetting still revealed the targeted facts in 72.8% to 84.3% of trick prompts, close to 87.5% for a model that never tried. Asking in seven other languages leaked only about 3%.",
+   "for": "University AI researchers and data teams",
+   "status": "Research",
+   "edu": false,
+   "chapter": "FORGET ME NOT",
+   "badge": null,
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "outlet": "Microsoft Research Blog",
+     "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/"
+    }
+   ]
+  },
+  {
+   "id": "school-printing-wpp",
+   "title": "Windows protected print mode will be on by default one day, so check school printers",
+   "summary": "Microsoft says Windows protected print mode will be enabled by default at a future date; while it's on, printers that aren't compatible are uninstalled, and Mopria-certified printers work on any PC, including Arm laptops. PaperCut's Matt Coad flagged the change for schools in Australia and New Zealand in Education Matters.",
+   "for": "School IT teams",
+   "status": "Opt-in; default at a future date",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": null,
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "outlet": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/windows/modern-print/windows-protected-print-mode/windows-protected-mode-faq"
+    },
+    {
+     "outlet": "Education Matters",
+     "url": "https://educationmattersmag.com.au/three-tech-changes-that-could-disrupt-school-printing/"
+    }
+   ]
+  },
+  {
+   "id": "wmr-end",
+   "title": "Windows Mixed Reality support has ended: no more updates or fixes after November 2026",
+   "summary": "Microsoft's support for Windows Mixed Reality ended with November 2026: no more security updates, bug fixes or technical support. The platform was already removed from Windows 11 in version 24H2, so school labs with old Mixed Reality headsets should plan for that, as Neowin noted.",
+   "for": "School labs with VR headsets",
+   "status": "Support ended",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "outlet": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/windows/whats-new/removed-features"
+    },
+    {
+     "outlet": "Neowin",
+     "url": "https://www.neowin.net/news/microsoft-is-ending-support-for-windows-mixed-reality-for-good/"
+    }
+   ]
+  },
+  {
+   "id": "windows-27h2-pqc",
+   "title": "A Microsoft firmware guide names Windows 27H2, with post-quantum Secure Boot as an option",
+   "summary": "Microsoft's PQC Secure Boot requirements for PC makers treat Windows 27H2 as a readiness milestone: post-quantum Secure Boot is optional for hardware makers and off by default, with default enablement on qualifying new devices in a later release. Windows Latest expects 27H2 around October 2027.",
+   "for": "School IT planning device refreshes",
+   "status": "Planned for Windows 27H2",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "outlet": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/pqc-uefi-secure-boot-requirements-windows-devices"
+    },
+    {
+     "outlet": "Windows Latest",
+     "url": "https://www.windowslatest.com/2026/11/30/microsoft-quietly-confirms-windows-11s-biggest-update-in-years-version-27h2-and-heres-when-to-expect-it/"
+    }
+   ]
+  },
+  {
+   "id": "gears-eday-s2",
+   "title": "Gears of War: E-Day's Season 2, Legacy, marks 20 years of Gears",
+   "summary": "Season 2: Legacy launches on 1 December, US time, bringing back Cole and Baird, a new Horde Siege class called Bulwark, 20 new poses over the season and the Cole Train Rap among its music kits.",
+   "for": "Students and staff who play",
+   "status": "From 1 December",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/11/30/season-2-legacy-gears-of-war-e-day-xbox/"
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "It's Tuesday, and this is the Microsoft for Education Daily."
+  },
+  {
+   "s": 6.56,
+   "t": "Here's what shipped at Microsoft in the last 24 hours."
+  },
+  {
+   "s": 15.0,
+   "t": "Show your work."
+  },
+  {
+   "s": 15.86,
+   "t": "Microsoft's economists heard of junior staff handing in polished work they couldn't explain."
+  },
+  {
+   "s": 22.03,
+   "t": "So managers increasingly need to know: were you the pilot, or the copilot?"
+  },
+  {
+   "s": 31.88,
+   "t": "They talked about learning how to learn, an edge that may outlast narrow expertise."
+  },
+  {
+   "s": 38.91,
+   "t": "And their open question: if firms stop training juniors, does that shift to schools, or elsewhere?"
+  },
+  {
+   "s": 45.94,
+   "t": "At the University of Virginia, which offers Copilot Chat and Gemini, faculty keep setting the AI rules."
+  },
+  {
+   "s": 52.97,
+   "t": "Its president points to oral exams and blue books, so students can show their reasoning."
+  },
+  {
+   "s": 60.0,
+   "t": "Coding classes, take note: GitHub rebuilt Copilot's code review to run several AI reviewers side by side."
+  },
+  {
+   "s": 67.5,
+   "t": "In GitHub's test, mixing two models caught 66% of critical bugs, up from 61%."
+  },
+  {
+   "s": 75.0,
+   "t": "Building a help bot for students? Microsoft Foundry, in preview, turns reviewers' notes into reusable tests."
+  },
+  {
+   "s": 82.5,
+   "t": "Rubrics built from human feedback matched people's preferences 81% of the time, up from 65%."
+  },
+  {
+   "s": 90.0,
+   "t": "Now, something calmer from Microsoft Research and UMass Amherst: when an AI is told to forget, does it?"
+  },
+  {
+   "s": 97.5,
+   "t": "Not quite: trick questions still pulled out the facts up to 84% of the time."
+  },
+  {
+   "s": 105.0,
+   "t": "The fine print, school IT: Windows protected print mode will be on by default one day, Microsoft says."
+  },
+  {
+   "s": 112.5,
+   "t": "Turn it on and incompatible printers are removed."
+  },
+  {
+   "s": 116.09,
+   "t": "Mopria-certified ones work, even on Arm laptops."
+  },
+  {
+   "s": 121.88,
+   "t": "After hours, a goodbye: Windows Mixed Reality's support ended with November, so no more updates or fixes."
+  },
+  {
+   "s": 129.38,
+   "t": "Looking ahead, a Microsoft firmware guide names Windows 27H2, with post-quantum Secure Boot as an option."
+  },
+  {
+   "s": 136.88,
+   "t": "And Gears of War turns 20: E-Day's Season 2, Legacy, brings back Cole and Baird."
+  },
+  {
+   "s": 143.91,
+   "t": "Essays, code or AI agents, the lesson holds: show your work."
+  },
+  {
+   "s": 150.0,
+   "t": "Zoom out, and it never stops shipping."
+  },
+  {
+   "s": 153.75,
+   "t": "On the release board: shipped, and still shipping."
+  },
+  {
+   "s": 157.5,
+   "t": "That was 24 hours at Microsoft. Tomorrow, there's more."
+  },
+  {
+   "s": 165.0,
+   "t": "You've been watching the Microsoft for Education Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Stay curious. See you tomorrow."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-01/Microsoft-for-Education-Daily_2026-12-01.mp4",
+  "mb": 57.0,
+  "bytes": 56993104,
+  "seconds": 180.01
+ },
+ "links": {}
+}

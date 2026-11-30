@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00:01.880 --> 00:00:05.760
+It's Tuesday, and this is the Microsoft for Education Daily.
+
+00:00:06.560 --> 00:00:09.920
+Here's what shipped at Microsoft in the last 24 hours.
+
+00:00:15.000 --> 00:00:15.860
+Show your work.
+
+00:00:15.860 --> 00:00:21.180
+Microsoft's economists heard of junior staff handing in polished work they couldn't explain.
+
+00:00:22.030 --> 00:00:27.100
+So managers increasingly need to know: were you the pilot, or the copilot?
+
+00:00:31.880 --> 00:00:34.600
+They talked about learning how to learn,
+
+00:00:34.600 --> 00:00:37.530
+an edge that may outlast narrow expertise.
+
+00:00:38.910 --> 00:00:42.230
+And their open question: if firms stop training juniors,
+
+00:00:42.230 --> 00:00:44.720
+does that shift to schools, or elsewhere?
+
+00:00:45.940 --> 00:00:50.350
+At the University of Virginia, which offers Copilot Chat and Gemini,
+
+00:00:50.350 --> 00:00:52.610
+faculty keep setting the AI rules.
+
+00:00:52.970 --> 00:00:55.800
+Its president points to oral exams and blue books,
+
+00:00:55.800 --> 00:00:57.950
+so students can show their reasoning.
+
+00:01:00.000 --> 00:01:01.030
+Coding classes,
+
+00:01:01.030 --> 00:01:07.210
+take note: GitHub rebuilt Copilot's code review to run several AI reviewers side by side.
+
+00:01:07.500 --> 00:01:13.990
+In GitHub's test, mixing two models caught 66% of critical bugs, up from 61%.
+
+00:01:15.000 --> 00:01:18.470
+Building a help bot for students? Microsoft Foundry,
+
+00:01:18.470 --> 00:01:22.200
+in preview, turns reviewers' notes into reusable tests.
+
+00:01:22.500 --> 00:01:27.940
+Rubrics built from human feedback matched people's preferences 81% of the time,
+
+00:01:27.940 --> 00:01:28.840
+up from 65%.
+
+00:01:30.000 --> 00:01:35.780
+Now, something calmer from Microsoft Research and UMass Amherst: when an AI is told to forget,
+
+00:01:35.780 --> 00:01:36.330
+does it?
+
+00:01:37.500 --> 00:01:42.560
+Not quite: trick questions still pulled out the facts up to 84% of the time.
+
+00:01:45.000 --> 00:01:45.950
+The fine print,
+
+00:01:45.950 --> 00:01:51.490
+school IT: Windows protected print mode will be on by default one day, Microsoft says.
+
+00:01:52.500 --> 00:01:56.090
+Turn it on and incompatible printers are removed.
+
+00:01:56.090 --> 00:01:59.680
+Mopria-certified ones work, even on Arm laptops.
+
+00:02:01.880 --> 00:02:06.570
+After hours, a goodbye: Windows Mixed Reality's support ended with November,
+
+00:02:06.570 --> 00:02:08.360
+so no more updates or fixes.
+
+00:02:09.380 --> 00:02:13.660
+Looking ahead, a Microsoft firmware guide names Windows 27H2,
+
+00:02:13.660 --> 00:02:16.740
+with post-quantum Secure Boot as an option.
+
+00:02:16.880 --> 00:02:23.220
+And Gears of War turns 20: E-Day's Season 2, Legacy, brings back Cole and Baird.
+
+00:02:23.910 --> 00:02:28.370
+Essays, code or AI agents, the lesson holds: show your work.
+
+00:02:30.000 --> 00:02:32.350
+Zoom out, and it never stops shipping.
+
+00:02:33.750 --> 00:02:36.690
+On the release board: shipped, and still shipping.
+
+00:02:37.500 --> 00:02:41.410
+That was 24 hours at Microsoft. Tomorrow, there's more.
+
+00:02:45.000 --> 00:02:47.870
+You've been watching the Microsoft for Education Daily.
+
+00:02:48.750 --> 00:02:51.310
+Stay curious. See you tomorrow.
