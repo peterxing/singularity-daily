@@ -1,8 +1,50 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-11-29T12:34:19+00:00",
- "episodes": 24,
+ "updated": "2026-11-30T23:58:44+00:00",
+ "episodes": 25,
  "links": [
+  {
+   "fid": "2027-4",
+   "key": "4266dad71f",
+   "relation": "early",
+   "note": "Amodei set out legislative proposals, from mandatory testing to a 60-90 day speed limit on self-improvement, and delayed Anthropic's own model: a company proposal, not a law.",
+   "ep": 30,
+   "on": "2026-12-01",
+   "date": "2026-11-30",
+   "story": "anthropic-delay",
+   "title": "Anthropic delays its next AI model at least six weeks and proposes a 'speed limit' on AI improving itself",
+   "pillar": "intelligence",
+   "outlet": "Dario Amodei (Anthropic)",
+   "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+  },
+  {
+   "fid": "2037-0",
+   "key": "7413d2bddc",
+   "relation": "early",
+   "note": "An AI and a robot lab found a new drug-relevant reaction in about a month, with human help: one demonstration of AI speeding up chemistry research.",
+   "ep": 30,
+   "on": "2026-12-01",
+   "date": "2026-11-30",
+   "story": "gemini-robot-lab",
+   "title": "Gemini and a robot lab ran a month-long chemistry project, with humans stepping in",
+   "pillar": "intelligence",
+   "outlet": "ChemRxiv",
+   "url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15012886/v1"
+  },
+  {
+   "fid": "2027-2",
+   "key": "041b303e2d",
+   "relation": "early",
+   "note": "DeepMind's chief credits AI helping design, train and debug its successors for faster Gemini releases, while humans keep oversight.",
+   "ep": 30,
+   "on": "2026-12-01",
+   "date": "2026-11-29",
+   "story": "deepmind-self-improvement",
+   "title": "DeepMind's chief says AI helping build AI drove Gemini's recent leap",
+   "pillar": "intelligence",
+   "outlet": "Financial Times",
+   "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1"
+  },
   {
    "fid": "2026-3",
    "key": "0bfb45572e",

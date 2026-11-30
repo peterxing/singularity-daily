@@ -1,0 +1,590 @@
+{
+ "show": "The Transhuman Daily",
+ "date": "2026-12-01",
+ "ep": 30,
+ "hook": "HANDS ON THE WHEEL.",
+ "day": "Tuesday 1 December 2026",
+ "note": "LONGEVITY · WELLBEING · INTELLIGENCE · TUESDAY 1 DECEMBER 2026",
+ "tldr": "Hands on the wheel: Anthropic delayed its next AI model for safety, OpenAI called for limits on superintelligence, and an AI judged death risk from one face photo.",
+ "chapters": [
+  "HANDS ON THE WHEEL.",
+  "SUPER INTELLIGENCE",
+  "SUPER LONGEVITY",
+  "SUPER WELLBEING",
+  "THE CATCH",
+  "THE FRONTIER"
+ ],
+ "window": "Window: the 24 hours to 10:00 AEDT, Tue 1 Dec 2026.",
+ "notes": [
+  "This week: DeepMind's self-improvement remarks (FT, 29 Nov), eHAIR (first reported 25 Nov), Stanford's RABIT (24 Nov), the renters study (30 Nov AEDT) and the mirror-image peptides (27 Nov); the face-photo paper went online on 19 Nov and was announced on 30 Nov.",
+  "Evidence: eHAIR is in rats, the clean-up cells and peptides in mice; the robot-lab result is a preprint; DeepMind's is a company claim and Samsung's robot is reported; the encryption crack is reported, not yet announced; the renters and chatbot studies are surveys.",
+  "Screenshots are the publishers' public pages as captured on 1 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "HANDS ON THE WHEEL. 🧭\n\nToday in transhumanism:\n- Anthropic delays its next AI model 6+ weeks for safety\n- OpenAI: people must stay in control of superintelligence\n- An AI reads death risk from one face photo\n- Brisbane finds dozens of genes tied to teen depression 🧠",
+  "alt": "A 3-minute video recap of the last 24 hours in transhumanism (1 Dec 2026): Anthropic's six-week delay, OpenAI's call for limits on superintelligence, DeepMind's self-improving AI, a robot chemistry lab, hair-dye brain electrodes, Samsung's reported humanoid, an AI that reads death risk from a face photo, blood proteins estimated from health records, dementia and the sense of where your hand is, brain clean-up cells on a body clock, genes behind teen depression, renters' mental health, young adults and mental-health chatbots, a reported crack in quantum-proof encryption, a robot that moves like a wolf, mirror-image peptides against brain tumours and China's robot export controls, with captions, sources and screenshots of the articles."
+ },
+ "ticker": [
+  "ANTHROPIC IS MOVING 100+ STAFF FROM FRONTIER WORK TO ALIGNMENT, SECURITY AND SAFEGUARDS",
+  "AMODEI PROPOSES A 60-90 DAY WAIT BEFORE A NEW FRONTIER MODEL CAN HELP BUILD THE NEXT ONE",
+  "ANTHROPIC WILL TRY A 14-DAY WAIT ITSELF, AS AN EXPERIMENT",
+  "OPENAI SAYS IT PAUSED TRAINING ITS MOST CAPABLE MODELS IN SEPTEMBER",
+  "CHATGPT TURNED FOUR ON 30 NOVEMBER",
+  "GOOGLE LAUNCHED FOUR GEMINI 4 MODELS BETWEEN 13 OCTOBER AND 18 NOVEMBER",
+  "GEMINI-MARIA'S FINAL ROBOT RUN WORKED SIX TIMES IN SEVEN",
+  "EHAIR COMES FROM LINKOPING UNIVERSITY AND GHENT UNIVERSITY",
+  "SAMSUNG'S REPORTED HUMANOID WOULD DEBUT AT CES 2027 IN LAS VEGAS",
+  "COPENHAGEN'S FACE AI WAS BEST AT SPOTTING HEART DISEASE, COPD, DIABETES AND KIDNEY DISEASE",
+  "STANFORD'S RABIT IMPROVED DISEASE PREDICTION BY 70.3% IN A US COHORT OF OVER A MILLION",
+  "UCL: DEMENTIA IS DIAGNOSED 3.5 YEARS AFTER SYMPTOMS ARE FIRST NOTICED, ON AVERAGE",
+  "BOSTON CHILDREN'S IS TESTING WHETHER SLUGGISH BRAIN CLEAN-UP CELLS CAN BE REJUVENATED",
+  "QIMR BERGHOFER: TEEN-DEPRESSION GENES WERE ENRICHED IN THE PITUITARY GLAND",
+  "RENTERS WHO STRUGGLED TO PAY FOR HEATING OR COOLING HAD TWICE THE ODDS OF A MENTAL DISORDER",
+  "RUTGERS: 27% OF YOUNG ADULTS USED A CHATBOT FOR MENTAL HEALTH IN THE PAST MONTH",
+  "THE GUARDIAN: RSA ENCRYPTION, MORE WIDELY USED, IS UNTOUCHED",
+  "TUM'S EBERT ROBOT CAN WALK, GALLOP, TURN, NOD AND TROT",
+  "UBTECH'S WALKER S3 HUMANOID SWAPS ITS BATTERY IN 30 SECONDS",
+  "QIMR BERGHOFER: GENETIC RISK FOR TEEN DEPRESSION WENT WITH AN EARLIER GROWTH SPURT IN BOYS",
+  "UCL IS DEVELOPING SCREENS FOR CHANGES IN BODY AWARENESS AS EARLY SIGNS OF DEMENTIA"
+ ],
+ "sources": [
+  "Anthropic",
+  "Dario Amodei",
+  "TechCrunch",
+  "OpenAI",
+  "Financial Times",
+  "The News International",
+  "Molecule.one",
+  "Google",
+  "ChemRxiv",
+  "Linköping University",
+  "Ghent University",
+  "Science Advances",
+  "New Atlas",
+  "Digital Trends",
+  "C&EN",
+  "Reuters",
+  "Bloomberg",
+  "CNET",
+  "University of Copenhagen",
+  "Nature Communications",
+  "Medical Xpress",
+  "Stanford University",
+  "Science Translational Medicine",
+  "University College London",
+  "Communications Medicine",
+  "Boston Children's Hospital",
+  "Immunity",
+  "Neuroscience News",
+  "QIMR Berghofer",
+  "Nature Genetics",
+  "The Conversation",
+  "Rutgers University",
+  "JAMA Network Open",
+  "The Guardian",
+  "WIRED",
+  "Technical University of Munich",
+  "Nature Machine Intelligence",
+  "Tech Xplore",
+  "Ningbo Institute of Materials Technology and Engineering",
+  "Uppsala University",
+  "Cell Biomaterials",
+  "Phys.org",
+  "MLQ.ai"
+ ],
+ "scanned": 1617,
+ "stories": [
+  {
+   "id": "anthropic-delay",
+   "title": "Anthropic delays its next AI model at least six weeks and proposes a 'speed limit' on AI improving itself",
+   "summary": "Dario Amodei says Anthropic pushed its next model's pre-training from November to January to harden the security of its model weights and the quality of its alignment, moving 100+ staff to safety work. He proposes a 60-90 day wait before a much more capable model may help build the next one; Anthropic will try a 14-day wait itself.",
+   "pillar": "intelligence",
+   "evidence": "Company announcement (Anthropic)",
+   "chapter": "HANDS ON THE WHEEL.",
+   "badge": null,
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "outlet": "Dario Amodei (Anthropic)",
+     "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+    },
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-4",
+     "key": "4266dad71f",
+     "relation": "early",
+     "note": "Amodei set out legislative proposals, from mandatory testing to a 60-90 day speed limit on self-improvement, and delayed Anthropic's own model: a company proposal, not a law."
+    }
+   ]
+  },
+  {
+   "id": "openai-people-in-control",
+   "title": "OpenAI's Sam Altman and Greg Brockman: people must remain in control of the future",
+   "summary": "In a blog post, OpenAI's leaders propose evolving limits on how smart superintelligence becomes relative to people, tightened or loosened with confidence in safety, and say companies should show safeguards at each capability threshold. They propose no way to enforce the limits.",
+   "pillar": "intelligence",
+   "evidence": "Company statement (OpenAI)",
+   "chapter": "HANDS ON THE WHEEL.",
+   "badge": null,
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+    },
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "deepmind-self-improvement",
+   "title": "DeepMind's chief says AI helping build AI drove Gemini's recent leap",
+   "summary": "Koray Kavukcuoglu told the Financial Times that recursive self-improvement, AI helping design, train and debug its successors, is a major factor behind Google DeepMind's recent gains and faster Gemini releases; he says humans will keep oversight. A company claim, with no independent measure.",
+   "pillar": "intelligence",
+   "evidence": "Company claim (FT interview)",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "COMPANY CLAIM",
+   "date": "2026-11-29",
+   "sources": [
+    {
+     "outlet": "Financial Times",
+     "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1"
+    },
+    {
+     "outlet": "The News International",
+     "url": "https://www.thenews.com.pk/latest/1425674-google-deepmind-chief-credits-ai-self-improvement-for-faster-gemini-releases"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-2",
+     "key": "041b303e2d",
+     "relation": "early",
+     "note": "DeepMind's chief credits AI helping design, train and debug its successors for faster Gemini releases, while humans keep oversight."
+    }
+   ]
+  },
+  {
+   "id": "gemini-robot-lab",
+   "title": "Gemini and a robot lab ran a month-long chemistry project, with humans stepping in",
+   "summary": "Molecule.one and Google paired Gemini 4 Argon with Molecule.one's Maria platform and robotic lab: it proposed a one-pot reaction that snips a nitrogen atom out of a molecule, planned 384 experiments and analysed them. Humans tweaked plans and caught a clash the AI missed; the final run worked six times in seven. A preprint.",
+   "pillar": "intelligence",
+   "evidence": "Preprint (ChemRxiv)",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "PREPRINT",
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "outlet": "ChemRxiv",
+     "url": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15012886/v1"
+    },
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2037-0",
+     "key": "7413d2bddc",
+     "relation": "early",
+     "note": "An AI and a robot lab found a new drug-relevant reaction in about a month, with human help: one demonstration of AI speeding up chemistry research."
+    }
+   ]
+  },
+  {
+   "id": "ehair",
+   "title": "eHAIR: a conductive hair dye turns hair into electrodes for brain signals, in rats",
+   "summary": "Linköping University and Ghent University coat hair strands with conductive polymer dyes so they pick up EEG brain signals without gel; in rats the dyed hair recorded clearer signals than standard electrodes. Use in people still needs safety and wash tests: a step toward easier brain monitoring.",
+   "pillar": "intelligence",
+   "evidence": "Rat and lab tests (Science Advances)",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "THIS WEEK",
+   "date": "2026-11-25",
+   "sources": [
+    {
+     "outlet": "Science Advances",
+     "url": "https://www.science.org/doi/10.1126/sciadv.aei3615"
+    },
+    {
+     "outlet": "New Atlas",
+     "url": "https://newatlas.com/technology/e-hair-dye-read-brain-activity/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "samsung-humanoid",
+   "title": "Samsung will reportedly unveil its first humanoid robot at CES in January",
+   "summary": "Reuters and Bloomberg report that Samsung Electronics plans to show its first humanoid robot at CES 2027 in Las Vegas, focusing on dexterous, reliable hands. Samsung hasn't confirmed it.",
+   "pillar": "frontier",
+   "evidence": "Reported (Reuters, Bloomberg)",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "REPORTED",
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "outlet": "CNET",
+     "url": "https://www.cnet.com/tech/computing/samsung-humanoid-robot-rumored-ces-2027/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "face-photo-death-risk",
+   "title": "An AI judged patients' risk of dying from one face photo taken at hospital admission",
+   "summary": "University of Copenhagen researchers trained an AI on almost 28,000 emergency-department photos from Herlev Hospital; it was 34% better than the standard early warning score at predicting early death and flagged 'low-risk' patients with over 13 times the risk. A research tool that may help measure how we age.",
+   "pillar": "longevity",
+   "evidence": "Hospital data study (Nature Communications)",
+   "chapter": "SUPER LONGEVITY",
+   "badge": null,
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "outlet": "Nature Communications",
+     "url": "https://www.nature.com/articles/s41467-026-79581-8"
+    },
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-11-ai-patient-death-simply.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "rabit-blood-proteins",
+   "title": "Stanford's AI estimates 2,900+ blood proteins from medical records, no blood test needed",
+   "summary": "Trained on 53,017 UK Biobank participants, Stanford's RABIT turns routine health records into estimated blood-protein profiles that tracked ageing across 13 organ systems and improved disease prediction by 33.7% in UK Biobank. Estimates, not measurements: a research tool for studying ageing at scale.",
+   "pillar": "longevity",
+   "evidence": "Records study (Sci Transl Med)",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "THIS WEEK",
+   "date": "2026-11-24",
+   "sources": [
+    {
+     "outlet": "Science Translational Medicine",
+     "url": "https://www.science.org/doi/10.1126/scitranslmed.aeh7963"
+    },
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-11-ai-platform-protein-profiles-medical.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "dementia-hand-position",
+   "title": "People with Alzheimer's misjudge where their own hand is, a small UCL study finds",
+   "summary": "Pointing at their own thumb, 41 people with Alzheimer's or posterior cortical atrophy were less accurate than 19 healthy peers, especially with the thumb hidden; with it hidden across the body, those with posterior cortical atrophy pointed 5-8 cm off on average. Body-position sense could become an early dementia screen.",
+   "pillar": "longevity",
+   "evidence": "Small study, 60 people",
+   "chapter": "SUPER LONGEVITY",
+   "badge": null,
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "outlet": "Communications Medicine",
+     "url": "https://www.nature.com/articles/s43856-026-01974-z"
+    },
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-11-people-dementia-struggle.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "brain-cleanup-cells",
+   "title": "Brain clean-up cells work hardest at rest and slow with age, in mice",
+   "summary": "Boston Children's Hospital found border-associated macrophages along the brain's vessels swallow toxic proteins 100 times faster than microglia, peaking during rest under the clock gene Bmal1; removing it worsened early amyloid plaques in Alzheimer's mice. Their clean-up fades with age. A mouse study.",
+   "pillar": "longevity",
+   "evidence": "Mouse study (Immunity)",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "IN MICE",
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "outlet": "Neuroscience News",
+     "url": "https://neurosciencenews.com/marcophages-sleep-alzheimers-32447/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "teen-depression-genes",
+   "title": "Brisbane-led study finds dozens of genetic links to depression that starts in the teens",
+   "summary": "QIMR Berghofer and partners analysed DNA from more than 550,000 people, over 100,000 with teen-onset depression. Some risk genes differ from adult depression and are enriched in the pituitary gland, which times puberty; genetic risk went with earlier puberty. Genes raise risk rather than decide it, and could help target early support.",
+   "pillar": "wellbeing",
+   "evidence": "Genetic study, 550,000+ people",
+   "chapter": "SUPER WELLBEING",
+   "badge": null,
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "outlet": "Nature Genetics",
+     "url": "https://www.nature.com/articles/s41588-026-02849-8"
+    },
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-11-global-uncovers-dozens-genetic-links.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "renters-mental-health",
+   "title": "Australian renters had 45% higher odds of a mental disorder than homeowners with a mortgage",
+   "summary": "Analysing almost 16,000 Australians in the National Study of Mental Health and Wellbeing, researchers found renters had 45% higher odds of a common mental disorder than mortgage holders, and 'rentvestors' 93% higher. A one-off snapshot, so it can't say which comes first.",
+   "pillar": "wellbeing",
+   "evidence": "Observational survey, 16,000 people",
+   "chapter": "SUPER WELLBEING",
+   "badge": "OBSERVATIONAL",
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "outlet": "The Conversation",
+     "url": "https://theconversation.com/renters-odds-of-having-a-mental-disorder-are-45-higher-than-homeowners-new-study-296159"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "young-adults-mental-health-chatbots",
+   "title": "A third of young US adults have used AI chatbots for mental health support",
+   "summary": "A Rutgers-led survey of 1,500 Americans aged 18-24 found 34% had used chatbots like ChatGPT for mental health support, 27% in the past month. Recent users reported more depression and anxiety symptoms and talked more with friends and family, but weren't more likely to seek professional help.",
+   "pillar": "wellbeing",
+   "evidence": "Observational survey, 1,500 people",
+   "chapter": "THE CATCH",
+   "badge": "OBSERVATIONAL",
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "outlet": "Neuroscience News",
+     "url": "https://neurosciencenews.com/llm-mental-health-neurodevelopment-23445/"
+    },
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-11-ai-chatbots-young-adults-mental.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "anthropic-encryption",
+   "title": "Anthropic's AI reportedly found a weakness in new quantum-proof encryption",
+   "summary": "The Guardian reports Anthropic will announce a quantum algorithm that undermines ML-KEM, the US-backed standard built to resist quantum computers. It would need a quantum computer to run, so no chaos today, and RSA is untouched; Anthropic hasn't announced it yet.",
+   "pillar": "intelligence",
+   "evidence": "Reported (The Guardian, WIRED)",
+   "chapter": "THE CATCH",
+   "badge": "REPORTED",
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers"
+    },
+    {
+     "outlet": "WIRED",
+     "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "wolf-robot",
+   "title": "A Munich robot moves like a trotting wolf, letting its body supply much of the energy",
+   "summary": "Technical University of Munich and German Aerospace Center researchers show a body's natural swing can supply up to 80% of a movement's energy; their four-legged robot eBert uses six natural modes of motion to walk, gallop, turn, nod and trot with less effort.",
+   "pillar": "frontier",
+   "evidence": "Robot study (Nat Mach Intell)",
+   "chapter": "THE FRONTIER",
+   "badge": null,
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "outlet": "Nature Machine Intelligence",
+     "url": "https://www.nature.com/articles/s42256-026-01320-x"
+    },
+    {
+     "outlet": "Tech Xplore",
+     "url": "https://techxplore.com/news/2026-11-wolf-robot-natural-motions-reveal.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "mirror-peptide-fibres",
+   "title": "Mirror-image peptides built tiny fibres inside brain tumours in mice, helping laser treatment",
+   "summary": "Researchers in Ningbo and Uppsala made a peptide that a glioma enzyme switches on to assemble nanofibres; its mirror-image form assembled more readily, glowed 3.3 times brighter in tumours and gave the longest survival with laser heat treatment. A mouse study.",
+   "pillar": "frontier",
+   "evidence": "Mouse study (Cell Biomaterials)",
+   "chapter": "THE FRONTIER",
+   "badge": "IN MICE",
+   "date": "2026-11-27",
+   "sources": [
+    {
+     "outlet": "Phys.org",
+     "url": "https://phys.org/news/2026-11-chirality-boosts-peptide-nanofiber-brain.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "china-legged-robot-export-controls",
+   "title": "China will control exports of some legged robots from 29 December",
+   "summary": "China's government says it will impose export controls on certain legged robots and related items to safeguard national security, from 29 December: a sign of how strategic robots have become.",
+   "pillar": "frontier",
+   "evidence": "Government announcement",
+   "chapter": "THE FRONTIER",
+   "badge": null,
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "outlet": "Unite.AI",
+     "url": "https://www.unite.ai/china-sets-export-controls-on-legged-robots-and-ai-software/"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "It's Tuesday, December 1, and this is the Transhuman Daily."
+  },
+  {
+   "s": 6.56,
+   "t": "Let's catch you up on the last 24 hours in transhumanism."
+  },
+  {
+   "s": 15.0,
+   "t": "Hands on the wheel!"
+  },
+  {
+   "s": 16.16,
+   "t": "Anthropic's holding its next AI back at least six weeks, for safety."
+  },
+  {
+   "s": 22.03,
+   "t": "And OpenAI says people must stay in control, even of superintelligence."
+  },
+  {
+   "s": 31.88,
+   "t": "Why now?"
+  },
+  {
+   "s": 32.46,
+   "t": "This week DeepMind's chief said AI helping build AI drove Gemini's recent leap."
+  },
+  {
+   "s": 38.91,
+   "t": "A preprint says Gemini and a robot lab ran a chemistry project, with humans stepping in."
+  },
+  {
+   "s": 45.94,
+   "t": "And a new hair dye turns hair into brain-signal electrodes, so far tested in rats."
+  },
+  {
+   "s": 52.97,
+   "t": "Samsung will reportedly show its first humanoid robot in January, focused on nimble hands."
+  },
+  {
+   "s": 60.0,
+   "t": "On to longevity. A Danish AI judged patients' risk of dying from one face photo."
+  },
+  {
+   "s": 67.5,
+   "t": "And Stanford's AI estimated over 2,900 blood proteins from medical records."
+  },
+  {
+   "s": 72.91,
+   "t": "No blood test needed."
+  },
+  {
+   "s": 75.0,
+   "t": "In London, a small study found people with Alzheimer's misjudge where their own hand is."
+  },
+  {
+   "s": 82.5,
+   "t": "And in mice, brain clean-up cells work hardest at rest, and slow down with age."
+  },
+  {
+   "s": 90.0,
+   "t": "Wellbeing now. Brisbane scientists found dozens of genetic links to teen depression, some tied to puberty."
+  },
+  {
+   "s": 97.5,
+   "t": "And Australian renters had 45% higher odds of a mental disorder than mortgage holders."
+  },
+  {
+   "s": 105.0,
+   "t": "Now, the catch."
+  },
+  {
+   "s": 105.92,
+   "t": "A third of young US adults have asked chatbots for mental health help."
+  },
+  {
+   "s": 112.5,
+   "t": "And Anthropic's AI reportedly found a weakness in new quantum-proof encryption."
+  },
+  {
+   "s": 117.19,
+   "t": "The attack needs a quantum computer."
+  },
+  {
+   "s": 121.88,
+   "t": "On the frontier, a Munich robot trots like a wolf, its body supplying much of the energy."
+  },
+  {
+   "s": 128.91,
+   "t": "In mice, mirror-image molecules built tiny fibres in brain tumours, helping lasers fight them."
+  },
+  {
+   "s": 135.94,
+   "t": "And from December 29, China will control exports of some legged robots."
+  },
+  {
+   "s": 142.5,
+   "t": "Labs braking, humans checking, robots finding their feet."
+  },
+  {
+   "s": 146.65,
+   "t": "No autopilot. Hands on the wheel!"
+  },
+  {
+   "s": 150.0,
+   "t": "Zoom out, and the line only goes up."
+  },
+  {
+   "s": 153.75,
+   "t": "Every day, the future shows up a little earlier."
+  },
+  {
+   "s": 157.5,
+   "t": "All of that, in one day. And the days keep getting bigger."
+  },
+  {
+   "s": 165.0,
+   "t": "You've been watching the Transhuman Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Go build the future. See you tomorrow."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-01/The-Transhuman-Daily_2026-12-01.mp4",
+  "mb": 54.1,
+  "bytes": 54121320,
+  "seconds": 180.01
+ },
+ "links": {}
+}
