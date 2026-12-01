@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T23:18:14+00:00",
- "latest": "2026-12-01",
+ "updated": "2026-12-01T22:09:14+00:00",
+ "latest": "2026-12-02",
  "site": "https://peterxing.com/",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "repo": "https://github.com/peterxing/singularity-daily",
@@ -18,8 +18,36 @@
   "price": "Free",
   "url": "https://www.eventbrite.com.au/e/ai-singularity-syndicate-monthly-meetup-tickets-2004177233055"
  },
- "data": "5aafbbd4de13",
+ "data": "1f478d0ff79a",
  "episodes": [
+  {
+   "date": "2026-12-02",
+   "ep": 59,
+   "hook": "CHANGE THE LOCKS.",
+   "day": "Wednesday 2 December 2026",
+   "stories": 10,
+   "forecasts": 3,
+   "links": {
+    "supports": 0,
+    "early": 3,
+    "challenges": 0
+   },
+   "titles": [
+    "An unreleased Claude model found theoretical weak spots in post-quantum encryption",
+    "An OpenAI model cracked the UK AI Security Institute's hardest cyber test in 5 hours 18 minutes",
+    "OpenAI's cyber models come to Amazon Bedrock, with up to $25M in credits for defenders"
+   ],
+   "cover": "daily/media/2026-12-02/cover.webp",
+   "thumb": "daily/media/2026-12-02/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/media/2026-12-02/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-02/Singularity-Daily_2026-12-02.mp4",
+    "mb": 68.4,
+    "bytes": 68387518,
+    "seconds": 180.01
+   }
+  },
   {
    "date": "2026-12-01",
    "ep": 58,
@@ -208,7 +236,7 @@
    "cover": "daily/media/2026-11-25/cover.webp",
    "thumb": "daily/media/2026-11-25/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/media/2026-11-25/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-11-25/Singularity-Daily_2026-11-25.mp4",
     "mb": 72.0,

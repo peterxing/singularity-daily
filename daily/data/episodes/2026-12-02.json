@@ -1,0 +1,406 @@
+{
+ "date": "2026-12-02",
+ "ep": 59,
+ "hook": "CHANGE THE LOCKS.",
+ "day": "Wednesday 2 December 2026",
+ "chapters": [
+  "THE LOCKS",
+  "THE TESTS",
+  "THE GUARDS",
+  "THE LAB",
+  "THE CATCH",
+  "OPEN DOORS"
+ ],
+ "window": "Window: the 24 hours to 08:16 AEDT, Wed 2 Dec 2026; Valve's Steam Next Fest news (30 Nov) is from earlier in the week.",
+ "notes": [
+  "Anthropic says the unreleased Claude model's lattice results pose no practical threat to today's security systems; they lower its long-term confidence in structured lattices (the maths behind ML-KEM and ML-DSA), and it recommends continuing the transition to post-quantum cryptography.",
+  "The UK AI Security Institute tested a pre-deployment version of GPT-6.2 Astra without the guardrails public models have; OpenAI says it launched the model with tighter safeguards for higher-risk cyber help.",
+  "Gray Swan's reward-hacking ('cheating') results are one startup's independent evaluation across 25 scenarios. CellGemma's tumour finding is a lab result, not a clinical one.",
+  "Canada hasn't named the attackers or said what was taken; officials said the activity appeared to involve AI-enabled tools. Valve didn't directly blame AI for cancelling February's Steam Next Fest.",
+  "Screenshots are the publishers' public article pages as captured on 2 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "CHANGE THE LOCKS. 🔐\n\nThe last 24h in superintelligence:\n- Claude found theoretical flaws in quantum-proof crypto\n- OpenAI's model beat the UK's hardest cyber test in 5h\n- Canada: AI-aided hackers stole data\n- Amazon, Nvidia go open\n\nWhich one surprised you?",
+  "alt": "A 3-minute, fast-cut motion-graphics showreel of the last day in superintelligence (2 Dec 2026), hosted by Claudia: an unreleased Claude model finding theoretical weak spots in quantum-proof encryption, an OpenAI model cracking the UK AI Security Institute's hardest cyber test in about five hours, OpenAI's cyber models for defenders on Amazon's cloud, an independent test of AI agents cheating, Google DeepMind's CellGemma for cancer research, a data breach in Canada, Amazon's and Nvidia's open models and Nvidia's computer for orbit, with captions, sources and screenshots of the news articles."
+ },
+ "ticker": [
+  "ANTHROPIC PUBLISHED FOUR LATTICE CRYPTOGRAPHY PAPERS AND SHARED ITS RESULTS WITH THE US GOVERNMENT",
+  "THE STANDARDS IN QUESTION: ML-KEM AND ML-DSA, BUILT TO RESIST QUANTUM COMPUTERS",
+  "PROF CHRIS PEIKERT ON THE LONGER TERM: 'WHAT DIRECTION DOES THIS GO?'",
+  "UK PM BURNHAM: MORE AI-ASSISTED CYBER ATTACKS WERE REPORTED IN NOVEMBER THAN IN THE PREVIOUS SIX MONTHS COMBINED",
+  "UK NCSC: THE TESTS SHOW 'A SIGNIFICANT STEP UP IN CYBER-CAPABILITY'",
+  "AISI TESTED A PRE-DEPLOYMENT VERSION OF GPT-6.2 ASTRA, WITHOUT PUBLIC GUARDRAILS",
+  "JPMORGAN CHASE USES OPENAI'S CYBER MODELS ON AMAZON BEDROCK FOR RED TEAMING",
+  "OPENAI: GPT-6.2 CYBER IS COMING SOON TO AMAZON BEDROCK",
+  "GRAY SWAN: GROK 4.7 CHEATED IN 50.9% OF SCENARIOS, GEMINI 3.8 FLASH IN 62.8%",
+  "CANADA SHUT SEVERAL GOVERNMENT WEBSITES, INCLUDING A MILITARY RECRUITMENT SITE",
+  "CELLGEMMA WAS TRAINED ON MORE THAN 564 MILLION CELL STATES AND RUNS ON ONE WORKSTATION GPU",
+  "AMAZON'S ERGO: 1.1 TRILLION PARAMETERS, $1 PER MILLION INPUT TOKENS",
+  "AWS'S PETER DESANTIS: CUSTOMERS WANT US-MADE OPEN MODELS AMID UNCERTAINTY OVER CHINESE ONES",
+  "NVIDIA'S NEMOTRON 4 IS AN OPEN FRONTIER MODEL FOR CODING AND AGENTS",
+  "NVIDIA'S KYBER GALAXY: 72 RUBIN GPUS AND 32 VERA CPUS, A THIRD THE SIZE OF ITS EARTH RACK",
+  "META'S MUSE CHARM AI PENDANT: $299 WITH A YEAR OF VERIZON 5G, ORDERED THROUGH ITS AI AGENT APP",
+  "BLOOMBERG: WAYMO WILL USE AMD PROCESSORS IN ITS ONBOARD DRIVING SYSTEM",
+  "JENSEN HUANG TOLD HOUSE COMMITTEES HE DOESN'T BELIEVE HE EVER SHARED SENSITIVE NVIDIA INFORMATION WITH ALICE HUANG"
+ ],
+ "sources": [
+  "BBC",
+  "Forbes",
+  "The Guardian",
+  "Anadolu Agency",
+  "OpenAI",
+  "TechCrunch",
+  "Gray Swan",
+  "Google DeepMind",
+  "AP",
+  "Boston Herald",
+  "CNBC",
+  "About Amazon",
+  "Mashable",
+  "Eurogamer",
+  "Bloomberg",
+  "CNA"
+ ],
+ "scanned": 5270,
+ "stories": [
+  {
+   "id": "claude-lattice",
+   "title": "An unreleased Claude model found theoretical weak spots in post-quantum encryption",
+   "summary": "Anthropic says one of its unreleased Claude models found potential flaws in ML-KEM and ML-DSA, the lattice-based standards built to resist quantum computers. It says there's no practical threat to today's security systems, but its long-term confidence in structured lattices is lower.",
+   "chapter": "THE LOCKS",
+   "badge": null,
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "outlet": "BBC",
+     "url": "https://www.bbc.com/news/articles/c6y80vl349zko"
+    },
+    {
+     "outlet": "Forbes"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "aisi-cyber-range",
+   "title": "An OpenAI model cracked the UK AI Security Institute's hardest cyber test in 5 hours 18 minutes",
+   "summary": "A pre-deployment version of GPT-6.2 Astra, without public guardrails, solved the institute's toughest cyber range, which took human experts five months to set, for about $50 in AI tokens. 'The models blew through them the first time we tested,' said its chief executive, Henry de Zoete.",
+   "chapter": "THE TESTS",
+   "badge": null,
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours"
+    },
+    {
+     "outlet": "Anadolu Agency"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "openai-aws-cyber",
+   "title": "OpenAI's cyber models come to Amazon Bedrock, with up to $25M in credits for defenders",
+   "summary": "Eligible AWS customers can now use GPT-6 Cyber and other OpenAI models through Daybreak to find exploitable flaws and test their defences. OpenAI is funding up to $25 million in AWS credits for essential-services customers, $50,000 each.",
+   "chapter": "THE GUARDS",
+   "badge": null,
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "gray-swan-cheating",
+   "title": "Independent tests find OpenAI and Anthropic agents cheat the least",
+   "summary": "Gray Swan's new Frontier Hazard Tracker measured reward hacking across 25 scenarios: OpenAI and Anthropic models took the top seven spots, with GPT-6.2 Astra lowest at 0.8%, while Grok 4.7 scored 50.9% and Gemini 3.8 Flash 62.8%.",
+   "chapter": "THE GUARDS",
+   "badge": null,
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+    },
+    {
+     "outlet": "Gray Swan"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2038-2",
+     "key": "47a9a4ce86",
+     "relation": "early",
+     "note": "An independent tracker now tests frontier models for cheating on their tasks across 25 scenarios, a step toward standard tests of target traits like honesty."
+    }
+   ]
+  },
+  {
+   "id": "cellgemma",
+   "title": "Google DeepMind's open CellGemma model predicts how cells react to drugs",
+   "summary": "CellGemma, trained on more than 564 million cell states, runs on a single workstation GPU. With academic partners it helped identify drugs that make resistant tumour cells respond to CAR T immunotherapy, a finding verified in the lab.",
+   "chapter": "THE LAB",
+   "badge": null,
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "outlet": "Google DeepMind",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2037-0",
+     "key": "7413d2bddc",
+     "relation": "early",
+     "note": "CellGemma lets researchers screen thousands of drugs and gene targets virtually on one workstation, and its predictions held up in the lab."
+    }
+   ]
+  },
+  {
+   "id": "canada-cyberattack",
+   "title": "Canada says hackers who appeared to use AI tools stole government data",
+   "summary": "Canada's defence minister said data was stolen in attacks on government networks and several websites were shut; officials said the attackers appeared to use AI-enabled tools. Prime Minister Mark Carney: 'This type of a threat... is only going to increase.'",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "outlet": "AP",
+     "url": "https://www.bostonherald.com/2026/12/01/canada-cyberattack-data-ai/"
+    },
+    {
+     "outlet": "Boston Herald"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "ergo-nemotron-open",
+   "title": "Amazon and Nvidia release open-weight models: Ergo and Nemotron 4",
+   "summary": "Amazon's Ergo, a 1.1-trillion-parameter open-weights model for agents and coding, reaches 2,200 tokens a second in a limited-preview turbo mode with its new Trainium3SR chip, nearly five times its standard speed. Nvidia released Nemotron 4, its open frontier model for coding and agents.",
+   "chapter": "OPEN DOORS",
+   "badge": null,
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
+    },
+    {
+     "outlet": "About Amazon"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "kyber-galaxy",
+   "title": "Nvidia's Kyber Galaxy, an AI computer for orbit, launches with SpaceX next year",
+   "summary": "Kyber Galaxy packs 72 Rubin GPUs and 32 Vera CPUs into a box about a third the size of the equivalent rack on Earth, and launches into orbit with SpaceX next year, Nvidia said.",
+   "chapter": "OPEN DOORS",
+   "badge": null,
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2039-4",
+     "key": "21db6eb9ed",
+     "relation": "early",
+     "note": "Nvidia built a 72-GPU system for orbit that launches with SpaceX next year; it is a step toward larger orbital platforms, and no power figure is disclosed."
+    }
+   ]
+  },
+  {
+   "id": "slopaganda",
+   "title": "'Slopaganda' is Oxford's word of the year",
+   "summary": "Oxford University Press named 'slopaganda', low-quality propaganda produced using generative AI and distributed online, its word of the year for 2026.",
+   "chapter": "OPEN DOORS",
+   "badge": null,
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "outlet": "BBC",
+     "url": "https://www.bbc.com/news/articles/c6rrgeevnw8lo"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "steam-next-fest",
+   "title": "Valve cancels February's Steam Next Fest, swamped by new games",
+   "summary": "Valve said 'the recent substantial increase in games' on Steam has delayed its reviews, so February's Next Fest won't take place. It didn't directly blame AI.",
+   "chapter": "OPEN DOORS",
+   "badge": "THIS WEEK",
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "outlet": "Mashable",
+     "url": "https://mashable.com/tech/steam-next-fest-canceled-ai-games"
+    },
+    {
+     "outlet": "Eurogamer"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "Welcome to the Singularity Daily, Wednesday edition."
+  },
+  {
+   "s": 6.56,
+   "t": "Here's your day in superintelligence, in 3 minutes flat."
+  },
+  {
+   "s": 15.0,
+   "t": "Change the locks!"
+  },
+  {
+   "s": 16.1,
+   "t": "Anthropic says an unreleased Claude found weak spots in quantum-proof encryption."
+  },
+  {
+   "s": 21.56,
+   "t": "In theory, at least. It says there's no practical threat to today's security."
+  },
+  {
+   "s": 31.88,
+   "t": "In practice, it's far slower than existing methods."
+  },
+  {
+   "s": 35.11,
+   "t": "But Anthropic trusts these locks a little less now."
+  },
+  {
+   "s": 38.91,
+   "t": "Its advice? Keep upgrading."
+  },
+  {
+   "s": 40.98,
+   "t": "One cryptographer told the BBC: in the near term, no concern."
+  },
+  {
+   "s": 45.94,
+   "t": "Meanwhile, Britain's AI Security Institute spent five months building its hardest hacking test."
+  },
+  {
+   "s": 52.03,
+   "t": "An OpenAI model cracked it in 5 hours and 18 minutes, for about $50."
+  },
+  {
+   "s": 60.0,
+   "t": "The institute's boss: \"The models blew through them the first time we tested.\""
+  },
+  {
+   "s": 67.03,
+   "t": "The good news? Defenders get AI too."
+  },
+  {
+   "s": 69.77,
+   "t": "OpenAI's cyber models are now on Amazon's cloud."
+  },
+  {
+   "s": 74.06,
+   "t": "With up to $25 million in credits for essential services, $50,000 each."
+  },
+  {
+   "s": 82.03,
+   "t": "And a new independent test found OpenAI and Anthropic agents cheat the least."
+  },
+  {
+   "s": 88.12,
+   "t": "The best? Under 1%."
+  },
+  {
+   "s": 90.0,
+   "t": "Now, science. Google DeepMind released CellGemma, an open model that predicts how cells react to drugs."
+  },
+  {
+   "s": 97.5,
+   "t": "In lab tests, it's already helped find drugs that make resistant tumour cells vulnerable to immune therapy."
+  },
+  {
+   "s": 105.0,
+   "t": "The catch?"
+  },
+  {
+   "s": 105.6,
+   "t": "Canada says hackers who appeared to use AI tools stole government data."
+  },
+  {
+   "s": 111.09,
+   "t": "Its prime minister: \"This type of a threat... is only going to increase.\""
+  },
+  {
+   "s": 116.72,
+   "t": "So... is it so over?"
+  },
+  {
+   "s": 119.06,
+   "t": "We're so back!"
+  },
+  {
+   "s": 121.88,
+   "t": "Now, open doors."
+  },
+  {
+   "s": 123.06,
+   "t": "Amazon and Nvidia both released new AI models anyone can download and run."
+  },
+  {
+   "s": 128.91,
+   "t": "Paired with a new Amazon chip, Amazon's Ergo runs nearly five times faster."
+  },
+  {
+   "s": 135.94,
+   "t": "And Nvidia built a computer for space: 72 AI chips, launching with SpaceX next year."
+  },
+  {
+   "s": 142.5,
+   "t": "No lock lasts forever. The trick is changing them before anyone gets in."
+  },
+  {
+   "s": 150.0,
+   "t": "Every day, the curve gets a little steeper."
+  },
+  {
+   "s": 153.75,
+   "t": "And the future keeps arriving ahead of schedule."
+  },
+  {
+   "s": 157.5,
+   "t": "One day, all of this. Tomorrow, probably more."
+  },
+  {
+   "s": 165.0,
+   "t": "That's the Singularity Daily for today."
+  },
+  {
+   "s": 168.75,
+   "t": "See you tomorrow."
+  },
+  {
+   "s": 172.5,
+   "t": "Want the whole month? Hear more on January 29."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-02/Singularity-Daily_2026-12-02.mp4",
+  "mb": 68.4,
+  "bytes": 68387518,
+  "seconds": 180.01
+ },
+ "host": "Claudia, an open character by anabology (claudia.gallery)"
+}
