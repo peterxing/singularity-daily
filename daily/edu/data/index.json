@@ -1,13 +1,37 @@
 {
  "show": "Microsoft for Education Daily",
- "updated": "2026-11-30T22:17:21+00:00",
- "latest": "2026-12-01",
+ "updated": "2026-12-02T03:52:58+00:00",
+ "latest": "2026-12-02",
  "site": "https://peterxing.com/",
  "section": "https://peterxing.com/#/education",
  "share": "https://peterxing.com/daily/education",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2026-12-02",
+   "ep": 37,
+   "hook": "MAKE IT STICK.",
+   "day": "Wednesday 2 December 2026",
+   "name": "Microsoft for Education Daily",
+   "stories": 12,
+   "edu": 2,
+   "titles": [
+    "England's EEF tests what students actually remember after studying with AI",
+    "Free lessons from Microsoft and Cyberlite on using AI safely, as reported",
+    "Clipchamp with Copilot is due to turn PowerPoint decks into videos"
+   ],
+   "cover": "daily/edu/media/2026-12-02/cover.webp",
+   "thumb": "daily/edu/media/2026-12-02/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/edu/media/2026-12-02/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-02/Microsoft-for-Education-Daily_2026-12-02.mp4",
+    "mb": 57.3,
+    "bytes": 57316297,
+    "seconds": 180.01
+   }
+  },
   {
    "date": "2026-12-01",
    "ep": 36,
@@ -72,7 +96,7 @@
    "cover": "daily/edu/media/2026-11-29/cover.webp",
    "thumb": "daily/edu/media/2026-11-29/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/edu/media/2026-11-29/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-11-29/Microsoft-for-Education-Daily_2026-11-29.mp4",
     "mb": 55.1,

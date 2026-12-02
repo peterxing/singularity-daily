@@ -1,0 +1,404 @@
+{
+ "show": "Microsoft for Education Daily",
+ "name": "Microsoft for Education Daily",
+ "date": "2026-12-02",
+ "ep": 37,
+ "hook": "MAKE IT STICK.",
+ "day": "Wednesday 2 December 2026",
+ "note": "FOR EDUCATION · WEDNESDAY 2 DECEMBER 2026",
+ "tldr": "Make it stick: England's EEF tests what students remember after studying with AI, Clipchamp is due to turn PowerPoint decks into videos, and Excel Insiders can build their own data types.",
+ "chapters": [
+  "MAKE IT STICK",
+  "THE CLASSROOM",
+  "PROVE IT'S YOU",
+  "YOUR OWN DATA",
+  "THE FINE PRINT",
+  "AFTER HOURS"
+ ],
+ "window": "Window: the 24 hours to 14:01 AEDT, Wed 2 Dec 2026 (Tuesday 1 Dec in the US).",
+ "notes": [
+  "A quiet day for Microsoft Education posts: the lead is EdTech Innovation Hub's report on the EEF's AI trials (recruitment opened 27 Nov; badged This week), and the Cyberlite lessons are as reported by the Daily Tribune.",
+  "Status: Clipchamp's PowerPoint-to-video, Copilot exports and Planner search are roadmap items in development, due in December; Excel's entities are rolling out to Insiders (Beta Channel); Entra's CAPTCHA has been rolling out since mid-November; GitHub's limits start 5 Jan 2027.",
+  "Screenshots are the publishers' public pages as captured on 2 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "MAKE IT STICK. 🧠\n\nToday at Microsoft for education:\n- England's EEF tests what students remember after studying with AI\n- PowerPoint decks into videos with Clipchamp (due Dec)\n- Entra may ask for a CAPTCHA before SMS codes\n- Excel Insiders: build your own data types",
+  "alt": "A 3-minute motion-graphics showreel of Microsoft updates for education (2 Dec 2026): the EEF's trials on what students remember after studying with AI, free AI-safety lessons from Microsoft and Cyberlite as reported, Clipchamp's PowerPoint-to-video and Copilot exports, Entra's CAPTCHA before SMS and voice sign-in codes, GitHub's rebuilt command palette, Planner search, Excel's build-your-own data types, AI-assisted Linux intrusions, GitHub's new organization limits, Minecraft Dungeons II: The Humblers Awaken and December's Game Pass picks, with captions, sources and article screenshots."
+ },
+ "ticker": [
+  "EEF: THE GCSE SCIENCE TRIAL TAKES UP TO 63 SCHOOLS IN ENGLAND; SIGN-UPS CLOSE 22 JANUARY 2027",
+  "EEF: A YEAR 9 BIOLOGY TRIAL LED BY THE UNIVERSITY OF LEEDS TAKES UP TO 20 SCHOOLS (SIGN UP BY 28 FEBRUARY)",
+  "EEF: SCIENCE SCHOOLS NEED COPILOT OR GEMINI WITH THE GUIDED MODE AVAILABLE; TAKING PART IS FREE",
+  "EEF EXPECTS THE SCIENCE FINDINGS IN 2027 AND THE MATHS AND BIOLOGY FINDINGS IN 2028",
+  "CYBERLITE'S 'BEHIND THE CHAT' HELPS PARENTS AND EDUCATORS TALK ABOUT AI COMPANIONS, THE DAILY TRIBUNE NOTES",
+  "CLIPCHAMP: COPILOT IN THE CLIPCHAMP PLAYER ON THE WEB IS DUE IN DECEMBER",
+  "TEAMS ROOMS ON ANDROID: TWO SHARED SCREENS SIDE BY SIDE, DUE IN JANUARY WITH TEAMS ROOMS PRO",
+  "TEAMS: AI EVENT HIGHLIGHTS FOR LARGE EVENTS ARE DUE IN JANUARY",
+  "PLANNER: CUSTOM TEMPLATES IN TEAMS SHARED AND PRIVATE CHANNELS ARE DUE IN FEBRUARY",
+  "COPILOT WORKSPACES: NAMED SECTIONS AND PROJECT REFERENCES ARE DUE IN JANUARY",
+  "EXCEL: FABRIC IQ ANSWERS FROM YOUR POWER BI SEMANTIC MODELS, IN INSIDERS",
+  "ENTRA: SMS AND VOICE SIGN-IN ARE DUE TO RETIRE FOR WORKFORCE TENANTS IN FEBRUARY 2027, BLEEPINGCOMPUTER NOTES",
+  "INTUNE: WEB-BASED ENROLMENT IS DUE TO BECOME THE DEFAULT FOR NEW PERSONAL IPHONE AND IPAD PROFILES IN EARLY 2027",
+  "GITHUB: LIMITS OF 1,000 ORGANIZATIONS AND 100,000 USERS PER ENTERPRISE CLOUD ACCOUNT FROM 5 JANUARY",
+  "GITHUB'S NEW LIMITS DON'T APPLY TO GITHUB ENTERPRISE SERVER",
+  "VS CODE: THE TECHNICAL REPORT ON COPILOT'S UNIFIED INLINE SUGGESTIONS MODEL IS ON ARXIV",
+  "POWER AUTOMATE: INVOKE LLM IN DESKTOP FLOWS ADDS BRING-YOUR-OWN-MODEL SUPPORT, PREVIEW DUE IN JANUARY",
+  "AZURE SQL: MI LINK FOR MULTIPLE DATABASES IN AN ALWAYS ON AVAILABILITY GROUP IS GENERALLY AVAILABLE",
+  "AZURE DATABASE FOR MYSQL FLEXIBLE SERVER IS GENERALLY AVAILABLE IN INDIA SOUTH CENTRAL",
+  "CYBERSTRIKE: MICROSOFT FOUND SEVEN MORE INTRUSIONS WITH THE SAME PATTERNS, EIGHT IN ALL",
+  "XBOX GAME PASS: A GAME ABOUT DIGGING A HOLE TOGETHER ARRIVES 4 DECEMBER",
+  "XBOX GAME PASS: INKONBINI, A COZY CONVENIENCE-STORE STORY, ARRIVES 2 DECEMBER"
+ ],
+ "sources": [
+  "EdTech Innovation Hub",
+  "Daily Tribune",
+  "Microsoft 365 Roadmap",
+  "Microsoft Learn",
+  "BleepingComputer",
+  "GitHub Changelog",
+  "Microsoft 365 Insider Blog",
+  "Excel Blog",
+  "Microsoft Security Blog",
+  "Intune Customer Success",
+  "VS Code Blog",
+  "Azure Updates",
+  "Xbox Wire"
+ ],
+ "scanned": 1873,
+ "stories": [
+  {
+   "id": "eef-ai-trials",
+   "title": "England's EEF tests what students actually remember after studying with AI",
+   "summary": "The Education Endowment Foundation is recruiting state secondary schools in England for three AI trials. In the GCSE science one, Year 10 classes revise with a chatbot (Copilot or Gemini), a guided mode (Study and Learn or Guided Learning) or no AI, then sit a closed-book test a week or two later. Free: up to 63 schools, sign up by 22 Jan 2027.",
+   "for": "School leaders and science teachers in England",
+   "status": "Recruiting; sign up by 22 Jan 2027",
+   "edu": true,
+   "chapter": "MAKE IT STICK",
+   "badge": "THIS WEEK",
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "outlet": "EdTech Innovation Hub",
+     "url": "https://www.edtechinnovationhub.com/news/eef-recruits-schools-to-test-what-students-learn-and-remember-after-using-ai"
+    }
+   ]
+  },
+  {
+   "id": "cyberlite-lessons",
+   "title": "Free lessons from Microsoft and Cyberlite on using AI safely, as reported",
+   "summary": "The Daily Tribune reports that Microsoft and Cyberlite offer free classroom resources, 'Unlocking Generative AI Safely and Responsibly', on responsible AI use, fact-checking and protecting personal data, in several languages and downloadable for offline classes. Cyberlite also offers a 'What's Your AI Type?' quiz.",
+   "for": "Teachers",
+   "status": "Free resources (reported)",
+   "edu": true,
+   "chapter": "THE CLASSROOM",
+   "badge": "REPORTED",
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "outlet": "Daily Tribune",
+     "url": "https://tribune.net.ph/2026/12/01/microsoft-cyberlite-offer-free-digital-safety-lessons-for-students"
+    }
+   ]
+  },
+  {
+   "id": "clipchamp-ppt-video",
+   "title": "Clipchamp with Copilot is due to turn PowerPoint decks into videos",
+   "summary": "A new Microsoft 365 roadmap item will let people create shareable videos directly from PowerPoint presentations using Copilot and Clipchamp, on desktop and Mac. Turning lesson slides into a video is our example for teachers.",
+   "for": "Teachers",
+   "status": "Due December 2026 (in development)",
+   "edu": false,
+   "chapter": "THE CLASSROOM",
+   "badge": null,
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582054"
+    }
+   ]
+  },
+  {
+   "id": "copilot-export",
+   "title": "Copilot answers will export to Word, Excel, PowerPoint or PDF",
+   "summary": "Microsoft 365 Copilot chat responses will export to more formats, including PowerPoint, Excel and PDF, with model-generated exports that reshape the content for each format, so it's easier to edit and share.",
+   "for": "Students and staff who use Copilot",
+   "status": "Due December 2026 (in development)",
+   "edu": false,
+   "chapter": "THE CLASSROOM",
+   "badge": null,
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582253"
+    }
+   ]
+  },
+  {
+   "id": "entra-captcha",
+   "title": "Microsoft Entra may ask for a CAPTCHA before sending SMS or voice sign-in codes",
+   "summary": "To fight automated phone fraud, Entra ID may show some users a risk-based CAPTCHA, run by Arkose Labs, before it texts a code or places a call. If a firewall, proxy or web filter blocks it, the check won't load: allow *.arkoselabs.com and arkoselabs.com on port 443 and exclude them from TLS inspection. Microsoft recommends passkeys, which skip the CAPTCHA.",
+   "for": "School and university IT",
+   "status": "Rolling out since mid-November 2026",
+   "edu": false,
+   "chapter": "PROVE IT'S YOU",
+   "badge": null,
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "outlet": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-telephony-risk-based-captcha"
+    },
+    {
+     "outlet": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/"
+    }
+   ]
+  },
+  {
+   "id": "gh-command-palette",
+   "title": "GitHub's rebuilt command palette is out: press Ctrl+K",
+   "summary": "After five years in feature preview, GitHub's command palette has been rebuilt and is generally available, with keyboard-first search across repositories, issues, pull requests and more, and fixes for barriers that made it hard to use with a screen reader or keyboard alone.",
+   "for": "Coding students and staff",
+   "status": "Generally available",
+   "edu": false,
+   "chapter": "PROVE IT'S YOU",
+   "badge": null,
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "outlet": "GitHub Changelog",
+     "url": "https://github.blog/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/"
+    }
+   ]
+  },
+  {
+   "id": "planner-search",
+   "title": "Planner search is due to look inside notes, checklists and attachments",
+   "summary": "Keyword filtering in Planner will search beyond task titles: labels, buckets, dates, priority and custom fields, plus notes, checklists and attachments, with matches highlighted, also in My Day and My Tasks. Custom templates in Teams shared and private channels are due in February 2027.",
+   "for": "Teachers and staff planning work in Planner",
+   "status": "Due December 2026 (in development)",
+   "edu": false,
+   "chapter": "PROVE IT'S YOU",
+   "badge": null,
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582252"
+    }
+   ]
+  },
+  {
+   "id": "excel-entities",
+   "title": "Excel Insiders can build their own data types",
+   "summary": "With entities and dot functions, a project, a recipe or a workout plan becomes one value that carries all its details into any formula. There are eleven new functions, nine of them dot functions: type a dot after a value to see what you can do with it. Unveiled at the Microsoft Excel World Championship.",
+   "for": "Anyone teaching or learning Excel",
+   "status": "Insiders (Beta Channel)",
+   "edu": false,
+   "chapter": "YOUR OWN DATA",
+   "badge": null,
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Insider Blog",
+     "url": "https://techcommunity.microsoft.com/blog/microsoft365insiderblog/build-your-own-data-types-right-in-the-excel-grid/4578064"
+    },
+    {
+     "outlet": "Excel Blog",
+     "url": "https://techcommunity.microsoft.com/blog/excelblog/a-more-powerful-excel-new-functions-and-copilot-capabilities/4573868"
+    }
+   ]
+  },
+  {
+   "id": "cyberstrike",
+   "title": "Microsoft: AI-assisted attackers queried records seven minutes into a Linux break-in",
+   "summary": "Microsoft investigated an internet provider's breach, linked to a CyberStrikeAI console, where AI assisted parts of the attack: records were queried about seven minutes after the first command, and PHP shells reached three more servers within 13 minutes. It found eight such intrusions; rotate exposed credentials and tokens fast.",
+   "for": "University IT and security teams",
+   "status": "Threat research",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": null,
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "outlet": "Microsoft Security Blog",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/"
+    }
+   ]
+  },
+  {
+   "id": "gh-limits",
+   "title": "GitHub caps organizations at 50,000 users from 5 January",
+   "summary": "From 5 January 2027, github.com organizations get a soft limit of 25,000 and a hard limit of 50,000 users and teams; enterprises, 1,000 organizations and 100,000 users. Nothing is deleted at a limit, but adding members may be blocked; organizations already over may get custom limits. GitHub Enterprise Server isn't affected.",
+   "for": "Universities with big GitHub organizations",
+   "status": "From 5 January 2027",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": null,
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "outlet": "GitHub Changelog",
+     "url": "https://github.blog/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/"
+    }
+   ]
+  },
+  {
+   "id": "mcd2-dlc",
+   "title": "Minecraft Dungeons II: The Humblers Awaken is out",
+   "summary": "The Humblers Awaken, the DLC for Minecraft Dungeons II, came out on 1 December, US time.",
+   "for": "Students and staff who play",
+   "status": "Out now",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/01/minecraft-dungeons-ii-the-humblers-awaken-is-out-today/"
+    }
+   ]
+  },
+  {
+   "id": "gp-december-wave1",
+   "title": "Game Pass in December: Hela, FreeStyle Football 2 and The Grinch 2",
+   "summary": "Hela: of Mice & Magic, a 3D co-op adventure through the eyes of a brave little mouse, is out now on Game Pass; FreeStyle Football 2 arrives on 3 December and The Grinch 2: Saving Christmas, a festive platformer for solo or local co-op play, on 8 December (US dates).",
+   "for": "Students and staff who play",
+   "status": "Out now; more on 3 and 8 December",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/"
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "This is the Microsoft for Education Daily, for Wednesday."
+  },
+  {
+   "s": 6.56,
+   "t": "Here are the last 24 hours at Microsoft, in 3 minutes."
+  },
+  {
+   "s": 15.0,
+   "t": "Make it stick."
+  },
+  {
+   "s": 15.87,
+   "t": "England's EEF is testing what students actually remember after studying with AI."
+  },
+  {
+   "s": 21.56,
+   "t": "Classes revise with a chatbot, a guided mode like Study and Learn, or no AI."
+  },
+  {
+   "s": 31.88,
+   "t": "Then a closed-book test, a week or two later. Up to 63 schools can sign up."
+  },
+  {
+   "s": 38.44,
+   "t": "Teaching AI safety?"
+  },
+  {
+   "s": 39.64,
+   "t": "Free Microsoft and Cyberlite lessons cover fact-checking and personal data, the Tribune reports."
+  },
+  {
+   "s": 45.94,
+   "t": "Teachers, Clipchamp with Copilot is due to turn your PowerPoint decks into videos in December."
+  },
+  {
+   "s": 52.97,
+   "t": "And Copilot answers will export to Word, Excel, PowerPoint or a PDF, also due this month."
+  },
+  {
+   "s": 60.0,
+   "t": "School IT, heads up: before texting a sign-in code, Microsoft Entra may first ask for a CAPTCHA."
+  },
+  {
+   "s": 67.5,
+   "t": "If your web filter blocks Arkose Labs, it won't load: allow it, and skip TLS inspection for it."
+  },
+  {
+   "s": 75.0,
+   "t": "Coding students, press Ctrl+K: GitHub's rebuilt command palette is out, and it's friendlier to screen readers."
+  },
+  {
+   "s": 82.5,
+   "t": "And Planner's search is due to look inside notes, checklists and attachments, not just titles, in December."
+  },
+  {
+   "s": 90.0,
+   "t": "Now, something calmer: Excel Insiders can build their own data types, like a project with all its details."
+  },
+  {
+   "s": 97.5,
+   "t": "Eleven new functions too: type a dot after a value to see what it can do."
+  },
+  {
+   "s": 105.0,
+   "t": "The fine print?"
+  },
+  {
+   "s": 105.96,
+   "t": "AI-assisted attackers queried records seven minutes into a Linux break-in, Microsoft says."
+  },
+  {
+   "s": 112.5,
+   "t": "And from 5 January, GitHub caps organizations at 50,000 users: big uni orgs, take note."
+  },
+  {
+   "s": 121.88,
+   "t": "After hours, Minecraft Dungeons II's DLC, The Humblers Awaken, is out now."
+  },
+  {
+   "s": 129.38,
+   "t": "On Game Pass, Hela's brave little mouse is out now; FreeStyle Football 2 lands on the 3rd."
+  },
+  {
+   "s": 136.88,
+   "t": "And for the holidays, The Grinch 2: Saving Christmas joins Game Pass on 8 December."
+  },
+  {
+   "s": 143.44,
+   "t": "Chatbot, slides or spreadsheet, the goal's the same: learning that lasts. Make it stick."
+  },
+  {
+   "s": 150.0,
+   "t": "Day after day, the updates keep stacking up."
+  },
+  {
+   "s": 153.75,
+   "t": "Today's board: shipped. Tomorrow's: already building."
+  },
+  {
+   "s": 157.5,
+   "t": "That's one day of updates. Imagine a whole year."
+  },
+  {
+   "s": 165.0,
+   "t": "This has been the Microsoft for Education Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Same time tomorrow?"
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-02/Microsoft-for-Education-Daily_2026-12-02.mp4",
+  "mb": 57.3,
+  "bytes": 57316297,
+  "seconds": 180.01
+ },
+ "links": {}
+}
