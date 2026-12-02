@@ -1,0 +1,445 @@
+{
+ "date": "2026-12-03",
+ "ep": 60,
+ "hook": "NEW RULES.",
+ "day": "Thursday 3 December 2026",
+ "chapters": [
+  "THE PRIZE",
+  "THE VOICE",
+  "THE MONEY",
+  "THE RULES",
+  "THE CATCH",
+  "THE MACHINES"
+ ],
+ "window": "Window: the 24 hours to 07:30 AEDT, Thu 3 Dec 2026.",
+ "notes": [
+  "Levent Alpöge's Claude-assisted proof of the Riemann hypothesis (announced in November) is still going through formal verification; the Clay Mathematics Institute says it hasn't decided who would receive the $1m prize.",
+  "Gemini 4 Live's speed figures are Google's own. The figure of more than 100 million paying ChatGPT users (consumer and business plans) is OpenAI's own.",
+  "China's humanoid robot ethics standard is a proposal out for public comment (Global Times, citing Xinhua). Perplexity's attack happened in early November; its post-mortem was published on 2 Dec.",
+  "Jensen Huang's testimony to two House committees was closed-door; the chip-diversion admission is as described by lawmakers.",
+  "Screenshots are the publishers' public article pages as captured on 3 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "NEW RULES. 📜\n\nThe last 24h in superintelligence:\n- A Claude-aided Riemann proof leaves its $1M prize undecided\n- Gemini's new voice answers in 0.39s\n- 100M+ people now pay for ChatGPT\n- Driverless Ubers hit Las Vegas\n\nWhich rule would you rewrite?",
+  "alt": "A 3-minute, fast-cut motion-graphics showreel of the last day in superintelligence (3 Dec 2026), hosted by Claudia: the Clay Institute weighing its $1m prize for a Claude-assisted Riemann proof, Google's faster Gemini 4 Live voice and translator, ChatGPT passing 100 million paying users, Jeff Dean's $1.2 billion seed round, Instagram's AI labels, Taylor Swift on AI, Bernie Sanders' 'national emergency' speech, Perplexity fending off an AI hacker, driverless robotaxis on Uber in Las Vegas and China's proposed rules for humanoid robots, with captions, sources and screenshots of the news articles."
+ },
+ "ticker": [
+  "CLAY INSTITUTE PRESIDENT MARTIN BRIDSON: 'MATHEMATICS IS THE CANARY IN THE COAL MINE HERE'",
+  "FIELDS MEDALLIST JAMES MAYNARD: A PROOF BY AI IS 'SLIGHTLY UNSATISFYING'",
+  "GEMINI 4 LIVE: MORE THAN 2,000 PRESET VOICES FOR DEVELOPERS, AND A SYNTHID WATERMARK ON ITS AUDIO",
+  "GOOGLE'S SMART GLASSES WITH GEMINI BUILT IN LAUNCH ON 10 DECEMBER",
+  "CHATGPT HAS MORE THAN 1.2 BILLION WEEKLY USERS",
+  "OPENAI: FRONTIER-MODEL REQUESTS PER BUSINESS USER ROSE 3.5X BETWEEN APRIL AND NOVEMBER",
+  "DISCOVERY LOOP'S SEED ROUND WAS LED BY RADICAL VENTURES AND KHOSLA VENTURES, WITH ALPHABET",
+  "AWS WILL RUN ANTHROPIC'S CLAUDE IN CUSTOMERS' OWN DATA CENTRES FOR THE FIRST TIME",
+  "META: UNLABELED FACEBOOK PAGES FEATURING AN AI-GENERATED PERSON MAY SEE LIMITS TO THEIR REACH",
+  "TAYLOR SWIFT: 'WE MUST CONSTANTLY PLAY WHACK-A-MOLE TO STOP THE INTERNET FROM SPREADING THINGS THAT MISLEAD PEOPLE'",
+  "SANDERS: 'I WOULD BE RATHER SAFE THAN SORRY'",
+  "PERPLEXITY FOUND THE ATTACK'S COMMAND SERVER EXPOSED ONLINE; AT LEAST TWO OTHER COMPANIES WERE TARGETED",
+  "LAWMAKERS SAY NVIDIA'S JENSEN HUANG ADMITTED SOME OF ITS CHIPS WERE DIVERTED TO CHINA",
+  "UK AI MINISTER KANISHKA NARAYAN: UK BANKS ARE 'SOME OF THE BEST PROTECTED INSTITUTIONS GLOBALLY'",
+  "MOTIONAL'S ROBOTAXIS SERVE THE STRIP, DOWNTOWN AND TOWN SQUARE IN LAS VEGAS",
+  "CHINA'S PROPOSED ROBOT RULES: A UNIQUE, TAMPER-PROOF ID FOR EVERY HUMANOID, AND A ONE-TOUCH OFF SWITCH FOR 'EMOTIONAL MODE'",
+  "DEEPSEEK OPEN-SOURCED CODE TO RUN ITS MODELS ON HUAWEI'S ASCEND CHIPS",
+  "REUTERS: TENCENT, ALIBABA AND BYTEDANCE ARE SHIFTING SOME NVIDIA BUDGETS TO CHINESE CHIPS, SOURCES SAY",
+  "BUSINESS INSIDER TO CUT ABOUT 25% OF STAFF AS AI RESHAPES WEB TRAFFIC",
+  "BOSTON DYNAMICS SAYS ITS STRETCH ROBOTS HAVE UNLOADED 50 MILLION BOXES"
+ ],
+ "sources": [
+  "BBC",
+  "The Verge",
+  "Google",
+  "Business Insider",
+  "OpenAI",
+  "Reuters",
+  "The Economic Times",
+  "CNET",
+  "The Hollywood Reporter",
+  "The Guardian",
+  "TechCrunch",
+  "Global Times",
+  "Xinhua",
+  "CNBC",
+  "The Straits Times",
+  "South China Morning Post",
+  "Boston Dynamics"
+ ],
+ "scanned": 5468,
+ "stories": [
+  {
+   "id": "riemann-prize",
+   "title": "Clay Institute undecided on $1m prize for a Claude-assisted Riemann proof",
+   "summary": "Levent Alpöge says he proved the Riemann hypothesis with an unreleased Claude model. The Clay Mathematics Institute's president told the BBC 'We haven't decided' who gets its $1m prize, as its rules 'were drawn up in a pre-AI era'.",
+   "chapter": "THE PRIZE",
+   "badge": null,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo"
+    },
+    {
+     "outlet": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1048599/who-deserves-the-riemann-hypothesis-millennium-prize"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2037-0",
+     "key": "7413d2bddc",
+     "relation": "early",
+     "note": "An AI-assisted proof of maths' most famous unsolved problem; the prize's organisers say breakthroughs once thought decades away may come much sooner."
+    }
+   ]
+  },
+  {
+   "id": "gemini-4-live",
+   "title": "Google's Gemini 4 Live starts answering in 0.39 seconds, over 3x faster",
+   "summary": "Google launched Gemini 4 Live and Live Translate: time to first audio is down to 0.39 seconds, translation starts in under two seconds across 70+ languages, and a 'proactive video' mode for developers speaks up when a camera feed changes. Aira is testing it for blind and low-vision users.",
+   "chapter": "THE VOICE",
+   "badge": null,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "The Verge",
+     "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+    },
+    {
+     "outlet": "Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "chatgpt-100m-paid",
+   "title": "More than 100 million people now pay for ChatGPT, and dots comes to Plus",
+   "summary": "OpenAI says ChatGPT has passed 100 million paying users across consumer and business plans, and it brought dots, its always-on personal assistant, to ChatGPT Plus worldwide and to the EEA, the UK and Switzerland.",
+   "chapter": "THE MONEY",
+   "badge": null,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "Business Insider",
+     "url": "https://www.businessinsider.com/chatgpt-hits-100-million-paid-users-2026-12"
+    },
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-0",
+     "key": "6578e05a7a",
+     "relation": "early",
+     "note": "OpenAI's always-on dots agents now reach every ChatGPT Plus subscriber worldwide, a step toward agents working continuously at scale."
+    }
+   ]
+  },
+  {
+   "id": "discovery-loop",
+   "title": "Jeff Dean's Discovery Loop raises a $1.2 billion seed round",
+   "summary": "Discovery Loop, founded by former Google chief scientist Jeff Dean with Sanjay Ghemawat, Oriol Vinyals and Quoc Le, raised $1.2 billion in a seed round led by Radical Ventures and Khosla Ventures, with Alphabet, to build AI that helps researchers and engineers solve harder problems.",
+   "chapter": "THE MONEY",
+   "badge": null,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "The Economic Times",
+     "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/jeff-dean-led-ai-startup-discovery-loop-raises-1-2-billion-in-seed-round/articleshow/136385985.cms"
+    },
+    {
+     "outlet": "Reuters"
+    },
+    {
+     "outlet": "Axios"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "instagram-ai-labels",
+   "title": "Instagram keeps unlabeled realistic AI content out of recommendations",
+   "summary": "Meta extended its AI-label rule to photorealistic images: 'if someone could reasonably mistake AI-generated content for a real photo, video, or audio recording, it needs a label'. Unlabeled realistic AI content can't appear in Instagram's recommendations.",
+   "chapter": "THE RULES",
+   "badge": null,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "The Verge",
+     "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2033-3",
+     "key": "d13fdc058d",
+     "relation": "early",
+     "note": "A single platform's new disclosure rule for realistic AI content, enforced by keeping unlabeled posts out of recommendations."
+    }
+   ]
+  },
+  {
+   "id": "taylor-swift-ai",
+   "title": "Taylor Swift on AI: 'The human experience will always prevail'",
+   "summary": "In an interview with Julia Roberts published by The Hollywood Reporter, Taylor Swift said 'The human experience will always prevail, but we still need guardrails and gatekeeping', calling fake pictures and AI songs prompted by her music 'all weird'.",
+   "chapter": "THE RULES",
+   "badge": null,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "CNET",
+     "url": "https://www.cnet.com/tech/services-and-software/taylor-swift-on-ai-the-human-experience-will-always-prevail/"
+    },
+    {
+     "outlet": "The Hollywood Reporter"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "sanders-ai-emergency",
+   "title": "Bernie Sanders calls AI a 'national emergency' in a Senate speech",
+   "summary": "On the US Senate floor, Senator Bernie Sanders declared AI a 'national emergency' and called for a pause on advanced AI and a ban on superintelligence: 'I would be rather safe than sorry.'",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech"
+    },
+    {
+     "outlet": "Axios"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "perplexity-ai-attack",
+   "title": "Perplexity fended off a week-long autonomous AI attack",
+   "summary": "Perplexity published a post-mortem on an AI-powered attack through the first week of November that tried to hijack its Amazon Bedrock account; it found the attack's exposed command server and fended it off. At least two other companies were targeted.",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+    },
+    {
+     "outlet": "Perplexity"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "motional-driverless-uber",
+   "title": "Motional's robotaxis go fully driverless on Uber in Las Vegas",
+   "summary": "Hyundai-backed Motional began fully driverless rides on Uber in Las Vegas: riders may be matched with an Ioniq 5 robotaxi at no extra cost and can choose a human driver instead. Las Vegas is the first US city with two driverless partners on Uber.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "china-robot-ethics",
+   "title": "China proposes that humanoid robots always say they're robots",
+   "summary": "China's MIIT proposed a mandatory ethics standard for humanoid robots, out for public comment: robots would have to identify themselves as robots while switched on, mustn't foster emotional dependence, and users could turn off 'emotional mode' with one touch.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "Global Times",
+     "url": "https://www.globaltimes.cn/page/202612/1375509.shtml"
+    },
+    {
+     "outlet": "Xinhua"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "huang-gtc-return",
+   "title": "Jensen Huang at Nvidia's GTC: 'I missed Nvidia for like two weeks'",
+   "summary": "A day after more than 11 hours of closed-door questioning by two House committees, where lawmakers say he admitted some Nvidia chips were diverted to China, Jensen Huang made a surprise appearance at GTC Washington and joked about his two-week absence.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "uk-two-bank-accounts",
+   "title": "UK AI minister suggests a second bank account in case of cyber-attacks",
+   "summary": "The UK's AI minister, Kanishka Narayan, told BBC Radio 4: 'I personally do have two bank accounts, and to add a bit of resilience I think people might consider doing that as well.'",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/money/2026/dec/02/britons-open-two-bank-accounts-ai-cyber-attacks"
+    },
+    {
+     "outlet": "BBC"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "It's Thursday, December 3, and this is the Singularity Daily."
+  },
+  {
+   "s": 6.56,
+   "t": "Here's what happened in superintelligence in the last 24 hours."
+  },
+  {
+   "s": 15.0,
+   "t": "New rules!"
+  },
+  {
+   "s": 15.7,
+   "t": "A mathematician says he and Claude cracked maths' most famous unsolved problem."
+  },
+  {
+   "s": 21.56,
+   "t": "Who gets the million? Its organisers: the rules were drawn up in a pre-AI era."
+  },
+  {
+   "s": 31.88,
+   "t": "Meanwhile, Google's new Gemini voice starts answering in under half a second."
+  },
+  {
+   "s": 36.83,
+   "t": "Over three times faster."
+  },
+  {
+   "s": 38.91,
+   "t": "Its live translator now starts in under 2 seconds, in over 70 languages."
+  },
+  {
+   "s": 45.94,
+   "t": "And developers can now let it watch a live camera, and speak up when something changes."
+  },
+  {
+   "s": 52.97,
+   "t": "A service for blind and low-vision people is already testing that, to describe what's around them."
+  },
+  {
+   "s": 60.0,
+   "t": "Now, the money. More than 100 million people now pay for ChatGPT."
+  },
+  {
+   "s": 67.03,
+   "t": "And its always-on assistant, dots, now comes with the $20 plan."
+  },
+  {
+   "s": 74.06,
+   "t": "Google's former chief scientist Jeff Dean just raised $1.2 billion."
+  },
+  {
+   "s": 79.09,
+   "t": "For a seed round."
+  },
+  {
+   "s": 82.03,
+   "t": "His start-up, Discovery Loop, is building AI to help scientists and engineers crack much harder problems."
+  },
+  {
+   "s": 90.0,
+   "t": "Now, the rules. Instagram says if you could mistake it for real, it needs an AI label."
+  },
+  {
+   "s": 97.5,
+   "t": "And Taylor Swift spoke up: \"The human experience will always prevail, but we still need guardrails.\""
+  },
+  {
+   "s": 105.0,
+   "t": "The catch? Bernie Sanders called AI a national emergency, and wants superintelligence banned."
+  },
+  {
+   "s": 111.09,
+   "t": "Perplexity spent a week fighting off an AI hacker. It won."
+  },
+  {
+   "s": 116.72,
+   "t": "So... is it so over?"
+  },
+  {
+   "s": 119.06,
+   "t": "We're so back!"
+  },
+  {
+   "s": 121.88,
+   "t": "Now, the machines. In Las Vegas, your Uber can now turn up with nobody at the wheel."
+  },
+  {
+   "s": 128.91,
+   "t": "No extra cost. And if you'd rather not, say no, and a human driver comes instead."
+  },
+  {
+   "s": 135.94,
+   "t": "And China proposed that humanoid robots always say they're robots, whenever they're on."
+  },
+  {
+   "s": 142.5,
+   "t": "Old rules weren't written for any of this. The new ones are ours to write."
+  },
+  {
+   "s": 150.0,
+   "t": "Zoom out, and the line only goes up."
+  },
+  {
+   "s": 153.75,
+   "t": "Check the board: the future is running early."
+  },
+  {
+   "s": 157.5,
+   "t": "That was 24 hours. Tomorrow will be faster."
+  },
+  {
+   "s": 165.0,
+   "t": "You've been watching the Singularity Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Stay curious. See you tomorrow."
+  },
+  {
+   "s": 172.5,
+   "t": "Want the whole month? Hear more on January 29."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-03/Singularity-Daily_2026-12-03.mp4",
+  "mb": 73.9,
+  "bytes": 73904851,
+  "seconds": 180.01
+ },
+ "host": "Claudia, an open character by anabology (claudia.gallery)"
+}
