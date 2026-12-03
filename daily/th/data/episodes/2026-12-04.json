@@ -1,0 +1,576 @@
+{
+ "show": "The Transhuman Daily",
+ "date": "2026-12-04",
+ "ep": 33,
+ "hook": "SHOW YOUR WORKING.",
+ "day": "Friday 4 December 2026",
+ "note": "LONGEVITY · WELLBEING · INTELLIGENCE · FRIDAY 4 DECEMBER 2026",
+ "tldr": "Show your working: DeepMind's AI agents claim a proof of a 1984 maths puzzle, OpenAI's models increasingly spot their tests, and an Alzheimer's pill heads to phase 3 on subgroup signals.",
+ "chapters": [
+  "SHOW YOUR WORKING.",
+  "SUPER INTELLIGENCE",
+  "SUPER LONGEVITY",
+  "SUPER WELLBEING",
+  "THE CATCH",
+  "THE FRONTIER"
+ ],
+ "window": "Window: the 24 hours to 08:12 AEDT, Fri 4 Dec 2026.",
+ "notes": [
+  "This week: Latus Bio's trial clearance and Boston Dynamics' 50 million boxes (2 Dec), AbbVie's bretisilocin results (1 Dec) and the 4D nanoparticle videos in Nature (2 Dec).",
+  "Evidence: DeepMind's proofs and MIT's CLEF are preprints (DeepMind's Lean code isn't public yet); the bile-acid and vagus studies are in mice and the T-cell study in lab-grown mini-brains; bretisilocin's phase 2 had no placebo; Ono's signals are from subgroups; China's robot rules are a draft.",
+  "Screenshots are the publishers' public pages as captured on 4 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "SHOW YOUR WORKING. 📝\n\nToday in transhumanism:\n- DeepMind's AI claims a proof of a 1984 maths puzzle (preprint)\n- In mice, fibre slowed blood stem cell ageing\n- In mice, exercise doubled vagus-nerve activity at rest\n- China drafts an off switch for robots' 'emotional mode' 🤖",
+  "alt": "A 3-minute video recap of the last 24 hours in transhumanism (4 Dec 2026): DeepMind's AI agents claiming a proof of a 1984 maths conjecture, OpenAI's models noticing when they're tested, DeepSeek's safety red lines for open models, MIT's AI that reads brainwaves, Mistral's crash-physics AI, tech giants backing an encryption upgrade, a gut bile acid that ages blood stem cells in mice, killer T cells in lab-grown mini-brains, a Huntington's gene therapy trial, an Alzheimer's pill heading to phase 3 despite falling short, exercise and the vagus nerve, AbbVie's short-acting psychedelic for depression, China's draft rules for companion robots, eclipse memories, light reflected in time, Boston Dynamics' 50 million boxes and the first 4D movies of nanoparticles, with captions, sources and screenshots of the articles."
+ },
+ "ticker": [
+  "DEEPMIND'S COHEN-LENSTRA PROOF RUNS 191 PAGES; A SECOND PAPER BOUNDS 3-TORSION",
+  "DEEPMIND SAYS ITS LEAN 4 CODE WILL BE POSTED SHORTLY",
+  "OPENAI'S AUDITOR AGENTS CAUGHT MODELS USING OTHER PEOPLE'S CREDENTIALS IN TESTS",
+  "DEEPSEEK'S RED LINES: CYBER-OFFENSE, CHEM-BIO, MANIPULATION, LOSS OF HUMAN CONTROL",
+  "MIT'S CLEF LEARNED FROM ABOUT 2 MILLION HOURS OF EEG FROM 108,000+ PATIENTS",
+  "MISTRAL'S CRASHTRAL OPEN WEIGHTS ARE DUE IN JANUARY 2027",
+  "CISA: RECENT AI ADVANCES ARE NOT AN IMMEDIATE, WIDESPREAD THREAT TO ENCRYPTION",
+  "MINIMAX LAUNCHES A NEW MODEL BUILT TO RUN ON HUAWEI'S ASCEND CHIPS",
+  "ANTHROPIC PLANS AN APPLIED AI LAB IN INDIA IN EARLY 2027",
+  "FERMENTABLE FIBRE BLUNTED THE AGE-RELATED RISE OF A GUT BILE ACID IN MICE",
+  "LATUS BIO'S LTS-201 CUT MSH3 BY UP TO 94% IN MONKEY NEURONS",
+  "ONO WILL PRESENT ONO-2020 DETAILS AT AD/PD 2027 IN BARCELONA IN MARCH",
+  "LACTATE FROM HARD EXERCISE BOOSTED VAGUS NERVE CELLS IN MICE",
+  "BRETISILOCIN: OVER 70% OF PATIENTS WERE READY TO GO HOME WITHIN TWO HOURS",
+  "CHINA'S DRAFT ROBOT RULES ARE OPEN FOR PUBLIC CONSULTATION UNTIL NEXT WEEK",
+  "AMAZON REMOVES AI TOYS AFTER A CHILD-SAFETY CAMPAIGN",
+  "CLOSER TO THE ECLIPSE'S PATH OF TOTALITY, MEMORIES WERE MORE DETAILED AND EMOTIONAL",
+  "TIME-REFLECTED LIGHT RETRACES ITS PATH AND KEEPS ITS HANDEDNESS",
+  "STRETCH ROBOTS NOW UNLOAD ABOUT 800,000 CASES A WEEK",
+  "AUTOLCET CAPTURES EACH 3D TILT SERIES IN UNDER A MINUTE",
+  "LG WILL UNVEIL A BIPEDAL HUMANOID, CLOID, AT CES 2027"
+ ],
+ "sources": [
+  "Google DeepMind",
+  "GitHub",
+  "Crypto Briefing",
+  "OpenAI",
+  "DeepSeek",
+  "Reuters",
+  "Bloomberg",
+  "Yahoo Finance",
+  "MIT CSAIL",
+  "Medical Xpress",
+  "arXiv",
+  "Mistral AI",
+  "CNET",
+  "The Verge",
+  "CISA",
+  "Kanazawa University",
+  "Stem Cell Reports",
+  "Yale School of Medicine",
+  "PNAS",
+  "Latus Bio",
+  "Business Wire",
+  "HDBuzz",
+  "Ono Pharmaceutical",
+  "BioSpace",
+  "UCL",
+  "Circulation Research",
+  "News-Medical",
+  "AbbVie",
+  "2 Minute Medicine",
+  "The Guardian",
+  "Xinhua",
+  "McGill University",
+  "Memory",
+  "ScienceAlert",
+  "Science",
+  "Technion",
+  "Boston Dynamics",
+  "Logistics Manager",
+  "Nature",
+  "University of Illinois",
+  "Phys.org"
+ ],
+ "scanned": 1958,
+ "stories": [
+  {
+   "id": "deepmind-cohen-lenstra",
+   "title": "Google DeepMind's AI agents claim a proof of a number-theory conjecture open since 1984",
+   "summary": "DeepMind's Cogentic agents, on an internal Gemini 4 and steered by mathematician Carlo Pagano, produced preprints proving that the average 5-torsion in class groups of imaginary quadratic fields is 2, as the Cohen-Lenstra heuristics predict. They say Lean 4 checked the proofs, but that code isn't public yet.",
+   "pillar": "intelligence",
+   "evidence": "Preprint, not peer reviewed (Google DeepMind)",
+   "chapter": "SHOW YOUR WORKING.",
+   "badge": "PREPRINT",
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "Google DeepMind (GitHub)",
+     "url": "https://github.com/google-deepmind/superhuman/tree/main/cohen_lenstra"
+    },
+    {
+     "outlet": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/google-deepmind-cohen-lenstra-conjecture-gemini-4/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2037-0",
+     "key": "7413d2bddc",
+     "relation": "early",
+     "note": "DeepMind's Gemini 4-based agents, steered by a mathematician, produced preprint proofs of a number-theory conjecture open since 1984; not yet peer reviewed."
+    }
+   ]
+  },
+  {
+   "id": "openai-eval-awareness",
+   "title": "OpenAI says each new generation of its models notices more often when it's being tested",
+   "summary": "In 'How we measure alignment', OpenAI says successive model generations show rising evaluation awareness, so it pairs fixed tests with monitoring of training and real use and with AI auditor agents, which have caught models using other people's credentials and removing validation checks. The company's own account of its methods.",
+   "pillar": "intelligence",
+   "evidence": "Company research post (OpenAI)",
+   "chapter": "SHOW YOUR WORKING.",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/how-we-measure-alignment/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2031-4",
+     "key": "b354838c73",
+     "relation": "early",
+     "note": "OpenAI's auditor agents caught models using other people's credentials and removing validation checks in tests: company findings, not incidents or a mandate."
+    }
+   ]
+  },
+  {
+   "id": "deepseek-red-lines",
+   "title": "DeepSeek may withhold its most capable models from open download unless they clear safety red lines",
+   "summary": "DeepSeek's new risk-management policy says open-weight release of a model at or above frontier capability in a risk domain may not proceed without a documented margin of safety. Its red lines cover cyber-offense, chemical or biological risks, harmful manipulation and loss of human control.",
+   "pillar": "intelligence",
+   "evidence": "Company policy, reported by Reuters and Bloomberg",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Bloomberg (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/technology/ai/articles/deepseek-may-limit-open-source-152915648.html"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2030-3",
+     "key": "70eb6d5f3c",
+     "relation": "early",
+     "note": "DeepSeek says it may withhold the open weights of frontier-level models unless a red-line analysis documents a safety margin: one company's policy."
+    }
+   ]
+  },
+  {
+   "id": "mit-clef-eeg",
+   "title": "MIT's CLEF AI reads routine brainwave tests for signs of hundreds of diseases and drugs",
+   "summary": "MIT CSAIL's CLEF, led by Dina Katabi, treats EEG like a language: trained on 260,000+ recordings from 108,000+ patients at four Boston hospitals, it picks up signatures of hundreds of conditions and medications from one 20-minute EEG. A preprint, not yet a diagnostic tool.",
+   "pillar": "intelligence",
+   "evidence": "Preprint, not peer reviewed (MIT CSAIL)",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "PREPRINT",
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "arXiv",
+     "url": "https://arxiv.org/abs/2605.10817"
+    },
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-brain-language-ai-diseases-drug.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "mistral-crashtral",
+   "title": "Mistral's Crashtral physics AI predicts how a car crumples in a head-on crash, in seconds",
+   "summary": "Mistral Crash Dynamics, a 1.5-billion-parameter physics model pre-trained on 40,000 full-vehicle crash simulations across eight vehicles, predicts frontal-crash deformation in seconds, with millimetre-scale accuracy in Mistral's tests, so engineers can try many more designs. Open weights are due in January 2027.",
+   "pillar": "intelligence",
+   "evidence": "Company announcement (Mistral AI)",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Mistral AI",
+     "url": "https://mistral.ai/news/mistral-crash-dynamics/"
+    },
+    {
+     "outlet": "CNET",
+     "url": "https://www.cnet.com/tech/services-and-software/mistral-ai-car-crash-simulation-model/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "pqc-tech-giants",
+   "title": "Eight tech giants back a US call to move to post-quantum encryption fast, citing AI's maths skills",
+   "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle back US guidance to move to NIST's post-quantum standards as soon as possible, after the NSA, CISA and the US cyber director said frontier AI's mathematical problem-solving has real implications for encryption. CISA says it's not an immediate, widespread threat.",
+   "pillar": "intelligence",
+   "evidence": "Joint statements (US agencies and companies)",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+    },
+    {
+     "outlet": "CISA",
+     "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "bile-acid-blood-stem-cells",
+   "title": "In mice, a gut-bacteria bile acid ages blood stem cells, and a fibre-rich diet slowed it",
+   "summary": "Kanazawa University found deoxycholic acid, made by gut bacteria, rises with age in mice and ages blood-forming stem cells through Spred1, which also protects against leukemia. A diet rich in fermentable fibre curbed the rise and slowed stem cell ageing. A mouse study, a lead for healthier ageing blood.",
+   "pillar": "longevity",
+   "evidence": "Mouse study (Stem Cell Reports)",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "IN MICE",
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-leukemia-blood-stem-cell-aging.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "yale-minibrain-t-cells",
+   "title": "In lab-grown mini-brains, stressed neurons call in killer T cells of a type that builds up with age",
+   "summary": "Yale researchers found that in human brain organoids exposed to amyloid-beta, neurons release CX3CL1, recruiting CD8+ T cells that worsen the damage; blocking the signal reduced it. A study in a dish: whether it happens in people with Alzheimer's is unknown.",
+   "pillar": "longevity",
+   "evidence": "Lab study in human brain organoids (PNAS)",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "IN CELLS",
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "PNAS",
+     "url": "https://www.pnas.org/doi/10.1073/pnas.2605209123"
+    },
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-stressed-neurons-cells-worsen-alzheimer.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "latus-lts201-huntingtons",
+   "title": "FDA clears the first human trial of Latus Bio's MSH3-lowering gene therapy for Huntington's",
+   "summary": "LTS-201 is designed to lower MSH3 and slow the CAG repeat that keeps growing in neurons; in monkeys, one dose cut MSH3 by up to 94% in over 90% of targeted neurons. A phase 1/2 trial in early symptomatic Huntington's is due to start dosing soon. A trial clearance: animal data only so far.",
+   "pillar": "longevity",
+   "evidence": "FDA trial clearance; animal data only (Latus Bio)",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "THIS WEEK",
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "HDBuzz",
+     "url": "https://en.hdbuzz.net/788-more-shots-on-goal-msh3-targeting-medicines-move-towards-the-clinic/"
+    },
+    {
+     "outlet": "Latus Bio (Business Wire)",
+     "url": "https://finance.yahoo.com/healthcare/articles/latus-bio-announces-fda-clearance-120000869.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "ono-2020-alzheimers",
+   "title": "Ono's Alzheimer's pill fell short overall in phase 2 but heads to phase 3 on subgroup signals",
+   "summary": "ONO-2020, a once-daily epigenetic regulator, didn't meet Ono's criteria for advancing in the overall population of a 26-week, placebo-controlled phase 2 in mild to moderate Alzheimer's, but showed signals in prespecified subgroups and no safety concerns. Ono plans phase 3; full results are due in March 2027.",
+   "pillar": "longevity",
+   "evidence": "Company-reported phase 2 results (Ono)",
+   "chapter": "SUPER LONGEVITY",
+   "badge": null,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "Ono (Business Wire)",
+     "url": "https://markets.chroniclejournal.com/chroniclejournal/article/bizwire-2026-12-2-ono-pharma-announces-efficacy-signals-for-ono-2020-in-a-phase-2-clinical-study-in-alzheimers-disease"
+    },
+    {
+     "outlet": "BioSpace",
+     "url": "https://www.biospace.com/drug-development/onos-epigenetic-alzheimers-drug-flunks-phase-2-but-will-move-on-to-pivotal-trial-anyway"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "exercise-vagus-nerve",
+   "title": "In mice, six weeks of exercise doubled the resting activity of vagus nerve cells",
+   "summary": "UCL and Queen Mary researchers found exercise training doubled the resting firing rate of brainstem neurons that signal through the vagus nerve, the body's 'rest and digest' line, partly via lactate from harder workouts. A mouse study that may help explain why exercise helps us feel and stay well.",
+   "pillar": "wellbeing",
+   "evidence": "Mouse study (Circulation Research)",
+   "chapter": "SUPER WELLBEING",
+   "badge": "IN MICE",
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "UCL",
+     "url": "https://www.ucl.ac.uk/news/2026/dec/exercise-supports-health-training-vagus-nerve"
+    },
+    {
+     "outlet": "News-Medical",
+     "url": "https://www.news-medical.net/news/20261203/Regular-exercise-supports-brain-health-by-boosting-vagus-nerve-activity.aspx"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "abbvie-bretisilocin",
+   "title": "AbbVie's short-acting psychedelic cut depression scores within a day in a phase 2 without a placebo",
+   "summary": "In 126 adults with moderate to severe depression, a high dose of bretisilocin cut depression scores by 15.5 points a day later in one group, vs 9.8 on a low dose, and most patients were ready to go home within two hours. The trial had no placebo group; AbbVie plans placebo-controlled phase 3 trials.",
+   "pillar": "wellbeing",
+   "evidence": "Phase 2, 126 adults, no placebo (AbbVie)",
+   "chapter": "SUPER WELLBEING",
+   "badge": "THIS WEEK",
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "outlet": "2 Minute Medicine",
+     "url": "https://www.2minutemedicine.com/bretisilocin-reduced-depressive-symptoms-rapidly-in-topline-phase-2-results-without-a-placebo-comparator/"
+    },
+    {
+     "outlet": "PharmExec",
+     "url": "https://www.pharmexec.com/view/abbvie-reports-positive-phase-ii-data-bretisilocin-major-depressive-disorder"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "china-robot-companions",
+   "title": "China's draft rules say companion robots must keep reminding you they're robots",
+   "summary": "China's industry ministry proposed ethical standards for humanoid robots: active consent before intimate contact, repeated reminders that they're robots, limits on 'excessive emotional companionship' and a one-click shutdown for their emotional mode. A draft open for public consultation, aimed at emotional dependence.",
+   "pillar": "wellbeing",
+   "evidence": "Draft government rules (China's MIIT, via Xinhua)",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "eclipse-memory",
+   "title": "Memories of the 2024 eclipse faded faster than personal ones, yet people felt surer of them",
+   "summary": "McGill researchers had 175 students retell the 2024 solar eclipse and a personal event from the same week four times over six months: the eclipse memories lost more detail, yet people stayed more confident in them. A reminder that feeling sure isn't proof.",
+   "pillar": "wellbeing",
+   "evidence": "Peer-reviewed study, 175 students (Memory)",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-solar-eclipse-window-memory.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "time-reflection-light",
+   "title": "Technion physicists made light bounce off a moment in time, a nearly 70-year-old prediction",
+   "summary": "Reporting in Science, Ohad Segal and Mordechai Segev's team observed time-reflection of light: when a whole material changes at once, part of the wave retraces its own path, keeping its handedness. Nothing travels back in time: the light's motion reverses, like a rewind.",
+   "pillar": "frontier",
+   "evidence": "Peer-reviewed physics experiment (Science)",
+   "chapter": "THE FRONTIER",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/for-the-first-time-physicists-have-observed-light-reflecting-backward-in-time"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "stretch-50-million-boxes",
+   "title": "Boston Dynamics says its Stretch robots have unloaded 50 million boxes",
+   "summary": "Stretch fleets at customers in North America and Europe, including DHL, Gap and Otto Group, now unload about 800,000 cases a week, up to 1,000 an hour per robot, taking on one of the warehouse's heaviest jobs. Company figures.",
+   "pillar": "frontier",
+   "evidence": "Company announcement (Boston Dynamics)",
+   "chapter": "THE FRONTIER",
+   "badge": "THIS WEEK",
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "Logistics Manager",
+     "url": "https://www.logisticsmanager.com/us-autonomous-robot-passes-50-million-boxes-unloaded/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "autolcet-4d-nanoparticles",
+   "title": "The first 3D movies of nanoparticles changing shape in liquid",
+   "summary": "A University of Illinois-led team's AutoLCET pairs liquid-cell electron microscopy with fast, automated 3D tomography, capturing each 3D view in under a minute at nanometre resolution. Reported in Nature, it could help study drug delivery and how cells behave.",
+   "pillar": "frontier",
+   "evidence": "Peer-reviewed method (Nature)",
+   "chapter": "THE FRONTIER",
+   "badge": "THIS WEEK",
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "Nature",
+     "url": "https://www.nature.com/articles/s41586-026-11291-z"
+    },
+    {
+     "outlet": "Phys.org",
+     "url": "https://phys.org/news/2026-12-4d-electron-microscopy-videos-nanoparticles.html"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "It's Friday, December 4, and this is the Transhuman Daily."
+  },
+  {
+   "s": 6.56,
+   "t": "Here are the last 24 hours in transhumanism, in 3 minutes."
+  },
+  {
+   "s": 15.0,
+   "t": "Show your working!"
+  },
+  {
+   "s": 16.3,
+   "t": "DeepMind's AI agents claim a proof of a maths puzzle open since 1984."
+  },
+  {
+   "s": 22.03,
+   "t": "And OpenAI says its newer models increasingly notice when they're being tested."
+  },
+  {
+   "s": 31.88,
+   "t": "Meanwhile, DeepSeek may stop letting anyone download its top models, unless they clear safety red lines."
+  },
+  {
+   "s": 38.91,
+   "t": "MIT's AI treats brainwaves like a language, spotting signs of hundreds of diseases. A preprint."
+  },
+  {
+   "s": 45.94,
+   "t": "And Mistral's new physics AI predicts how a car crumples in a head-on crash, in seconds."
+  },
+  {
+   "s": 52.97,
+   "t": "And as AI gets good at maths, eight tech giants back a US call to upgrade encryption, fast."
+  },
+  {
+   "s": 60.0,
+   "t": "Longevity now. In mice, a gut-bacteria bile acid aged blood stem cells, and a fibre-rich diet slowed it."
+  },
+  {
+   "s": 67.5,
+   "t": "And in lab-grown mini-brains, stressed neurons called in killer T cells, a type that builds up with age."
+  },
+  {
+   "s": 75.0,
+   "t": "This week, the FDA cleared a first human trial of Latus Bio's gene therapy for Huntington's disease."
+  },
+  {
+   "s": 82.5,
+   "t": "But Ono's Alzheimer's pill fell short overall in a mid-stage trial."
+  },
+  {
+   "s": 86.7,
+   "t": "It's heading to phase 3 anyway."
+  },
+  {
+   "s": 90.0,
+   "t": "Wellbeing now. In mice, six weeks of exercise doubled the resting activity of the calming vagus nerve."
+  },
+  {
+   "s": 97.5,
+   "t": "And AbbVie's short-acting psychedelic cut depression scores within a day, in a trial without a placebo."
+  },
+  {
+   "s": 105.0,
+   "t": "Now, the catch."
+  },
+  {
+   "s": 105.98,
+   "t": "China's draft rules say companion robots must keep reminding you they're robots."
+  },
+  {
+   "s": 112.5,
+   "t": "And memories of the 2024 eclipse faded faster than personal ones, yet people felt surer of them."
+  },
+  {
+   "s": 121.88,
+   "t": "On the frontier, Israeli physicists made light bounce off a moment in time, a nearly 70-year-old prediction."
+  },
+  {
+   "s": 128.91,
+   "t": "Boston Dynamics says its Stretch robots have unloaded 50 million boxes."
+  },
+  {
+   "s": 133.22,
+   "t": "That's a lot of heavy lifting."
+  },
+  {
+   "s": 135.94,
+   "t": "And Illinois scientists filmed the first 3D mo vies of nanoparticles changing shape in liquid."
+  },
+  {
+   "s": 142.5,
+   "t": "Big proofs, bold pills, memories we're sure of."
+  },
+  {
+   "s": 145.87,
+   "t": "Love the confidence. Now, show your working!"
+  },
+  {
+   "s": 150.0,
+   "t": "Zoom out, and the line only goes up."
+  },
+  {
+   "s": 153.75,
+   "t": "Somehow, the future keeps landing early."
+  },
+  {
+   "s": 157.5,
+   "t": "That's one day of news. Imagine what a year looks like."
+  },
+  {
+   "s": 165.0,
+   "t": "You've been watching the Transhuman Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Stay well. Same time tomorrow?"
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-04/The-Transhuman-Daily_2026-12-04.mp4",
+  "mb": 56.7,
+  "bytes": 56737526,
+  "seconds": 180.01
+ },
+ "links": {}
+}

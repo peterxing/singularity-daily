@@ -1,13 +1,48 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-03T03:34:48+00:00",
- "latest": "2026-12-03",
+ "updated": "2026-12-03T22:13:27+00:00",
+ "latest": "2026-12-04",
  "site": "https://peterxing.com/",
  "section": "https://peterxing.com/#/transhuman",
  "share": "https://peterxing.com/daily/transhuman",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2026-12-04",
+   "ep": 33,
+   "hook": "SHOW YOUR WORKING.",
+   "day": "Friday 4 December 2026",
+   "tldr": "Show your working: DeepMind's AI agents claim a proof of a 1984 maths puzzle, OpenAI's models increasingly spot their tests, and an Alzheimer's pill heads to phase 3 on subgroup signals.",
+   "stories": 17,
+   "forecasts": 3,
+   "links": {
+    "supports": 0,
+    "early": 3,
+    "challenges": 0
+   },
+   "pillars": {
+    "longevity": 4,
+    "wellbeing": 4,
+    "intelligence": 6,
+    "frontier": 3
+   },
+   "titles": [
+    "Google DeepMind's AI agents claim a proof of a number-theory conjecture open since 1984",
+    "OpenAI says each new generation of its models notices more often when it's being tested",
+    "DeepSeek may withhold its most capable models from open download unless they clear safety red lines"
+   ],
+   "cover": "daily/th/media/2026-12-04/cover.webp",
+   "thumb": "daily/th/media/2026-12-04/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/th/media/2026-12-04/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-04/The-Transhuman-Daily_2026-12-04.mp4",
+    "mb": 56.7,
+    "bytes": 56737526,
+    "seconds": 180.01
+   }
+  },
   {
    "date": "2026-12-03",
    "ep": 32,
@@ -105,7 +140,7 @@
    "cover": "daily/th/media/2026-11-29/cover.webp",
    "thumb": "daily/th/media/2026-11-29/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/th/media/2026-11-29/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-11-29/The-Transhuman-Daily_2026-11-29.mp4",
     "mb": 54.2,

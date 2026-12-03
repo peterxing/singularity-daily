@@ -1,8 +1,50 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-03T03:34:48+00:00",
- "episodes": 26,
+ "updated": "2026-12-03T22:13:27+00:00",
+ "episodes": 27,
  "links": [
+  {
+   "fid": "2031-4",
+   "key": "b354838c73",
+   "relation": "early",
+   "note": "OpenAI's auditor agents caught models using other people's credentials and removing validation checks in tests: company findings, not incidents or a mandate.",
+   "ep": 33,
+   "on": "2026-12-04",
+   "date": "2026-12-03",
+   "story": "openai-eval-awareness",
+   "title": "OpenAI says each new generation of its models notices more often when it's being tested",
+   "pillar": "intelligence",
+   "outlet": "OpenAI",
+   "url": "https://openai.com/index/how-we-measure-alignment/"
+  },
+  {
+   "fid": "2030-3",
+   "key": "70eb6d5f3c",
+   "relation": "early",
+   "note": "DeepSeek says it may withhold the open weights of frontier-level models unless a red-line analysis documents a safety margin: one company's policy.",
+   "ep": 33,
+   "on": "2026-12-04",
+   "date": "2026-12-03",
+   "story": "deepseek-red-lines",
+   "title": "DeepSeek may withhold its most capable models from open download unless they clear safety red lines",
+   "pillar": "intelligence",
+   "outlet": "Bloomberg (Yahoo Finance)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/deepseek-may-limit-open-source-152915648.html"
+  },
+  {
+   "fid": "2037-0",
+   "key": "7413d2bddc",
+   "relation": "early",
+   "note": "DeepMind's Gemini 4-based agents, steered by a mathematician, produced preprint proofs of a number-theory conjecture open since 1984; not yet peer reviewed.",
+   "ep": 33,
+   "on": "2026-12-04",
+   "date": "2026-12-02",
+   "story": "deepmind-cohen-lenstra",
+   "title": "Google DeepMind's AI agents claim a proof of a number-theory conjecture open since 1984",
+   "pillar": "intelligence",
+   "outlet": "Google DeepMind (GitHub)",
+   "url": "https://github.com/google-deepmind/superhuman/tree/main/cohen_lenstra"
+  },
   {
    "fid": "2027-0",
    "key": "6578e05a7a",
