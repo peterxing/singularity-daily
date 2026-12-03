@@ -1,0 +1,429 @@
+{
+ "show": "Microsoft for Education Daily",
+ "name": "Microsoft for Education Daily",
+ "date": "2026-12-03",
+ "ep": 38,
+ "hook": "YOUR CALL.",
+ "day": "Thursday 3 December 2026",
+ "note": "FOR EDUCATION · THURSDAY 3 DECEMBER 2026",
+ "tldr": "Your call: Microsoft's new guide says AI decisions in class belong to teachers and schools, Teams side chats are out, and VS Code now opens PDFs right in the editor.",
+ "chapters": [
+  "YOUR CALL",
+  "THE CLASSROOM",
+  "CAMPUS TECH",
+  "EVERY DROP",
+  "THE FINE PRINT",
+  "AFTER HOURS"
+ ],
+ "window": "Window: the 24 hours to 09:55 AEDT, Thu 3 Dec 2026 (Wednesday 2 Dec in the US).",
+ "notes": [
+  "Lead: Microsoft's 'Understanding AI for Schools' guide (On the Issues, 2 Dec); the AI Safety and Privacy Standard itself was covered on 3 Nov. The research figures come from studies the post cites (Bastani et al., PNAS 2025; Kestin et al., Scientific Reports 2025).",
+  "Status: Teams side chats are rolled out broadly; VS Code's faster highlighting is experimental (badged Preview); the Copilot welcome email change and the Autodesk issue are as reported by The Register; the fake Store apps were first reported on 1 Dec (This week) and have been removed.",
+  "Screenshots are the publishers' public pages as captured on 3 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "YOUR CALL. 🎓\n\nThe last 24h at Microsoft for education:\n- Microsoft's plain-language guide to AI in schools: six promises\n- Teams side chats in meetings are out\n- VS Code opens PDFs right in the editor\n- 46 Johor schools now harvest rainwater",
+  "alt": "A 3-minute motion-graphics showreel of Microsoft updates for education (3 Dec 2026): Microsoft's plain-language 'Understanding AI for Schools' guide and its six commitments, the research it cites, Teams side chats in meetings, Elevate for Educators credentials, US districts and the AI safety standard as reported by EdSurge, PDF preview and faster highlighting in VS Code 1.149, the Copilot welcome email change as reported, rainwater harvesting at 46 schools in Johor, fake authenticator apps removed from the Microsoft Store, an Autodesk download issue after November's Windows update as reported, Xbox's new tools for game makers, State of Decay 3's Early Access date and December's Indie Selects, with captions, sources and article screenshots."
+ },
+ "ticker": [
+  "MICROSOFT'S 'UNDERSTANDING AI FOR SCHOOLS' GUIDE COVERS 11 PRODUCTS, FROM READING COACH AND LEARNING ZONE TO TEACH IN MICROSOFT COPILOT",
+  "THE GUIDE WILL BE UPDATED EVERY YEAR, OR WHENEVER THE PRODUCTS CHANGE IN IMPORTANT WAYS",
+  "MICROSOFT: BING DOESN'T SHOW STUDENTS AI OVERVIEWS BY DEFAULT",
+  "A CAMBRIDGE STUDY: STUDENTS WHO PAIR AI WITH NOTE-TAKING UNDERSTAND AND REMEMBER MORE",
+  "MICROSOFT HOSTS A WEBINAR ON LEADING RESPONSIBLE AI IN EDUCATION ON 12 JANUARY",
+  "EDSURGE: SOME PARENT ADVOCATES SAY THE AI SAFETY STANDARD DOESN'T GO FAR ENOUGH",
+  "THE AI SAFETY STANDARD INCLUDES A 72-HOUR DATA BREACH NOTICE AND NO COMPANION-STYLE CHATBOTS, EDSURGE NOTES",
+  "TEAMS SIDE CHATS: ON DESKTOP FROM VERSION 26102311900",
+  "JOHOR: FOUR SCHOOLS BECOME COMMUNITY RESILIENCE CENTRES, STORING UP TO 30,000 LITRES EACH",
+  "JOHOR: STUDENTS IN THE WATER LESSONS EARN E-CERTIFICATES AND PAJSK CO-CURRICULAR MARKS",
+  "VS CODE 1.149: TRY GPU-ACCELERATED RENDERING FOR SMOOTHER SCROLLING (EXPERIMENTAL)",
+  "VS CODE 1.149: /SECURITY-REVIEW CAN NOW CATCH PASSWORDS AND OTHER UNSTRUCTURED SECRETS (PREVIEW)",
+  "GITHUB ACTIONS: PULL_REQUEST_TARGET IS NOW BLOCKED BY DEFAULT IN AFFECTED PUBLIC REPOS UNLESS A POLICY ALLOWS IT",
+  "GITHUB: USAGE REPORTS NOW INCLUDE A USER ID COLUMN",
+  "GITHUB: PER-MODEL TOKEN BREAKDOWN IN THE AI USAGE REST API",
+  "GITHUB: THE BILLING USAGE REPORT API IS LIMITED TO THE PAST 24 MONTHS",
+  "AZURE: SHARED CAPACITY IN THE VIRTUAL NETWORK ROUTING APPLIANCE IS IN PUBLIC PREVIEW",
+  "WINDOWS 11 26H2: FIREWALL EVENT ID 2042 ERRORS AT STARTUP, BUT THE FIREWALL STILL WORKS, MICROSOFT SAYS (THE REGISTER)",
+  "XBOX: NO MORE UP-FRONT CONCEPT APPROVAL, SAVING NEW DEVELOPERS UP TO 14 BUSINESS DAYS",
+  "XBOX: SINGLE-USE PLAYTEST REVIEW CODES ARRIVE ON 4 DECEMBER",
+  "XBOX: PLAYFAB FOUNDATION MODE IS NOW AVAILABLE FOR ALL XBOX TITLES",
+  "XBOX ACHIEVEMENTS: NO MORE DUPLICATE ACHIEVEMENTS FOR THE SAME GAME ACROSS PLATFORMS",
+  "INDIE SELECTS: ANNUAL HIGHLIGHTS FROM 16 DECEMBER, AND AN ANNIVERSARY CELEBRATION ON 27 JANUARY 2027"
+ ],
+ "sources": [
+  "Microsoft On the Issues",
+  "EdSurge",
+  "Microsoft 365 Insider Blog",
+  "VS Code",
+  "The Register",
+  "Microsoft Source Asia",
+  "BleepingComputer",
+  "TechRadar",
+  "Xbox Wire",
+  "GitHub Changelog",
+  "Azure Updates"
+ ],
+ "scanned": 1973,
+ "stories": [
+  {
+   "id": "ai-schools-guide",
+   "title": "Microsoft's 'Understanding AI for Schools' guide spells out six promises",
+   "summary": "A plain-language guide to how 11 Microsoft Education AI products work and what schools control, with six commitments: student work doesn't train AI models, teachers decide which AI outputs to share, schools control access and more. Parents can use it to ask their school the same questions about any AI product.",
+   "for": "Parents, teachers and school leaders",
+   "status": "Published 2 December",
+   "edu": true,
+   "chapter": "YOUR CALL",
+   "badge": null,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "Microsoft On the Issues",
+     "url": "https://blogs.microsoft.com/on-the-issues/2026/12/02/ai-for-schools-what-families-and-schools-can-expect-from-microsoft/"
+    }
+   ]
+  },
+  {
+   "id": "guide-research",
+   "title": "The research Microsoft's guide cites: unguarded AI vs an AI tutor built on learning science",
+   "summary": "The guide cites a study (Bastani et al., PNAS 2025) where students using AI without guardrails scored more than 17% lower on exams once it was removed, and a Harvard trial (Kestin et al., 2025) where university physics students with an AI tutor built on learning science learned more than twice as much, in less time.",
+   "for": "Teachers and school leaders",
+   "status": "Research",
+   "edu": true,
+   "chapter": "THE CLASSROOM",
+   "badge": null,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "Microsoft On the Issues",
+     "url": "https://blogs.microsoft.com/on-the-issues/2026/12/02/ai-for-schools-what-families-and-schools-can-expect-from-microsoft/"
+    }
+   ]
+  },
+  {
+   "id": "teams-side-chat",
+   "title": "Teams side chats: message just the people you pick, without leaving the meeting",
+   "summary": "In a Teams meeting, open the meeting chat and start a chat with one or more people in it, then switch between the meeting chat and those side chats. Rolled out broadly on desktop (from version 26102311900), web and mobile; handy, for example, when teaching an online class.",
+   "for": "Teachers running online classes",
+   "status": "Rolled out broadly",
+   "edu": false,
+   "chapter": "THE CLASSROOM",
+   "badge": null,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Insider Blog",
+     "url": "https://techcommunity.microsoft.com/blog/microsoft365insiderblog/chat-with-specific-people-during-a-microsoft-teams-meeting/4570284"
+    }
+   ]
+  },
+  {
+   "id": "elevate-educators",
+   "title": "More than 125,000 educators have earned Microsoft Elevate for Educators credentials",
+   "summary": "Elevate for Educators offers free, always-on training, learning paths, Copilot resources and AI literacy content built with ISTE+ASCD, plus a global community of peers. Microsoft also hosts a webinar on leading responsible AI in education on 12 January.",
+   "for": "Teachers and school leaders",
+   "status": "Free, available now",
+   "edu": true,
+   "chapter": "THE CLASSROOM",
+   "badge": null,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "Microsoft On the Issues",
+     "url": "https://blogs.microsoft.com/on-the-issues/2026/12/02/ai-for-schools-what-families-and-schools-can-expect-from-microsoft/"
+    }
+   ]
+  },
+  {
+   "id": "district-standard",
+   "title": "About two dozen US districts are interested in adding the AI safety standard to their contracts",
+   "summary": "Microsoft's Justin Spelhaug told EdSurge that about two dozen districts have expressed interest in adding the AFT-written AI Safety and Privacy Standard to their existing contracts. Since 1 November, US districts can ask for it in new or existing Microsoft agreements, with no renegotiation or new purchase; some parent advocates want more.",
+   "for": "US district leaders",
+   "status": "Open to US districts since 1 November",
+   "edu": true,
+   "chapter": "CAMPUS TECH",
+   "badge": null,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "EdSurge",
+     "url": "https://www.edsurge.com/news/microsoft-pledges-to-bake-safety-into-its-ai-for-schools-some-observers-want-more"
+    },
+    {
+     "outlet": "Microsoft On the Issues",
+     "url": "https://blogs.microsoft.com/on-the-issues/2026/12/02/ai-for-schools-what-families-and-schools-can-expect-from-microsoft/"
+    }
+   ]
+  },
+  {
+   "id": "vscode-pdf-preview",
+   "title": "VS Code 1.149 opens PDFs right in the editor, with search, page jumps and zoom",
+   "summary": "PDFs now open in a read-only preview instead of a 'binary file' message, on desktop and in VS Code for the Web: search with Ctrl+F, jump to a page with Ctrl+G, browse the outline, zoom, and copy text. Opening a changed PDF from Source Control shows both versions side by side.",
+   "for": "Coding students and staff",
+   "status": "Out now in VS Code 1.149",
+   "edu": false,
+   "chapter": "CAMPUS TECH",
+   "badge": null,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "VS Code",
+     "url": "https://code.visualstudio.com/updates/v1_149"
+    }
+   ]
+  },
+  {
+   "id": "vscode-wasm-highlighting",
+   "title": "VS Code tries WebAssembly syntax highlighting: two to three times faster",
+   "summary": "An experimental WebAssembly build of VS Code's TextMate highlighter, compiled from a Rust port, highlights most languages two to three times faster with about half the memory per line, in the same colours. Opt in with the editor.textMateWebAssembly setting, then reload the window.",
+   "for": "Coding students and staff",
+   "status": "Experimental (opt-in)",
+   "edu": false,
+   "chapter": "CAMPUS TECH",
+   "badge": null,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "VS Code",
+     "url": "https://code.visualstudio.com/updates/v1_149"
+    }
+   ]
+  },
+  {
+   "id": "copilot-welcome-email",
+   "title": "From January, admins can't switch off Copilot's welcome email, The Register reports",
+   "summary": "Citing a Microsoft 365 message center post, The Register reports that from January 2027 admins lose the option to turn off the introductory Copilot email sent when a licence is assigned in the Microsoft 365 admin center. Microsoft says later emails respect organizational and user promotional email preferences.",
+   "for": "School IT",
+   "status": "From January 2027 (reported)",
+   "edu": false,
+   "chapter": "CAMPUS TECH",
+   "badge": "REPORTED",
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "The Register",
+     "url": "https://www.theregister.com/ai-and-ml/2026/12/02/youre-welcome-to-copilot-whether-your-administrator-likes-it-or-not/5314006"
+    }
+   ]
+  },
+  {
+   "id": "johor-rainwater",
+   "title": "46 schools in Johor, Malaysia, now harvest rainwater, with Microsoft's support",
+   "summary": "Led by CLEAN International, Cloudwell Water Technologies, Gravity Water and Water Watch Penang with Microsoft's support, the program stores filtered rooftop rain for gardens, cleaning and toilets. About 800,000 litres harvested as of November, and over 6,400 students and teachers have joined its water lessons.",
+   "for": "School leaders",
+   "status": "In place at 46 schools",
+   "edu": true,
+   "chapter": "EVERY DROP",
+   "badge": null,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "Microsoft Source Asia",
+     "url": "https://news.microsoft.com/source/asia/features/making-every-drop-count-how-johor-schools-are-turning-rainwater-into-a-resource/"
+    }
+   ]
+  },
+  {
+   "id": "fake-authenticators",
+   "title": "Fake authenticator apps got into the Microsoft Store and have been removed",
+   "summary": "Palo Alto Networks Unit 42 found four trojanized apps in the Store between September and November: Velora Auth, Vespera Auth, 2FA Code Engine and the Ascalora AI upscaler. They were reported to Microsoft and removed. Used one of the authenticators? Treat those accounts as potentially compromised: change passwords and re-enrol MFA with a trusted app.",
+   "for": "Students, staff and school IT",
+   "status": "Security advisory; apps removed",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": "THIS WEEK",
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "outlet": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/"
+    },
+    {
+     "outlet": "TechRadar",
+     "url": "https://www.techradar.com/pro/security/experts-warn-microsoft-store-infiltrated-by-fake-2fa-and-ai-apps-to-hide-malware"
+    }
+   ]
+  },
+  {
+   "id": "autodesk-downloads",
+   "title": "Some Autodesk Desktop Connector downloads can be unreadable after November's Windows update, as reported",
+   "summary": "The Register reports Microsoft has confirmed that after the November 2026 Windows security or hotpatch update, files downloaded through Autodesk Desktop Connector can be partly unreadable when a cloud file is replaced with a larger version. Enterprise devices can get a workaround through Microsoft Support for Business.",
+   "for": "Design labs and university IT",
+   "status": "Known issue (reported)",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": "REPORTED",
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "The Register",
+     "url": "https://www.theregister.com/os-platforms/2026/12/02/windows-updates-trigger-false-firewall-alarms-and-garble-autodesk-downloads/5313924"
+    }
+   ]
+  },
+  {
+   "id": "xbox-retail-devkit",
+   "title": "ID@Xbox developers can now use a retail Xbox as a devkit",
+   "summary": "Developers in the ID@Xbox program can activate a retail Xbox console as a devkit, and the up-front concept approval step is gone, saving up to 14 business days. Playtest shares private builds with up to 10,000 players on PC and Xbox, without certification or a full Store page; a new Xbox CLI is in public preview on GitHub.",
+   "for": "Student game makers in ID@Xbox",
+   "status": "Out now; Xbox CLI in public preview",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/"
+    }
+   ]
+  },
+  {
+   "id": "state-of-decay-3",
+   "title": "State of Decay 3 opens in Early Access on Xbox PC Game Preview on 2 March 2027",
+   "summary": "Undead Labs' sandbox zombie survival game, where you build a community of survivors and death is permanent, launches into Xbox PC Game Preview on 2 March 2027 (US date), with regular updates guided by community feedback.",
+   "for": "Students and staff who play",
+   "status": "Early Access from 2 March 2027",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/02/state-of-decay-3-xbox-pc-game-preview-march-2-2027/"
+    }
+   ]
+  },
+  {
+   "id": "indie-selects-december",
+   "title": "ID@Xbox's first December Indie Selects: six staff picks, including PEAK",
+   "summary": "The ID@Xbox team has handpicked six games for its first-ever December Indie Selects, including PEAK and The Wolf Among Us Remastered. Indie Select Highlights return on 16 December, and the anniversary celebration on 27 January 2027.",
+   "for": "Students and staff who play",
+   "status": "Out now",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/02/indie-selects-december/"
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "Welcome to the Microsoft for Education Daily, Thursday edition."
+  },
+  {
+   "s": 6.56,
+   "t": "Let's catch you up on everything new from Microsoft."
+  },
+  {
+   "s": 15.0,
+   "t": "Your call."
+  },
+  {
+   "s": 15.63,
+   "t": "Microsoft's new guide says AI decisions in class belong to teachers and schools."
+  },
+  {
+   "s": 21.56,
+   "t": "It makes six promises: student work doesn't train AI models, and schools control access."
+  },
+  {
+   "s": 31.88,
+   "t": "In one study, students using unguarded AI scored over 17% lower on exams once it was gone."
+  },
+  {
+   "s": 39.38,
+   "t": "But in a Harvard trial, physics students with a learning-science AI tutor learned over twice as much."
+  },
+  {
+   "s": 45.94,
+   "t": "Teaching online? Teams lets you side-chat with people you pick, mid-meeting, on desktop, web and mobile."
+  },
+  {
+   "s": 52.97,
+   "t": "And over 125,000 educators have now earned Elevate for Educators credentials."
+  },
+  {
+   "s": 60.0,
+   "t": "EdSurge says about two dozen US districts are lookin g at adding the AI safety standard Microsoft signed."
+  },
+  {
+   "s": 67.5,
+   "t": "Coding students, VS Code now opens PDFs right in the editor, with search, page jumps and zoom."
+  },
+  {
+   "s": 75.0,
+   "t": "There's also an experimental opt-in: highlighting 2-3x faster, with about half the memory."
+  },
+  {
+   "s": 82.5,
+   "t": "Not your call, though: from January, admins can't switch off Copilot's welcome email, The Register reports."
+  },
+  {
+   "s": 90.0,
+   "t": "Something calmer: 46 schools in Johor, Malaysia, now harvest rainwater, with Microsoft's support."
+  },
+  {
+   "s": 97.5,
+   "t": "About 800,000 litres so far, and over 6,400 students and teachers have joined its lessons."
+  },
+  {
+   "s": 105.0,
+   "t": "The fine print? Fake authenticator apps got into the Microsoft Store; if you used one, re-enrol your codes."
+  },
+  {
+   "s": 112.5,
+   "t": "And The Register says November's Windows update can lea ve some Autodesk Desktop Connector downloads unreadable."
+  },
+  {
+   "s": 121.88,
+   "t": "After hours, ID@Xbox developers can now use a retail Xbox console as a devkit."
+  },
+  {
+   "s": 129.38,
+   "t": "And Playtest lets them share a private bui ld with up to 10,000 players before launch."
+  },
+  {
+   "s": 135.94,
+   "t": "State of Decay 3 opens in Early Access on 2 March, and December's Indie Selects are out now."
+  },
+  {
+   "s": 143.44,
+   "t": "Guides, settings and side chats: the tools keep coming, but on campus, it's still your call."
+  },
+  {
+   "s": 150.0,
+   "t": "Every day, the changelog gets a little longer."
+  },
+  {
+   "s": 153.75,
+   "t": "Check the board: shipped today, and more on the way."
+  },
+  {
+   "s": 157.5,
+   "t": "All of that, in one day. And it keeps on shipping."
+  },
+  {
+   "s": 165.0,
+   "t": "That's the Microsoft for Education Daily for today."
+  },
+  {
+   "s": 168.75,
+   "t": "Go build something. See you tomorrow."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-03/Microsoft-for-Education-Daily_2026-12-03.mp4",
+  "mb": 58.9,
+  "bytes": 58853997,
+  "seconds": 180.01
+ },
+ "links": {}
+}
