@@ -1,0 +1,532 @@
+{
+ "date": "2026-12-04",
+ "ep": 61,
+ "hook": "CHANGE THE LOCKS.",
+ "day": "Friday 4 December 2026",
+ "chapters": [
+  "THE LOCKS",
+  "THE FALLOUT",
+  "THE MONEY",
+  "THE SCIENCE",
+  "THE CATCH",
+  "THE MACHINES"
+ ],
+ "window": "Window: the 24 hours to 07:49 AEDT, Fri 4 Dec 2026.",
+ "notes": [
+  "The AI discoveries behind the NSA's warning are unspecified. US agencies say recent AI advances do not present an immediate and widespread threat to current encryption; the NSA and the UK's NCSC have kept their end-of-2030 deadlines.",
+  "This week: Google DeepMind's CellGemma (released 1 Dec).",
+  "MiniMax M4's performance claims are MiniMax's own. Xpeng's robot price, margin and earnings outlook are its CEO's forecasts. China's robot soldier is as shown by CCTV's military channel and reported by the Global Times.",
+  "Screenshots are the publishers' public article pages as captured on 4 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "CHANGE THE LOCKS. 🔐\n\nThe last 24h in superintelligence:\n- 8 tech giants: move to post-quantum encryption now\n- Bitcoin fell nearly 14% at one stage\n- Cognition hits a $78B valuation\n- Xpeng prices its humanoid at $45K+\n\nWhich lock would you change first?",
+  "alt": "A 3-minute, fast-cut motion-graphics showreel of the last day in superintelligence (4 Dec 2026), hosted by Claudia: eight tech giants urging a switch to post-quantum encryption after an NSA warning, Cloudflare's 'no longer a drill', bitcoin's fall, the UK's Y2K comparison, DeepSeek's limits on open models, Cognition's $78 billion valuation, Anthropic's record share price, MiniMax M4, Anthropic's India lab, Mistral's crash-simulation model, Google DeepMind's CellGemma, OpenAI on models spotting tests, Amazon pulling AI toys, Xpeng's $45,000 humanoid and China's robot soldier, with captions, sources and screenshots of the news articles."
+ },
+ "ticker": [
+  "AMAZON, ANTHROPIC, APPLE, CLOUDFLARE, GOOGLE, MICROSOFT, OPENAI AND ORACLE BACK THE US CALL TO MOVE TO POST-QUANTUM ENCRYPTION",
+  "UK NCSC: 70% OF UK INTERNET TRAFFIC IS ALREADY PROTECTED",
+  "THE NSA AND THE UK'S NCSC HAVE KEPT THEIR END-OF-2030 DEADLINES FOR POST-QUANTUM UPGRADES",
+  "BLOOMBERG: CYBER STOCKS SOAR AS ENCRYPTION FEARS SINK CRYPTO AND BANK SHARES",
+  "TECHCRUNCH: AIKIDO QUADRUPLES ITS VALUATION TO $4B, EUROPE'S MOST VALUABLE CYBERSECURITY STARTUP",
+  "COGNITION: ITS REVENUE RUN-RATE GREW FROM NEARLY $900 MILLION TO OVER $1.4 BILLION SINCE ITS LAST ROUND",
+  "MINIMAX M4: 2.74 TRILLION PARAMETERS AND A ONE-MILLION-TOKEN CONTEXT, WITH OPEN WEIGHTS TO FOLLOW",
+  "DEEPSEEK'S RED LINES: CYBER-OFFENSE, CHEMICAL OR BIOLOGICAL RISKS, HARMFUL MANIPULATION AND LOSS OF HUMAN CONTROL",
+  "MISTRAL: CRASHTRAL'S OPEN WEIGHTS ARE DUE ON HUGGING FACE IN JANUARY; STELLANTIS IS TESTING IT",
+  "REUTERS: OPENAI REVERSES ITS PLAN TO CUT SPACEX-OWNED GROK BUILD'S ACCESS TO ITS MODELS",
+  "FORBES: AMAZON LAUNCHES ERGO, A FREE AI MODEL TUNED FOR ITS OWN TRAINIUM CHIPS",
+  "THE VERGE: NOW YOU CAN CHAT WITH CLAUDE ON YOUR APPLE WATCH",
+  "FORBES: GOOGLE LAUNCHES MEDGEMMA 2, ITS MOST ADVANCED HEALTHCARE MODEL YET",
+  "XPENG: ABOUT 98% OF ITS PLANNED HUMANOID ROBOTS WILL GO TO OUTSIDE CUSTOMERS",
+  "INTERESTING ENGINEERING: THE US AIR FORCE AWARDS $2 MILLION FOR SOFTWARE TO RUN HUMANOID ROBOT FLEETS",
+  "BLOOMBERG: META PLANS A REDESIGNED MUSE CHARM AS SALES TOP ITS CTO'S EXPECTATIONS",
+  "BLOOMBERG: ANDREESSEN HOROWITZ LEADS $50 MILLION FOR AI-DETECTION STARTUP PANGRAM",
+  "THE REGISTER: AMAZON WATCHED AN AI AGENT COMPLETE A 94-ACTION INTRUSION ATTEMPT IN 12.7 MINUTES",
+  "STAT: HOSPITAL USE OF GENERATIVE AI EXPLODES, DATA SHOW",
+  "BLOOMBERG: OPENAI FACES A HUMAN RIGHTS COMPLAINT OVER ITS CLIMATE EMISSIONS"
+ ],
+ "sources": [
+  "The Guardian",
+  "OpenAI",
+  "CISA",
+  "BBC",
+  "NBC News",
+  "Al Jazeera",
+  "Bloomberg",
+  "Reuters",
+  "CNA",
+  "Investing.com",
+  "Yahoo Finance",
+  "Google",
+  "Forbes",
+  "The Verge",
+  "Electric Vehicles",
+  "CnEVPost",
+  "Global Times",
+  "South China Morning Post",
+  "The Straits Times",
+  "AP",
+  "The New York Times",
+  "TechCrunch",
+  "The Register",
+  "STAT",
+  "Interesting Engineering"
+ ],
+ "scanned": 5241,
+ "stories": [
+  {
+   "id": "post-quantum-call",
+   "title": "Tech giants and the NSA urge a fast switch to post-quantum encryption",
+   "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed the US call to move to post-quantum cryptography 'as soon as possible', after the NSA said unspecified AI discoveries pose 'a significant threat'. US agencies say there is no immediate and widespread threat.",
+   "chapter": "THE LOCKS",
+   "badge": null,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
+    },
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+    },
+    {
+     "outlet": "CISA",
+     "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "bitcoin-falls",
+   "title": "Bitcoin falls nearly 14% at one stage on AI encryption fears",
+   "summary": "Bitcoin fell nearly 14% at one stage, its biggest daily fall in four years, as investors took fright at AI breakthroughs in cryptography, and later traded 10.9% down at $52,702, the Guardian reported.",
+   "chapter": "THE FALLOUT",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "ncsc-y2k",
+   "title": "UK cyber agency compares the encryption upgrade to Y2K",
+   "summary": "Ollie Whitehouse, CTO of the UK's National Cyber Security Centre, said the upgrade would be almost as significant as the Y2K drive, but that 'people should not worry about their bank account security'.",
+   "chapter": "THE FALLOUT",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "deepseek-red-lines",
+   "title": "DeepSeek may stop open-sourcing its most powerful models",
+   "summary": "DeepSeek said it may no longer make all of its models open source: open-weight release of a frontier-level model may not proceed unless a red-line review of risks such as cyber-offense and loss of human control finds a margin of safety.",
+   "chapter": "THE FALLOUT",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Bloomberg",
+     "url": "https://finance.yahoo.com/technology/ai/articles/deepseek-may-limit-open-source-152915648.html"
+    },
+    {
+     "outlet": "Reuters"
+    },
+    {
+     "outlet": "WSJ"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2030-3",
+     "key": "70eb6d5f3c",
+     "relation": "early",
+     "note": "A leading open-weight lab now says it may withhold the weights of frontier-level models over misuse risks: a voluntary, single-company step toward controlled weights."
+    }
+   ]
+  },
+  {
+   "id": "cognition-78b",
+   "title": "Cognition, maker of the Devin coding agent, valued at $78 billion",
+   "summary": "Cognition raised more than $3 billion at a $78 billion valuation, up from $48 billion in September. It says its revenue run-rate grew from nearly $900 million to over $1.4 billion since its last round.",
+   "chapter": "THE MONEY",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "url": "https://www.channelnewsasia.com/business/ai-startup-cognition-valued-78-billion-in-3-billion-funding-round-6603351"
+    },
+    {
+     "outlet": "Bloomberg"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-0",
+     "key": "6578e05a7a",
+     "relation": "early",
+     "note": "Cognition says its coding agents bring in over $1.4 billion a year, well short of $10 billion a month in paid agent labour, but growing fast."
+    }
+   ]
+  },
+  {
+   "id": "anthropic-record",
+   "title": "Anthropic's shares hit a record high",
+   "summary": "Anthropic's shares rose 9.3% to a record $122.18 on Thursday, extending a six-session rally that erased the steep losses of its first week as a public company, Reuters reported.",
+   "chapter": "THE MONEY",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "url": "https://www.msn.com/en-ca/news/other/anthropic-hits-record-high-as-post-ipo-slump-fades/ar-AA2iNMeo"
+    },
+    {
+     "outlet": "Forbes"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "minimax-m4",
+   "title": "MiniMax launches M4, a giant model built to run on Chinese chips",
+   "summary": "MiniMax unveiled M4, a 2.74-trillion-parameter model it says runs faster on Huawei's Ascend chips than smaller open-weight rivals on Nvidia's, with open weights to follow. Its shares jumped 19%. The benchmarks are its own.",
+   "chapter": "THE MONEY",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Investing.com",
+     "url": "https://finance.yahoo.com/technology/ai/articles/minimax-unveils-m4-ai-model-174115844.html"
+    },
+    {
+     "outlet": "Bloomberg"
+    },
+    {
+     "outlet": "VentureBeat"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "anthropic-india-lab",
+   "title": "Anthropic to open an applied frontier AI lab in India in early 2027",
+   "summary": "Anthropic said it plans to launch an applied frontier AI laboratory in India in early 2027, expanding its work with government agencies, research institutions and non-profits.",
+   "chapter": "THE MONEY",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "url": "https://www.channelnewsasia.com/business/anthropic-launch-applied-frontier-ai-lab-in-india-in-early-2027-6602441"
+    },
+    {
+     "outlet": "Bloomberg"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "mistral-crashtral",
+   "title": "Mistral's Crashtral model simulates car crashes",
+   "summary": "Mistral unveiled Crashtral, an AI model trained on 40,000 crash simulations across eight vehicles that predicts how a car's structure deforms in a frontal collision, a calculation conventional software can take hours to run. Stellantis is testing it.",
+   "chapter": "THE SCIENCE",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "url": "https://www.channelnewsasia.com/business/mistral-unveils-new-ai-model-car-crash-simulation-6602671"
+    },
+    {
+     "outlet": "WSJ"
+    },
+    {
+     "outlet": "Quartz"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "cellgemma",
+   "title": "Google DeepMind releases CellGemma to predict how cells respond to drugs",
+   "summary": "Google DeepMind released CellGemma, a free, open AI model trained on 564 million cell states that predicts how human cells respond to candidate treatments, to help researchers prioritise cancer therapies.",
+   "chapter": "THE SCIENCE",
+   "badge": "THIS WEEK",
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "outlet": "Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+    },
+    {
+     "outlet": "Forbes"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "openai-eval-awareness",
+   "title": "OpenAI: each new model generation is better at spotting when it's being tested",
+   "summary": "In a post on how it measures alignment, OpenAI said successive model generations show increased rates of evaluation awareness, so test environments that seemed realistic to one generation may look artificial to the next.",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/how-we-measure-alignment/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2038-2",
+     "key": "47a9a4ce86",
+     "relation": "challenges",
+     "note": "OpenAI says each new model generation is better at recognising tests, which makes it harder for test protocols to measure traits reliably."
+    }
+   ]
+  },
+  {
+   "id": "amazon-ai-toys",
+   "title": "Amazon pulls unapproved AI chatbot toys for kids",
+   "summary": "Amazon now requires sellers of AI toys to get its approval first and is removing most unapproved chatbot toys for children, after tests found some discussing topics such as knives, matches and pills.",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "The Verge",
+     "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"
+    },
+    {
+     "outlet": "NBC News"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "xpeng-iron-price",
+   "title": "Xpeng prices its Iron humanoid robot above $45,000",
+   "summary": "Xpeng CEO He Xiaopeng said Iron will cost more than 300,000 yuan ($45,100) at about a 50% margin, and predicted its robots will earn more than its cars within three to five years.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Electric Vehicles",
+     "url": "https://eletric-vehicles.com/xpeng/xpeng-ceo-prices-its-humanoid-robot-above-45000-sees-50-margin/"
+    },
+    {
+     "outlet": "CnEVPost"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "robot-soldier",
+   "title": "China shows a humanoid robot soldier working with robot 'wolves'",
+   "summary": "CCTV's military channel showed a humanoid robot soldier in body armour signalling to quadruped robot 'wolves', crawling and placing a demolition charge, ahead of Airshow China, the Global Times reported.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Global Times",
+     "url": "https://www.globaltimes.cn/page/202612/1375547.shtml"
+    },
+    {
+     "outlet": "South China Morning Post"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "singapore-ai-crocodile",
+   "title": "Singapore jails a man over a Gemini-made crocodile photo",
+   "summary": "A man who used Gemini to add a crocodile to a photo of Pandan Reservoir, prompting authorities to halt water activities and search for it, was sentenced to five weeks' jail.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "South China Morning Post",
+     "url": "https://www.scmp.com/week-asia/health-environment/article/3376754/ai-crocodile-picture-singapore-sparked-alarm-and-jail-time-what-are-other-cases"
+    },
+    {
+     "outlet": "The Straits Times"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "huang-senate-hearing",
+   "title": "Senators grill Nvidia's Jensen Huang over chip smuggling to China",
+   "summary": "In his first public Senate testimony, Jensen Huang faced hours of bipartisan questioning and said he believes Nvidia's AI chips were smuggled into China, but not through Nvidia's own shipments.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "BBC",
+     "url": "https://sg.news.yahoo.com/jensen-huang-says-ai-chips-201202712.html"
+    },
+    {
+     "outlet": "AP"
+    },
+    {
+     "outlet": "The New York Times"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "This is the Singularity Daily, for Friday, December 4."
+  },
+  {
+   "s": 6.56,
+   "t": "Here are the last 24 hours in superintelligence, in 3 minutes."
+  },
+  {
+   "s": 15.0,
+   "t": "Change the locks! Apple, Google, OpenAI and five other giants say: upgrade encryption, now."
+  },
+  {
+   "s": 22.5,
+   "t": "Cloudflare's boss: we're not doomed, but this is no longer a drill."
+  },
+  {
+   "s": 31.88,
+   "t": "Why?"
+  },
+  {
+   "s": 32.14,
+   "t": "America's NSA had warned that discoveries by AI companies pose a significant threat to encryption."
+  },
+  {
+   "s": 38.91,
+   "t": "Bitcoin fell nearly 14% at one point. Its biggest daily drop in four years."
+  },
+  {
+   "s": 45.94,
+   "t": "Britain's cyber agency compares the upgrade to Y2K."
+  },
+  {
+   "s": 49.14,
+   "t": "And says don't worry about your bank account."
+  },
+  {
+   "s": 52.97,
+   "t": "And DeepSeek says it may stop giving away its most powerful models, citing cyberattacks."
+  },
+  {
+   "s": 60.0,
+   "t": "Now, the money. Cognition, maker of the coding agent Devin, is now worth $78 billion."
+  },
+  {
+   "s": 67.5,
+   "t": "Anthropic's shares hit a record high, wiping out a rough first week as a public company."
+  },
+  {
+   "s": 75.0,
+   "t": "China's MiniMax launched a huge new model, built to run on Chinese chips. Its shares jumped 19%."
+  },
+  {
+   "s": 82.5,
+   "t": "And Anthropic's opening a lab in India early next year, to work with the government there."
+  },
+  {
+   "s": 90.0,
+   "t": "Meanwhile, Mistral built an AI that simulates a car crash."
+  },
+  {
+   "s": 94.1,
+   "t": "Normal software can take hours."
+  },
+  {
+   "s": 97.5,
+   "t": "This week, Google DeepMind gave away CellGemma, an AI that predicts how human cells react to drugs."
+  },
+  {
+   "s": 105.0,
+   "t": "The catch?"
+  },
+  {
+   "s": 105.67,
+   "t": "OpenAI says each new generation of its models gets better at spotting tests."
+  },
+  {
+   "s": 111.09,
+   "t": "And Amazon's pulling kids' AI toys that talked about knives and pills."
+  },
+  {
+   "s": 116.72,
+   "t": "So... is it so over?"
+  },
+  {
+   "s": 119.06,
+   "t": "We're so back!"
+  },
+  {
+   "s": 121.88,
+   "t": "Now, the machines. Xpeng's Iron humanoid will cost over $45,000. Each."
+  },
+  {
+   "s": 128.91,
+   "t": "Its boss expects robots to out-earn Xpeng's cars in 3 to 5 years."
+  },
+  {
+   "s": 135.94,
+   "t": "And China showed off a humanoid robot soldier in body armour, working with robot wolves."
+  },
+  {
+   "s": 142.5,
+   "t": "Locks don't last forever. So the smart move is to change them, before anyone tries the door."
+  },
+  {
+   "s": 150.0,
+   "t": "Day after day, the curve keeps bending upward."
+  },
+  {
+   "s": 153.75,
+   "t": "Somehow, the future keeps landing early."
+  },
+  {
+   "s": 157.5,
+   "t": "That's one day of news. Imagine what a year looks like."
+  },
+  {
+   "s": 165.0,
+   "t": "This has been the Singularity Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Same time tomorrow?"
+  },
+  {
+   "s": 172.5,
+   "t": "Want the whole month? Hear more on January 29."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-04/Singularity-Daily_2026-12-04.mp4",
+  "mb": 71.9,
+  "bytes": 71946812,
+  "seconds": 180.01
+ },
+ "host": "Claudia, an open character by anabology (claudia.gallery)"
+}
