@@ -82,16 +82,14 @@
    "date": "2026-12-02",
    "sources": [
     {
-     "outlet": "The Guardian",
-     "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
-    },
-    {
      "outlet": "OpenAI",
      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
     },
     {
-     "outlet": "CISA",
-     "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+     "outlet": "The Guardian"
+    },
+    {
+     "outlet": "CISA"
     }
    ],
    "predictions": []
@@ -114,14 +112,17 @@
   {
    "id": "ncsc-y2k",
    "title": "UK cyber agency compares the encryption upgrade to Y2K",
-   "summary": "Ollie Whitehouse, CTO of the UK's National Cyber Security Centre, said the upgrade would be almost as significant as the Y2K drive, but that 'people should not worry about their bank account security'.",
+   "summary": "Ollie Whitehouse, CTO of the UK's National Cyber Security Centre, likened replacing today's encryption to fixing the millennium bug, and said targets to upgrade the most critical systems by 2031 'aren't optional'.",
    "chapter": "THE FALLOUT",
    "badge": null,
    "date": "2026-12-03",
    "sources": [
     {
-     "outlet": "The Guardian",
-     "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
+     "outlet": "Computer Weekly",
+     "url": "https://www.computerweekly.com/news/366655660/AI-discoveries-pose-national-security-threat-to-encryption-says-NCSC"
+    },
+    {
+     "outlet": "The Guardian"
     }
    ],
    "predictions": []
