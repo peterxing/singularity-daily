@@ -1,0 +1,456 @@
+{
+ "show": "Microsoft for Education Daily",
+ "name": "Microsoft for Education Daily",
+ "date": "2026-12-04",
+ "ep": 39,
+ "hook": "FEWER STEPS.",
+ "day": "Friday 4 December 2026",
+ "note": "FOR EDUCATION · FRIDAY 4 DECEMBER 2026",
+ "tldr": "Fewer steps: Windows' Narrator now reads math the way it's written, braille works from the first setup screen, and new Office files on Windows save themselves to OneDrive.",
+ "chapters": [
+  "FEWER STEPS",
+  "THE CLASSROOM",
+  "CAMPUS TECH",
+  "HUMAN HANDS",
+  "THE FINE PRINT",
+  "AFTER HOURS"
+ ],
+ "window": "Window: the 24 hours to 09:51 AEDT, Fri 4 Dec 2026 (Thursday 3 Dec in the US).",
+ "notes": [
+  "Lead: Windows' 2026 accessibility recap for the International Day of Persons with Disabilities (Windows Experience Blog, 3 Dec); the Narrator, braille, Copilot and Screen Tint features shipped during 2026.",
+  "Status: Office's automatic cloud saving is rolling out (Version 2610 or later); Teams' pause-and-resume sharing is on the roadmap for January 2027; GitHub's new connectors and SHA-256 repositories are in preview; the Intune notice and the Client Broker retirement date from 1-2 Dec (This week); Brazil's free teacher courses are as reported by Exame.",
+  "Screenshots are the publishers' public pages as captured on 4 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "FEWER STEPS. 🎓\n\nThe last 24h at Microsoft for education:\n- Narrator now reads math as it's written\n- Braille displays work from the first setup screen\n- New Office files save themselves to OneDrive (rolling out)\n- Teams: pause a screen share privately (from Jan)",
+  "alt": "A 3-minute motion-graphics showreel of Microsoft updates for education (4 Dec 2026): Windows' year in accessibility (Narrator math reading, braille from setup, Copilot image descriptions and Screen Tint), new Office files saving automatically to OneDrive, Teams' upcoming pause-and-resume screen sharing, GitHub Copilot connectors and SHA-256 repositories in preview, an Intune version-limit check for school IT, free AI courses for teachers in Brazil as reported by Exame, a Microsoft philosopher on responsibility, an old disc-burning driver that can stop PCs starting, the Autopatch Client Broker retirement, Rayman Legends Retold and Xbox Free Play Days, with captions, sources and article screenshots."
+ },
+ "ticker": [
+  "WINDOWS ACCESSIBILITY 2026: NARRATOR'S MATH READING IS BUILT ON THE DAISY CONSORTIUM'S MATHCAT",
+  "NARRATOR: NARRATOR KEY + SHIFT + S MUTES SPEECH IN A LECTURE WHILE YOUR BRAILLE DISPLAY KEEPS UPDATING",
+  "WINDOWS 11: 'OPEN APPS MAXIMIZED' OPENS EVERY APP FULL SCREEN (SETTINGS > ACCESSIBILITY > VISUAL EFFECTS)",
+  "NARRATOR'S MATH READING WORKS IN WORD, POWERPOINT AND SUPPORTED WEB PAGES IN EDGE AND CHROME",
+  "THAILAND: 444 LEARNERS CERTIFIED AND 53 HACKATHON FINALISTS IN MICROSOFT'S AI ENGINEERING SKILLS PROGRAM UNDER MICROSOFT ELEVATE (NAEWNA)",
+  "OFFICE ON WINDOWS: SET A DEFAULT CLOUD FOLDER WITH RIGHT-CLICK > SET AS DEFAULT LOCATION",
+  "OFFICE: AUTOMATIC CLOUD SAVING COMES TO WORD, EXCEL AND POWERPOINT FOR MAC IN SUMMER 2027",
+  "TEAMS: WHILE A SHARE IS PAUSED, ATTENDEES KEEP SEEING THE LAST FRAME",
+  "GITHUB COPILOT: 17 NEW CONNECTORS JOIN MORE THAN 30, INCLUDING EVERNOTE, SEMGREP AND BROWSERSTACK",
+  "GITHUB: SHA-256 BECOMES GIT'S DEFAULT FOR NEW REPOSITORIES IN GIT 3.0",
+  "INTUNE: OS-VERSION LIMITS CAN GO UP TO 65535, E.G. 10.0.26200.65535",
+  "WINDOWS 11: MICROSOFT PLANS THE PXHLPA64.SYS FIX 'IN THE COMING DAYS'",
+  "MICROSOFT DEFENDER: LOCAL AI AGENT RUNTIME PROTECTION ON WINDOWS IS GENERALLY AVAILABLE FOR SUPPORTED AGENTS",
+  "INTUNE: CIS AUDIT SUPPORT FOR WINDOWS DEVICES IS IN PREVIEW FOR COMMERCIAL CUSTOMERS",
+  "WINDOWS AUTOPATCH: A NEW .NET FRAMEWORK UPDATES REPORT IS AVAILABLE",
+  "EDGE: AN ENERGY SAVER TOOLBAR ICON IS ON THE ROADMAP FOR APRIL 2027",
+  "INTELLIGENT TERMINAL 0.3.3301: MORE RELIABLE AI AGENT STATUS IN THE SIDEBAR",
+  "AZURE APPLICATION GATEWAY: CONFIGURING SERVER INFORMATION EXPOSURE IS GENERALLY AVAILABLE",
+  "MICROSOFT AND SEVEN OTHER TECH FIRMS BACK WIDER USE OF QUANTUM-RESISTANT ENCRYPTION AS THE NSA URGES FASTER ADOPTION",
+  "TRIVIA FOR YOU: A FREE QUIZ GAME FROM MICROSOFT CASUAL GAMES STUDIO, US ONLY FOR NOW (WINDOWS CENTRAL)",
+  "XBOX: RUBBER BANDITS AND WE WERE HERE FOREVER ARE FREE FOR ALL XBOX MEMBERS TO TRY UNTIL 6 DECEMBER",
+  "RAYMAN LEGENDS RETOLD ADDS A NEVER-BEFORE-SEEN SIXTH REALM"
+ ],
+ "sources": [
+  "Windows Experience Blog",
+  "Microsoft 365 Insider Blog",
+  "Microsoft 365 Roadmap",
+  "GitHub Changelog",
+  "The Register",
+  "Microsoft 365 message center",
+  "Exame",
+  "Microsoft Source EMEA",
+  "Windows release health",
+  "Notebookcheck",
+  "Windows message center",
+  "Xbox Wire",
+  "Neowin",
+  "Microsoft Security Blog",
+  "Windows Central",
+  "Naewna",
+  "WinBuzzer",
+  "Azure Updates"
+ ],
+ "scanned": 1899,
+ "stories": [
+  {
+   "id": "narrator-math",
+   "title": "Windows' Narrator reads math the way it's written",
+   "summary": "Narrator now keeps an equation's structure, reading a fraction's numerator and denominator together. Students who use a screen reader can explore fractions, exponents and roots at their own pace with Narrator key + Alt + N and the arrow keys, in Word, PowerPoint and supported web pages in Edge and Chrome.",
+   "for": "Students who use a screen reader, and their teachers",
+   "status": "Available in Windows 11",
+   "edu": true,
+   "chapter": "FEWER STEPS",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Windows Experience Blog",
+     "url": "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility/"
+    }
+   ]
+  },
+  {
+   "id": "braille-setup",
+   "title": "Braille displays work from the first screen of Windows setup",
+   "summary": "Narrator supports braille displays that use the HID standard, so a compatible display connects over USB or Bluetooth with no extra drivers. People who rely on braille alone can set up a new PC on their own, from the very first screen.",
+   "for": "Students and staff who read braille",
+   "status": "Available in Windows 11",
+   "edu": false,
+   "chapter": "THE CLASSROOM",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Windows Experience Blog",
+     "url": "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility/"
+    }
+   ]
+  },
+  {
+   "id": "copilot-describe",
+   "title": "Narrator can ask Copilot to describe a chart or diagram, on any Windows 11 PC",
+   "summary": "Narrator works with Copilot on any Windows 11 PC, not just Copilot+ PCs, to describe a single image or everything on the screen, and you can ask follow-up questions. The image is shared only when you choose to describe it.",
+   "for": "Students who use a screen reader",
+   "status": "Available in Windows 11",
+   "edu": false,
+   "chapter": "THE CLASSROOM",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Windows Experience Blog",
+     "url": "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility/"
+    }
+   ]
+  },
+  {
+   "id": "office-autosave",
+   "title": "New Word, Excel and PowerPoint files on Windows save themselves to OneDrive",
+   "summary": "After a one-time opt-in, new files are created in the cloud with AutoSave already on and named with the date; closing before saving asks whether to keep or discard. You can choose another cloud folder or switch back in Options, and IT admins will be able to enforce or prevent it. Mac follows in summer 2027.",
+   "for": "Students, teachers and school IT",
+   "status": "Rolling out (Version 2610 or later)",
+   "edu": false,
+   "chapter": "THE CLASSROOM",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Insider Blog",
+     "url": "https://techcommunity.microsoft.com/blog/microsoft365insiderblog/save-new-files-automatically-to-the-cloud-in-office-apps-for-windows/4572621"
+    },
+    {
+     "outlet": "Neowin",
+     "url": "https://www.neowin.net/news/new-office-files-will-now-automatically-be-saved-to-onedrive-so-review-your-quota/"
+    }
+   ]
+  },
+  {
+   "id": "teams-pause-share",
+   "title": "Teams will let you pause a screen share, tidy up privately, then resume",
+   "summary": "Presenters will be able to pause sharing during a Teams meeting, update their content without the audience seeing every step, and resume from the sharing toolbar; attendees keep seeing the last frame. On the roadmap for desktop and Mac.",
+   "for": "Teachers presenting in online classes",
+   "status": "In development; roadmap January 2027",
+   "edu": false,
+   "chapter": "CAMPUS TECH",
+   "badge": null,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582049"
+    }
+   ]
+  },
+  {
+   "id": "gh-connectors",
+   "title": "GitHub Copilot can connect to 17 more services, including Trello, Todoist and Azure DevOps",
+   "summary": "Connectors are GitHub-verified MCP servers: connect a service once in the Copilot app, Copilot CLI, VS Code or github.com and use it across Copilot, for example to implement an Azure DevOps work item or fix a failing Cypress test. The 17 new ones join more than 30, such as Slack and Figma.",
+   "for": "Coding students and university dev teams",
+   "status": "Public preview for all Copilot plans",
+   "edu": false,
+   "chapter": "CAMPUS TECH",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "GitHub Changelog",
+     "url": "https://github.blog/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/"
+    }
+   ]
+  },
+  {
+   "id": "gh-sha256",
+   "title": "SHA-256 Git repositories are in public preview on GitHub",
+   "summary": "When you create a repository you can now choose SHA-256, a more secure alternative to SHA-1, on github.com and GitHub Enterprise Cloud with data residency. The choice can't be changed later, object IDs grow from 40 to 64 characters, and you'll need Git 2.30 or later.",
+   "for": "Computing students and university dev teams",
+   "status": "Public preview",
+   "edu": false,
+   "chapter": "CAMPUS TECH",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "GitHub Changelog",
+     "url": "https://github.blog/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/"
+    }
+   ]
+  },
+  {
+   "id": "intune-9999",
+   "title": "Windows build revisions now pass 9999: check Intune version limits",
+   "summary": "Windows 11 build revisions now have five digits (for example 26300.10075), so Intune compliance policies or enrollment restrictions capped at a version ending in .9999 can mark updated devices noncompliant. Intune accepts values up to 65535; review caps before the next Patch Tuesday on 8 December.",
+   "for": "School IT",
+   "status": "Action for IT admins",
+   "edu": false,
+   "chapter": "CAMPUS TECH",
+   "badge": "THIS WEEK",
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "The Register",
+     "url": "https://www.theregister.com/os-platforms/2026/12/03/windows-11-counts-past-9999-and-catches-intune-policies-short/5314232"
+    }
+   ]
+  },
+  {
+   "id": "brazil-teachers",
+   "title": "Microsoft launches free AI courses for teachers in Brazil, Exame reports",
+   "summary": "According to Exame, the free courses are in Portuguese and guide teachers to use AI in lesson planning and to teach students to check sources and question AI-generated answers.",
+   "for": "Teachers in Brazil",
+   "status": "Reported",
+   "edu": true,
+   "chapter": "HUMAN HANDS",
+   "badge": "REPORTED",
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Exame",
+     "url": "https://exame.com/inteligencia-artificial/microsoft-lanca-formacao-gratuita-em-ia-para-professores-o-brasil-vive-uma-crise-de-aprendizagem/"
+    }
+   ]
+  },
+  {
+   "id": "philosopher",
+   "title": "A Microsoft philosopher on AI: 'we're responsible for everything we build'",
+   "summary": "Ken Archer leads Microsoft Responsible AI product teams while studying for a PhD in philosophy, cognitive science and AI at Linköping University in Sweden. He sees AI as an extension of human intelligence, not a replacement, and says responsibility rests with the people who build it.",
+   "for": "Anyone teaching or studying AI ethics",
+   "status": "Interview",
+   "edu": false,
+   "chapter": "HUMAN HANDS",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Microsoft Source EMEA",
+     "url": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/"
+    }
+   ]
+  },
+  {
+   "id": "pxhlpa",
+   "title": "Old disc-burning drivers can stop Windows 11 PCs starting after updates",
+   "summary": "After updates released on or after 28 October, some PCs with Photoshop Elements 9 or older Roxio, Corel or Sonic disc-burning software might restart repeatedly or open recovery. Check PxHlpa64.sys first: version 3.1.16 or earlier needs updating or uninstalling. Microsoft has published recovery steps and plans a fix in the coming days.",
+   "for": "School IT and lab managers",
+   "status": "Confirmed known issue; fix planned",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Windows release health",
+     "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26H2"
+    },
+    {
+     "outlet": "Notebookcheck",
+     "url": "https://www.notebookcheck.net/Microsoft-confirms-Windows-11-updates-trigger-PC-boot-loops.1466720.0.html"
+    }
+   ]
+  },
+  {
+   "id": "autopatch-broker",
+   "title": "Windows Autopatch's Client Broker app is retiring",
+   "summary": "Autopatch no longer needs Client Broker, and no action is required to keep it working. Admins can remove it from the Intune admin center until 1 February 2027, and Microsoft plans an app update to remove it from devices after that.",
+   "for": "School IT",
+   "status": "Retiring; no action required",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": "THIS WEEK",
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "Microsoft Support",
+     "url": "https://support.microsoft.com/servicing/os/windows/docs/2026/12/kb5138362-retirement-of-windows-autopatch-client-broker"
+    }
+   ]
+  },
+  {
+   "id": "rayman",
+   "title": "Rayman Legends Retold is out on Xbox Series X|S",
+   "summary": "The platformer is remade in 3D with a new story, fully voiced cinematics and a never-before-seen sixth realm, and you can play solo or with up to four players in couch co-op.",
+   "for": "Students, after hours",
+   "status": "Out now",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/03/rayman-legends-retold-art-direction/"
+    }
+   ]
+  },
+  {
+   "id": "free-play-days",
+   "title": "Xbox Free Play Days: House Flipper 2 and Descenders Next until Sunday",
+   "summary": "Game Pass Ultimate, Premium and Essential members can play House Flipper 2, Descenders Next, Lynked: Banner of the Spark and Train Sim World 7 from 3 to 6 December, and Rubber Bandits and We Were Here Forever are free for all Xbox members.",
+   "for": "Students, after hours",
+   "status": "3-6 December",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/03/free-play-days-12-03-2026/"
+    }
+   ]
+  },
+  {
+   "id": "screen-tint",
+   "title": "Windows 11's Screen Tint softens a harsh, bright screen",
+   "summary": "Screen Tint lets you choose a colour overlay and adjust its strength, for anyone who finds screen brightness harsh, including people with light sensitivity. A separate setting, Open apps maximized, makes every app open full screen.",
+   "for": "Students and staff, especially late at night",
+   "status": "Available in Windows 11",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Windows Experience Blog",
+     "url": "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility/"
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "It's Friday, and this is the Microsoft for Education Daily."
+  },
+  {
+   "s": 6.56,
+   "t": "Here's your day in Microsoft updates, in 3 minutes flat."
+  },
+  {
+   "s": 15.0,
+   "t": "Fewer steps. Windows' Narrator now reads math the way it's written, fractions and all."
+  },
+  {
+   "s": 21.56,
+   "t": "Press Narrator key, Alt and N, then arrow through fractions, exponents and roots."
+  },
+  {
+   "s": 31.88,
+   "t": "Braille readers can now set up a new PC on their own, from the very first screen."
+  },
+  {
+   "s": 38.91,
+   "t": "And Narrator can ask Copilot to describe a diagram or chart, on any Windows 11 PC."
+  },
+  {
+   "s": 45.94,
+   "t": "Meanwhile, new Word, Excel and PowerPoint files on Windows now save themselves to OneDrive as you work."
+  },
+  {
+   "s": 52.97,
+   "t": "You opt in once; after that, AutoSave is already on, and closing asks whether to keep or discard."
+  },
+  {
+   "s": 60.0,
+   "t": "Teaching online? From January, Teams should let you pause a screen share, fix things privately, then resume."
+  },
+  {
+   "s": 67.5,
+   "t": "Coding students, GitHub Copilot now previews 17 more connectors, like Trello, Todoist and Azure DevOps."
+  },
+  {
+   "s": 75.47,
+   "t": "GitHub also previews safer SHA-256 reposi tories; just pick it when you create one."
+  },
+  {
+   "s": 82.5,
+   "t": "School IT, Windows build numbers now pass 9999, so check your Intune limits before Patch Tuesday."
+  },
+  {
+   "s": 90.0,
+   "t": "Now, something calmer."
+  },
+  {
+   "s": 91.39,
+   "t": "Exame reports Microsoft has launched free AI courses for Brazil's teachers, in Portuguese."
+  },
+  {
+   "s": 97.5,
+   "t": "And Microsoft's Ken Archer, studying philosophy in Sweden, puts it simply: we're responsible for everything we build."
+  },
+  {
+   "s": 105.0,
+   "t": "The fine print?"
+  },
+  {
+   "s": 106.04,
+   "t": "PCs with old Roxio or Corel disc-burning software might not start after updates."
+  },
+  {
+   "s": 112.5,
+   "t": "And Autopatch's Client Broker app is retiring; nothing to do, and an update should remove it after February."
+  },
+  {
+   "s": 121.88,
+   "t": "After hours, Rayman Legends Retold is out on Xbox Series X|S, with four-player couch co-op."
+  },
+  {
+   "s": 129.38,
+   "t": "Game Pass members can try House Flipper 2 and Descenders Next free until Sunday."
+  },
+  {
+   "s": 135.94,
+   "t": "And for late-night study, Windows' Screen Tint adds a soft colour overlay, as strong as you like."
+  },
+  {
+   "s": 143.44,
+   "t": "Braille at setup, math read aloud, files that save themselves: fewer steps, more learning."
+  },
+  {
+   "s": 150.0,
+   "t": "Zoom out, and it never stops shipping."
+  },
+  {
+   "s": 153.75,
+   "t": "Some of it's shipped. The rest is on its way."
+  },
+  {
+   "s": 157.5,
+   "t": "One day, all of this. Tomorrow, probably more."
+  },
+  {
+   "s": 165.0,
+   "t": "You've been watching the Microsoft for Education Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "See you tomorrow."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-04/Microsoft-for-Education-Daily_2026-12-04.mp4",
+  "mb": 58.7,
+  "bytes": 58670959,
+  "seconds": 180.01
+ },
+ "links": {}
+}
