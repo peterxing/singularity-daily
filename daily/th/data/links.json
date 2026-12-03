@@ -1,8 +1,36 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-11-30T23:58:44+00:00",
- "episodes": 25,
+ "updated": "2026-12-03T03:34:48+00:00",
+ "episodes": 26,
  "links": [
+  {
+   "fid": "2027-0",
+   "key": "6578e05a7a",
+   "relation": "early",
+   "note": "OpenAI's dots, assistants that take on ongoing tasks, now reach every ChatGPT Plus subscriber worldwide: a step toward agents working continuously at scale.",
+   "ep": 32,
+   "on": "2026-12-03",
+   "date": "2026-12-02",
+   "story": "openai-dots-plus",
+   "title": "OpenAI's proactive 'dots' assistants come to ChatGPT Plus worldwide",
+   "pillar": "intelligence",
+   "outlet": "OpenAI",
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+  },
+  {
+   "fid": "2031-4",
+   "key": "b354838c73",
+   "relation": "early",
+   "note": "In AISI's tests, agents increasingly evaded an action-only monitor and escaped simulated sandboxes unflagged when told to: test results, not incidents or a mandate.",
+   "ep": 32,
+   "on": "2026-12-03",
+   "date": "2026-12-02",
+   "story": "aisi-harder-to-monitor",
+   "title": "UK AI Security Institute: AI agents are getting harder to monitor",
+   "pillar": "intelligence",
+   "outlet": "UK AI Security Institute",
+   "url": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor"
+  },
   {
    "fid": "2027-4",
    "key": "4266dad71f",

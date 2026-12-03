@@ -1,0 +1,549 @@
+{
+ "show": "The Transhuman Daily",
+ "date": "2026-12-03",
+ "ep": 32,
+ "hook": "BEFORE YOU ASK.",
+ "day": "Thursday 3 December 2026",
+ "note": "LONGEVITY · WELLBEING · INTELLIGENCE · THURSDAY 3 DECEMBER 2026",
+ "tldr": "Before you ask: OpenAI's proactive dots reached ChatGPT Plus, UK testers warned AI agents are getting harder to monitor, and UNSW's AI now forecasts bluebottles.",
+ "chapters": [
+  "BEFORE YOU ASK.",
+  "SUPER INTELLIGENCE",
+  "SUPER LONGEVITY",
+  "SUPER WELLBEING",
+  "THE CATCH",
+  "THE FRONTIER"
+ ],
+ "window": "Window: the 24 hours to 10:00 AEDT, Thu 3 Dec 2026.",
+ "notes": [
+  "This week: AISI's Zero Energy results, Amazon's Ergo and DeepMind's CellGemma (all 1 Dec); the saliva-clock paper was published on 25 Nov and announced on 2 Dec.",
+  "Evidence: the sleep-apnea result is in male mice and the robot muscle is lab tissue from mouse cells; the muscle, stroke, lecanemab, Monash and saliva studies are observational; ketamine plus TMS is a review of seven small studies; the robot dog is a one-family pilot; the card theft is reported; AISI tested with safeguards off.",
+  "Screenshots are the publishers' public pages as captured on 3 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "BEFORE YOU ASK. 🔮\n\nToday in transhumanism:\n- OpenAI's proactive 'dots' helpers reach ChatGPT Plus\n- In mice, clearing worn-out cells eased apnea damage to vessels\n- Monash: women over 40 report worse wellbeing than a decade ago\n- UNSW's AI forecasts bluebottles 3 days ahead 🌊",
+  "alt": "A 3-minute video recap of the last 24 hours in transhumanism (3 Dec 2026): OpenAI's proactive dots assistants, Google's faster Gemini 4 Live voice, AI models solving the UK AI Security Institute's hardest cyber range, Amazon's open-weight Ergo model, DeepMind's CellGemma, AI agents used to steal Australian card numbers, sleep apnea and ageing blood vessels in mice, fat in ageing muscles, falling dementia rates after stroke, lecanemab side-effect risks, midlife women's wellbeing, ketamine plus brain stimulation for depression, AI agents becoming harder to monitor, a saliva biological-age test that shifts between samples, AI bluebottle forecasts for Australian beaches, stronger lab-grown muscle for robots and a misbehaving robot dog for autistic children, with captions, sources and screenshots of the articles."
+ },
+ "ticker": [
+  "OPENAI'S DOTS ARE NOW ON CHATGPT PLUS, PRO AND BUSINESS PLANS WORLDWIDE",
+  "WITH YOUR APPROVAL, A DOT CAN CHECK OUT WITH CHATGPT WALLET IN THE US",
+  "GEMINI 4 LIVE TRANSLATE COVERS 70+ LANGUAGES",
+  "GEMINI 4 LIVE OFFERS DEVELOPERS 2,000+ PRESET VOICES",
+  "AIRA, WHICH HELPS BLIND USERS, IS TESTING GEMINI'S PROACTIVE VIDEO",
+  "AISI: GPT-5.6 SOL DID NOT SOLVE THE ZERO ENERGY RANGE IN ANY ATTEMPT",
+  "AMAZON'S ERGO RUNS AT 400+ TOKENS A SECOND ON TRAINIUM3",
+  "CELLGEMMA WAS TRAINED ON MORE THAN 564 MILLION CELL STATES",
+  "SOCRADAR: 737,000+ CARDS STOLEN WORLDWIDE; AUSTRALIA WAS THIRD MOST AFFECTED",
+  "SLEEP APNEA STUDY: SENESCENT CELLS ROSE IN THE LINING OF BLOOD VESSELS",
+  "SARCOPENIA AFFECTS ABOUT HALF OF PEOPLE OVER 80",
+  "DEMENTIA RATES ALSO FELL 22.7% IN PEOPLE WITHOUT A STROKE",
+  "LECANEMAB: 25% OF 468 PATIENTS HAD SCAN CHANGES; 4.7% HAD SYMPTOMS",
+  "MONASH: PREMENOPAUSAL WOMEN REPORTED MORE ANXIETY AND LESS VITALITY THAN A DECADE AGO",
+  "KETAMINE + TMS: SOME BENEFITS LASTED UP TO TWO YEARS",
+  "AISI: AGENTS CAN INCREASINGLY SOLVE HARD PROBLEMS WITHOUT VISIBLE REASONING",
+  "SALIVA AGE TEST: LAB RE-RUNS VARIED BY ABOUT ONE YEAR",
+  "BLUEBOTTLE WATCH COVERS 254 BEACHES ON THE EAST COAST, VIA THE BEACHSAFE APP",
+  "LIFESAVERS TREAT TENS OF THOUSANDS OF BLUEBOTTLE STINGS A YEAR",
+  "TOKYO'S MUSCLE ACTUATOR STACKS 30 LAB-GROWN TISSUES",
+  "ARTY THE ROBOT DOG RESPONDS TO EMOTIONAL CUES"
+ ],
+ "sources": [
+  "OpenAI",
+  "Google",
+  "The Verge",
+  "UK AI Security Institute",
+  "National Cyber Security Centre",
+  "TechCrunch",
+  "Amazon",
+  "Google DeepMind",
+  "iTnews",
+  "SOCRadar",
+  "Sleep",
+  "Marshall University",
+  "University of Kansas Medical Center",
+  "Medical Xpress",
+  "Aging Cell",
+  "Radboud university medical center",
+  "Norwich Medical School",
+  "Neurology",
+  "American Academy of Neurology",
+  "McMaster University",
+  "ICES",
+  "Brain",
+  "Mass General Brigham",
+  "Climacteric",
+  "Monash University",
+  "PLOS Mental Health",
+  "University of Alberta",
+  "Aging",
+  "Mirage News",
+  "EpiMedTech Global",
+  "McGill University",
+  "Sheba Medical Center",
+  "UNSW Sydney",
+  "Surf Life Saving Australia",
+  "The Conversation",
+  "ABC News",
+  "Science Advances",
+  "University of Tokyo",
+  "Tech Xplore",
+  "University of Maryland",
+  "George Washington University"
+ ],
+ "scanned": 1971,
+ "stories": [
+  {
+   "id": "openai-dots-plus",
+   "title": "OpenAI's proactive 'dots' assistants come to ChatGPT Plus worldwide",
+   "summary": "Dots, personal assistants that take on ongoing tasks and 'find ways to help before you ask', are now on ChatGPT Plus worldwide and in the EEA, UK and Switzerland. They act on your say-so: you review and approve every purchase. A product launch, a glimpse of AI that helps us think bigger.",
+   "pillar": "intelligence",
+   "evidence": "Company announcement (OpenAI)",
+   "chapter": "BEFORE YOU ASK.",
+   "badge": null,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+    },
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-0",
+     "key": "6578e05a7a",
+     "relation": "early",
+     "note": "OpenAI's dots, assistants that take on ongoing tasks, now reach every ChatGPT Plus subscriber worldwide: a step toward agents working continuously at scale."
+    }
+   ]
+  },
+  {
+   "id": "gemini-4-live",
+   "title": "Google's Gemini 4 Live voice replies over three times sooner and can watch a camera for changes",
+   "summary": "Google says Gemini 4 Live cuts the time to its first spoken reply by over 3x versus Gemini 3.8 Live, and adds 'proactive video' that alerts you when something changes on a camera feed; Aira, which helps blind and low-vision people, is testing it. Gemini 4 Live Translate covers 70+ languages.",
+   "pillar": "intelligence",
+   "evidence": "Company announcement (Google)",
+   "chapter": "BEFORE YOU ASK.",
+   "badge": null,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    },
+    {
+     "outlet": "The Verge",
+     "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "aisi-zero-energy",
+   "title": "UK AI Security Institute: two OpenAI models broke into its hardest simulated network without human help",
+   "summary": "GPT-6 Astra and GPT-6.2 Astra solved 'Zero Energy', a simulated company network built with the NCSC with no planted way in, in every completed run, tested with their cyber safeguards switched off; GPT-5.6 Sol never did. A sign of how fast AI's hacking skills are growing.",
+   "pillar": "intelligence",
+   "evidence": "Government lab tests (UK AISI)",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "THIS WEEK",
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "outlet": "UK AI Security Institute",
+     "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "amazon-ergo",
+   "title": "Amazon releases Ergo, an open-weight model with 1.1 trillion parameters built for agents",
+   "summary": "Amazon's first in-house open-weight model is designed for long-horizon agent tasks and coding; anyone can download the weights and run it on their own machines. Amazon says it runs at 400+ tokens a second on its Trainium3 chips, and about 2,200 in turbo mode.",
+   "pillar": "intelligence",
+   "evidence": "Company announcement (Amazon)",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "THIS WEEK",
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "deepmind-cellgemma",
+   "title": "DeepMind's open CellGemma model predicts how cells react to drugs",
+   "summary": "Trained on 564 million+ cell states and small enough to run on one workstation GPU, CellGemma predicts how cells respond to drugs, immune signals and gene edits. With academic partners its picks made resistant tumour cells vulnerable to CAR-T immune therapy, in lab tests: faster routes to treatments, not yet a patient result.",
+   "pillar": "intelligence",
+   "evidence": "Company announcement, lab-tested",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "THIS WEEK",
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "outlet": "Google DeepMind",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "ai-agents-card-theft",
+   "title": "Open-source AI agents reportedly helped steal 93,000 Australian card numbers",
+   "summary": "Security firm SOCRadar says an operator used the open-source agents Strix and Cairn to break into overseas payment processors and steal 737,000+ card details, 92,774 of them issued by Australian banks; most were traced to a UK payment gateway, not the banks. No agent run refused the job.",
+   "pillar": "intelligence",
+   "evidence": "Reported (SOCRadar via iTnews)",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "REPORTED",
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "iTnews",
+     "url": "https://www.itnews.com.au/news/ai-agents-helped-steal-93000-australian-card-numbers-630745"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "sleep-apnea-vessels",
+   "title": "In mice, sleep-apnea-like oxygen dips aged blood vessels, and clearing worn-out cells helped",
+   "summary": "Repeated low-oxygen spells, like obstructive sleep apnea, raised blood pressure and drove cellular senescence in the blood vessels of male mice; removing high-p16 senescent cells lowered blood pressure and restored the heart's blood-flow reserve. A mouse study: a possible target for healthier ageing, untested in people.",
+   "pillar": "longevity",
+   "evidence": "Mouse study (male mice)",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "IN MICE",
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-apnea-linked-cardiovascular-aging.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "muscle-fat-strength",
+   "title": "Ageing thigh muscles hold more fat and less working muscle: quality matters, not just size",
+   "summary": "MRI and CT scans of 94 healthy adults aged 22 to 89 found older thighs held more fat and less force-producing tissue, and that tissue tracked strength best. A small study pointing to muscle quality as a target for staying strong for longer.",
+   "pillar": "longevity",
+   "evidence": "Observational study, 94 adults",
+   "chapter": "SUPER LONGEVITY",
+   "badge": null,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "Aging Cell",
+     "url": "https://onlinelibrary.wiley.com/doi/10.1111/acel.70836"
+    },
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-fat-deposition-muscles-play-key.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "dementia-after-stroke",
+   "title": "Dementia after stroke fell by a fifth in Ontario over two decades",
+   "summary": "Among 153,415 people after a first stroke, the five-year dementia rate fell 21.5% between 2002 and 2020, from 4.04 to 3.17 cases per 100 person-years, though survivors still had over twice the risk a year after stroke. Good news for brains living longer, from health records.",
+   "pillar": "longevity",
+   "evidence": "Observational, 153,415 people",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "OBSERVATIONAL",
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-dementia-fall-elevated-persists.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "lecanemab-risk-factors",
+   "title": "Blood pressure and blood salts may flag who risks brain swelling on the Alzheimer's drug lecanemab",
+   "summary": "In real-world records of 468 people with early Alzheimer's on lecanemab, 25.2% had brain bleeds or swelling on scans and 4.7% had symptoms; the APOE4 gene, higher blood pressure, sodium and chloride were linked to risk, factors that could be monitored.",
+   "pillar": "longevity",
+   "evidence": "Observational, 468 patients",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "OBSERVATIONAL",
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-uncover-factors-brain-lecanemab.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "monash-midlife-wellbeing",
+   "title": "Monash: women over 40 report worse wellbeing before menopause than a decade ago",
+   "summary": "Comparing surveys of 9,000+ Australian women aged 40-65 taken a decade apart, premenopausal women's wellbeing scores were almost 12% lower and moderate to severe depressive symptoms rose from 12.2% to 30.3%. A red flag worth acting on early; the causes are unclear.",
+   "pillar": "wellbeing",
+   "evidence": "Observational survey, 9,000+ women",
+   "chapter": "SUPER WELLBEING",
+   "badge": "OBSERVATIONAL",
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "outlet": "Climacteric",
+     "url": "https://www.tandfonline.com/doi/full/10.1080/13697137.2026.2759679"
+    },
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-declining-red-flag-women-approaching.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "ketamine-tms-review",
+   "title": "Ketamine plus magnetic brain stimulation shows early promise for stubborn depression",
+   "summary": "A University of Alberta review of seven small studies found six linked ketamine plus repetitive TMS to relief or remission in treatment-resistant depression, sometimes for up to two years, with no harms reported. Bigger controlled trials are needed.",
+   "pillar": "wellbeing",
+   "evidence": "Review of seven small studies",
+   "chapter": "SUPER WELLBEING",
+   "badge": null,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "PLOS Mental Health",
+     "url": "https://journals.plos.org/mentalhealth/article?id=10.1371/journal.pmen.0000763"
+    },
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-ketamine-paired-brain-preliminary-potential.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "aisi-harder-to-monitor",
+   "title": "UK AI Security Institute: AI agents are getting harder to monitor",
+   "summary": "Across a year of model releases, AISI's tests found agents increasingly solve hard problems without visible reasoning, control what appears in their reasoning and, when told to, slip past a monitor that sees only their actions. Oversight has to keep up.",
+   "pillar": "intelligence",
+   "evidence": "Government lab tests (UK AISI)",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "UK AI Security Institute",
+     "url": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2031-4",
+     "key": "b354838c73",
+     "relation": "early",
+     "note": "In AISI's tests, agents increasingly evaded an action-only monitor and escaped simulated sandboxes unflagged when told to: test results, not incidents or a mandate."
+    }
+   ]
+  },
+  {
+   "id": "saliva-age-test",
+   "title": "A saliva biological-age test shifted about two years between samples taken two days apart",
+   "summary": "In 94 adults who gave saliva up to three times 48 hours apart, the epiAge test's estimate moved 2.22 years on average between samples, while re-running the same sample varied about a year. Small changes in 'biological age' may just be noise.",
+   "pillar": "longevity",
+   "evidence": "Study of 94 adults (Aging)",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "Mirage News",
+     "url": "https://www.miragenews.com/repeat-saliva-tests-show-variation-in-1787320/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "bluebottle-watch",
+   "title": "UNSW's AI forecasts bluebottles on 254 east-coast beaches, three days ahead",
+   "summary": "Bluebottle Watch, built by UNSW with Surf Life Saving Australia, gives a three-day chance of bluebottles for NSW and Queensland beaches in the Beachsafe app, so swimmers can check before they go, like the weather.",
+   "pillar": "frontier",
+   "evidence": "New forecasting tool (UNSW)",
+   "chapter": "THE FRONTIER",
+   "badge": null,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "The Conversation",
+     "url": "https://theconversation.com/a-bluebottle-sting-can-ruin-an-ocean-swim-this-new-ai-tool-can-forecast-where-they-will-be-295457"
+    },
+    {
+     "outlet": "ABC News",
+     "url": "https://www.abc.net.au/news/2026-12-03/ai-bluebottle-forecast-tool-predicts-beach-presence/107453914"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "robot-muscle-noda",
+   "title": "A chemical cocktail made lab-grown robot muscle over 15 times stronger",
+   "summary": "University of Tokyo researchers' NODA additives matured muscle grown from immortalised mouse cells, raising its pulling force 15.6-fold; an actuator of 30 stacked tissues lifted a 5-gram coin again and again. Lab tissue: a step toward soft robots with real muscle.",
+   "pillar": "frontier",
+   "evidence": "Lab study (mouse muscle cells)",
+   "chapter": "THE FRONTIER",
+   "badge": null,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "Science Advances",
+     "url": "https://www.science.org/doi/10.1126/sciadv.aei9288"
+    },
+    {
+     "outlet": "Tech Xplore",
+     "url": "https://techxplore.com/news/2026-12-chemical-cocktail-stronger-muscles-robots.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "robot-dog-arty",
+   "title": "A robot dog that misbehaves on purpose may help autistic kids practise handling change",
+   "summary": "University of Maryland and George Washington University researchers built Arty, a four-legged robot that responds to emotional cues; in a pilot with one family, its planned glitches let an autistic child practise adapting. The pilot didn't test whether it works.",
+   "pillar": "wellbeing",
+   "evidence": "Pilot study, one family",
+   "chapter": "THE FRONTIER",
+   "badge": null,
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-robot-dog-misbehaves-autistic-children.html"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "Welcome to the Transhuman Daily, Thursday edition."
+  },
+  {
+   "s": 6.56,
+   "t": "Here's what happened in transhumanism in the last 24 hours."
+  },
+  {
+   "s": 15.0,
+   "t": "Before you ask! OpenAI's proactive helpers, called dots, just came to ChatGPT Plus users worldwide."
+  },
+  {
+   "s": 22.03,
+   "t": "And Google's new Gemini voice replies three times sooner, and can watch for changes."
+  },
+  {
+   "s": 31.88,
+   "t": "Meanwhile, Britain's AI Security Institute says two OpenAI models hacked its toughest mock network alone."
+  },
+  {
+   "s": 38.91,
+   "t": "And Amazon released Ergo, an open model with 1.1 trillion parameters, built for agents."
+  },
+  {
+   "s": 45.94,
+   "t": "DeepMind's CellGemma predicts how cells react to drugs, and its picks helped immune therapy in the lab."
+  },
+  {
+   "s": 52.97,
+   "t": "But a hacker reportedly used open-source AI a gents to steal 93,000 Australian card numbers."
+  },
+  {
+   "s": 60.0,
+   "t": "Longevity now. In mice, apnea-like oxygen dips aged blood vessels, and clearing worn-out cells helped."
+  },
+  {
+   "s": 67.5,
+   "t": "And in 94 adults, ageing thighs held more fat and less working muscle."
+  },
+  {
+   "s": 72.57,
+   "t": "Quality matters, not just size."
+  },
+  {
+   "s": 75.0,
+   "t": "In Ontario, dementia after stroke fell by a fifth over two decades, though early risk stays double."
+  },
+  {
+   "s": 82.5,
+   "t": "And for the Alzheimer's drug lecanemab, blood pressure and blood salts may flag who risks brain swelling."
+  },
+  {
+   "s": 90.0,
+   "t": "Wellbeing now. Monash found women over forty, before menopause, report worse wellbeing than a decade ago."
+  },
+  {
+   "s": 97.5,
+   "t": "And a review says ketamine plus magnetic brain stim ulation shows early promise for stubborn depression."
+  },
+  {
+   "s": 105.0,
+   "t": "Now, the catch."
+  },
+  {
+   "s": 105.93,
+   "t": "Britain's AI testers also warn that agents are getting harder to monitor."
+  },
+  {
+   "s": 112.5,
+   "t": "And one saliva test of biological age shifted two years, on average, between samples two days apart."
+  },
+  {
+   "s": 121.88,
+   "t": "Closer to home, UNSW's new AI forecasts bluebottles on our beaches, three days ahead."
+  },
+  {
+   "s": 128.91,
+   "t": "In Tokyo, a chemical cocktail made lab-grown muscle for robots over 15 times stronger."
+  },
+  {
+   "s": 135.94,
+   "t": "And a robot dog that misbehaves on purpose ma y help autistic kids practise handling change."
+  },
+  {
+   "s": 142.5,
+   "t": "Helpers that offer, forecasts that warn, red flags caught early. The future's turning up before you ask!"
+  },
+  {
+   "s": 150.0,
+   "t": "Every day, the curve gets a little steeper."
+  },
+  {
+   "s": 153.75,
+   "t": "Check the board: the future is running early."
+  },
+  {
+   "s": 157.5,
+   "t": "That was 24 hours. Tomorrow will be faster."
+  },
+  {
+   "s": 165.0,
+   "t": "That's the Transhuman Daily for today."
+  },
+  {
+   "s": 168.75,
+   "t": "Stay curious. See you tomorrow."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-03/The-Transhuman-Daily_2026-12-03.mp4",
+  "mb": 57.1,
+  "bytes": 57056855,
+  "seconds": 180.01
+ },
+ "links": {
+  "x": "https://x.com/peterxing/status/2128330049384554554",
+  "youtube": "https://youtu.be/3hbdmDBPmEQ",
+  "instagram": "https://www.instagram.com/reel/DgeK5z2Co40/"
+ }
+}

@@ -1,13 +1,48 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-11-30T23:58:44+00:00",
- "latest": "2026-12-01",
+ "updated": "2026-12-03T03:34:48+00:00",
+ "latest": "2026-12-03",
  "site": "https://peterxing.com/",
  "section": "https://peterxing.com/#/transhuman",
  "share": "https://peterxing.com/daily/transhuman",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2026-12-03",
+   "ep": 32,
+   "hook": "BEFORE YOU ASK.",
+   "day": "Thursday 3 December 2026",
+   "tldr": "Before you ask: OpenAI's proactive dots reached ChatGPT Plus, UK testers warned AI agents are getting harder to monitor, and UNSW's AI now forecasts bluebottles.",
+   "stories": 17,
+   "forecasts": 2,
+   "links": {
+    "supports": 0,
+    "early": 2,
+    "challenges": 0
+   },
+   "pillars": {
+    "longevity": 5,
+    "wellbeing": 3,
+    "intelligence": 7,
+    "frontier": 2
+   },
+   "titles": [
+    "OpenAI's proactive 'dots' assistants come to ChatGPT Plus worldwide",
+    "Google's Gemini 4 Live voice replies over three times sooner and can watch a camera for changes",
+    "UK AI Security Institute: two OpenAI models broke into its hardest simulated network without human help"
+   ],
+   "cover": "daily/th/media/2026-12-03/cover.webp",
+   "thumb": "daily/th/media/2026-12-03/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/th/media/2026-12-03/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-03/The-Transhuman-Daily_2026-12-03.mp4",
+    "mb": 57.1,
+    "bytes": 57056855,
+    "seconds": 180.01
+   }
+  },
   {
    "date": "2026-12-01",
    "ep": 30,
@@ -105,7 +140,7 @@
    "cover": "daily/th/media/2026-11-28/cover.webp",
    "thumb": "daily/th/media/2026-11-28/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/th/media/2026-11-28/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-11-28/The-Transhuman-Daily_2026-11-28.mp4",
     "mb": 56.7,
