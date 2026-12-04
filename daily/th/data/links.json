@@ -1,8 +1,36 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-03T22:13:27+00:00",
- "episodes": 27,
+ "updated": "2026-12-04T23:06:54+00:00",
+ "episodes": 28,
  "links": [
+  {
+   "fid": "2037-0",
+   "key": "7413d2bddc",
+   "relation": "early",
+   "note": "An AI-written paper settled a circuit-complexity question stuck since the early 1970s, which independent researchers spotted only afterwards; it is still being checked.",
+   "ep": 34,
+   "on": "2026-12-05",
+   "date": "2026-12-04",
+   "story": "openai-hidden-result",
+   "title": "An AI-written OpenAI preprint hid a bigger computer-science breakthrough that outside experts spotted",
+   "pillar": "intelligence",
+   "outlet": "New Scientist",
+   "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/"
+  },
+  {
+   "fid": "2031-3",
+   "key": "e514b72403",
+   "relation": "challenges",
+   "note": "An outside evaluator says OpenAI narrowed its embedded safety review to one part of one model's training, less access than the lab had promised.",
+   "ep": 34,
+   "on": "2026-12-05",
+   "date": "2026-12-04",
+   "story": "apollo-openai-access",
+   "title": "OpenAI's outside safety testers say they can examine only one part of one model's training",
+   "pillar": "intelligence",
+   "outlet": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+  },
   {
    "fid": "2031-4",
    "key": "b354838c73",

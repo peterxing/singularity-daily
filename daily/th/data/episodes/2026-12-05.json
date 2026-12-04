@@ -1,0 +1,574 @@
+{
+ "show": "The Transhuman Daily",
+ "date": "2026-12-05",
+ "ep": 34,
+ "hook": "LOOK CLOSER.",
+ "day": "Saturday 5 December 2026",
+ "note": "LONGEVITY · WELLBEING · INTELLIGENCE · SATURDAY 5 DECEMBER 2026",
+ "tldr": "Look closer: an AI-written OpenAI preprint hid a bigger computer-science result, NeurIPS opens in Sydney, and GSK tests whether a shingles jab cuts heart attacks.",
+ "chapters": [
+  "LOOK CLOSER.",
+  "SUPER INTELLIGENCE",
+  "SUPER LONGEVITY",
+  "SUPER WELLBEING",
+  "THE CATCH",
+  "THE FRONTIER"
+ ],
+ "window": "Window: the 24 hours to 09:17 AEDT, Sat 5 Dec 2026.",
+ "notes": [
+  "This week: GSK's Shingrix trial (3 Dec), CellGemma and LyGenesis (1 Dec) and MIT's breathing AI (published 1 Dec). The memory and lung studies appeared in Nature Communications in October and were announced on 4 Dec.",
+  "Evidence: the OpenAI result and the AI-break study are preprints; the memory study is in mice; LyGenesis has safety data from 4 patients only; Tacit's headphones and 1X's backflip are company claims; the 988 and blood-test studies show associations.",
+  "Screenshots are the publishers' public pages as captured on 5 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "LOOK CLOSER. 🔍\n\nToday in transhumanism:\n- An AI-written OpenAI paper hid a bigger result (preprint)\n- A 2-week AI break eased loneliness a little (preprint)\n- GSK tests if a shingles jab cuts heart attacks\n- NeurIPS, the biggest AI research meet, opens in Sydney 🦘",
+  "alt": "A 3-minute video recap of the last 24 hours in transhumanism (5 Dec 2026): an AI-written OpenAI paper hiding a bigger computer-science result, OpenAI's outside safety testers on their limited access, NeurIPS opening in Sydney, ten AI principles agreed after meeting King Charles, lip-reading headphones, DeepMind's CellGemma, GSK's shingles-vaccine heart trial, LyGenesis growing liver tissue in lymph nodes, memory and lung ageing studies, a two-week AI break and loneliness, MIT's breathing AI for antidepressants, 988 crisis-line waits, Alzheimer's blood tests and diabetes, 1X's backflipping NEO robot, lab-grown robot muscles and Oxford's longer nanopores, with captions, sources and screenshots of the articles."
+ },
+ "ticker": [
+  "RYAN WILLIAMS (MIT): SUCH LOWER BOUNDS WERE 'A BLACK HOLE FOR RESEARCH SINCE THE EARLY 70S'",
+  "OPENAI'S AI-WRITTEN MATRIX PAPER WAS CHECKED IN LEAN; THE CIRCUIT RESULT IS STILL BEING STUDIED",
+  "METR, GOODFIRE AND TRANSLUCE ALSO HAVE EVALUATORS INSIDE OPENAI",
+  "NEURIPS 2026: 30,709 SUBMISSIONS, UP FROM 21,575 IN 2025",
+  "NEURIPS SATELLITE EVENTS RUN IN ATLANTA AND PARIS, 9-13 DECEMBER",
+  "DUMFRIES HOUSE PRINCIPLE 2: PRUDENCE AT THE FRONTIER IS COMMON SENSE",
+  "TACIT IS TAKING US$99 DEPOSITS; SHIPPING IS PLANNED FOR LATE 2027",
+  "CELLGEMMA RUNS ON A SINGLE WORKSTATION GPU",
+  "GSK'S ZOSTER-133 TRIAL SPANS MORE THAN 25 COUNTRIES",
+  "LYGENESIS: DOZENS OF DOSES FROM ONE DONATED LIVER, THANKS TO CRYOPRESERVATION",
+  "IN OLD MICE, INHIBITORY SOMATOSTATIN NEURONS WERE MORE INVOLVED IN RECALL",
+  "BLOCKING FAS SLOWED THE TURNOVER OF INFLAMMATORY LUNG MACROPHAGES IN MICE",
+  "THE AI BREAK'S EFFECT ON LONELINESS LASTED TWO WEEKS AFTER PEOPLE WENT BACK TO AI",
+  "MIT'S BREATHING MODEL SCORED ABOUT 95% FOR SNRI ANTIDEPRESSANTS",
+  "IN RATS, BLOCKING 5-HT2B ERASED PSILOCYBIN'S ANTIDEPRESSANT-LIKE EFFECT BUT NOT ITS 'TRIP'",
+  "988 HANG-UPS: ABOUT 6% AT A 10-SECOND WAIT, 10% AT 30 SECONDS",
+  "1X'S NEO WEIGHS 36 KG AND USES TENDON-DRIVEN ACTUATORS",
+  "CMU'S LIVING MUSCLE ACTUATORS SNAP ON WITH MAGNETIC MOUNTS",
+  "OXFORD'S LONGER PORES TOLD HISTONE PEPTIDES APART BY LENGTH AND MODIFICATION",
+  "HONG KONG POLYU'S AI TRAINS MICROROBOTS IN SIMULATED BLOOD VESSELS IN UNDER 10 MINUTES",
+  "DOORDASH SAYS ITS SYSTEMS WERE HACKED USING 'AUTOMATED AI TOOLS'"
+ ],
+ "sources": [
+  "New Scientist",
+  "OpenAI",
+  "TechCrunch",
+  "Apollo Research",
+  "Axios",
+  "NeurIPS",
+  "Apple",
+  "BBC",
+  "AP",
+  "Nine",
+  "Ditchley Foundation",
+  "New Atlas",
+  "Tacit",
+  "Google DeepMind",
+  "GSK",
+  "Pharmabiz",
+  "LyGenesis",
+  "PR Newswire",
+  "Nature Communications",
+  "Medical Xpress",
+  "CSIC-UMH",
+  "Texas Biomed",
+  "arXiv",
+  "PsyPost",
+  "Nature Biomedical Engineering",
+  "MIT CSAIL",
+  "JAMA Health Forum",
+  "NYU",
+  "Neurology",
+  "University of Minnesota",
+  "Interesting Engineering",
+  "AI Weekly",
+  "Science Advances",
+  "Carnegie Mellon University",
+  "Tech Xplore",
+  "Nature Nanotechnology",
+  "University of Oxford",
+  "Phys.org",
+  "Journal of Psychopharmacology",
+  "Nature Machine Intelligence",
+  "Hong Kong PolyU",
+  "The Verge"
+ ],
+ "scanned": 2116,
+ "stories": [
+  {
+   "id": "openai-hidden-result",
+   "title": "An AI-written OpenAI preprint hid a bigger computer-science breakthrough that outside experts spotted",
+   "summary": "On its way to a matrix-multiplication result, OpenAI's AI-written paper proved the first superlinear lower bound for a Boolean-circuit problem (element distinctness), an area stuck since the 1970s. Or Zamir (Tel Aviv) and Ryan Williams (MIT) noticed it afterwards; a preprint, still being checked.",
+   "pillar": "intelligence",
+   "evidence": "Preprint, not peer reviewed (OpenAI, AI-written)",
+   "chapter": "LOOK CLOSER.",
+   "badge": "PREPRINT",
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "New Scientist",
+     "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/"
+    },
+    {
+     "outlet": "OpenAI (GitHub)",
+     "url": "https://github.com/openai/math/tree/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2037-0",
+     "key": "7413d2bddc",
+     "relation": "early",
+     "note": "An AI-written paper settled a circuit-complexity question stuck since the early 1970s, which independent researchers spotted only afterwards; it is still being checked."
+    }
+   ]
+  },
+  {
+   "id": "apollo-openai-access",
+   "title": "OpenAI's outside safety testers say they can examine only one part of one model's training",
+   "summary": "Apollo Research's head of research, Alex Meinke, says OpenAI has narrowed its embedded safety assessment, meant to test whether models secretly work against their makers, to 'one part of one model's training'. Non-profit Nightingale says that's less than promised; OpenAI's CFO says it has 'leaned into safety'.",
+   "pillar": "intelligence",
+   "evidence": "Researcher's statement, reported by TechCrunch",
+   "chapter": "LOOK CLOSER.",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2031-3",
+     "key": "e514b72403",
+     "relation": "challenges",
+     "note": "An outside evaluator says OpenAI narrowed its embedded safety review to one part of one model's training, less access than the lab had promised."
+    }
+   ]
+  },
+  {
+   "id": "neurips-sydney",
+   "title": "NeurIPS, the world's biggest AI research conference, opens in Sydney",
+   "summary": "The 40th NeurIPS runs in Sydney from 6 to 12 December, with satellite events in Atlanta and Paris. Its main track accepted 7,899 papers from 30,709 submissions, up from 21,575 in 2025: a week of frontier AI research on Australian soil.",
+   "pillar": "intelligence",
+   "evidence": "Conference announcement (NeurIPS)",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "NeurIPS",
+     "url": "https://neurips.cc/Conferences/2026"
+    },
+    {
+     "outlet": "NeurIPS blog",
+     "url": "https://blog.neurips.cc/2026/12/04/reflections-on-the-neurips-2026-main-track-review-process/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "dumfries-principles",
+   "title": "After meeting King Charles, tech giants agree to 10 principles for human-centred AI",
+   "summary": "Nvidia, Google, Microsoft and others agreed to the Dumfries House Principles, drawn up by the Ditchley Foundation, including 'prudence at the frontier is common sense' and 'power carries responsibility and should not be unaccountable'. Voluntary, not law; Demis Hassabis urged AI as a tool, not an unaccountable autonomous entity.",
+   "pillar": "intelligence",
+   "evidence": "Voluntary principles, reported by the BBC",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "BBC",
+     "url": "https://www.bbc.com/news/articles/cq4gnw481y3mo"
+    },
+    {
+     "outlet": "Nine",
+     "url": "https://www.nine.com.au/world-news/tech-leaders-unveil-10-rules-to-head-off-existential-risks-of-ai-after-meeting-with-king-charles-20261205-p61k0p.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "tacit-silent-speech",
+   "title": "Tacit's headphones read your lips with radio, so you can type by silently mouthing words",
+   "summary": "San Francisco startup Tacit, founded by two Stanford neuroscientists, says radio sensors in its US$499 headphones pick up lip, tongue and jaw movement and its AI turns silent speech into text and commands. Deposits are open; shipping is planned for late 2027. A company claim, with no independent tests yet.",
+   "pillar": "intelligence",
+   "evidence": "Company announcement (Tacit)",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "COMPANY CLAIM",
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "New Atlas",
+     "url": "https://newatlas.com/wearables/tacit-lip-reading-headphones/"
+    },
+    {
+     "outlet": "Tacit",
+     "url": "https://www.tacit.ai/headphones"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "cellgemma",
+   "title": "DeepMind releases CellGemma, an open AI that predicts how human cells react to treatments",
+   "summary": "Google DeepMind's CellGemma, built on Gemma 4 and trained on more than 564 million cell states, predicts how cells respond to drugs, immune signals and gene edits, and runs on one workstation GPU. Its picks helped researchers make resistant tumour cells vulnerable to CAR T therapy, in the lab.",
+   "pillar": "intelligence",
+   "evidence": "Company announcement; one lab-verified finding",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "THIS WEEK",
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "outlet": "Google DeepMind",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "gsk-shingrix-heart",
+   "title": "GSK starts a 16,000-person trial: can its shingles vaccine cut heart attacks and strokes?",
+   "summary": "GSK's ZOSTER-133 is a randomised phase 3 trial of Shingrix in more than 16,000 adults across 25+ countries, testing whether the shingles vaccine lowers major cardiovascular events, after observational studies hinted at a heart benefit. A trial starting, so no results yet.",
+   "pillar": "longevity",
+   "evidence": "Phase 3 trial started (GSK announcement)",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "THIS WEEK",
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Pharmabiz",
+     "url": "https://www.pharmabiz.com/NewsDetails.aspx?aid=192323&sid=2"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "lygenesis-liver",
+   "title": "LyGenesis's lymph-node liver therapy clears a safety review in its first 4 patients",
+   "summary": "LyGenesis places donor liver cells into the lymph nodes of people with end-stage liver disease, aiming to grow new liver tissue there. An independent board found no safety or tolerability problems in the first 4 patients, so a bigger dose-ranging phase 2b is next. Safety data only, no efficacy yet.",
+   "pillar": "longevity",
+   "evidence": "Early trial: safety data from 4 patients",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "THIS WEEK",
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "outlet": "LyGenesis (PR Newswire)",
+     "url": "https://www.prnewswire.com/news-releases/lygenesis-advances-its-liver-regeneration-program-after-safety-and-tolerability-findings-from-phase-2a-clinical-trial-302953817.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "engrams-aging",
+   "title": "In older mice, memory neurons switch back on less reliably and fall out of sync",
+   "summary": "Spain's Institute for Neuroscience (CSIC-UMH) and the Paris Brain Institute found that in old mice, the 'engram' neurons that hold a memory reactivated less consistently during recall, with a less coordinated gene response in the hippocampus: a clue to age-related memory decline. A mouse study.",
+   "pillar": "longevity",
+   "evidence": "Mouse study (Nature Communications)",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "IN MICE",
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Nature Communications",
+     "url": "https://www.nature.com/articles/s41467-026-79049-9"
+    },
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-aging-neuronal-imprint-memories-precise.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "aging-lungs",
+   "title": "Older lungs carry more inflammatory immune cells, and the aged lung itself drives it",
+   "summary": "Texas Biomed found more inflammation-promoting alveolar macrophages, the lungs' clean-up cells, in older people, monkeys and mice; in mice, young macrophages placed in old lungs turned inflammatory. It may help explain why older adults fight lung infections less well.",
+   "pillar": "longevity",
+   "evidence": "Lab study: human, monkey and mouse cells",
+   "chapter": "SUPER LONGEVITY",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Nature Communications",
+     "url": "https://www.nature.com/articles/s41467-026-78156-x"
+    },
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-decoding-dysfunction-aging-lungs.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "chatgpt-break",
+   "title": "ChatGPT users who took a two-week break from AI felt a bit less lonely",
+   "summary": "In a randomised experiment with 625 regular ChatGPT users, those who gave up AI assistants for 14 days became slightly less lonely than those who stopped for a day, and saw about one extra person face to face every two days; the gap lasted two weeks after. A Stanford-led preprint, not yet peer reviewed.",
+   "pillar": "wellbeing",
+   "evidence": "Preprint, randomised trial of 625 people",
+   "chapter": "SUPER WELLBEING",
+   "badge": "PREPRINT",
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "arXiv",
+     "url": "https://arxiv.org/abs/2611.25263"
+    },
+    {
+     "outlet": "PsyPost",
+     "url": "https://www.psypost.org/a-two-week-break-from-chatgpt-reduces-loneliness-and-boosts-in-person-socializing-stanford-led-experiment-finds/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "mit-breathing",
+   "title": "MIT's AI can tell from a night of breathing in sleep whether someone takes an antidepressant",
+   "summary": "MIT CSAIL's model reads breathing from a bedroom radio sensor or a wearable and infers brain activity from it. On 62,606 nights from 20,552 people it told nights on and off antidepressants apart 84% of the time, 87% on unseen data, which could help track treatment at home. Retrospective data; real-world tests come next.",
+   "pillar": "wellbeing",
+   "evidence": "Peer-reviewed; retrospective data",
+   "chapter": "SUPER WELLBEING",
+   "badge": "THIS WEEK",
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Nature Biomedical Engineering",
+     "url": "https://www.nature.com/articles/s41551-026-01830-4"
+    },
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-ai-antidepressant-thin-air.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "lifeline-988",
+   "title": "Longer waits on the US 988 crisis line mean more callers hang up",
+   "summary": "NYU and Johns Hopkins researchers found that on the US 988 Suicide and Crisis Lifeline, about 6% of calls were abandoned at a 10-second average wait, 10% at 30 seconds and 20% at a minute: staffing crisis lines well keeps people connected to help.",
+   "pillar": "wellbeing",
+   "evidence": "Observational study of US 988 data",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "JAMA Health Forum",
+     "url": "https://dx.doi.org/10.1001/jamahealthforum.2026.4592"
+    },
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-longer-lifeline-linked-callers.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "ptau-diabetes",
+   "title": "Alzheimer's blood tests may need a closer look in people with diabetes",
+   "summary": "Among American Indian elders in Minnesota, higher blood sugar went with higher levels of p-tau217, a protein many new Alzheimer's blood tests measure, and higher triglycerides with lower levels. Whether that affects accuracy is unclear, so the authors call for validating the tests in people with diabetes.",
+   "pillar": "longevity",
+   "evidence": "Observational study (Neurology)",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Neurology",
+     "url": "https://dx.doi.org/10.1212/wnl.0000000000218761"
+    },
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-diabetes-affect-accuracy-alzheimer-blood.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "neo-backflip",
+   "title": "1X's 36-kilo home robot NEO lands a backflip on concrete",
+   "summary": "1X CEO Bernt Børnich shared a 3.6-second head-cam clip of NEO, the company's tendon-driven home humanoid, flipping backwards and landing in a squat: 'Safe does not mean less capable.' 1X didn't say how the move was controlled. A company video.",
+   "pillar": "frontier",
+   "evidence": "Company video (1X)",
+   "chapter": "THE FRONTIER",
+   "badge": "COMPANY CLAIM",
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Interesting Engineering",
+     "url": "https://interestingengineering.com/ai-robotics/humanoid-lands-a-backflip"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "cmu-muscle-robots",
+   "title": "Carnegie Mellon grows living muscles that get stronger as they work and snap into robots",
+   "summary": "Victoria Webster-Wood's team grew muscle actuators on springy skeletons that make them generate more force, like exercise, and used magnetic mounts to snap them into robot grippers and multi-joint arms without damaging the tissue. Lab prototypes, with bioprinting next.",
+   "pillar": "frontier",
+   "evidence": "Lab prototypes (Science Advances)",
+   "chapter": "THE FRONTIER",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Science Advances",
+     "url": "https://www.science.org/doi/10.1126/sciadv.aeg6317"
+    },
+    {
+     "outlet": "Tech Xplore",
+     "url": "https://techxplore.com/news/2026-12-lab-grown-muscles-snap-robots.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "oxford-nanopores",
+   "title": "Oxford stretches protein nanopores to hold molecules up to 4,000 times longer",
+   "summary": "Oxford chemists lengthened protein nanopores to about 20 nm, the longest reported, by adding designed building blocks 'like LEGO'. A 3 nm extension kept peptides inside up to 4,000 times longer, so the pores could tell closely related protein fragments apart: sharper single-molecule sensing.",
+   "pillar": "frontier",
+   "evidence": "Lab study (Nature Nanotechnology)",
+   "chapter": "THE FRONTIER",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Nature Nanotechnology",
+     "url": "https://www.nature.com/articles/s41565-026-02336-5"
+    },
+    {
+     "outlet": "Phys.org",
+     "url": "https://phys.org/news/2026-12-length-nanopores-molecules-longer.html"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "This is the Transhuman Daily, for Saturday, December 5."
+  },
+  {
+   "s": 6.56,
+   "t": "Let's catch you up on the last 24 hours in transhumanism."
+  },
+  {
+   "s": 15.0,
+   "t": "Look closer! An AI-written OpenAI preprint hid a bigger breakthrough."
+  },
+  {
+   "s": 19.6,
+   "t": "Outside experts spotted it."
+  },
+  {
+   "s": 22.03,
+   "t": "And OpenAI's outside safety testers say the y're shown one part of one model's training."
+  },
+  {
+   "s": 31.88,
+   "t": "Closer to home, NeurIPS, the world's biggest AI research meet-up, opens in Sydney tomorrow."
+  },
+  {
+   "s": 38.91,
+   "t": "And after meeting King Charles, tech giants agreed to 10 AI principles, including 'power carries responsibility'."
+  },
+  {
+   "s": 45.94,
+   "t": "Tacit says its headphones read lips with radio, so you can type by silently mouthing words."
+  },
+  {
+   "s": 52.97,
+   "t": "This week, DeepMind released CellGemma, an open AI that predicts how human cells react to treatments."
+  },
+  {
+   "s": 60.0,
+   "t": "Longevity now. This week, GSK began a huge trial: can its shingles jab cut heart attacks and strokes?"
+  },
+  {
+   "s": 67.5,
+   "t": "LyGenesis aims to grow new liver tissue inside lymph nodes."
+  },
+  {
+   "s": 71.47,
+   "t": "Its first 4 patients cleared a safety review."
+  },
+  {
+   "s": 75.0,
+   "t": "In older mice, memory neurons switch back on less reliably, and their gene responses fall out of sync."
+  },
+  {
+   "s": 82.5,
+   "t": "And older lungs carry more inflammatory immune cells."
+  },
+  {
+   "s": 86.12,
+   "t": "In mice, the old lung turned young cells that way."
+  },
+  {
+   "s": 90.0,
+   "t": "Wellbeing now. In a preprint, ChatGPT users who took two weeks off felt a bit less lonely."
+  },
+  {
+   "s": 97.5,
+   "t": "And MIT's AI can tell from a night of breathing in sleep whether someone's taking an antidepressant."
+  },
+  {
+   "s": 105.0,
+   "t": "Now, the catch. On the US 988 crisis line, longer waits meant more callers hung up."
+  },
+  {
+   "s": 112.5,
+   "t": "And Alzheimer's blood tests may need a closer look in people with diabetes, says a Minnesota study."
+  },
+  {
+   "s": 121.88,
+   "t": "On the frontier, 1X's 36-kilo home robot, NEO, just landed a backflip on concrete."
+  },
+  {
+   "s": 128.91,
+   "t": "Carnegie Mellon grew living muscles that get stronger as they work, then snapped them into robot arms."
+  },
+  {
+   "s": 135.94,
+   "t": "And Oxford chemists stretched tiny protein pores, holding molecules up to 4,000 times longer."
+  },
+  {
+   "s": 142.5,
+   "t": "Hidden proofs, telling breaths, tiny pores."
+  },
+  {
+   "s": 145.71,
+   "t": "The good stuff's in the detail, so look closer!"
+  },
+  {
+   "s": 150.0,
+   "t": "Day after day, the curve keeps bending upward."
+  },
+  {
+   "s": 153.75,
+   "t": "Every day, the future shows up a little earlier."
+  },
+  {
+   "s": 157.5,
+   "t": "All of that, in one day. And the days keep getting bigger."
+  },
+  {
+   "s": 165.0,
+   "t": "This has been the Transhuman Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Go build the future. See you tomorrow."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-05/The-Transhuman-Daily_2026-12-05.mp4",
+  "mb": 56.2,
+  "bytes": 56182611,
+  "seconds": 180.01
+ },
+ "links": {}
+}

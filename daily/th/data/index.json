@@ -1,13 +1,48 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-03T22:13:27+00:00",
- "latest": "2026-12-04",
+ "updated": "2026-12-04T23:06:54+00:00",
+ "latest": "2026-12-05",
  "site": "https://peterxing.com/",
  "section": "https://peterxing.com/#/transhuman",
  "share": "https://peterxing.com/daily/transhuman",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2026-12-05",
+   "ep": 34,
+   "hook": "LOOK CLOSER.",
+   "day": "Saturday 5 December 2026",
+   "tldr": "Look closer: an AI-written OpenAI preprint hid a bigger computer-science result, NeurIPS opens in Sydney, and GSK tests whether a shingles jab cuts heart attacks.",
+   "stories": 17,
+   "forecasts": 2,
+   "links": {
+    "supports": 0,
+    "early": 1,
+    "challenges": 1
+   },
+   "pillars": {
+    "longevity": 5,
+    "wellbeing": 3,
+    "intelligence": 6,
+    "frontier": 3
+   },
+   "titles": [
+    "An AI-written OpenAI preprint hid a bigger computer-science breakthrough that outside experts spotted",
+    "OpenAI's outside safety testers say they can examine only one part of one model's training",
+    "NeurIPS, the world's biggest AI research conference, opens in Sydney"
+   ],
+   "cover": "daily/th/media/2026-12-05/cover.webp",
+   "thumb": "daily/th/media/2026-12-05/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/th/media/2026-12-05/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-05/The-Transhuman-Daily_2026-12-05.mp4",
+    "mb": 56.2,
+    "bytes": 56182611,
+    "seconds": 180.01
+   }
+  },
   {
    "date": "2026-12-04",
    "ep": 33,
@@ -105,7 +140,7 @@
    "cover": "daily/th/media/2026-12-01/cover.webp",
    "thumb": "daily/th/media/2026-12-01/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/th/media/2026-12-01/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-01/The-Transhuman-Daily_2026-12-01.mp4",
     "mb": 54.1,
