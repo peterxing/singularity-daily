@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T22:41:36+00:00",
+ "updated": "2026-12-04T00:36:03+00:00",
  "base": "https://peterxing.com/daily/forecast/",
  "image_base": "https://peterxing.github.io/singularity-daily/daily/forecast/",
  "items": {
@@ -161,14 +161,14 @@
    "key": "041b303e2d",
    "kind": "dated",
    "t": "Full automation of AI R&D remains incomplete, but coding agents materially accelerate model research",
-   "when": "Jun 2027",
-   "window": "Mar–Sep 2027",
+   "when": "Jan 2027",
+   "window": "Oct 2026–Apr 2027",
    "odds": "58%",
    "domain": "Technology",
    "state": "live",
    "verdict": null,
    "past": false,
-   "v": "d9517e54dd",
+   "v": "ee93a83a9d",
    "url": "https://peterxing.com/daily/forecast/2027-2"
   },
   "2027-3": {
