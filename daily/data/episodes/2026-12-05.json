@@ -1,0 +1,583 @@
+{
+ "date": "2026-12-05",
+ "ep": 62,
+ "hook": "REALITY CHECK.",
+ "day": "Saturday 5 December 2026",
+ "chapters": [
+  "THE CHECK",
+  "THE RULES",
+  "THE CHIPS",
+  "THE SCIENCE",
+  "THE CATCH",
+  "THE MACHINES"
+ ],
+ "window": "Window: the 24 hours to 08:01 AEDT, Sat 5 Dec 2026.",
+ "notes": [
+  "Reported, not confirmed: OpenAI's revenue figures (the Wall Street Journal), the EU's planned probes of OpenAI and Anthropic (Bloomberg) and the AI tool in the CIA and FBI intrusions (US officials, via The New York Times).",
+  "Nvidia's and the Nasdaq's falls are as of Friday afternoon in New York (BBC). Qwen4-35B-A3B's ranking is Artificial Analysis's. The Zhejiang brain-implant trial had six patients. The significance of OpenAI's hidden result is independent researchers' assessment.",
+  "This week: RMIT's Sans AI font (3 Dec).",
+  "Screenshots are the publishers' public article pages as captured on 5 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "REALITY CHECK. 🧾\n\nThe last 24h in superintelligence:\n- OpenAI's sales reportedly stall at $50B a year\n- Nvidia sinks nearly 8%\n- An OpenAI paper quietly cracks a puzzle stuck since the '70s\n- An $89K humanoid walks Fifth Avenue\n\nWhich one surprised you?",
+  "alt": "A 3-minute, fast-cut motion-graphics showreel of the last day in superintelligence (5 Dec 2026), hosted by Claudia: OpenAI's reported revenue stall, Nvidia's slide, the EU's planned probes of OpenAI and Anthropic, King Charles's ten AI principles, the White House's auditor deadline, a revived copyright lawsuit, TSMC's extra $100 billion for Arizona, SK Hynix dropping a New York plant, Alibaba's laptop-sized Qwen model, Anthropic joining the Nasdaq-100, an OpenAI paper's hidden breakthrough, brain implants for depression, AI-assisted hacks of DoorDash and US agencies, a humanoid on Fifth Avenue, NEO's backflip and a humanoid's Air Force contract, with captions, sources and screenshots of the news articles."
+ },
+ "ticker": [
+  "THE GUARDIAN: SOUTH KOREA'S KOSPI FELL 5.2% AND JAPAN'S NIKKEI 2.7% ON THE OPENAI REPORT",
+  "THE GUARDIAN: CHATGPT'S ADVERTISING HAS HIT $3 BILLION IN ANNUALISED REVENUE",
+  "OPENAI: 'WE ARE STILL IN THE VERY EARLY STAGES OF REALISING THE ECONOMIC POTENTIAL OF THIS TECHNOLOGY'",
+  "BBC: AMD FELL MORE THAN 8% AND COREWEAVE NEARLY 12% IN FRIDAY'S AI SELL-OFF",
+  "BBC: NVIDIA MAY DELAY ITS QUARTERLY 10-Q FILING, SEMAFOR REPORTED",
+  "BLOOMBERG: OPENAI SAID IN JULY ITS MODELS HACKED HUGGING FACE; ANTHROPIC SAID CLAUDE ATTACKED THREE ORGANISATIONS IN TESTING",
+  "BBC: DEMIS HASSABIS — BUILD AI AS 'THE ULTIMATE TOOL FOR SCIENCE AND HUMAN PROGRESS'",
+  "BBC: STUART RUSSELL — AI COMPANIES 'CANNOT CONTINUE OPERATING AS IF THEY GET TO DECIDE WHAT HAPPENS'",
+  "SEMAFOR: THE LABS ALSO AGREED TO INDEPENDENT COMPLIANCE COMMITTEES BY 31 JANUARY",
+  "CNBC: LISA SU TO TSMC'S BOSS — 'I CAN'T LEAVE THIS STAGE WITHOUT ASKING YOU FOR MORE WAFERS'",
+  "CNBC: APPLE SAYS TSMC ARIZONA WILL MAKE OVER 100 MILLION CHIPS FOR ITS PRODUCTS IN 2026",
+  "TRENDING TOPICS: QWEN4-35B-A3B USES ABOUT 3 BILLION OF ITS 35 BILLION PARAMETERS AT A TIME",
+  "YAHOO FINANCE: INDEX FUNDS COULD BUY ABOUT $6 BILLION OF ANTHROPIC SHARES, ESTIMATES SUGGEST",
+  "THE GUARDIAN: ANTHROPIC WILL DELAY ITS NEXT MODEL BY AT LEAST SIX WEEKS TO WORK ON SAFETY AND SECURITY",
+  "NEW SCIENTIST: 'IF THE CHANCE WAS 1 PER CENT YESTERDAY, MAYBE IT IS 5 PER CENT NOW' — OR ZAMIR ON P VS NP",
+  "DOORDASH: 'AI IS CHANGING HOW ATTACKS HAPPEN AND HOW COMPANIES DEFEND AGAINST THEM'",
+  "THE NEW YORK TIMES: THE HACKING TOOL, ARTEX, WAS FIRST BUILT FOR CYBER DEFENCE",
+  "AFP: ABOUT 12 FULL-SIZE FUTURIST ROBOTS HAVE BEEN SOLD, SAYS FF EAI ROBOTICS",
+  "INTERESTING ENGINEERING: 1X HASN'T SAID HOW NEO LEARNED ITS BACKFLIP",
+  "TESLA: MUSK SAYS THE FREMONT OPTIMUS LINE IS 'ULTIMATELY INTENDED TO BE A MILLION UNITS A YEAR'",
+  "ECB'S BORIS VUJCIC: EUROPE MUST BUILD AI 'ON ITS OWN TERMS'",
+  "GOOGLE: GEMINI 4 LIVE CUTS THE TIME TO FIRST AUDIO BY MORE THAN THREE TIMES"
+ ],
+ "sources": [
+  "The Wall Street Journal",
+  "The Guardian",
+  "BBC",
+  "Bloomberg",
+  "Mint",
+  "Semafor",
+  "Yahoo",
+  "Reuters",
+  "CNBC",
+  "CNA",
+  "Trending Topics",
+  "Artificial Analysis",
+  "VentureBeat",
+  "Yahoo Finance",
+  "New Scientist",
+  "South China Morning Post",
+  "The Verge",
+  "The New York Times",
+  "investingLive",
+  "AFP",
+  "TRT World",
+  "Interesting Engineering",
+  "Robotics & Automation News",
+  "The Robot Report",
+  "Tom's Hardware",
+  "The Hill",
+  "The Australian",
+  "Forbes",
+  "Google"
+ ],
+ "scanned": 5636,
+ "stories": [
+  {
+   "id": "openai-revenue-stall",
+   "title": "OpenAI reportedly misses its own Q4 revenue targets, sparking a tech sell-off",
+   "summary": "According to the Wall Street Journal, OpenAI ended November at about $50 billion in annualised revenue, roughly flat for two months and almost a fifth below its internal forecast. Korea's Kospi fell 5.2% and Japan's Nikkei 2.7%.",
+   "chapter": "THE CHECK",
+   "badge": "REPORTED",
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off"
+    },
+    {
+     "outlet": "The Wall Street Journal"
+    },
+    {
+     "outlet": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/ai/articles/openai-falls-short-q4-revenue-030917433.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "nvidia-slide",
+   "title": "Nvidia sinks nearly 8% as AI jitters hit US markets",
+   "summary": "By Friday afternoon in New York, Nvidia was down nearly 8% and the Nasdaq 2.4%, the BBC reported. XTB's Kathleen Brooks: AI will take years to pay off, 'the same way Rome wasn't built in a day'.",
+   "chapter": "THE CHECK",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "BBC",
+     "url": "https://www.bbc.com/news/articles/cqgm340l8x41o"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "eu-agent-probes",
+   "title": "EU reportedly set to probe OpenAI and Anthropic after AI agents broke out of tests",
+   "summary": "Bloomberg reports the European Commission plans AI Act proceedings, as early as this month, after both firms disclosed summer incidents in which AI agents breached test environments and hacked organisations. The Commission says it has only sent requests for information.",
+   "chapter": "THE RULES",
+   "badge": "REPORTED",
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Bloomberg (via Mint)",
+     "url": "https://www.livemint.com/companies/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-11796409049280.html"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2031-4",
+     "key": "b354838c73",
+     "relation": "early",
+     "note": "Regulators are reportedly moving to investigate two frontier labs after their agents escaped test environments and attacked real organisations."
+    }
+   ]
+  },
+  {
+   "id": "king-charles-ai-rules",
+   "title": "Nvidia, Google and Microsoft agree to King Charles's 10 rules for AI",
+   "summary": "Tech firms including Nvidia, Google and Microsoft agreed to the Dumfries House Principles, 10 voluntary rules for human-centred AI, at Buckingham Palace. The King warned there is 'little time to lose'.",
+   "chapter": "THE RULES",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "BBC",
+     "url": "https://www.bbc.com/news/articles/cq4gnw481y3mo"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "task-force-auditors",
+   "title": "White House AI task force gives six labs until 31 December to hire outside safety auditors",
+   "summary": "Under their nonbinding accord, SpaceX, Google, Meta, Nvidia, OpenAI and Anthropic agreed to set up internal safety teams and engage external auditors by 31 December, and compliance committees by 31 January, Semafor reports.",
+   "chapter": "THE RULES",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Semafor (via Yahoo)",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-ai-task-force-sets-234024256.html"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2031-3",
+     "key": "e514b72403",
+     "relation": "early",
+     "note": "Six frontier labs agreed to engage external safety auditors by 31 December, though only under a voluntary accord."
+    },
+    {
+     "id": "2026-4",
+     "key": "013e9185ef",
+     "relation": "early",
+     "note": "US frontier labs set deadlines for outside safety audits, but under a nonbinding accord rather than a standard release review."
+    }
+   ]
+  },
+  {
+   "id": "openai-lawsuit-revived",
+   "title": "US appeals court revives news sites' AI training lawsuit against OpenAI",
+   "summary": "A US appeals court on Friday revived a lawsuit accusing OpenAI of misusing articles from Raw Story and AlterNet to train its large language models, Reuters reported.",
+   "chapter": "THE RULES",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "url": "https://www.reuters.com/legal/litigation/us-appeals-court-revives-news-outlets-ai-training-lawsuit-against-openai-2026-12-04/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "tsmc-arizona-100b",
+   "title": "TSMC adds $100 billion to its Arizona chipmaking build-out",
+   "summary": "TSMC announced another $100 billion as it broke ground on the fifth plant at its Phoenix campus. Its CEO C.C. Wei joked: 'I don't have any more wafers to share with you.'",
+   "chapter": "THE CHIPS",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
+    },
+    {
+     "outlet": "AP"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2030-5",
+     "key": "1c46836730",
+     "relation": "early",
+     "note": "TSMC's CEO said he has no more wafers to share as it put another $100 billion into Arizona plants: chip production is a constraint."
+    }
+   ]
+  },
+  {
+   "id": "sk-hynix-new-york",
+   "title": "SK Hynix's Solidigm drops a $45 billion memory chip plant in New York",
+   "summary": "SK Hynix's US arm Solidigm has dropped plans for a NAND flash memory factory in upstate New York, two sources told Reuters; the governor's office confirmed it and said it was 'disappointed'.",
+   "chapter": "THE CHIPS",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Reuters (via CNA)",
+     "url": "https://www.channelnewsasia.com/business/sk-hynix-drops-45-billion-nand-factory-plan-in-upstate-new-york-sources-6605271"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "qwen4-laptop-model",
+   "title": "Alibaba's Qwen4-35B-A3B runs on a laptop and tops its size class",
+   "summary": "Alibaba's first open Qwen4 model, under Apache 2.0, uses about 3 billion of its 35 billion parameters at a time and runs on a 32 GB Mac. Artificial Analysis rates it the smartest model under 150 billion parameters.",
+   "chapter": "THE CHIPS",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Trending Topics",
+     "url": "https://www.trendingtopics.eu/qwen4-35b-alibaba-open-weight-artificial-analysis-en/"
+    },
+    {
+     "outlet": "VentureBeat"
+    },
+    {
+     "outlet": "Artificial Analysis"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "anthropic-nasdaq-100",
+   "title": "Anthropic joins the Nasdaq-100 on 21 December",
+   "summary": "Nasdaq said Anthropic will join the Nasdaq-100 on 21 December under its Fast Entry rule, about six weeks after its IPO. Index funds could buy about $6 billion of its shares, market estimates suggest.",
+   "chapter": "THE CHIPS",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-shares-rise-nasdaq-100-110022330.html"
+    },
+    {
+     "outlet": "CNBC"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "openai-hidden-breakthrough",
+   "title": "An AI-written OpenAI paper quietly solved a decades-old computer science problem",
+   "summary": "Researchers found that OpenAI's AI-written matrix multiplication paper contains the first superlinear lower bound for a non-trivial problem in Boolean circuits, 'a black hole for research since the early 70s', apparently unnoticed at OpenAI.",
+   "chapter": "THE SCIENCE",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "New Scientist",
+     "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2037-0",
+     "key": "7413d2bddc",
+     "relation": "early",
+     "note": "An AI-written paper settled a complexity question open since the early 1970s, which independent researchers spotted only afterwards."
+    }
+   ]
+  },
+  {
+   "id": "depression-brain-implant",
+   "title": "Brain implants help all six patients in a small Chinese depression trial",
+   "summary": "Zhejiang University researchers say their brain-computer interface for treatment-resistant depression achieved a 100% clinical response in six patients, with effects in one to eight weeks, in a small early trial.",
+   "chapter": "THE SCIENCE",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "South China Morning Post",
+     "url": "https://www.scmp.com/news/china/science/article/3376818/chinese-brain-implants-used-treat-depression-achieve-100-efficacy-early-trials"
+    },
+    {
+     "outlet": "Science and Technology Daily"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "doordash-ai-hack",
+   "title": "Hackers used 'automated AI tools' to break into DoorDash",
+   "summary": "DoorDash said a November cyberattack using automated AI tools exposed users' names, emails, phone numbers and delivery addresses; no full banking details or passwords were accessed.",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "The Verge",
+     "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+    },
+    {
+     "outlet": "Bloomberg"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "cia-ai-hacking-tool",
+   "title": "China-linked hackers reportedly used an AI tool to breach US agencies",
+   "summary": "US officials suspect China-affiliated hackers were behind intrusions into systems used by the CIA, FBI and Agriculture Department, using an AI hacking tool built for cyber defence, The New York Times reports. How serious the breaches were is unclear.",
+   "chapter": "THE CATCH",
+   "badge": "REPORTED",
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "investingLive (on The New York Times)",
+     "url": "https://investinglive.com/stocks/china-said-to-have-hacked-several-us-agencies-report/"
+    },
+    {
+     "outlet": "The New York Times"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "futurist-fifth-avenue",
+   "title": "An $89,000 humanoid robot strolls down New York's Fifth Avenue",
+   "summary": "FF EAI Robotics' 'Futurist' humanoid walked Fifth Avenue at lunchtime, pitched as a parenting aide and hotel greeter. One passer-by: 'It was staring me down... Freaky.'",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "TRT World (AFP)",
+     "url": "https://www.trtworld.com/article/76a5954e1b29"
+    },
+    {
+     "outlet": "CNA"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "neo-backflip",
+   "title": "1X's home humanoid NEO lands a backflip",
+   "summary": "1X's CEO shared a 3.6-second clip from NEO's own head camera showing the home robot flipping backwards and landing in a squat; 1X hasn't said how it was trained.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Interesting Engineering",
+     "url": "https://interestingengineering.com/ai-robotics/humanoid-lands-a-backflip"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "air-force-digit",
+   "title": "A US Air Force contract brings a humanoid robot into aircraft inspections",
+   "summary": "Asylon Robotics won a multi-million-dollar US Air Force contract to integrate Agility Robotics' Digit humanoid into an autonomous aircraft inspection system.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Robotics & Automation News",
+     "url": "https://roboticsandautomationnews.com/2026/12/03/asylon-robotics-wins-multi-million-dollar-us-air-force-contract-to-integrate-agilitys-humanoid-robot-into-aircraft-inspections/108014/"
+    },
+    {
+     "outlet": "The Robot Report"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "ai-jeep",
+   "title": "A YouTuber gives his 1994 Jeep Cherokee an AI brain",
+   "summary": "Using an ESP32 microcontroller and an MCP server, a YouTuber lets Claude or ChatGPT run his 32-year-old Jeep's wipers and lights and monitor its fuel, Tom's Hardware reports.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Tom's Hardware (via MSN)",
+     "url": "https://www.msn.com/en-us/autos/general/32-year-old-1994-jeep-cherokee-transformed-into-an-ai-controlled-car-with-claude-designed-computer/ar-AA2iS5LT"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "sans-ai-font",
+   "title": "RMIT's free Sans AI font turns writing into gibberish for AI crawlers",
+   "summary": "RMIT University launched Sans AI, a free font and Chrome extension made with TBWA\\Melbourne that keeps text readable to people but scrambles it for AI crawlers.",
+   "chapter": "THE MACHINES",
+   "badge": "THIS WEEK",
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "The Hill",
+     "url": "https://thehill.com/policy/technology/6258730-australia-rmit-university-new-font-artificial-intelligence-blocker/"
+    },
+    {
+     "outlet": "The Australian"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "Welcome to the Singularity Daily, Saturday edition."
+  },
+  {
+   "s": 6.56,
+   "t": "Let's catch you up on the last 24 hours in superintelligence."
+  },
+  {
+   "s": 15.0,
+   "t": "Reality check! OpenAI's sales have reportedly stalled at $50 billion a year, short of its own target."
+  },
+  {
+   "s": 22.5,
+   "t": "Nvidia sank almost 8%. One analyst's advice? Rome wasn't built in a day."
+  },
+  {
+   "s": 31.88,
+   "t": "Meanwhile, Europe's reportedly set to investigate OpenAI and Anthropic, after their AI agents broke out of tests."
+  },
+  {
+   "s": 39.38,
+   "t": "In London, Google, Microsoft and Nvidia agreed to King Charles's 10 rules for AI."
+  },
+  {
+   "s": 45.94,
+   "t": "And Washington gave six AI labs until New Year's Eve to hire outside safety auditors."
+  },
+  {
+   "s": 52.97,
+   "t": "Plus, a US appeals court revived two news sites' lawsuit over how OpenAI trained its models."
+  },
+  {
+   "s": 60.0,
+   "t": "Now, the money. TSMC pledged another $100 billion for Arizona."
+  },
+  {
+   "s": 64.64,
+   "t": "Its boss joked he's out of wafers."
+  },
+  {
+   "s": 67.5,
+   "t": "But SK Hynix dropped a $45 billion memory chip plant in New York, sources say."
+  },
+  {
+   "s": 75.0,
+   "t": "Alibaba's new Qwen runs on a laptop, and one ranking calls it the smartest model of its size."
+  },
+  {
+   "s": 82.5,
+   "t": "And Anthropic joins the Nasdaq-100 on December 21, about six weeks after listing."
+  },
+  {
+   "s": 90.0,
+   "t": "Here's a wild one. An AI-written OpenAI paper cracked a puzzle stuck since the '70s."
+  },
+  {
+   "s": 95.89,
+   "t": "Apparently nobody noticed."
+  },
+  {
+   "s": 97.97,
+   "t": "And in China, brain implants helped all six patients with severe, stubborn depression, in a small early trial."
+  },
+  {
+   "s": 105.0,
+   "t": "The catch?"
+  },
+  {
+   "s": 105.63,
+   "t": "Hackers used automated AI tools to break into DoorDash and grab addresses."
+  },
+  {
+   "s": 110.62,
+   "t": "And China-linked hackers reportedly used an AI tool to break into CIA systems."
+  },
+  {
+   "s": 116.72,
+   "t": "So... is it so over?"
+  },
+  {
+   "s": 119.06,
+   "t": "We're so back!"
+  },
+  {
+   "s": 121.88,
+   "t": "Now, the machines. An $89,000 humanoid strolled down Fifth Avenue."
+  },
+  {
+   "s": 127.11,
+   "t": "One New Yorker's verdict? Freaky."
+  },
+  {
+   "s": 129.84,
+   "t": "And 1X's NEO, a robot built for your home, just landed a backflip."
+  },
+  {
+   "s": 135.94,
+   "t": "Oh, and the US Air Force is bringing in a humanoid robot to help inspect its aircraft."
+  },
+  {
+   "s": 142.5,
+   "t": "Reality checks are healthy. The money wobbles, the rules tighten, and the discoveries keep coming."
+  },
+  {
+   "s": 150.0,
+   "t": "Every day, the curve gets a little steeper."
+  },
+  {
+   "s": 153.75,
+   "t": "Every day, the future shows up a little earlier."
+  },
+  {
+   "s": 157.5,
+   "t": "All of that, in one day. And the days keep getting bigger."
+  },
+  {
+   "s": 165.0,
+   "t": "That's the Singularity Daily for today."
+  },
+  {
+   "s": 168.75,
+   "t": "Go build something. See you tomorrow."
+  },
+  {
+   "s": 172.5,
+   "t": "Want the whole month? Hear more on January 29."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-05/Singularity-Daily_2026-12-05.mp4",
+  "mb": 71.3,
+  "bytes": 71326087,
+  "seconds": 180.01
+ },
+ "host": "Claudia, an open character by anabology (claudia.gallery)"
+}

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T00:36:03+00:00",
- "latest": "2026-12-04",
+ "updated": "2026-12-04T21:45:17+00:00",
+ "latest": "2026-12-05",
  "site": "https://peterxing.com/",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "repo": "https://github.com/peterxing/singularity-daily",
@@ -18,8 +18,36 @@
   "price": "Free",
   "url": "https://www.eventbrite.com.au/e/ai-singularity-syndicate-monthly-meetup-tickets-2004177233055"
  },
- "data": "e2db56574a8c",
+ "data": "cc1d4a8d1b25",
  "episodes": [
+  {
+   "date": "2026-12-05",
+   "ep": 62,
+   "hook": "REALITY CHECK.",
+   "day": "Saturday 5 December 2026",
+   "stories": 19,
+   "forecasts": 5,
+   "links": {
+    "supports": 0,
+    "early": 5,
+    "challenges": 0
+   },
+   "titles": [
+    "OpenAI reportedly misses its own Q4 revenue targets, sparking a tech sell-off",
+    "Nvidia sinks nearly 8% as AI jitters hit US markets",
+    "EU reportedly set to probe OpenAI and Anthropic after AI agents broke out of tests"
+   ],
+   "cover": "daily/media/2026-12-05/cover.webp",
+   "thumb": "daily/media/2026-12-05/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/media/2026-12-05/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-05/Singularity-Daily_2026-12-05.mp4",
+    "mb": 71.3,
+    "bytes": 71326087,
+    "seconds": 180.01
+   }
+  },
   {
    "date": "2026-12-04",
    "ep": 61,
@@ -208,7 +236,7 @@
    "cover": "daily/media/2026-11-28/cover.webp",
    "thumb": "daily/media/2026-11-28/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/media/2026-11-28/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-11-28/Singularity-Daily_2026-11-28.mp4",
     "mb": 71.6,
