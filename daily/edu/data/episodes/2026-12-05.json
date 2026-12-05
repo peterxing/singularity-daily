@@ -1,0 +1,439 @@
+{
+ "show": "Microsoft for Education Daily",
+ "name": "Microsoft for Education Daily",
+ "date": "2026-12-05",
+ "ep": 40,
+ "hook": "MAKE IT YOURS.",
+ "day": "Saturday 5 December 2026",
+ "note": "FOR EDUCATION · SATURDAY 5 DECEMBER 2026",
+ "tldr": "Make it yours: Copilot Code previews apps built from a plain-English request, Teams adds private reminders and per-channel alerts, and Sherlock Holmes's London is coming to Minecraft Education.",
+ "chapters": [
+  "MAKE IT YOURS",
+  "THE CLASSROOM",
+  "CAMPUS BUILDERS",
+  "SKILLS ON SHOW",
+  "THE FINE PRINT",
+  "AFTER HOURS"
+ ],
+ "window": "Window: the 24 hours to 10:30 AEDT, Sat 5 Dec 2026 (Friday 4 Dec in the US).",
+ "notes": [
+  "This week: MAI-Transcribe-2.5, the Excel Collegiate Challenge winners and Microsoft Education's Copilot webinars (3 Dec), and Windows' FireWire deprecation (1 Dec).",
+  "Status: Copilot Code is a preview for Windows Insiders in the US and Canada with a personal Microsoft 365 Premium or Pro plan; Browser Use in VS Code, TypeScript 7.1 RC and MAI-Transcribe-2.5 are previews; Edge's on-device translation is due February 2027; GitHub's token rule starts 5 Jan 2027; the Sherlock world is a Litcraft/BlockWorks build, free on Minecraft Education 'soon after' 8 Dec.",
+  "Screenshots are the publishers' public pages as captured on 5 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "MAKE IT YOURS. 🛠️\n\nThe last 24h at Microsoft for education:\n- Copilot Code turns lecture notes into a quiz app (Insiders preview)\n- Sherlock's London in Minecraft, free on Minecraft Education soon\n- Teams: private reminders on messages\n- UNSW among the Excel Collegiate winners",
+  "alt": "A 3-minute motion-graphics showreel of Microsoft updates for education (5 Dec 2026): Copilot Code's preview for Windows Insiders, Teams message reminders and channel alerts, Litcraft's Sherlock Holmes world for Minecraft and Minecraft Education, Browser Use in VS Code, TypeScript 7.1 RC, MAI-Transcribe-2.5, Teams' custom meeting consent message, the Excel Collegiate Challenge winners, Microsoft Education's Copilot webinars, GitHub's expiring app tokens, Windows' FireWire deprecation, Don't Fret and next week on Xbox, and Edge's coming on-device translation, with captions, sources and article screenshots."
+ },
+ "ticker": [
+  "LITCRAFT'S SHERLOCK HOLMES WORLD TOOK 15 BUILDERS FOUR YEARS, WITH 1,676 STREET LAMPS AND 7,202 CHIMNEY POTS",
+  "SHERLOCK IN MINECRAFT: FIVE STORIES, FROM A SCANDAL IN BOHEMIA TO THE BLUE CARBUNCLE",
+  "MICROSOFT EDUCATION'S COPILOT WEBINARS: TWO SESSIONS A WEEK FOR THE NEXT FEW MONTHS, FOR SCHOOL LEADERS, STAFF AND EDUCATORS",
+  "EXCEL COLLEGIATE CHALLENGE 2026: UNSW'S ANUBHAV AMMANGI IS AMONG THE INDIVIDUAL WINNERS",
+  "MICROSOFT EXCEL WORLD CHAMPIONSHIP 2026 WINNERS: ZHANG YUNYI, ANDREW NGAI AND SERGIO TRIFILETTI",
+  "COPILOT CODE ASKS BEFORE IT RUNS A COMMAND, GOES ONLINE OR DELETES FILES",
+  "COPILOT CODE ON A WORK OR SCHOOL ACCOUNT? IT'S ROLLING OUT TO COMMERCIAL CUSTOMERS IN THE FRONTIER PROGRAM",
+  "TEAMS: FILE UPLOADS NOW RUN IN THE BACKGROUND, SO YOU CAN KEEP WORKING",
+  "TEAMS: INTELLIGENT RECAP CAN NOW SUMMARISE A MEETING WITHOUT SAVING A TRANSCRIPT",
+  "TEAMS: RAISED HANDS AT EVENTS WITH UP TO 100,000 ATTENDEES ARE ROLLING OUT",
+  "TEAMS INTERPRETER: A NEW CONSECUTIVE MODE FOR BILINGUAL MEETINGS, BILLED IN COPILOT CREDITS",
+  "OUTLOOK: A COPILOT MEETING BRIEF FROM THE INVITATION IS ON THE ROADMAP FOR JANUARY 2027",
+  "OUTLOOK: A CALENDAR LOCK SCREEN WIDGET FOR IPHONE AND IPAD IS ON THE ROADMAP FOR JANUARY 2027",
+  "MAI-TRANSCRIBE-2.5 COVERS 65 LANGUAGES AND TRANSCRIBES AN HOUR OF AUDIO IN UNDER 6 SECONDS",
+  "VS CODE: PASSWORDS TYPED INTO CHAT GO TO THE PROGRAM THAT ASKED, NOT THE MODEL",
+  "GITHUB: THE REPOSITORY CODE COVERAGE VIEW IS IN PUBLIC PREVIEW",
+  "GITHUB: BILLING CONTACT EMAIL VERIFICATION IS NOW AVAILABLE FOR ORGANIZATIONS AND ENTERPRISES",
+  "WINDOWS: LEGACY USB HOST CONTROLLER DRIVERS (EHCI, OHCI, UHCI) ARE DEPRECATED TOO; USB DEVICES STILL WORK",
+  "EDGE: ADMINS WILL MANAGE ON-DEVICE TRANSLATION WITH THE NEW TRANSLATIONALLOWEDTYPES POLICY",
+  "MINECRAFT: THE DEEP FREEZE DROP ARRIVES ON 8 DECEMBER (MINECRAFT.NET)",
+  "XBOX: ATTACK ON TITAN 3 ARRIVES ON 10 DECEMBER"
+ ],
+ "sources": [
+  "Windows Insider Blog",
+  "Microsoft Teams Blog",
+  "Lancaster University",
+  "BBC Newsround",
+  "GitHub Changelog",
+  "TypeScript Blog",
+  "Microsoft Foundry Blog",
+  "Microsoft Excel Blog",
+  "Microsoft Education Blog",
+  "Microsoft Learn",
+  "PCWorld",
+  "Xbox Wire",
+  "Microsoft 365 Roadmap",
+  "Minecraft.net"
+ ],
+ "scanned": 2190,
+ "stories": [
+  {
+   "id": "copilot-code",
+   "title": "Copilot Code builds the app you describe, in preview for Windows Insiders",
+   "summary": "In the Copilot app on Windows, you describe what you want in plain language and Copilot Code builds it on your PC, asking questions and showing a live preview, with no coding needed. Microsoft's own examples include turning lecture notes into a quiz app that tracks what you keep missing; it asks before it runs a command, goes online or deletes files.",
+   "for": "Students with a personal Microsoft 365 Premium or Pro plan",
+   "status": "Preview: Windows Insiders, US and Canada",
+   "edu": false,
+   "chapter": "MAKE IT YOURS",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Windows Insider Blog",
+     "url": "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/"
+    }
+   ]
+  },
+  {
+   "id": "teams-reminders",
+   "title": "Teams lets you set a private reminder on any chat or channel message",
+   "summary": "Choose when you want to be reminded about a message and manage all your reminders in one view. Reminders are private to you and link back to the original message, so open action items don't get lost.",
+   "for": "Teachers and students in Teams",
+   "status": "Generally available",
+   "edu": false,
+   "chapter": "THE CLASSROOM",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Microsoft Teams Blog",
+     "url": "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-october-december-2026/ba-p/4572650"
+    }
+   ]
+  },
+  {
+   "id": "teams-channel-alerts",
+   "title": "Teams: choose each channel's alerts",
+   "summary": "For every channel you can now pick All new messages, @mentions and replies, or Mute, and adjust settings for unfollowed threads and tag mentions, so busy class teams interrupt you less.",
+   "for": "Teachers and students in busy class teams",
+   "status": "Generally available",
+   "edu": false,
+   "chapter": "THE CLASSROOM",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Microsoft Teams Blog",
+     "url": "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-october-december-2026/ba-p/4572650"
+    }
+   ]
+  },
+  {
+   "id": "sherlock-minecraft",
+   "title": "Sherlock Holmes's London, rebuilt in Minecraft to get young people reading",
+   "summary": "Lancaster University spinout Litcraft and BlockWorks spent four years building Victorian London, with 1,676 street lamps and 7,202 chimney pots, around five Sherlock Holmes stories in which players read adverts and newspapers and follow the clues. It's on the Minecraft Marketplace from 8 December, with a free version on Minecraft Education soon after.",
+   "for": "English teachers and their students",
+   "status": "Marketplace 8 Dec; Education soon after",
+   "edu": true,
+   "chapter": "THE CLASSROOM",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Lancaster University",
+     "url": "https://www.lancaster.ac.uk/news/exploring-sherlocks-london-through-the-world-of-minecraft"
+    }
+   ]
+  },
+  {
+   "id": "vscode-browser-use",
+   "title": "Copilot in VS Code can test your app in your own browser",
+   "summary": "Browser Use lets Copilot interact directly with your default Chrome or Edge, for example to check an app's navigation or capture a screenshot. November's VS Code releases also add chat windows in preview, and passwords typed into chat go only to the program that asked, not the model.",
+   "for": "Coding students",
+   "status": "Preview",
+   "edu": false,
+   "chapter": "CAMPUS BUILDERS",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "GitHub Changelog",
+     "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/"
+    }
+   ]
+  },
+  {
+   "id": "typescript-71-rc",
+   "title": "TypeScript 7.1 reaches release candidate",
+   "summary": "Install it with npm install -D typescript@rc. An experimental WebAssembly package makes it easier to run TypeScript 7.1 in the browser and in WASI runtimes, and the release adds import attributes in ambient module declarations and source phase imports.",
+   "for": "Coding students and campus web teams",
+   "status": "Release candidate",
+   "edu": false,
+   "chapter": "CAMPUS BUILDERS",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "TypeScript Blog",
+     "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/"
+    }
+   ]
+  },
+  {
+   "id": "mai-transcribe",
+   "title": "MAI-Transcribe-2.5 transcribes an hour of audio for US$0.10",
+   "summary": "Microsoft's newest transcription model covers 65 languages, supports up to 10,000 bias keywords and transcribes an hour of audio in under 6 seconds. It's available through Azure Speech in Microsoft Foundry, OpenRouter and Vercel; captioning recorded lectures is one example of what campus teams could use it for.",
+   "for": "University teams that caption or transcribe recordings",
+   "status": "Public preview",
+   "edu": false,
+   "chapter": "CAMPUS BUILDERS",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Microsoft Foundry Blog",
+     "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/mai-transcribe-2-5-1-on-multilingual-accuracy-and-speed-at-0-10/ba-p/4578746"
+    }
+   ]
+  },
+  {
+   "id": "teams-consent",
+   "title": "Teams admins can write their own meeting consent message",
+   "summary": "In the Teams admin center, admins can replace the default consent wording with their organization's own; participants see it before they join a meeting.",
+   "for": "School IT",
+   "status": "Generally available",
+   "edu": false,
+   "chapter": "CAMPUS BUILDERS",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Microsoft Teams Blog",
+     "url": "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-october-december-2026/ba-p/4572650"
+    }
+   ]
+  },
+  {
+   "id": "excel-mecc",
+   "title": "UNSW students among the winners of the 2026 Microsoft Excel Collegiate Challenge",
+   "summary": "The team winners in Las Vegas were the University of Texas at Austin, INSCAE and the University of New South Wales, and UNSW's Anubhav Ammangi was among the individual winners. The Excel team invites anyone to get involved in the next season.",
+   "for": "University students who love spreadsheets",
+   "status": "Results announced",
+   "edu": true,
+   "chapter": "SKILLS ON SHOW",
+   "badge": "THIS WEEK",
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Microsoft Excel Blog",
+     "url": "https://techcommunity.microsoft.com/t5/excel-blog/congrats-to-the-winners-of-the-2026-mecc-mewc/ba-p/4573874"
+    }
+   ]
+  },
+  {
+   "id": "edu-webinars",
+   "title": "Microsoft Education's Copilot webinars for school staff start 8 December",
+   "summary": "The 'Do More in Less Time' series shows Copilot in Word, Excel, PowerPoint and SharePoint with live demos and time-saving tips, for school leaders, staff and educators. Sessions run twice a week for the next few months, starting 8 December at 8:00 AM and 9 December at 3:00 PM Pacific Time; sign up on the Microsoft Education events calendar.",
+   "for": "Teachers, school leaders and staff",
+   "status": "From 8 December",
+   "edu": true,
+   "chapter": "SKILLS ON SHOW",
+   "badge": "THIS WEEK",
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Microsoft Education Blog",
+     "url": "https://techcommunity.microsoft.com/t5/education-blog/webinar-series-do-more-in-less-time-with-copilot-in-word-excel/ba-p/4579193"
+    }
+   ]
+  },
+  {
+   "id": "gh-expiring-tokens",
+   "title": "New GitHub apps will need user tokens that expire",
+   "summary": "From 5 January 2027, newly registered GitHub Apps and OAuth apps support only expiring user access tokens, which last eight hours and are renewed with a refresh token. Tokens already issued aren't affected; check that your app or SDK supports the refresh flow before you register it.",
+   "for": "Students and campus teams who build GitHub apps",
+   "status": "From 5 January 2027",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "GitHub Changelog",
+     "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/"
+    }
+   ]
+  },
+  {
+   "id": "win-firewire",
+   "title": "Windows deprecates its FireWire driver",
+   "summary": "The IEEE 1394 (FireWire) driver stack is no longer being developed, and neither are the legacy EHCI, OHCI and UHCI USB host controller drivers. Nothing is removed and existing devices keep working, but deprecated features might be removed in a future update, so plan ahead for older lab gear.",
+   "for": "School IT and lab managers",
+   "status": "Deprecated; no removal date",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": "THIS WEEK",
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "outlet": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/windows/whats-new/deprecated-features"
+    }
+   ]
+  },
+  {
+   "id": "dont-fret",
+   "title": "Don't Fret joins Game Pass on 8 December",
+   "summary": "You play Fret, a living guitar trapped at a music school with a dark secret, using music to solve puzzles and escape. It's on Game Pass and Xbox Play Anywhere.",
+   "for": "Students, after hours",
+   "status": "From 8 December",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/04/next-week-on-xbox-new-games-for-december-7-to-11/"
+    }
+   ]
+  },
+  {
+   "id": "xbox-next-week",
+   "title": "Next week on Xbox: Stage Tour and Path of Exile 2's full launch",
+   "summary": "Stage Tour, a band rhythm game on Xbox Play Anywhere, arrives on 10 December, and the free-to-play Path of Exile 2 reaches version 1.0 on 11 December, with couch co-op. Release dates are subject to change.",
+   "for": "Students, after hours",
+   "status": "10-11 December",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/04/next-week-on-xbox-new-games-for-december-7-to-11/"
+    }
+   ]
+  },
+  {
+   "id": "edge-translate",
+   "title": "Edge will translate web pages on your device",
+   "summary": "You'll pick supported language pairs in Settings > Languages and download the models; for those pairs, page text and translations stay on your device. Admins will manage it with the TranslateEnabled and new TranslationAllowedTypes policies.",
+   "for": "Students reading in another language, and school IT",
+   "status": "In development; due February 2027",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582260"
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "This is the Microsoft for Education Daily, for Saturday."
+  },
+  {
+   "s": 6.56,
+   "t": "Here's what shipped at Microsoft in the last 24 hours."
+  },
+  {
+   "s": 15.0,
+   "t": "Make it yours. Copilot Code, now in preview for Windows Insiders, builds the app you describe."
+  },
+  {
+   "s": 21.56,
+   "t": "Microsoft even suggests turning lecture notes in to a quiz app that tracks what you keep missing."
+  },
+  {
+   "s": 31.88,
+   "t": "In Teams, you can now set a private reminder on any chat or channel message."
+  },
+  {
+   "s": 38.44,
+   "t": "For busy class teams, choose each channel's alerts: all messages, mentions and replies, or mute."
+  },
+  {
+   "s": 45.94,
+   "t": "English teachers, Lancaster's Litcraft has rebuilt Sherlock Holmes's London in Minecraft, to get young people reading."
+  },
+  {
+   "s": 52.97,
+   "t": "Over 7,000 chimney pots! It's on Marketplace December 8, and free on Minecraft Education soon after."
+  },
+  {
+   "s": 60.47,
+   "t": "Coding students, Copilot in VS Code can now test your app in your own browser, in preview."
+  },
+  {
+   "s": 67.5,
+   "t": "TypeScript 7.1 hits release candidate, and an experimental package helps it run in your browser."
+  },
+  {
+   "s": 75.0,
+   "t": "Captioning lectures? Microsoft's new MAI-Transcribe, in preview, does an hour of audio for 10 cents."
+  },
+  {
+   "s": 82.5,
+   "t": "School IT, Teams now lets you write your own consent message, shown before anyone joins a meeting."
+  },
+  {
+   "s": 90.0,
+   "t": "Now, something calmer."
+  },
+  {
+   "s": 91.43,
+   "t": "UNSW students were among the winners of this year's Microsoft Excel Collegiate Challenge."
+  },
+  {
+   "s": 97.5,
+   "t": "And for teachers and school leaders, Microsoft Education's Copilot webinars start December 8, twice a week."
+  },
+  {
+   "s": 105.0,
+   "t": "The fine print? From January 5, new GitHub apps must use sign-in tokens that expire after eight hours."
+  },
+  {
+   "s": 112.5,
+   "t": "And Windows' FireWire driver is now deprecated; existing devices still work, but it's no longer being developed."
+  },
+  {
+   "s": 121.88,
+   "t": "After hours, Don't Fret joins Game Pass on December 8: you're a living guitar escaping a music school."
+  },
+  {
+   "s": 129.38,
+   "t": "And next week brings Stage Tour, a band rhythm game, and Path of Exile 2's full launch."
+  },
+  {
+   "s": 135.94,
+   "t": "And from February, Edge should translate web pages right on your device, so the text never leaves it."
+  },
+  {
+   "s": 143.44,
+   "t": "Your own app, your own alerts, your own language: go on, make it yours."
+  },
+  {
+   "s": 150.0,
+   "t": "Day after day, the updates keep stacking up."
+  },
+  {
+   "s": 153.75,
+   "t": "On the release board: shipped, and still shipping."
+  },
+  {
+   "s": 157.5,
+   "t": "That was 24 hours at Microsoft. Tomorrow, there's more."
+  },
+  {
+   "s": 165.0,
+   "t": "This has been the Microsoft for Education Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Stay curious. See you tomorrow."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-05/Microsoft-for-Education-Daily_2026-12-05.mp4",
+  "mb": 51.6,
+  "bytes": 51558501,
+  "seconds": 180.01
+ },
+ "links": {}
+}
