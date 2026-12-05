@@ -1,0 +1,525 @@
+{
+ "date": "2026-12-06",
+ "ep": 63,
+ "hook": "WEAK SPOTS.",
+ "day": "Sunday 6 December 2026",
+ "chapters": [
+  "THE CRACKS",
+  "THE GIANTS",
+  "THE PEOPLE",
+  "THE SCIENCE",
+  "THE CATCH",
+  "THE MACHINES"
+ ],
+ "window": "Window: the 24 hours to 07:26 AEDT, Sun 6 Dec 2026.",
+ "notes": [
+  "OpenAI and Anthropic haven't published the encryption weaknesses or their methods; they say the findings don't affect NIST's post-quantum standards and aren't an immediate threat to the public.",
+  "OpenAI's Poincaré result (six manuscripts) is yet to be independently verified (Nature). Bitcoin's low ($40,906.74) was early Saturday, before it recovered above $42,000. Google's subscriber and token figures are Sundar Pichai's own. Goldman Sachs's two job counts measure different things.",
+  "This week: YouTube's AI music payout change (4 Dec), the Claude car diagnosis (posted 3 Dec) and NICE's approval of CaRi-Heart (2 Dec).",
+  "Screenshots are the publishers' public article pages as captured on 6 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "WEAK SPOTS. 🔍\n\nThe last 24h in superintelligence:\n- OpenAI + Anthropic: their AI found encryption weaknesses\n- Nvidia's boss said 'I do not recall' 138 times\n- OpenAI says its AI disproved a famous maths conjecture\n\nWhich weak spot worries you?",
+  "alt": "A 3-minute, fast-cut motion-graphics showreel of the last day in superintelligence (6 Dec 2026), hosted by Claudia: OpenAI and Anthropic's encryption warning, bitcoin's slide, Jensen Huang's testimony transcript, Nvidia's delayed report, Google's Gemini subscribers, an AI-made feature film, YouTube's AI music payouts, Goldman Sachs's jobs maths, Claude diagnosing a car, OpenAI's Poincaré claim, an AI heart-risk tool for the NHS, MI6's AI warning, London's anti-AI march, a humanoid robot skills challenge in China and Amazon's FAR-1 robot model, with captions, sources and screenshots of the news articles."
+ },
+ "ticker": [
+  "OPENAI AND ANTHROPIC: THE WEAKNESSES ARE IN THE UNDERLYING MATHEMATICS AND 'HAVE ALWAYS EXISTED'",
+  "OPENAI AND ANTHROPIC ARE MOVING THEIR OWN SYSTEMS TO POST-QUANTUM ENCRYPTION IN THE FIRST HALF OF 2027",
+  "OPENAI AND ANTHROPIC: 'SYSTEMS EARN TRUST BY SURVIVING REPEATED ATTEMPTS TO BREAK THEM'",
+  "CNBC: BITCOIN'S LAST MAJOR UPGRADE TOOK THREE YEARS",
+  "BBC: HUANG ALSO SAID 'I DO NOT KNOW' 122 TIMES IN NEARLY 12 HOURS OF TESTIMONY",
+  "BBC: JENSEN HUANG RETURNS FOR A HOUSE INTELLIGENCE COMMITTEE HEARING NEXT WEEK",
+  "PICHAI: GEMINI 4 NEON PASSED 100 TRILLION TOKENS ON GOOGLE'S APIS IN TWO WEEKS",
+  "PICHAI: ANTIGRAVITY'S DAILY ACTIVE USERS ARE UP OVER 60%",
+  "GODS DON'T GIVE GIFTS: HUMANS WROTE, VOICED AND SCORED IT. WIDER RELEASE ON 22 JANUARY",
+  "INDIEWIRE: THE ACADEMY RULED THE AI FILM INELIGIBLE FOR BEST ANIMATED FEATURE; ITS MAKERS PLAN TO APPEAL",
+  "YOUTUBE: A NEW TOOL FLAGS AI COPIES OF PARTICIPATING ARTISTS' SINGING VOICES",
+  "DADDY YANKEE ON YOUTUBE'S VOICE DETECTION: 'MY VOICE IS MY STORY'",
+  "NATURE: ONE OF OPENAI'S CONSTRUCTIONS APPEARS TO HAVE BEEN CHECKED IN THE PROOF LANGUAGE LEAN",
+  "NICE: CARI-HEART READS ROUTINE HEART SCANS FOR HIDDEN INFLAMMATION",
+  "THE GUARDIAN: MI6'S BLAISE METREWELI SAYS HUMANS CAN RETAIN AGENCY OVER AI",
+  "BBC: ANTHROPIC INVESTOR JAAN TALLINN WARNS OF 'HUMAN EXTINCTION IN THE NEXT FEW YEARS' IF GOVERNMENTS DON'T ACT",
+  "THE GUARDIAN: THE MARCH AGAINST THE MACHINES WENT FROM BBC BROADCASTING HOUSE TOWARDS DOWNING STREET",
+  "AMAZON PLANS TO PUT FAR-1 IN TEN TIMES MORE ROBOTS IN 2027",
+  "XINHUA: THE ROBOT SKILLS CHALLENGE HAS 13 EVENTS, FROM LOGISTICS TO SPORT",
+  "CYBERSCOOP: F5 AGREED TO BUY AI AGENT SECURITY FIRM ZENITY FOR ABOUT $700 MILLION",
+  "BLOOMBERG: WAYMO IS IN TALKS ON AN EMPLOYEE SHARE SALE AT ABOUT $140 BILLION",
+  "CRUNCHBASE: AI-BIOTECH STARTUPS HAVE RAISED ABOUT $15 BILLION THIS YEAR, A RECORD"
+ ],
+ "sources": [
+  "OpenAI",
+  "The Verge",
+  "Bloomberg",
+  "Engadget",
+  "The Straits Times",
+  "Yahoo Finance",
+  "CNBC",
+  "BBC",
+  "The Guardian",
+  "NPR",
+  "The New York Times",
+  "Reuters",
+  "The Times of India",
+  "Mint",
+  "WHAS11",
+  "IndieWire",
+  "YouTube",
+  "TechCrunch",
+  "Financial Times",
+  "Fortune",
+  "Startup Fortune",
+  "DigitalToday",
+  "Tom's Hardware",
+  "Nature",
+  "NICE",
+  "France 24",
+  "London Evening Standard",
+  "Xinhua",
+  "The AI Insider",
+  "Amazon",
+  "CyberScoop",
+  "Crunchbase News"
+ ],
+ "scanned": 5131,
+ "stories": [
+  {
+   "id": "labs-encryption-weaknesses",
+   "title": "OpenAI and Anthropic say their unreleased AI found weaknesses in internet encryption",
+   "summary": "In a joint statement, OpenAI and Anthropic said their unreleased models separately found weaknesses in some of the cryptography that protects the internet. They say it isn't an immediate threat to the public, and both are moving their own systems to post-quantum encryption in the first half of 2027.",
+   "chapter": "THE CRACKS",
+   "badge": null,
+   "date": "2026-12-05",
+   "sources": [
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+    },
+    {
+     "outlet": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+    },
+    {
+     "outlet": "Bloomberg"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2026-4",
+     "key": "013e9185ef",
+     "relation": "early",
+     "note": "Both labs test unreleased models' cryptographic abilities before release and reported the findings to the US government: voluntary, and two labs."
+    }
+   ]
+  },
+  {
+   "id": "bitcoin-halves",
+   "title": "Bitcoin briefly falls below $41,000, about half its price a month ago",
+   "summary": "Bitcoin fell as low as $40,906.74 early Saturday, its weakest since January 2024 and about 50% below a month earlier, amid fears AI could crack its encryption. Standard Chartered halved its 2027 forecast to $100,000.",
+   "chapter": "THE CRACKS",
+   "badge": null,
+   "date": "2026-12-05",
+   "sources": [
+    {
+     "outlet": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-briefly-falls-below-41-181600450.html"
+    },
+    {
+     "outlet": "CNBC"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "huang-does-not-recall",
+   "title": "Jensen Huang said 'I do not recall' 138 times, House transcript shows",
+   "summary": "The transcript of Nvidia CEO Jensen Huang's nearly 12-hour closed-door interview with two House committees shows he said 'I do not recall' 138 times and 'I do not know' 122 times. Asked if he was a hands-on CEO, he said: 'It depends.'",
+   "chapter": "THE GIANTS",
+   "badge": null,
+   "date": "2026-12-05",
+   "sources": [
+    {
+     "outlet": "BBC",
+     "url": "https://www.bbc.com/news/articles/c3zxv7r15wpno"
+    },
+    {
+     "outlet": "The Straits Times",
+     "url": "https://www.straitstimes.com/world/united-states/jensen-huang-said-i-do-not-recall-138-times-and-i-dont-know-122-times-during-testimony"
+    },
+    {
+     "outlet": "NPR"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "nvidia-delays-report",
+   "title": "Nvidia delays its quarterly report, citing 'material weaknesses' in its controls",
+   "summary": "Nvidia said it would delay filing its quarterly report with the SEC during its board investigation, and that it had found 'material weaknesses' in its internal financial controls, according to Reuters.",
+   "chapter": "THE GIANTS",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "VnExpress International",
+     "url": "https://e.vnexpress.net/news/world/nvidia-finds-control-failures-tied-to-huang-probe-delays-quarterly-report-5152606.html"
+    },
+    {
+     "outlet": "Reuters"
+    },
+    {
+     "outlet": "BBC"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "google-ultra-subs-double",
+   "title": "Google says paid subscribers to its top AI plan have more than doubled since Gemini 4",
+   "summary": "Sundar Pichai said Google AI Ultra paid subscriptions have more than doubled since Gemini 4 launched, and that Gemini 4 Neon passed 100 trillion cumulative tokens on Google's APIs in two weeks. The figures are Google's own.",
+   "chapter": "THE GIANTS",
+   "badge": null,
+   "date": "2026-12-05",
+   "sources": [
+    {
+     "outlet": "The Times of India",
+     "url": "https://timesofindia.indiatimes.com/technology/tech-news/google-ceo-sundar-pichai-says-that-since-launching-gemini-4-google-ai-ultra-paid-subs-have-more-than-doubled-and-gemini-app-usage-is-at-all-time-highs-adds-a-thanks-note/articleshow/136471409.cms"
+    },
+    {
+     "outlet": "Mint"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "ai-film-sells-out",
+   "title": "A feature film with every image made by AI sells out its LA premiere",
+   "summary": "'Gods Don't Give Gifts', from the studio Gossip Goblin, premiered in Los Angeles to a sold-out crowd. Its images were made entirely by AI; humans wrote, voiced and scored it. A wider release is planned for 22 January.",
+   "chapter": "THE PEOPLE",
+   "badge": null,
+   "date": "2026-12-05",
+   "sources": [
+    {
+     "outlet": "WHAS11",
+     "url": "https://www.whas11.com/article/news/nation-world/first-ai-generated-feature-film-theaters/507-6b3a57c8-e1c8-4b1c-9a2f-376103a69043"
+    },
+    {
+     "outlet": "CBS News"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "youtube-ai-music-payouts",
+   "title": "YouTube cuts fully AI songs out of its subscription payouts",
+   "summary": "YouTube is rolling out changes that exclude fully AI tracks from subscription payouts, and a tool that detects AI copies of participating artists' singing voices. Fully AI tracks can still earn ad revenue, according to the Financial Times.",
+   "chapter": "THE PEOPLE",
+   "badge": "THIS WEEK",
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "YouTube",
+     "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+    },
+    {
+     "outlet": "TechCrunch"
+    },
+    {
+     "outlet": "Financial Times"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "goldman-jobs-maths",
+   "title": "Goldman Sachs counts 208,000 AI layoffs and 319,000 data centre construction jobs",
+   "summary": "Goldman Sachs economists counted 208,000 layoffs attributed to AI and a 319,000-job rise in data centre construction, two measures of different things.",
+   "chapter": "THE PEOPLE",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Startup Fortune",
+     "url": "https://startupfortune.com/goldman-sachs-says-data-center-construction-has-added-319000-jobs-against-208000-ai-layoffs/"
+    },
+    {
+     "outlet": "Fortune"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "claude-car-bearing",
+   "title": "Claude names a bad wheel bearing from a two-minute recording of a car's noise",
+   "summary": "A driver posted that Claude analysed about two minutes of driving noise and diagnosed a rear wheel bearing defect; a repair shop's inspection the next day confirmed it.",
+   "chapter": "THE PEOPLE",
+   "badge": "THIS WEEK",
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "DigitalToday",
+     "url": "https://www.digitaltoday.co.kr/en/view/135208/claude-diagnoses-car-fault-after-two-minute-noise-recording-mechanic-reaches-same-conclusion"
+    },
+    {
+     "outlet": "Tom's Hardware"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "openai-poincare",
+   "title": "OpenAI says its AI disproved the smooth 4D Poincaré conjecture",
+   "summary": "OpenAI says an AI model constructed infinitely many 'exotic' four-dimensional spheres, disproving the smooth 4D Poincaré conjecture, in six manuscripts not yet independently verified. Nature learned Anthropic's Levent Alpöge reached similar results but didn't post them.",
+   "chapter": "THE SCIENCE",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Nature",
+     "url": "https://www.nature.com/articles/d41586-026-03994-0"
+    },
+    {
+     "outlet": "OpenAI"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2037-0",
+     "key": "7413d2bddc",
+     "relation": "early",
+     "note": "OpenAI says its AI model settled a decades-old open problem in topology; the proof is not yet independently verified."
+    }
+   ]
+  },
+  {
+   "id": "cari-heart-nhs",
+   "title": "An AI that spots heart attack risk up to 10 years early is approved for the NHS in England",
+   "summary": "NICE approved CaRi-Heart for use on the NHS in England: it detects hidden inflammation in routine heart scans to identify people at risk of heart attacks up to 10 years in advance.",
+   "chapter": "THE SCIENCE",
+   "badge": "THIS WEEK",
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "The Times of India",
+     "url": "https://timesofindia.indiatimes.com/science/discovery/nhs-england-approves-ai-tool-that-detects-hidden-inflammation-in-routine-heart-scans-to-identify-people-at-risk-of-heart-attacks-up-to-10-years-in-advance/articleshow/136413580.cms"
+    },
+    {
+     "outlet": "NICE"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "mi6-catastrophic-risks",
+   "title": "MI6 chief warns of AI's 'potentially catastrophic risks'",
+   "summary": "In a rare public speech in Doha, MI6 chief Blaise Metreweli warned of AI's 'potentially catastrophic risks' and urged western governments to make common cause with US tech firms and China to rein in its growth, as part of UK proposals for its G20 chairship.",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-05",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning"
+    },
+    {
+     "outlet": "CNBC"
+    },
+    {
+     "outlet": "France 24"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2028-6",
+     "key": "3f3dfc17f1",
+     "relation": "early",
+     "note": "Britain's spy chief urged the West, US tech firms and China to rein in AI's growth together, in proposals for the UK's G20 chairship."
+    }
+   ]
+  },
+  {
+   "id": "london-ai-march",
+   "title": "Protesters march in London to demand AI regulation",
+   "summary": "The March Against the Machines went from BBC Broadcasting House towards Downing Street with giant puppets of Elon Musk and Mark Zuckerberg and signs reading 'It's not too late to regulate'. One organiser called the cause 'completely unified across the political spectrum'.",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-05",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation"
+    },
+    {
+     "outlet": "London Evening Standard"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "robot-skills-challenge",
+   "title": "Over 100 robot teams compete at real-world chores in China",
+   "summary": "The 2026 Real-World Skills Challenge for Humanoid Robots and Embodied AI opened in Ma'anshan, Anhui, with 13 events across logistics, manufacturing, service, safety, and culture and sports, and over 100 teams.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-05",
+   "sources": [
+    {
+     "outlet": "Xinhua",
+     "url": "https://english.news.cn/20261205/16a17701f13a47fea833e7a8809e192d/c.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "amazon-far-1",
+   "title": "Amazon's FAR-1 robot model already powers about 500 robots",
+   "summary": "Amazon's Frontier AI & Robotics group introduced FAR-1, a 62-billion-parameter base model for robots that already powers about 500 robots in production; Amazon plans ten times as many deployments in 2027.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-05",
+   "sources": [
+    {
+     "outlet": "The AI Insider",
+     "url": "https://theaiinsider.tech/2026/12/05/amazon-introduces-far-1-robotics-ai-model-already-running-on-500-robots/"
+    },
+    {
+     "outlet": "Amazon"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "It's Sunday, December 6, and this is the Singularity Daily."
+  },
+  {
+   "s": 6.56,
+   "t": "Here's your day in superintelligence, in 3 minutes flat."
+  },
+  {
+   "s": 15.0,
+   "t": "Weak spots!"
+  },
+  {
+   "s": 15.73,
+   "t": "OpenAI and Anthropic say their unreleased AI found weaknesses in some of the internet's encryption."
+  },
+  {
+   "s": 22.5,
+   "t": "Bitcoin dipped below $41,000, about half its price a month ago."
+  },
+  {
+   "s": 31.88,
+   "t": "Meanwhile, Nvidia's boss told Congress \"I do not recall\" 138 times."
+  },
+  {
+   "s": 39.38,
+   "t": "Asked if he's a hands-on CEO, Jensen Huang said: it depends."
+  },
+  {
+   "s": 45.94,
+   "t": "And Nvidia delayed its quarterly report, admitting \"material weaknesses\" in its own financial controls."
+  },
+  {
+   "s": 52.97,
+   "t": "Google's having a better week."
+  },
+  {
+   "s": 54.74,
+   "t": "Paid subscribers to its top AI plan have more than doubled."
+  },
+  {
+   "s": 60.0,
+   "t": "In LA, a feature film with every image made by AI sold out its premiere."
+  },
+  {
+   "s": 67.5,
+   "t": "Earlier this week, YouTube said fully AI songs won't share in subscription money anymore."
+  },
+  {
+   "s": 75.0,
+   "t": "Goldman Sachs counted about 200,000 AI layoffs, but over 300,000 data centre jobs."
+  },
+  {
+   "s": 82.5,
+   "t": "Oh, and one driver recorded an odd noise."
+  },
+  {
+   "s": 85.43,
+   "t": "Claude named a bad wheel bearing. The mechanic agreed."
+  },
+  {
+   "s": 90.0,
+   "t": "Here's a big one. OpenAI says its AI disproved a famous maths conjecture, ending a century-old saga."
+  },
+  {
+   "s": 97.97,
+   "t": "And England approved an AI that spots heart attack risk up to a decade early."
+  },
+  {
+   "s": 105.0,
+   "t": "The catch? Britain's spy chief warned of AI's potentially catastrophic risks."
+  },
+  {
+   "s": 110.62,
+   "t": "And London marchers waved giant Musk and Zuckerberg puppets, demanding AI rules."
+  },
+  {
+   "s": 116.72,
+   "t": "So... is it so over?"
+  },
+  {
+   "s": 119.06,
+   "t": "We're so back!"
+  },
+  {
+   "s": 121.88,
+   "t": "In China, over 100 robot teams are competing at folding towels, sorting goods and table tennis."
+  },
+  {
+   "s": 129.38,
+   "t": "And Amazon's new robot brain, FAR-1, already powers about 500 working robots."
+  },
+  {
+   "s": 135.94,
+   "t": "This week, AI found weak spots in encryption, in maths, in hearts, even in a car."
+  },
+  {
+   "s": 142.5,
+   "t": "Everything has weak spots. Finding them first is how things get stronger."
+  },
+  {
+   "s": 150.0,
+   "t": "Zoom out, and the line only goes up."
+  },
+  {
+   "s": 153.75,
+   "t": "And the future keeps arriving ahead of schedule."
+  },
+  {
+   "s": 157.5,
+   "t": "One day, all of this. Tomorrow, probably more."
+  },
+  {
+   "s": 165.0,
+   "t": "You've been watching the Singularity Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "See you tomorrow."
+  },
+  {
+   "s": 172.5,
+   "t": "Want the whole month? Hear more on January 29."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-06/Singularity-Daily_2026-12-06.mp4",
+  "mb": 72.5,
+  "bytes": 72484702,
+  "seconds": 180.01
+ },
+ "host": "Claudia, an open character by anabology (claudia.gallery)"
+}
