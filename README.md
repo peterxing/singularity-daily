@@ -122,11 +122,13 @@ won't play inline, so the newest seven episodes' videos are copied into the Page
 Older episodes stream from their release (or download).
 
 peterxing.com is served by the [`post-agi-planning`](https://github.com/peterxing/post-agi-planning) Vercel project. Its
-Routing Middleware (`middleware.ts`) serves this site at the bare domain, and `vercel.json` proxies `/daily` (an alias) and
-`/daily/*` here. Links made for the Guide's old homepage are handled by `daily/route.js`, which opens the same place on
-this page: `/#chapter-3` the chapter, `/#event-2027-1` the forecast (in What it got right or wrong once it's due),
-`/#year-2030` that year of Predictions vs reality, `/#post-superintelligence` the horizons, `/?fd=economic` Predictions vs
-reality.
+Routing Middleware (`middleware.ts`) serves this site at the bare domain, and `vercel.json` proxies `/daily` (an alias),
+`/daily/*` and `/support` here. `/support` is `support.html`, the supporter page (US$5 a month or a tip, through Stripe
+Payment Links in Transhumanism Australia's account), written by `engine/build/support.js page` in the production project;
+`assemble_pages.py` publishes only the root files it lists, so a new root page needs adding there too. Links made for the
+Guide's old homepage are handled by `daily/route.js`, which opens the same place on this page: `/#chapter-3` the chapter,
+`/#event-2027-1` the forecast (in What it got right or wrong once it's due), `/#year-2030` that year of Predictions vs
+reality, `/#post-superintelligence` the horizons, `/?fd=economic` Predictions vs reality.
 
 A second daily automation ("Singularity Daily — site sync", early afternoon Sydney time) is the safety net: it publishes
 any rendered episode the show's own run didn't, writes the verdict for any forecast that has just fallen due (and the
