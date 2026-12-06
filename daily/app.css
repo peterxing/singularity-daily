@@ -20,6 +20,7 @@
   --red: #ff3b2f;
   --cool: #9db4ff;
   --green: #7fd8a6;
+  --amber: #f2c14e;
   --rose: #ff8a80;
   --radius: 14px;
   --max: 1240px;
@@ -663,6 +664,18 @@ html.reading { overflow: hidden; }
 .fc.ext.mem { border-left-color: var(--green); }
 .fc.ext.mem .fy { color: var(--green); }
 .who-pill.mem { color: var(--green); box-shadow: inset 0 0 0 1px var(--green); }
+/* ---------- prediction markets on the same timeline (amber: Kalshi's and Polymarket's traders' and Metaculus forecasters' odds, never the Guide's) */
+.fc.ext.mk { border-left-color: var(--amber); }
+.fc.ext.mk .fy { color: var(--amber); }
+.who-pill.mk { color: var(--amber); box-shadow: inset 0 0 0 1px var(--amber); }
+.mk-odds { font: 400 24px/1 var(--display); color: var(--amber); letter-spacing: 0.02em; }
+.mk-chart { margin: 10px 0 4px; max-width: 380px; }
+.mk-chart svg { width: 100%; height: 38px; display: block; overflow: visible; }
+.mk-chart .ln { fill: none; stroke: var(--amber); stroke-width: 2; vector-effect: non-scaling-stroke; }
+.mk-chart .ar { fill: rgba(242, 193, 78, 0.12); stroke: none; }
+.mk-chart span { display: block; margin-top: 4px; font-size: 11px; color: var(--faint); }
+.mk-embed iframe { width: 100%; max-width: 620px; height: 440px; border: 1px solid var(--line); border-radius: 12px; background: #2d3946; display: block; margin: 4px 0 8px; }
+.yr.ongoing .y { font-size: 26px; }
 .sponsors { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; padding: 12px 16px; margin: 0 0 16px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--ink-2); }
 .sponsors .k { font-size: 11px; color: var(--faint); text-transform: uppercase; letter-spacing: 0.08em; }
 .sponsors .logos { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; }

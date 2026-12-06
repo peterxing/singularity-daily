@@ -118,6 +118,17 @@ forecaster and the Guide stand on them (with the source for each position), toda
 eight named paths weighed by the forecasters' odds and then by the evidence; the method is in `forecasters.py`. The
 Guide's own month-by-month timeline reads the same files at peterxing.com/daily/data/.
 
+Prediction markets (since 6 Dec 2026, Peter's request: "Include metaculus, kalshi and polymarket in the forecast sources,
+connect via mcp, and include updates in the daily automation") sit on the same timeline in amber, in the month each
+question resolves: Kalshi and Polymarket markets and Metaculus questions that test a Guide forecast or a tracked
+forecaster's prediction, each with a note on how its question differs (the "Whose" filter, `#/markets`,
+`#/markets/<kalshi|polymarket|metaculus>`, one question at `#/markets/<id>`), and each forecast's and prediction's card
+lists the ones that test it. The production project's `markets.json` is the board; `engine/build/markets.py refresh` pulls
+every question's odds and history from the platforms' public APIs each day (no number is typed in), and Scout reaches the
+same platforms over MCP (Kalshi's hosted connector and a read-only server for Polymarket and Metaculus) to find new ones.
+Metaculus shares its Community Prediction through its API only on some questions; elsewhere the site offers Metaculus's
+own embed of the question, loaded from metaculus.com only when a reader asks for it.
+
 Videos stay out of git. GitHub serves release assets as downloads (`application/octet-stream`), which Safari on iPhone
 won't play inline, so the newest seven episodes' videos are copied into the Pages site, where they're served as `video/mp4`.
 Older episodes stream from their release (or download).
@@ -187,6 +198,7 @@ Members' predictions are theirs, not the Guide's, and aren't judged.
 | `daily/data/forecasters.json` | the tracked people (name, role, group) and their predictions: who, claim, their words, when and where they said it, the source, the date they gave (`by`, and `until` when they gave an outer limit), any probability they put on it, the Guide forecast it compares with, its test, its state (`live` or `due`) and, once due, its verdict, finding and sources |
 | `daily/data/paths.json` | "Which path are we on?": the four dimensions with each state's forecasters' odds and evidence-weighted odds, the voices on each state and today's reading with its sources; the eight paths with their shares, matched readings, holders and signposts; every voice's positions with their basis; the method; a daily history |
 | `daily/data/benchmarks.json` | the Benchmarks section: each benchmark (name, group, what it measures, source, its state of the art with model and date, the best a year ago and its history where long-running) and each frontier model on the board (lab, release date, open weights, context window, price, parameters with where they come from, system card, and its best score on each benchmark with the reasoning-effort setting), from the production project's `benchmarks.json` and what `engine/build/benchmarks.py refresh` pulled |
+| `daily/data/markets.json` | the prediction markets: each platform (what it is), and each question on the board (platform, its own words and outcome, link, topic, the Guide forecast or predictions it tests and how it differs, status and result, close date, the month it sits in, its odds now with 7- and 30-day moves and 120 days of history, bid and ask and volume or Metaculus forecasters, the Community Prediction where Metaculus's API shares it, its embed link, and an excerpt of its rules), from the production project's `markets.json` and what `engine/build/markets.py refresh` pulled |
 | `daily/edu/data/index.json` | Microsoft for Education Daily: every episode (newest first), hook, counts, cover, video location |
 | `daily/edu/data/episodes/<date>.json` | one of its episodes: updates (title, summary, who it's for, status, education-specific or not, chapter, date, sources), TL;DR, transcript, ticker, notes, post links |
 | `daily/th/data/index.json` | The Transhuman Daily: every episode (newest first), hook, counts by pillar, forecasts touched, cover, video location |

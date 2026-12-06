@@ -28,7 +28,7 @@
     index: null, preds: null, tracker: null, byId: new Map(), byKey: new Map(), order: new Map(), episodes: new Map(),
     score: { tests: {}, due: [], soon: [] }, dueIds: new Set(), revs: { items: [] }, weekly: { items: [] },
     current: null, lastSync: 0, filters: { q: '', domain: 'all', rel: 'all', view: 'year', who: 'all' },
-    sdTracker: null, th: null, fc: null, fcById: new Map(), people: new Map(), paths: null, bench: null,
+    sdTracker: null, th: null, fc: null, fcById: new Map(), people: new Map(), paths: null, bench: null, mk: null, mkById: new Map(),
   };
 
   const $ = id => document.getElementById(id);
@@ -165,9 +165,169 @@
   function whoLabel() {
     const w = state.filters.who;
     if (w === 'members') return 'Transhumanism Australia members';
+    if (w === 'markets') return 'the prediction markets';
+    if (w.startsWith('platform:')) return mkPlat(w.slice(9)).who;
     if (w.startsWith('person:')) return personName(w.slice(7));
     if (w.startsWith('group:')) return ((state.fc && state.fc.groups) || {})[w.slice(6)] || 'the group';
     return 'the leading forecasters';
+  }
+
+  // ------------------------------------------------------------------ prediction markets, on the same timeline
+  // engine\build\markets.py pulls the odds of the Kalshi, Polymarket and Metaculus questions on PROJECT\markets.json every day
+  // (each tests a Guide forecast or a forecaster's prediction, with a note on how it differs) and publish.py writes
+  // daily/data/markets.json. They sit on the timeline in amber, in the month their question resolves, and on the cards of the
+  // claims they test. Their odds are traders' prices (or Metaculus forecasters' Community Prediction), never the Guide's.
+  function setMarkets(m) {
+    state.mk = m && Array.isArray(m.items) && m.items.length ? m : null;
+    state.mkById = new Map(state.mk ? state.mk.items.map(x => [x.id, x]) : []);
+  }
+  const mkItems = () => (state.mk ? state.mk.items : []);
+  const mkPlat = p => ((state.mk && state.mk.platforms) || {})[p] || { name: p, who: p, what: '' };
+  const mkOpen = x => x.status === 'open' || (x.status === 'closed' && !x.result);
+  const mkLive = () => mkItems().filter(mkOpen);
+  const mkFor = id => mkItems().filter(x => x.forecast === id);
+  const mkForItem = id => mkItems().filter(x => (x.items || []).includes(id));
+  const mkTopic = t => ((state.mk && state.mk.topics) || {})[t] || topicName(t);
+  const mkYear = x => (!x.by ? 'ongoing' : Number(x.by.slice(0, 4)) > 2040 ? 'beyond' : x.by.slice(0, 4));
+  const mkOrder = x => (x.by ? (Number(x.by.slice(0, 4)) * 12 + Number(x.by.slice(5, 7))) * 100 + 99.7 : 9e9); // after members' in a month
+  const mkHref = x => `#/markets/${x.id}`;
+  const isMkWho = w => w === 'markets' || w.startsWith('platform:');
+  const mkMatches = x => (state.filters.who.startsWith('platform:') ? x.platform === state.filters.who.slice(9) : true);
+  const pctText = p => (p == null ? '\u2014' : p < 0.005 ? '<1%' : p > 0.995 ? '>99%' : `${Math.round(p * 100)}%`);
+  const mkQuestion = x => (x.outcome ? `${x.question} (${x.outcome})` : x.question);
+  const mkPill = x => h('span', { class: 'who-pill mk', text: mkPlat(x.platform).name });
+  const mkMedian = x => (x.cp && x.cp.median ? x.cp.median : null);
+  const mkCpText = v => (/^\d{4}-\d{2}-\d{2}$/.test(String(v)) ? dayMonthYear(v) : String(v));
+  function mkOdds(x) {
+    if (x.status === 'resolved') return `Resolved ${String(x.result || '?').toUpperCase()}`;
+    if (x.prob != null) return pctText(x.prob);
+    if (mkMedian(x)) return `median ${x.kind === 'date' ? ymLabel(x.cp.median.slice(0, 7)) : x.cp.median}`;
+    return x.platform === 'metaculus' ? 'Live on Metaculus' : 'No price yet';
+  }
+  function mkMove(x, days = 7) {
+    const c = days === 30 ? x.change30 : x.change7;
+    if (c == null || x.prob == null || x.status === 'resolved') return '';
+    const pts = Math.round(c * 100);
+    return pts === 0 ? `no change in ${days} days` : `${pts > 0 ? 'up' : 'down'} ${Math.abs(pts)} point${Math.abs(pts) === 1 ? '' : 's'} in ${days} days`;
+  }
+  function mkArrow(x) {
+    if (x.change7 == null || x.prob == null) return '';
+    const pts = Math.round(x.change7 * 100);
+    return pts ? ` \u00b7 ${pts > 0 ? '\u25b2' : '\u25bc'}${Math.abs(pts)}` : '';
+  }
+  function mkVolume(x) {
+    if (x.platform === 'metaculus') return x.forecasters ? `${x.forecasters.toLocaleString('en-AU')} forecasters` : '';
+    const v = x.volume || 0;
+    const s = v >= 1e6 ? `${(v / 1e6).toFixed(1)}M` : v >= 1e3 ? `${Math.round(v / 1e3)}k` : `${Math.round(v)}`;
+    return x.platform === 'polymarket' ? `$${s} traded` : `${s} contracts traded`;
+  }
+  function mkRows() {
+    const f = state.filters;
+    if (!(f.who === 'all' || isMkWho(f.who)) || f.domain !== 'all' || f.rel !== 'all' || f.view !== 'year') return [];
+    const words = f.q ? f.q.split(/\s+/) : [];
+    return mkLive().filter(x => mkMatches(x) && (!words.length || words.every(w =>
+      `${mkQuestion(x)} ${mkPlat(x.platform).name} ${mkPlat(x.platform).who} ${x.compare} ${mkTopic(x.topic)} market ${x.by ? ymLabel(x.by) : ''}`.toLowerCase().includes(w))));
+  }
+  function mkRow(x) {
+    const det = h('details', { class: 'fc ext mk', id: `mk-${x.id}` });
+    det.append(h('summary', null,
+      h('span', { class: 'meta' }, h('span', { class: 'fy', text: x.by ? ymLabel(x.by).toUpperCase() : 'ONGOING' }),
+        h('span', { class: 'pr', title: 'Its odds now, and the change in points over 7 days', text: `${mkOdds(x)}${mkArrow(x)}` })),
+      h('span', { class: 'tx' }, mkQuestion(x), h('small', null, [mkPlat(x.platform).who, mkTopic(x.topic), mkVolume(x)].filter(Boolean).join(' \u00b7 '))),
+      h('span', { class: 'sig' }, mkPill(x))));
+    det.addEventListener('toggle', () => {
+      if (det.open && !det.dataset.filled) {
+        det.dataset.filled = '1';
+        det.append(mkBody(x));
+      }
+    });
+    return h('li', null, det);
+  }
+  // its price over the last months, as a line (the axis spans at least five points so a flat market looks flat)
+  function mkSpark(x) {
+    const pts = (x.history || []).filter(p => p[0] && p[1] != null);
+    if (pts.length < 3) return null;
+    const t = s => Date.parse(`${s}T00:00:00Z`);
+    const x0 = t(pts[0][0]), x1 = Math.max(t(pts[pts.length - 1][0]), x0 + 1);
+    const vals = pts.map(p => p[1]);
+    let lo = Math.min(...vals), hi = Math.max(...vals);
+    if (hi - lo < 0.05) { const mid = (hi + lo) / 2; lo = Math.max(0, mid - 0.025); hi = Math.min(1, lo + 0.05); }
+    const xy = pts.map(p => `${(((t(p[0]) - x0) / (x1 - x0)) * 100).toFixed(2)},${(30 - ((p[1] - lo) / ((hi - lo) || 1)) * 28).toFixed(2)}`).join(' ');
+    const NS = 'http://www.w3.org/2000/svg';
+    const svg = document.createElementNS(NS, 'svg');
+    svg.setAttribute('class', 'mk-spark'); svg.setAttribute('viewBox', '0 0 100 31'); svg.setAttribute('preserveAspectRatio', 'none');
+    svg.setAttribute('role', 'img');
+    svg.setAttribute('aria-label', `From ${pctText(pts[0][1])} on ${dayMonthYear(pts[0][0])} to ${pctText(pts[pts.length - 1][1])} on ${dayMonthYear(pts[pts.length - 1][0])}`);
+    const area = document.createElementNS(NS, 'polygon');
+    area.setAttribute('class', 'ar'); area.setAttribute('points', `0,31 ${xy} 100,31`);
+    const line = document.createElementNS(NS, 'polyline');
+    line.setAttribute('class', 'ln'); line.setAttribute('points', xy);
+    svg.append(area, line);
+    return h('div', { class: 'mk-chart' }, svg, h('span', { class: 'mono', text: `${dayMonthYear(pts[0][0])} \u2192 ${dayMonthYear(pts[pts.length - 1][0])}` }));
+  }
+  // Metaculus shares its Community Prediction through its API only on some questions; elsewhere the reader can load its own
+  // embed of the question (served by metaculus.com, only when asked for), rather than a number copied here
+  function mkEmbed(x) {
+    const box = h('div', { class: 'mk-embed' });
+    const show = () => box.replaceChildren(h('iframe', { src: `${x.embed}?theme=dark`, title: `Metaculus: ${x.question}`, loading: 'lazy',
+      referrerpolicy: 'no-referrer', sandbox: 'allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox' }),
+      h('p', { class: 'note' }, 'Metaculus\u2019s own embed, live from metaculus.com. ', outLink(x.url, 'Open it on Metaculus \u2197')));
+    box.append(h('p', { text: `Metaculus doesn\u2019t share this question\u2019s Community Prediction through its API, so no number is copied here${x.forecasters ? `; ${x.forecasters.toLocaleString('en-AU')} forecasters have forecast it` : ''}.` }),
+      x.embed ? h('p', null, h('button', { type: 'button', class: 'btn', onclick: show, text: 'Show Metaculus\u2019s live forecast' })) : null,
+      h('p', { class: 'note' }, x.embed ? 'It loads from metaculus.com when you ask for it. ' : '', outLink(x.url, 'The question on Metaculus \u2197')));
+    return box;
+  }
+  function mkTrade(x) {
+    if (x.platform === 'metaculus') return x.forecasters ? `${x.forecasters.toLocaleString('en-AU')} forecasters on Metaculus.` : '';
+    const spread = x.bid != null && x.ask != null && x.ask > 0 ? ` Buyers bid ${pctText(x.bid)} and sellers ask ${pctText(x.ask)}.` : '';
+    return `${mkVolume(x).replace(/^./, c => c.toUpperCase())} on ${mkPlat(x.platform).name} so far.${spread} A thinly traded market can move on a few trades.`;
+  }
+  function mkBody(x) {
+    const fact = (label, ...kids) => h('div', { class: 'vc-row' }, h('span', { class: 'lab mono', text: label }), h('div', null, ...kids));
+    const plat = mkPlat(x.platform), p = x.forecast ? state.byId.get(x.forecast) : null;
+    const preds = (x.items || []).map(id => state.fcById.get(id)).filter(Boolean);
+    const asOf = x.pulled ? dayMonthYear(x.pulled.slice(0, 10)) : '';
+    const moves = [mkMove(x), mkMove(x, 30)].filter(Boolean).join(', ');
+    let now;
+    if (x.status === 'resolved') now = h('p', { text: `Resolved ${String(x.result || '?').toUpperCase()}${x.resolved ? ` on ${dayMonthYear(x.resolved)}` : ''}.` });
+    else if (x.prob != null) now = h('p', null, h('b', { class: 'mk-odds', text: pctText(x.prob) }),
+      ` chance of Yes, ${x.platform === 'metaculus' ? 'the forecasters\u2019 Community Prediction' : 'the market\u2019s price'}${asOf ? ` on ${asOf}` : ''}${moves ? `: ${moves}` : ''}.`);
+    else if (mkMedian(x)) now = h('p', null, 'Community Prediction: median ', h('b', { class: 'mk-odds', text: mkCpText(x.cp.median) }),
+      x.cp.q1 && x.cp.q3 ? `, with half the forecast between ${mkCpText(x.cp.q1)} and ${mkCpText(x.cp.q3)}` : '', asOf ? ` (${asOf}).` : '.');
+    else now = mkEmbed(x);
+    return h('div', { class: 'fc-body' },
+      fact('Where', h('p', { class: 'note' }, `${plat.name}: ${plat.what}. `, x.url ? outLink(x.url, `${x.platform === 'metaculus' ? 'The question' : 'The market'} on ${plat.name} \u2197`) : null)),
+      fact('The odds', now, mkSpark(x), mkTrade(x) ? h('p', { class: 'note', text: mkTrade(x) }) : null),
+      x.rules ? fact('How it resolves', h('p', { text: clip(x.rules.replace(/\s+/g, ' '), 420) }),
+        x.url ? h('p', { class: 'note' }, 'The full rules are on ', outLink(x.url, plat.name), '.') : null) : null,
+      p || preds.length ? fact('What it tests',
+        p ? h('p', null, h('b', { text: 'The Guide: ' }), h('a', { href: forecastHref(p), text: p.t }),
+          h('small', { class: 'mono', text: ` \u00b7 ${when(p)} \u00b7 ${odds(p)}${isDue(p) ? ` \u00b7 judged: ${VERDICT[verdictOf(p)].label.toLowerCase()}` : ''}` })) : null,
+        preds.map(y => h('p', null, h('b', { text: `${personName(y.who)}: ` }), h('a', { href: fcHref(y), text: y.claim }),
+          h('small', { class: 'mono', text: ` \u00b7 by ${ymLabel(y.by)}${y.prob ? ` \u00b7 ${y.prob}%` : ''}` }))),
+        h('p', { class: 'note', text: `How it differs: ${x.compare}` })) : null,
+      fact('Note', h('p', { class: 'note', text: `${x.platform === 'metaculus' ? 'Metaculus\u2019s forecasters\u2019 odds' : `${plat.name}\u2019s traders\u2019 odds`}, pulled from ${plat.name} every day: never the Guide\u2019s, and shown next to the claim the question tests only for comparison. Including it is not an endorsement, and nothing here is advice to trade.` })),
+      h('div', { class: 'fc-foot' }, h('a', { href: mkHref(x), text: 'Link to this question' }), h('a', { href: '#/markets', text: 'All the prediction markets' })));
+  }
+  // the markets on a Guide forecast's or a forecaster's card
+  const mkList = xs => h('ul', null, xs.map(x => h('li', null, h('b', { text: `${mkPlat(x.platform).name}: ` }), h('a', { href: mkHref(x), text: mkQuestion(x) }),
+    h('small', { class: 'mono', text: ` \u00b7 ${mkOdds(x)}${mkMove(x) ? ` \u00b7 ${mkMove(x)}` : ''}${mkVolume(x) ? ` \u00b7 ${mkVolume(x)}` : ''}` }))));
+  function openMk(id) {
+    const x = state.mkById.get(id);
+    if (!x) { toast('That question isn\u2019t on the site (any more).'); return $('forecasts'); }
+    if (!mkOpen(x)) {
+      toast(`That question has resolved${x.result ? ` ${String(x.result).toUpperCase()}` : ''}.`);
+      const p = x.forecast && state.byId.get(x.forecast);
+      return (p && openForecast(p.id)) || $('forecasts');
+    }
+    let el = $(`mk-${id}`);
+    if (!el) { clearFilters(); el = $(`mk-${id}`); }
+    if (!el) return $('forecasts');
+    const yr = el.closest('details.yr');
+    if (yr) yr.open = true;
+    el.open = true;
+    flash(el);
+    return el;
   }
 
   // ------------------------------------------------------------------ Transhumanism Australia members' own predictions
@@ -931,10 +1091,20 @@
     [...sel.querySelectorAll('option[data-dyn]')].forEach(o => o.remove());
     const counts = new Map();
     for (const x of fcItems()) counts.set(x.who, (counts.get(x.who) || 0) + 1);
-    const mem = memItems().length;
+    const mem = memItems().length, mkn = mkLive().length;
     const all = sel.querySelector('option[value="all"]');
-    if (all) all.textContent = mem ? 'Everyone: the Guide, forecasters and members' : 'The Guide and the forecasters';
+    if (all) {
+      const who = ['the Guide', 'forecasters', mkn ? 'prediction markets' : '', mem ? 'members' : ''].filter(Boolean);
+      all.textContent = who.length > 2 ? `Everyone: ${who.slice(0, -1).join(', ')} and ${who[who.length - 1]}` : 'The Guide and the forecasters';
+    }
     if (mem) sel.append(h('option', { value: 'members', 'data-dyn': '1', text: `Transhumanism Australia members (${mem})` }));
+    if (mkn) {
+      sel.append(h('option', { value: 'markets', 'data-dyn': '1', text: `Prediction markets (${mkn})` }));
+      for (const p of Object.keys((state.mk && state.mk.platforms) || {})) {
+        const n = mkLive().filter(x => x.platform === p).length;
+        if (n) sel.append(h('option', { value: `platform:${p}`, 'data-dyn': '1', text: `${mkPlat(p).who} (${n})` }));
+      }
+    }
     for (const [g, name] of Object.entries((state.fc && state.fc.groups) || {})) sel.append(h('option', { value: `group:${g}`, 'data-dyn': '1', text: name }));
     [...state.people.values()].filter(p => counts.get(p.id)).sort((a, b) => a.name.localeCompare(b.name))
       .forEach(p => sel.append(h('option', { value: `person:${p.id}`, 'data-dyn': '1', text: `${p.name} (${counts.get(p.id)})` })));
@@ -989,25 +1159,28 @@
   }
 
   function renderForecasts() {
-    const f = state.filters, rows = forecastRows(), host = $('forecastList'), live = liveItems(), fc = fcRows(), mem = memRows();
+    const f = state.filters, rows = forecastRows(), host = $('forecastList'), live = liveItems(), fc = fcRows(), mem = memRows(), mk = mkRows();
     const filtered = Boolean(f.q) || f.domain !== 'all' || f.rel !== 'all' || f.who !== 'all';
     const fcAll = fcLive().filter(whoMatches).length;
-    const memAll = memItems().length;
+    const memAll = memItems().length, mkAll = mkLive().filter(mkMatches).length;
     const fcText = (fcLive().length && f.view === 'year' && f.who === 'all' ? ` · ${fc.length} of ${fcLive().length} from leading forecasters` : '')
-      + (memAll && f.view === 'year' && f.who === 'all' ? ` · ${mem.length} from members` : '');
+      + (memAll && f.view === 'year' && f.who === 'all' ? ` · ${mem.length} from members` : '')
+      + (mkAll && f.view === 'year' && f.who === 'all' ? ` · ${mk.length} from prediction markets` : '');
     const dueN = fcDue().filter(whoMatches).length;
     $('forecastCount').textContent = f.who === 'members'
       ? `Showing ${mem.length} of ${memAll} predictions from Transhumanism Australia members, in the year they gave · their own, not the Guide\u2019s`
+      : isMkWho(f.who)
+      ? `Showing ${mk.length} of ${mkAll} open questions from ${whoLabel()}, in the month each resolves · their odds, updated daily, not the Guide\u2019s`
       : onlyForecasters()
       ? `Showing ${fc.length} of ${fcAll} predictions still to come from ${whoLabel()}, in the year they gave · ${dueN} more ${dueN === 1 ? 'has' : 'have'} fallen due (What it got right or wrong)`
       : `Showing ${rows.length} of ${live.length} live forecasts · ${rows.filter(x => x.r).length} with news${fcText}${f.view === 'year' ? ' · open a year to read it' : ''}`;
-    if (!rows.length && !fc.length && !mem.length) { host.replaceChildren(h('p', { class: 'empty', text: onlyForecasters() && f.view !== 'year' ? 'These predictions show in the year-by-year view.' : 'No forecasts match. Try another search or filter.' })); return; }
+    if (!rows.length && !fc.length && !mem.length && !mk.length) { host.replaceChildren(h('p', { class: 'empty', text: onlyForecasters() && f.view !== 'year' ? 'These predictions show in the year-by-year view.' : 'No forecasts match. Try another search or filter.' })); return; }
     if (f.view !== 'year') { host.replaceChildren(h('ol', { class: 'forecasts' }, rows.map(({ p, r }) => forecastRow(p, r)))); return; }
     const wasOpen = new Set([...host.querySelectorAll('details.yr[open]')].map(d => d.dataset.year));
     const first = !host.dataset.ready;
     host.dataset.ready = '1';
     const now = Number((state.score.month || state.index.latest || '').slice(0, 4));
-    const groups = new Map(), fgroups = new Map(), mgroups = new Map();
+    const groups = new Map(), fgroups = new Map(), mgroups = new Map(), kgroups = new Map();
     for (const x of rows) {
       const k = x.p.kind === 'horizon' ? 'beyond' : String(x.p.year);
       if (!groups.has(k)) groups.set(k, []);
@@ -1025,36 +1198,48 @@
       if (!mgroups.has(k)) mgroups.set(k, []);
       mgroups.get(k).push(x);
     }
-    const keys = [...groups.keys()].sort((a, b) => (a === 'beyond') - (b === 'beyond') || Number(a) - Number(b));
+    for (const x of mk) {
+      const k = mkYear(x);
+      if (!groups.has(k)) groups.set(k, []);
+      if (!kgroups.has(k)) kgroups.set(k, []);
+      kgroups.get(k).push(x);
+    }
+    const tail = k => (k === 'ongoing' ? 2 : k === 'beyond' ? 1 : 0);
+    const keys = [...groups.keys()].sort((a, b) => tail(a) - tail(b) || Number(a) - Number(b));
     host.replaceChildren(...keys.map(k => yearGroup(k, groups.get(k),
-      filtered || (first ? k !== 'beyond' && Number(k) <= now + 1 : wasOpen.has(k)), fgroups.get(k) || [], mgroups.get(k) || [])));
+      filtered || (first ? !tail(k) && Number(k) <= now + 1 : wasOpen.has(k)), fgroups.get(k) || [], mgroups.get(k) || [], kgroups.get(k) || [])));
   }
 
-  function yearGroup(k, list, isOpen, fc = [], mem = []) {
-    const beyond = k === 'beyond', sum = { supports: 0, early: 0, challenges: 0 };
+  function yearGroup(k, list, isOpen, fc = [], mem = [], mk = []) {
+    const beyond = k === 'beyond', ongoing = k === 'ongoing', sum = { supports: 0, early: 0, challenges: 0 };
     let withNews = 0;
     for (const { r } of list) {
       if (!r) continue;
       withNews += 1;
       for (const rel of Object.keys(REL)) sum[rel] += r[rel] || 0;
     }
-    const note = beyond
+    const note = ongoing
+      ? 'Questions with no single date: Metaculus asks its forecasters when, and shares the answer through its own embed of the question.'
+      : beyond
       ? [list.length ? 'Beyond superintelligence. Each horizon is conditional: its best-guess date says when it could arrive if aligned superintelligence and every prerequisite listed with it arrive first, with a window of several years either side, and its probability assumes the same.' : '',
         fc.length ? 'After them, leading forecasters\u2019 predictions dated after 2040, in their own words.' : '',
-        mem.length ? 'And members\u2019 own predictions dated after 2040.' : ''].filter(Boolean).join(' ')
+        mem.length ? 'And members\u2019 own predictions dated after 2040.' : '',
+        mk.length ? 'And prediction markets that resolve after 2040.' : ''].filter(Boolean).join(' ')
       : (state.preds.years || {})[k];
     const count = [list.length ? (beyond ? `${list.length} conditional horizon${list.length === 1 ? '' : 's'}` : `${list.length} live forecast${list.length === 1 ? '' : 's'}`) : '',
-      fc.length ? `${fc.length} from leading forecasters` : '', mem.length ? `${mem.length} from members` : ''].filter(Boolean).join(' · ');
+      fc.length ? `${fc.length} from leading forecasters` : '', mem.length ? `${mem.length} from members` : '',
+      mk.length ? `${mk.length} from prediction markets` : ''].filter(Boolean).join(' · ');
     const rows = [...list.map(({ p, r }) => ({ o: order(p), el: () => forecastRow(p, r) })),
       ...fc.map(x => ({ o: (beyond ? 2e7 : 0) + fcOrder(x), el: () => fcRow(x) })),
-      ...mem.map(x => ({ o: (beyond ? 2e7 : 0) + memOrder(x), el: () => memRow(x) }))].sort((a, b) => a.o - b.o);
-    const det = h('details', { class: `yr${beyond ? ' beyond' : ''}`, id: `y-${k}`, 'data-year': k });
+      ...mem.map(x => ({ o: (beyond ? 2e7 : 0) + memOrder(x), el: () => memRow(x) })),
+      ...mk.map(x => ({ o: (beyond ? 2e7 : 0) + mkOrder(x), el: () => mkRow(x) }))].sort((a, b) => a.o - b.o);
+    const det = h('details', { class: `yr${beyond ? ' beyond' : ''}${ongoing ? ' ongoing' : ''}`, id: `y-${k}`, 'data-year': k });
     det.open = isOpen;
     det.append(
       h('summary', null,
-        h('span', { class: 'y', text: beyond ? 'Beyond' : k }),
+        h('span', { class: 'y', text: ongoing ? 'Ongoing' : beyond ? 'Beyond' : k }),
         h('span', { class: 'yc' }, count,
-          h('small', { text: withNews ? `${withNews} with news from ${theShows()}` : list.length ? `No news from ${theShows()} yet` : fc.length ? 'Leading forecasters\u2019 predictions' : 'Members\u2019 predictions' })),
+          h('small', { text: withNews ? `${withNews} with news from ${theShows()}` : list.length ? `No news from ${theShows()} yet` : fc.length ? 'Leading forecasters\u2019 predictions' : mem.length ? 'Members\u2019 predictions' : 'Prediction markets\u2019 odds' })),
         h('span', { class: 'tally' }, tallyPills(sum))),
       note ? h('p', { class: 'ysum', text: note }) : null,
       h('ol', { class: 'forecasts' }, rows.map(x => x.el())));
@@ -1090,6 +1275,8 @@
         h('p', { class: 'note' }, `${dayMonthYear(x.latest.date)} · `, outLink(x.latest.url, `${x.latest.outlet} \u2197`))) : null,
       p ? fact('The Guide', h('p', null, h('a', { href: forecastHref(p), text: p.t }),
         h('small', { class: 'mono', text: ` · ${when(p)} · ${odds(p)}${isDue(p) ? ` · judged: ${VERDICT[verdictOf(p)].label.toLowerCase()}` : ''}` }))) : null,
+      mkForItem(x.id).length ? fact('The markets', mkList(mkForItem(x.id)),
+        h('p', { class: 'note', text: `Traders\u2019 and Metaculus forecasters\u2019 odds on ${mkForItem(x.id).length === 1 ? 'a question that tests' : 'questions that test'} this claim, updated daily; each one\u2019s card says how its question differs.` })) : null,
       h('div', { class: 'fc-foot' }, h('a', { href: fcHref(x), text: 'Link to this prediction' }), h('a', { href: `#/people/${x.who}`, text: `All of ${personName(x.who)}\u2019s predictions` })));
   }
 
@@ -1123,6 +1310,8 @@
       p.caveat ? fact('Caveat', h('p', { text: p.caveat })) : null,
       fcFor(p.id).length ? fact('Others\u2019 forecasts', h('ul', null, fcFor(p.id).map(x => h('li', null, h('b', { text: `${personName(x.who)}: ` }), h('a', { href: fcHref(x), text: x.claim }),
         h('small', { class: 'mono', text: ` · said ${dayMonthYear(x.said)}${x.prob ? ` · ${x.prob}%` : ''}${x.verdict && x.verdict !== 'pending' ? ` · ${VERDICT[x.verdict].label.toLowerCase()}` : ''}` }))))) : null,
+      mkFor(p.id).length ? fact('The markets', mkList(mkFor(p.id)),
+        h('p', { class: 'note', text: `Traders\u2019 and Metaculus forecasters\u2019 odds on ${mkFor(p.id).length === 1 ? 'a question that tests' : 'questions that test'} this forecast, updated daily. They are not the Guide\u2019s odds; each one\u2019s card says how its question differs.` })) : null,
       revisionNote(p),
       r ? trail(r) : h('p', { class: 'empty', text: `No story in ${theShows()} has been linked to this forecast yet.` }),
       h('div', { class: 'fc-foot' }, h('a', { href: `#/forecasts/${p.id}`, text: 'Link to this forecast' })));
@@ -1530,7 +1719,7 @@
     } else if (parts[0] === 'today') {
       date = state.index.latest;
       target = 'now';
-    } else if (['stories', 'forecasts', 'episodes', 'about', 'guide', 'scorecard', 'weekly', 'transhuman', 'education', 'musk', 'forecasters', 'people', 'predictions', 'paths', 'members', 'benchmarks'].includes(parts[0])) {
+    } else if (['stories', 'forecasts', 'episodes', 'about', 'guide', 'scorecard', 'weekly', 'transhuman', 'education', 'musk', 'forecasters', 'people', 'predictions', 'paths', 'members', 'benchmarks', 'markets'].includes(parts[0])) {
       target = parts[0];
     } else {
       date = state.index.latest;
@@ -1546,6 +1735,7 @@
     else if (parts[0] === 'predictions') el = parts[1] ? openFc(parts[1]) : showWho('others');
     else if (parts[0] === 'forecasters') el = showWho(parts[1] ? `group:${parts[1]}` : 'others');
     else if (parts[0] === 'people') el = showWho(parts[1] ? `person:${parts[1]}` : 'others');
+    else if (parts[0] === 'markets') el = !parts[1] ? showWho('markets') : (state.mk && state.mk.platforms && state.mk.platforms[parts[1]]) ? showWho(`platform:${parts[1]}`) : openMk(parts[1]);
     else if (parts[0] === 'paths' && parts[1]) { el = $(`path-${parts[1]}`) || $(`dim-${parts[1]}`) || $('paths'); if (el !== $('paths')) flash(el); }
     else if (parts[0] === 'benchmarks' && parts[1]) { el = $(`bm-${parts[1]}`) || $(`bb-${parts[1]}`) || $('benchmarks'); if (el !== $('benchmarks')) flash(el); }
     else if (parts[0] === 'members' && parts[1] === 'p' && parts[2]) el = await openMember(parts[2]);
@@ -1582,11 +1772,11 @@
         }
         return;
       }
-      const [preds, tracker, score, revs, weekly, th, fcData, pathsData, benchData] = await Promise.all([getJSON('daily/data/predictions.json'), getJSON('daily/data/tracker.json'),
+      const [preds, tracker, score, revs, weekly, th, fcData, pathsData, benchData, mkData] = await Promise.all([getJSON('daily/data/predictions.json'), getJSON('daily/data/tracker.json'),
         getOptional('daily/data/scorecard.json'), getOptional('daily/data/revisions.json'), getOptional('daily/data/weekly.json'), getOptional('daily/th/data/links.json'),
-        getOptional('daily/data/forecasters.json'), getOptional('daily/data/paths.json'), getOptional('daily/data/benchmarks.json')]);
+        getOptional('daily/data/forecasters.json'), getOptional('daily/data/paths.json'), getOptional('daily/data/benchmarks.json'), getOptional('daily/data/markets.json')]);
       const fresh = index.latest !== state.index.latest;
-      state.index = index; setPreds(preds); setTracker(tracker, th); setExtras(score, revs, weekly); setForecasters(fcData, pathsData); setBench(benchData);
+      state.index = index; setPreds(preds); setTracker(tracker, th); setExtras(score, revs, weekly); setForecasters(fcData, pathsData); setBench(benchData); setMarkets(mkData);
       if (window.SDM) SDM.setDomains(state.preds.domains);
       fillWho();
       state.episodes.clear();
@@ -1680,11 +1870,12 @@
     // members' predictions arrive from the members API on their own time (members.js): fold them into the timeline
     document.addEventListener('sdm:data', () => { if (state.preds) { fillWho(); renderForecasts(); } });
     try {
-      const [index, preds, tracker, score, revs, weekly, th, fcData, pathsData, benchData] = await Promise.all([getJSON('daily/data/index.json'), getJSON('daily/data/predictions.json'),
+      const [index, preds, tracker, score, revs, weekly, th, fcData, pathsData, benchData, mkData] = await Promise.all([getJSON('daily/data/index.json'), getJSON('daily/data/predictions.json'),
         getJSON('daily/data/tracker.json'), getOptional('daily/data/scorecard.json'), getOptional('daily/data/revisions.json'), getOptional('daily/data/weekly.json'),
-        getOptional('daily/th/data/links.json'), getOptional('daily/data/forecasters.json'), getOptional('daily/data/paths.json'), getOptional('daily/data/benchmarks.json')]);
+        getOptional('daily/th/data/links.json'), getOptional('daily/data/forecasters.json'), getOptional('daily/data/paths.json'), getOptional('daily/data/benchmarks.json'),
+        getOptional('daily/data/markets.json')]);
       if (!index.episodes || !index.episodes.length) throw new Error('no episodes yet');
-      state.index = index; setPreds(preds); setTracker(tracker, th); setExtras(score, revs, weekly); setForecasters(fcData, pathsData); setBench(benchData);
+      state.index = index; setPreds(preds); setTracker(tracker, th); setExtras(score, revs, weekly); setForecasters(fcData, pathsData); setBench(benchData); setMarkets(mkData);
       if (window.SDM) SDM.setDomains(state.preds.domains);
     } catch (e) {
       showLoadError(e);
