@@ -95,6 +95,7 @@ a:hover { color: var(--orange); }
 .start { padding-top: clamp(16px, 2.6vw, 28px); }
 .start-pitch { margin: 0 0 12px; color: var(--dim); font-size: clamp(15px, 1.5vw, 17px); max-width: 80ch; }
 .start-pitch b { color: var(--white); }
+.support-mark { display: inline-block; width: 14px; margin-right: 8px; color: var(--orange); font-size: 16px; line-height: 1; text-align: center; }
 .start-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
 .start-card { display: flex; flex-direction: column; gap: 6px; padding: 14px 18px; border-radius: var(--radius); text-decoration: none; color: var(--white); background: var(--ink-2); border: 1px solid var(--line); min-width: 0; }
 .start-card:hover { border-color: var(--line-2); background: var(--ink-3); color: var(--white); }

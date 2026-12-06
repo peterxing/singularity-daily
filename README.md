@@ -17,7 +17,8 @@ forwarded to peterxing.com (add `?stay` to the URL to view the copy itself).
   ("superintelligence emerges" or "arrives") in `daily/data/predictions.json`, so it moves whenever Peter revises the
   forecast. During that month it says the month is here; once the month has passed it shows the forecast's verdict.
 - **Start here** — one line on what the site is, then three ways in side by side: watch today's episode, start the book, and
-  see whether the Guide is holding up; under them, a card for the book on Kindle.
+  see whether the Guide is holding up; under them, a card for the book on Kindle and a line inviting readers to support the
+  show (`/support`, also linked from the footer).
 - **Today** — the newest episode, its TL;DR, a clickable transcript, and the forecasts the day's news moved.
 - **The stories** — every story in the episode, grouped by the show's chapters, with its source and a plain-language note on
   each forecast it touches.
@@ -124,7 +125,8 @@ Older episodes stream from their release (or download).
 peterxing.com is served by the [`post-agi-planning`](https://github.com/peterxing/post-agi-planning) Vercel project. Its
 Routing Middleware (`middleware.ts`) serves this site at the bare domain, and `vercel.json` proxies `/daily` (an alias),
 `/daily/*` and `/support` here. `/support` is `support.html`, the supporter page (US$5 a month or a tip, through Stripe
-Payment Links in Transhumanism Australia's account), written by `engine/build/support.js page` in the production project;
+Payment Links in Transhumanism Australia's account), written by `engine/build/support.js page` in the production project
+and linked from Start here and the footer;
 `assemble_pages.py` publishes only the root files it lists, so a new root page needs adding there too. Links made for the
 Guide's old homepage are handled by `daily/route.js`, which opens the same place on this page: `/#chapter-3` the chapter,
 `/#event-2027-1` the forecast (in What it got right or wrong once it's due), `/#year-2030` that year of Predictions vs
