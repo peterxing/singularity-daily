@@ -1,0 +1,410 @@
+{
+ "show": "Microsoft for Education Daily",
+ "name": "Microsoft for Education Daily",
+ "date": "2026-12-06",
+ "ep": 41,
+ "hook": "SHOW, DON'T TELL.",
+ "day": "Sunday 6 December 2026",
+ "note": "FOR EDUCATION · SUNDAY 6 DECEMBER 2026",
+ "tldr": "Show, don't tell: Teams opens shared files beside their chat, Copilot's answers are due to get more visual, GitHub Copilot draws Visio flowcharts in preview, and Entra tidies stale guest accounts.",
+ "chapters": [
+  "SHOW, DON'T TELL",
+  "SKETCH IT OUT",
+  "CAMPUS BUILDERS",
+  "SOMETHING CALM",
+  "THE FINE PRINT",
+  "AFTER HOURS"
+ ],
+ "window": "Window: the week's best from the 72 hours to 10:30 AEDT, Sun 6 Dec 2026 (Saturday 5 Dec in the US), plus Visio Desktop MCP (1 Dec).",
+ "notes": [
+  "A thin week for new education-specific news: the week's education stories (Microsoft's AI-for-schools commitments, Litcraft's Sherlock world, the Excel Collegiate winners, Microsoft Education's Copilot webinars) were covered 3-5 Dec, so today's stories are campus-wide updates.",
+  "Status: Teams' side-by-side files are rolling out (due December); Copilot's visual answers (December), Copilot in Teams workflows (January), the Ink Canvas (April 2027) and the notetaker bot list (now March 2027, was January) are roadmap items in development; Visio Desktop MCP, Entra hard deletion protection and Copilot code review's dependency scans are previews; Edge's P-256 change is planned by 15 March 2027; File Explorer's app names are for Windows Insiders.",
+  "Screenshots are the publishers' public pages as captured on 6 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "SHOW, DON'T TELL. 🎨\n\nThe week's best at Microsoft for education:\n- Teams: open a shared PDF beside its chat (rolling out)\n- GitHub Copilot draws flowcharts in Visio (preview)\n- Entra auto-tidies stale guest accounts\n- Copilot answers get more visual (due Dec)",
+  "alt": "A 3-minute motion-graphics showreel of the week's best Microsoft updates for education (6 Dec 2026): Teams opening shared files beside their chat, Copilot's coming visual answers, the Ink Canvas on the Microsoft 365 roadmap, Visio Desktop MCP, Entra guest lifecycle policies and hard deletion protection, Copilot code review's dependency scans, Copilot in Teams workflows, SharePoint dashboard views and richer reports, Edge's post-quantum certificate change, the Teams notetaker bot list's new date, File Explorer naming the app that's using a folder, Survival Machine and Where Winds Meet's Jiangnan expansion, with captions, sources and article screenshots."
+ },
+ "ticker": [
+  "TEAMS: OPEN A PDF, MARKDOWN OR HTML FILE FROM A CHAT OR CHANNEL AND THE CONVERSATION SITS ALONGSIDE IT (ROLLING OUT)",
+  "MICROSOFT 365 COPILOT: RICHER, MORE VISUAL AND INTERACTIVE ANSWERS WITH GENERATIVE UI ARE ON THE ROADMAP FOR DECEMBER",
+  "MICROSOFT 365: AN INK CANVAS FOR PEN, TOUCH AND COPILOT IS ON THE ROADMAP FOR APRIL 2027",
+  "VISIO DESKTOP MCP (PREVIEW): AI AGENTS CAN READ, CREATE AND UPDATE DIAGRAMS IN THE VISIO DESKTOP APP",
+  "ENTRA: PASSKEYS FOR INTERNAL GUEST USERS ARE NOW GENERALLY AVAILABLE",
+  "ENTRA: REGISTER A PASSKEY DURING ACCOUNT RECOVERY, IN PUBLIC PREVIEW",
+  "ENTRA BACKUP AND RECOVERY PREMIUM (PREVIEW) KEEPS DAILY BACKUPS OF KEY IDENTITY OBJECTS FOR UP TO 30 DAYS",
+  "GITHUB: COPILOT CODE REVIEW'S LICENCE CHECK FLAGS PACKAGES OUTSIDE COMMON OPEN SOURCE LICENCES (PREVIEW)",
+  "TEAMS: AI-GENERATED VALUES FOR WORKFLOW FIELDS ARE ON THE ROADMAP FOR JANUARY 2027",
+  "TEAMS: CONSENT FOR PHONE PARTICIPANTS WILL COVER COPILOT TOO: PRESS 1 TO SPEAK, 2 TO STAY MUTED (DUE JANUARY)",
+  "SHAREPOINT: ONLY THE PERSON WHO BUILDS A DASHBOARD VIEW NEEDS A COPILOT LICENCE",
+  "EDGE: THE P-256 CHANGE ALSO APPLIES TO APPS BUILT ON WEBVIEW2",
+  "EDGE: MERKLE TREE CERTIFICATES FOR POST-QUANTUM SIGN-IN TO SITES ARE PLANNED FOR EARLY 2027",
+  "EDGE: A 'FIX AN ISSUE' TROUBLESHOOTER IN SETTINGS IS DUE IN JANUARY; ADMINS CAN TURN IT OFF BY POLICY",
+  "OUTLOOK FOR IOS AND ANDROID: YOUR ORGANISATION'S CUSTOM MAILTIPS ARE DUE IN JANUARY",
+  "PURVIEW: DATA LOSS PREVENTION FOR COPILOT STUDIO AGENTS IS DUE IN PREVIEW IN JANUARY 2027",
+  "WINDOWS INSIDERS: 'SIGN IN ANOTHER WAY' REPLACES 'CANCEL' AT PASSKEY SETUP",
+  "SURVIVAL MACHINE: 10% OFF AT LAUNCH ON XBOX SERIES X|S",
+  "WHERE WINDS MEET: THE PANLONG STAFF AND THE INTO THE GREEN CAMPAIGN FOLLOW ON 14 JANUARY"
+ ],
+ "sources": [
+  "Microsoft 365 Roadmap",
+  "Microsoft 365 Blog",
+  "Microsoft Entra Blog",
+  "GitHub Changelog",
+  "Microsoft SharePoint Blog",
+  "Microsoft Edge Blog",
+  "Windows Insider Program",
+  "Xbox Wire"
+ ],
+ "scanned": 2700,
+ "stories": [
+  {
+   "id": "teams-side-by-side",
+   "title": "Teams opens shared files beside their conversation",
+   "summary": "Open a PDF, Markdown or HTML file from a Teams chat or channel message and the conversation now appears alongside it, taking you straight to where it was shared, so you can read and reply without switching back to chat. A class reading shared in a channel is our example.",
+   "for": "Teachers and students sharing files in Teams",
+   "status": "Rolling out; due December 2026",
+   "edu": false,
+   "chapter": "SHOW, DON'T TELL",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=574094"
+    }
+   ]
+  },
+  {
+   "id": "copilot-genui",
+   "title": "Microsoft 365 Copilot's answers are due to get more visual",
+   "summary": "A new roadmap item promises richer, more visual and interactive responses built with generative UI, to help you explore information, make decisions and take action. It's in development, due in December 2026, on desktop and web.",
+   "for": "Anyone using Microsoft 365 Copilot",
+   "status": "Due December 2026",
+   "edu": false,
+   "chapter": "SKETCH IT OUT",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581864"
+    }
+   ]
+  },
+  {
+   "id": "ink-canvas",
+   "title": "An Ink Canvas is coming to Microsoft 365",
+   "summary": "Microsoft 365 is getting an Ink Canvas for capturing ideas with pen and touch and developing them with Copilot, on desktop and web. Details are still thin: it's a roadmap item in development, due April 2027.",
+   "for": "Classes with pen and touch devices",
+   "status": "Due April 2027",
+   "edu": false,
+   "chapter": "SKETCH IT OUT",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=571190"
+    }
+   ]
+  },
+  {
+   "id": "visio-mcp",
+   "title": "Describe a flowchart and GitHub Copilot builds it in Visio",
+   "summary": "Visio Desktop MCP, in preview, lets AI clients such as GitHub Copilot in VS Code create, read and update diagrams in the Visio desktop app on Windows: flowcharts, org charts, network and architecture diagrams. The result is an editable Visio diagram, not a picture, so you can check and fix each step; it needs a licensed Visio desktop app.",
+   "for": "Students and staff who use Visio desktop",
+   "status": "Preview",
+   "edu": false,
+   "chapter": "SKETCH IT OUT",
+   "badge": null,
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Blog",
+     "url": "https://techcommunity.microsoft.com/blog/microsoft_365blog/create-and-edit-diagrams-with-microsoft-visio-desktop-mcp-preview/4571756"
+    }
+   ]
+  },
+  {
+   "id": "entra-guests",
+   "title": "Entra can automatically tidy up stale guest accounts",
+   "summary": "Guest lifecycle policies in Microsoft Entra Lifecycle Workflows are now generally available: tenant-wide policies check attestation, inactivity, access and sponsor status, then disable or remove guest accounts that no longer meet your rules and notify their sponsors. They need Microsoft Entra ID Governance.",
+   "for": "University IT teams with many guests",
+   "status": "Generally available",
+   "edu": false,
+   "chapter": "CAMPUS BUILDERS",
+   "badge": "THIS WEEK",
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Microsoft Entra Blog",
+     "url": "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/whats-new-in-microsoft-entra-december-2026/4556459"
+    }
+   ]
+  },
+  {
+   "id": "entra-deletion",
+   "title": "Seven days to undo a deletion in Entra",
+   "summary": "In public preview, hard deletion protection stops critical Microsoft Entra objects from being permanently deleted for seven days after they're soft deleted, giving IT time to investigate and restore them. Entra Backup and Recovery Premium, also in preview, keeps daily backups for up to 30 days.",
+   "for": "School and university IT",
+   "status": "Public preview",
+   "edu": false,
+   "chapter": "CAMPUS BUILDERS",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Microsoft Entra Blog",
+     "url": "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/whats-new-in-microsoft-entra-december-2026/4556459"
+    }
+   ]
+  },
+  {
+   "id": "gh-dep-scans",
+   "title": "Copilot code review flags risky packages before you merge",
+   "summary": "GitHub Copilot code review can now check packages a pull request adds or updates against the GitHub Advisory Database, naming the advisory, its severity and the first patched version, and flag licences outside common open source ones. Both scans are off by default, in public preview, on Copilot Pro, Pro+, Max, Business and Enterprise.",
+   "for": "Campus dev teams on paid Copilot plans",
+   "status": "Public preview",
+   "edu": false,
+   "chapter": "CAMPUS BUILDERS",
+   "badge": null,
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "GitHub Changelog",
+     "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/"
+    }
+   ]
+  },
+  {
+   "id": "teams-workflows-copilot",
+   "title": "Teams workflows are due to get Microsoft 365 Copilot",
+   "summary": "From January, Teams workflows should be able to use Microsoft 365 Copilot to summarise information, generate content and transform data, from prebuilt templates or your own, with human review steps to keep people in control. A school office is our example of who could use it.",
+   "for": "School office and admin staff",
+   "status": "Due January 2027",
+   "edu": false,
+   "chapter": "CAMPUS BUILDERS",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582104"
+    }
+   ]
+  },
+  {
+   "id": "sp-copilot-dec",
+   "title": "Turn a SharePoint list into a live dashboard with Copilot",
+   "summary": "With a Microsoft 365 Copilot licence, you can now turn any SharePoint list or library into an interactive dashboard saved as a view that stays connected to live data; only the builder needs the licence. Copilot-built pages and reports can also now include charts, diagrams and even 3D. A school events list is our example.",
+   "for": "School office and events staff",
+   "status": "Available with Microsoft 365 Copilot",
+   "edu": false,
+   "chapter": "SOMETHING CALM",
+   "badge": "THIS WEEK",
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Microsoft SharePoint Blog",
+     "url": "https://techcommunity.microsoft.com/blog/spblog/whats-new-in-copilot-in-sharepoint-december-2026/4535424"
+    }
+   ]
+  },
+  {
+   "id": "edge-pqc",
+   "title": "Edge plans to distrust certificates that chain to P-256 CAs",
+   "summary": "By 15 March 2027, Microsoft Edge plans to stop trusting site certificates that chain to a certification authority with an ECDSA P-256 key, showing a full-page warning instead; WebView2 apps are affected too. Site owners should check every CA in their chain, root included, and get a replacement certificate before then.",
+   "for": "School and university web teams",
+   "status": "Planned by 15 March 2027",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Microsoft Edge Blog",
+     "url": "https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/"
+    }
+   ]
+  },
+  {
+   "id": "teams-notetakers",
+   "title": "Teams' list of approved notetaker bots is now due in March",
+   "summary": "The admin setting that lists which outside notetaker bots may join your Teams meetings, and blocks the rest or sends them to the lobby, is now due in March 2027 rather than January. It's still a roadmap item in development.",
+   "for": "School and university IT",
+   "status": "Due March 2027 (was January)",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580451"
+    }
+   ]
+  },
+  {
+   "id": "explorer-in-use",
+   "title": "File Explorer names the app that's using a folder",
+   "summary": "In a new Windows 11 Insider build, when a folder action can't finish because another app is using it, File Explorer now shows that app's name whenever possible, so you can close it and try again. It's rolling out gradually in the Experimental channel.",
+   "for": "Students and staff on Insider PCs",
+   "status": "Windows Insiders (Experimental)",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Windows Insider Program",
+     "url": "https://learn.microsoft.com/en-us/windows-insider/release-notes/experimental/preview-build-26340-10147"
+    }
+   ]
+  },
+  {
+   "id": "survival-machine",
+   "title": "Survival Machine rolls onto Xbox",
+   "summary": "In this indie survival game from Poland's Grape Pickers, your base is a giant vehicle on wheels: build, craft and defend it solo or in online co-op with up to three friends. It's out now on Xbox Series X|S.",
+   "for": "Students who play",
+   "status": "Out now on Xbox Series X|S",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": "THIS WEEK",
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/04/survival-machine-arrives-on-xbox/"
+    }
+   ]
+  },
+  {
+   "id": "wwm-jiangnan",
+   "title": "Where Winds Meet's Jiangnan expansion arrives free on Christmas Day",
+   "summary": "The game's largest expansion begins with Hangzhou, a Song-era city with more than 15,000 characters and 100+ hours of exploration, designed with Oscar-winning art director Tim Yip. It's free from 25 December (UTC), with more to follow on 14 January.",
+   "for": "Students who play",
+   "status": "Free from 25 December (UTC)",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/04/where-winds-meets-biggest-expansion-jiangnan-arrives-december-25/"
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "Welcome to the Microsoft for Education Daily, Sunday edition."
+  },
+  {
+   "s": 6.56,
+   "t": "Here are the last 24 hours at Microsoft, in 3 minutes."
+  },
+  {
+   "s": 15.0,
+   "t": "Show, don't tell: the week's best starts in Teams, where a shared PDF now opens beside its chat."
+  },
+  {
+   "s": 22.03,
+   "t": "It jumps to where it was shared, so you can read and reply in one view."
+  },
+  {
+   "s": 31.88,
+   "t": "Next, Microsoft 365 Copilot's answers are due to get richer, more visual and interactive this month."
+  },
+  {
+   "s": 38.91,
+   "t": "An Ink Canvas is coming too: sketch with pen or touch, then develop ideas with Copilot."
+  },
+  {
+   "s": 45.94,
+   "t": "Need a diagram? Describe a flowchart, and GitHub Copilot can now build it in Visio, in preview."
+  },
+  {
+   "s": 52.97,
+   "t": "It's an editable Visio diagram, not a picture, so you can check and fix each step."
+  },
+  {
+   "s": 60.47,
+   "t": "University IT, Entra can now automatically disable or remove stale guest accounts, and tell their sponsors."
+  },
+  {
+   "s": 67.5,
+   "t": "And in preview, key Entra objects can't be permanently deleted for seven days, leaving time to restore them."
+  },
+  {
+   "s": 75.0,
+   "t": "Campus dev teams, Copilot code review can now flag a risky package in the pull request that adds it."
+  },
+  {
+   "s": 82.5,
+   "t": "School offices, from January, Teams workflows should let Copilot summarise and draft, with a human review step."
+  },
+  {
+   "s": 90.0,
+   "t": "Now, something calmer. With a Copilot licence, you can turn any SharePoint list into a live dashboard."
+  },
+  {
+   "s": 97.5,
+   "t": "Only the builder needs a licence, and Copilot's reports can now add charts, diagrams and even 3D."
+  },
+  {
+   "s": 105.0,
+   "t": "The fine print? By March 15, Edge plans to distrust sites whose certificate authority uses P-256."
+  },
+  {
+   "s": 112.97,
+   "t": "And Teams' list of approved notetaker bots is now due in March, not January."
+  },
+  {
+   "s": 121.88,
+   "t": "After hours, a small win: when a folder's in use, File Explorer now names the app, for Insiders."
+  },
+  {
+   "s": 129.38,
+   "t": "On Xbox, Survival Machine is out: drive a base on wheels, with up to three friends."
+  },
+  {
+   "s": 135.94,
+   "t": "And on Christmas Day, Where Winds Meet adds Jiangnan free: a Song-era Hangzhou with over 15,000 characters."
+  },
+  {
+   "s": 143.91,
+   "t": "Readings beside the chat, answers you can see, diagrams you can fix: show, don't tell."
+  },
+  {
+   "s": 150.0,
+   "t": "Every day, the changelog gets a little longer."
+  },
+  {
+   "s": 153.75,
+   "t": "Today's board: shipped. Tomorrow's: already building."
+  },
+  {
+   "s": 157.5,
+   "t": "That's one day of updates. Imagine a whole year."
+  },
+  {
+   "s": 165.0,
+   "t": "That's the Microsoft for Education Daily for today."
+  },
+  {
+   "s": 168.75,
+   "t": "Same time tomorrow?"
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-06/Microsoft-for-Education-Daily_2026-12-06.mp4",
+  "mb": 56.4,
+  "bytes": 56412611,
+  "seconds": 180.01
+ },
+ "links": {}
+}
