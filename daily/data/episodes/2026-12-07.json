@@ -1,0 +1,497 @@
+{
+ "date": "2026-12-07",
+ "ep": 64,
+ "hook": "TRUST ISSUES.",
+ "day": "Monday 7 December 2026",
+ "chapters": [
+  "NVIDIA",
+  "THE RULES",
+  "THE TRUST",
+  "THE SCIENCE",
+  "THE CATCH",
+  "THE MACHINES"
+ ],
+ "window": "Window: the 24 hours to 07:40 AEDT, Mon 7 Dec 2026.",
+ "notes": [
+  "Reported, not confirmed: the NSA's possible restrictions on AI-powered cryptography research (Reuters, citing two people familiar with the matter). The Justice Department's export investigation continues.",
+  "Dot's record is the agent's own claim, shared by Sam Altman; outlets give 641 or 642 codewords. Harvard's figures come from a working paper (not yet peer-reviewed) with data as of April 2026; retention ranged from 20% to 45% across OpenAI, Anthropic, Google and xAI.",
+  "This week: the Tokyo fake-identity trap (4 Dec), the bluebottle forecast (4 Dec) and California's airport robotaxi vote (3 Dec). Whether the fake-identity trap works is unproven.",
+  "Screenshots are the publishers' public article pages as captured on 7 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "TRUST ISSUES. 🤝\n\nThe last 24h in superintelligence:\n- The US attorney general calls Nvidia 'a good corporate citizen'. Warren: 'stunned'\n- Pangram's CEO: don't pretend our AI detector is infallible\n- Only ~3% of Americans pay for AI\n\nWho do you trust on AI?",
+  "alt": "A 3-minute, fast-cut motion-graphics showreel of the last day in superintelligence (7 Dec 2026), hosted by Claudia: the US attorney general on Nvidia, Elizabeth Warren's reply, SNL's Jensen Huang sketch, a senator on leaky chip export controls, a reported NSA review of AI encryption research, Britain rejecting a new AI law, Pangram's CEO on AI detection, a Harvard study on who pays for AI, China's AI data inspections, OpenAI's Dot claiming a maths record, an AI bluebottle forecast for Australian beaches, Hong Kong's AI-driven cyberattacks, a Tokyo artist's fake-identity trap, airport robotaxis in California and the debate over legged robots, with captions, sources and screenshots of the news articles."
+ },
+ "ticker": [
+  "BLANCHE: 'IF WE LEARN THAT ANYBODY AT NVIDIA HAS COMMITTED A CRIME... THEY WILL BE CHARGED'",
+  "BLANCHE ON ABC: THE JUSTICE DEPARTMENT HAS 'MULTIPLE INVESTIGATIONS' INTO POSSIBLE EXPORT-LAW BREACHES",
+  "BLANCHE ON ALICE HUANG: THE ASSUMPTION THAT SHE IS A SPY 'SHOULD NOT BE MADE'",
+  "WARREN ON BLANCHE'S REMARKS: 'I WAS REALLY JUST STUNNED'",
+  "SNL: BOWEN YANG PLAYED JENSEN HUANG; KENAN THOMPSON PLAYED SEN. TIM SCOTT",
+  "SEN. JOHN KENNEDY FLOATED HANDING EXPORT CONTROLS TO THE STATE OR TREASURY DEPARTMENTS",
+  "REYNOLDS: 'COUNTRIES PROPOSING SYSTEMS OF REGULATION WHEN THEY'VE GOT NO ONE TO REGULATE'",
+  "THE GUARDIAN: UK OFFICIALS SAY AN AI LAW COULD BE OUT OF DATE BY THE TIME IT'S ENACTED",
+  "THE GUARDIAN: ANDY BURNHAM WANTS AI RULES ON THE AGENDA WHEN THE UK HOSTS THE G20 NEXT YEAR",
+  "PANGRAM'S CEO: 'ERRORS CAN HAPPEN... I WANT TO HEAR ABOUT CASES WHERE PEOPLE FEEL PANGRAM GOT IT WRONG'",
+  "HARVARD'S PAPER COVERS 174 MILLION CONSUMERS AND 114 BILLION CARD TRANSACTIONS",
+  "CHINA'S POLICE: MORE THAN 200 AI SERVICES FAILED TO MEET ITS MULTI-LEVEL CYBERSECURITY SCHEME",
+  "GLOBAL TIMES: 1,245 GENERATIVE AI SERVICES HAD COMPLETED FILING IN CHINA BY 31 OCTOBER",
+  "INSHORTS: DOT'S CODEWORDS ARE 32 BITS LONG, EACH WITH EXACTLY 15 ONES",
+  "THE CONVERSATION: AUSTRALIAN LIFESAVERS TREAT TENS OF THOUSANDS OF BLUEBOTTLE STINGS A YEAR",
+  "SCMP: MANULIFE SAYS NO PASSWORDS WERE COMPROMISED IN ITS HONG KONG BREACH",
+  "SCMP: DETAILS OF MORE THAN 75,000 MANULIFE CLIENTS AND AGENTS WERE PUT AT RISK",
+  "GADGET REVIEW: THERE'S NO EVIDENCE YET THAT THE FAKE-IDENTITY TRAP WORKS",
+  "EVXL: AIRPORTS STILL DECIDE WHETHER TO LET ROBOTAXIS IN",
+  "CNN: BARCLAYS SEES A $200 BILLION HUMANOID ROBOT MARKET BY 2035; MORGAN STANLEY, $5 TRILLION BY 2050"
+ ],
+ "sources": [
+  "CNBC",
+  "CBS News",
+  "The New York Times",
+  "The Washington Post",
+  "NBC News",
+  "HuffPost",
+  "RealClearPolitics",
+  "The Independent",
+  "USA Today",
+  "The Hill",
+  "Reuters",
+  "The Guardian",
+  "Financial Times",
+  "BBC",
+  "Anadolu Agency",
+  "TechCrunch",
+  "Fortune",
+  "Harvard Business School",
+  "Global Times",
+  "Bloomberg",
+  "AI Weekly",
+  "Moneycontrol",
+  "Inshorts",
+  "The Conversation",
+  "Phys.org",
+  "South China Morning Post",
+  "Tom's Hardware",
+  "Gadget Review",
+  "EVXL",
+  "CNN"
+ ],
+ "scanned": 4218,
+ "stories": [
+  {
+   "id": "blanche-nvidia",
+   "title": "US attorney general calls Nvidia 'a good corporate citizen'",
+   "summary": "Attorney General Todd Blanche told CBS's Face the Nation he has no evidence Nvidia or Jensen Huang broke the law, while the Justice Department's investigation into its export practices continues.",
+   "chapter": "NVIDIA",
+   "badge": null,
+   "date": "2026-12-06",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html"
+    },
+    {
+     "outlet": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/06/us/politics/jensen-huang-attorney-general.html"
+    },
+    {
+     "outlet": "CBS News"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "warren-lying",
+   "title": "Warren, 'stunned', accuses Huang of lying to the American people",
+   "summary": "On NBC's Meet the Press, Sen. Elizabeth Warren said she was 'really just stunned' by Blanche's remarks and accused Jensen Huang of 'lying to the American people'.",
+   "chapter": "NVIDIA",
+   "badge": null,
+   "date": "2026-12-06",
+   "sources": [
+    {
+     "outlet": "HuffPost",
+     "url": "https://sg.news.yahoo.com/jensen-huang-clearly-lying-american-194623338.html"
+    },
+    {
+     "outlet": "NBC News"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "snl-huang",
+   "title": "SNL's cold open roasts Jensen Huang's Senate hearing",
+   "summary": "Bowen Yang played Huang ('I have no idea how that company works') and Kate McKinnon returned as Sen. Elizabeth Warren, saying 'Live from New York' for a record 76th time, passing Darrell Hammond's 75.",
+   "chapter": "THE RULES",
+   "badge": null,
+   "date": "2026-12-06",
+   "sources": [
+    {
+     "outlet": "The Independent",
+     "url": "https://sg.news.yahoo.com/snl-ridicules-jensen-huang-shaggy-145121570.html"
+    },
+    {
+     "outlet": "USA Today"
+    },
+    {
+     "outlet": "NBC"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "kennedy-sieve",
+   "title": "Sen. Kennedy says Commerce has been 'leaking like a sieve' on Nvidia's chips",
+   "summary": "Republican Sen. John Kennedy accused the Commerce Department of 'leaking like a sieve' over Nvidia's AI chips and floated handing export controls to the State or Treasury departments.",
+   "chapter": "THE RULES",
+   "badge": null,
+   "date": "2026-12-06",
+   "sources": [
+    {
+     "outlet": "RealClearPolitics",
+     "url": "https://www.realclearpolitics.com/congress/video/sen-john-kennedy-maybe-state-or-treasury-should-run-export-controls--it-appears-commerce-was-leaking-like-the-titanic-2026-12-06"
+    },
+    {
+     "outlet": "The Hill"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "nsa-crypto",
+   "title": "NSA reportedly weighs limits on AI labs' cryptography research",
+   "summary": "The US National Security Agency is weighing sweeping restrictions on AI-powered cryptography research by AI companies, Reuters reported, citing two people familiar with the matter.",
+   "chapter": "THE RULES",
+   "badge": "REPORTED",
+   "date": "2026-12-06",
+   "sources": [
+    {
+     "outlet": "Reuters (via MSN)",
+     "url": "https://www.msn.com/en-us/news/other/exclusive-us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/ar-AA2iYKkc"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2026-4",
+     "key": "013e9185ef",
+     "relation": "early",
+     "note": "Reuters reports the NSA is weighing restrictions on AI companies' AI-powered cryptography research: a possible US step on a cyber threshold, not yet taken."
+    }
+   ]
+  },
+  {
+   "id": "uk-reynolds",
+   "title": "UK business secretary rejects calls for a new AI law",
+   "summary": "Jonathan Reynolds told the BBC a new law to regulate AI would be counterproductive, warning it could cost Britain access to frontier models developed abroad.",
+   "chapter": "THE RULES",
+   "badge": null,
+   "date": "2026-12-05",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai"
+    },
+    {
+     "outlet": "Financial Times"
+    },
+    {
+     "outlet": "BBC"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "pangram-infallible",
+   "title": "Pangram's CEO: don't pretend our AI detector is infallible",
+   "summary": "Max Spero said Pangram is highly confident text written without AI will score 100% human, but 'errors can happen', and mixed human and AI text is its biggest area to improve.",
+   "chapter": "THE TRUST",
+   "badge": null,
+   "date": "2026-12-06",
+   "sources": [
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "harvard-pay",
+   "title": "Harvard study: only 2.9% of Americans pay for AI",
+   "summary": "A Harvard Business School working paper on card data from 174 million consumers found about 2.9% of US consumers paid for a major generative AI service in April 2026, with annual retention of 20% to 45%.",
+   "chapter": "THE TRUST",
+   "badge": null,
+   "date": "2026-12-06",
+   "sources": [
+    {
+     "outlet": "Fortune",
+     "url": "https://finance.yahoo.com/technology/ai/articles/harvard-finds-just-2-9-161227420.html"
+    },
+    {
+     "outlet": "NBER",
+     "url": "https://www.nber.org/papers/w35953"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "china-police",
+   "title": "China's police find AI training-data problems at over 60% of firms inspected",
+   "summary": "China's Ministry of Public Security said more than 60% of firms it inspected this year had problems sourcing, labelling or using AI training data, and more than 200 AI services failed its cybersecurity scheme.",
+   "chapter": "THE TRUST",
+   "badge": null,
+   "date": "2026-12-06",
+   "sources": [
+    {
+     "outlet": "Global Times",
+     "url": "https://www.globaltimes.cn/page/202612/1375732.shtml"
+    },
+    {
+     "outlet": "Bloomberg"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "dot-record",
+   "title": "OpenAI's agent Dot claims a record in a table of binary codes",
+   "summary": "Sam Altman shared screenshots of OpenAI's agent Dot claiming more 32-bit binary codewords than the best previously known in Brouwer's table; outlets reported 641 and 642.",
+   "chapter": "THE SCIENCE",
+   "badge": null,
+   "date": "2026-12-06",
+   "sources": [
+    {
+     "outlet": "Moneycontrol",
+     "url": "https://www.moneycontrol.com/technology/sam-altman-highlights-ai-agent-s-mathematical-breakthrough-as-dot-finds-641-codewords-surpasses-existing-record-article-14096982.html"
+    },
+    {
+     "outlet": "Inshorts",
+     "url": "https://inshorts.com/en/news/ai-agent-claims-discovery-of-record-breaking-642-binary-codewords-1796544980775"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2037-0",
+     "key": "7413d2bddc",
+     "relation": "early",
+     "note": "An OpenAI agent claims to have beaten a best-known construction in a coding-theory table: one result, still the agent's own claim."
+    }
+   ]
+  },
+  {
+   "id": "bluebottle",
+   "title": "An AI forecast for bluebottles at 254 Australian beaches",
+   "summary": "UNSW researchers and Surf Life Saving Australia built an AI tool that forecasts the chance of bluebottles up to three days ahead at 254 east-coast beaches, from sting records, weather forecasts and beach shape.",
+   "chapter": "THE SCIENCE",
+   "badge": "THIS WEEK",
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "The Conversation (via Phys.org)",
+     "url": "https://phys.org/news/2026-12-bluebottle-ocean-ai-tool-bluebottles.html"
+    },
+    {
+     "outlet": "The Times of India"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "hk-cyber",
+   "title": "AI-driven cyberattacks hit Hong Kong; about 300 institutions seek checks",
+   "summary": "About 300 private institutions sought government help with emergency checks amid a wave of AI-driven cyberattacks, after breaches at Manulife's Hong Kong arm and Hong Kong Baptist Hospital.",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-06",
+   "sources": [
+    {
+     "outlet": "South China Morning Post",
+     "url": "https://www.scmp.com/news/hong-kong/article/3377007/manulife-latest-victim-ai-driven-cyberattacks-300-institutions-seek-scans"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "tokyo-trap",
+   "title": "A Tokyo artist baits data thieves with 600 million fake identities",
+   "summary": "Artist Sogen Handa built a deliberately flimsy website holding 600 million AI-made fake identities to poison stolen-data markets; there's no evidence yet that it works.",
+   "chapter": "THE CATCH",
+   "badge": "THIS WEEK",
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Gadget Review",
+     "url": "https://www.gadgetreview.com/a-japanese-artist-built-a-trap-for-hackers-using-600-million-fake-identities-on-a-vulnerable-website"
+    },
+    {
+     "outlet": "Tom's Hardware"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "cpuc-airports",
+   "title": "California lets robotaxis serve airports, if each airport agrees",
+   "summary": "California's Public Utilities Commission voted 5-0 on 3 December to allow robotaxi airport rides in all its self-driving programs; each airport still decides whether to let them in.",
+   "chapter": "THE MACHINES",
+   "badge": "THIS WEEK",
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "EVXL",
+     "url": "https://evxl.co/2026/12/05/cpuc-airport-robotaxis-5-0-vote-airports-decide/"
+    },
+    {
+     "outlet": "CPUC",
+     "url": "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M633/K619/633619124.PDF"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "cnn-legs",
+   "title": "Do robots need legs? Rivian's boss says not in a factory",
+   "summary": "As Elon Musk bets Tesla's future on humanoid Optimus robots, Rivian CEO RJ Scaringe told CNN 'legs are unnecessary in a manufacturing plant', so his company's robots have none.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-06",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "url": "https://www.cnn.com/2026/12/06/business/elon-musk-humanoid-robot-problem"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "This is the Singularity Daily, for Monday, December 7."
+  },
+  {
+   "s": 6.56,
+   "t": "Here's what happened in superintelligence in the last 24 hours."
+  },
+  {
+   "s": 15.0,
+   "t": "Trust issues! America's attorney general calls Nvidia \"a good corporate citizen\", with no evidence of a crime."
+  },
+  {
+   "s": 22.5,
+   "t": "Senator Warren was stunned, and says Huang is lying to Americans."
+  },
+  {
+   "s": 31.88,
+   "t": "Saturday Night Live piled on."
+  },
+  {
+   "s": 33.91,
+   "t": "Its fake Jensen said: I have no idea how that company works."
+  },
+  {
+   "s": 39.38,
+   "t": "A Republican senator says the Commerce Department 's been \"leaking like a sieve\" on Nvidia's chips."
+  },
+  {
+   "s": 45.94,
+   "t": "And Reuters says America's NSA is weighing sw eeping limits on AI labs' encryption research."
+  },
+  {
+   "s": 52.97,
+   "t": "Britain's business secretary rejected a new AI law, fearing it'd cost access to top models."
+  },
+  {
+   "s": 60.0,
+   "t": "Even the boss of Pangram, a widely used AI detector, says: don't pretend it's infallible."
+  },
+  {
+   "s": 67.5,
+   "t": "Meanwhile, a Harvard study finds only about 3 in 100 Americans pay for AI."
+  },
+  {
+   "s": 75.0,
+   "t": "And the big AI companies keep fewer than half their paying subscribers a year."
+  },
+  {
+   "s": 82.5,
+   "t": "In China, police found training data problems at over 60% of the AI firms they inspected."
+  },
+  {
+   "s": 90.0,
+   "t": "Now, the good stuff. OpenAI's agent, Dot, claims a maths record, finding more codes than anyone had before."
+  },
+  {
+   "s": 97.97,
+   "t": "Down under, an AI now forecasts bluebottles three days ahead, for over 250 beaches."
+  },
+  {
+   "s": 105.0,
+   "t": "The catch? Amid AI-driven hacks, about 300 Hong Kong institutions sought emergency checks."
+  },
+  {
+   "s": 112.03,
+   "t": "A Tokyo artist baited data thieves with 600 million fakes."
+  },
+  {
+   "s": 116.72,
+   "t": "So... is it so over?"
+  },
+  {
+   "s": 119.06,
+   "t": "We're so back!"
+  },
+  {
+   "s": 121.88,
+   "t": "Earlier this week, California opened its airports to robotaxis, if each airport says yes."
+  },
+  {
+   "s": 129.38,
+   "t": "Musk bets on human-shaped robots."
+  },
+  {
+   "s": 131.7,
+   "t": "Rivian's boss says legs are unnecessary in a factory."
+  },
+  {
+   "s": 135.94,
+   "t": "Today, trust was tested in Nvidia, in AI detectors, in cyber defences, even in customers."
+  },
+  {
+   "s": 142.5,
+   "t": "Trust isn't given. With AI, it's earned, one check at a time."
+  },
+  {
+   "s": 150.0,
+   "t": "Day after day, the curve keeps bending upward."
+  },
+  {
+   "s": 153.75,
+   "t": "Check the board: the future is running early."
+  },
+  {
+   "s": 157.5,
+   "t": "That was 24 hours. Tomorrow will be faster."
+  },
+  {
+   "s": 165.0,
+   "t": "This has been the Singularity Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Stay curious. See you tomorrow."
+  },
+  {
+   "s": 172.5,
+   "t": "Want the whole month? Hear more on January 29."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-07/Singularity-Daily_2026-12-07.mp4",
+  "mb": 70.7,
+  "bytes": 70695260,
+  "seconds": 180.01
+ },
+ "host": "Claudia, an open character by anabology (claudia.gallery)"
+}
