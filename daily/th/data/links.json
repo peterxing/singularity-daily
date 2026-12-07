@@ -1,8 +1,50 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-05T23:13:25+00:00",
- "episodes": 29,
+ "updated": "2026-12-07T06:45:21+00:00",
+ "episodes": 30,
  "links": [
+  {
+   "fid": "2037-0",
+   "key": "7413d2bddc",
+   "relation": "early",
+   "note": "AI systems autonomously turned thousands of published maths papers into machine-checked Lean proofs: one company's release, which DeepMind says will contain mistakes.",
+   "ep": 36,
+   "on": "2026-12-07",
+   "date": "2026-12-05",
+   "story": "deepmind-formal-papers",
+   "title": "Google DeepMind's AI turned thousands of maths papers into machine-checked proofs",
+   "pillar": "intelligence",
+   "outlet": "Google DeepMind (GitHub)",
+   "url": "https://github.com/google-deepmind/formal-papers"
+  },
+  {
+   "fid": "2030-4",
+   "key": "10d59da620",
+   "relation": "early",
+   "note": "Insilico's AI-designed ISM3167 is a preclinical candidate with results in obese mice only, years from any regulator's approval.",
+   "ep": 36,
+   "on": "2026-12-07",
+   "date": "2026-12-04",
+   "story": "insilico-ism3167-apj",
+   "title": "Insilico's AI-designed pill targets an ageing pathway; in obese mice it helped shed fat but keep muscle",
+   "pillar": "longevity",
+   "outlet": "Insilico Medicine (PR Newswire)",
+   "url": "https://www.prnewswire.com/news-releases/ai-against-aging-target-insilico-medicine-nominates-oral-biased-apj-agonist-ism3167-as-preclinical-candidate-302957682.html"
+  },
+  {
+   "fid": "2030-4",
+   "key": "10d59da620",
+   "relation": "early",
+   "note": "Insilico's AI-discovered painkiller ISM9528 was first dosed in one healthy volunteer, its CEO: an exploratory step far short of approval.",
+   "ep": 36,
+   "on": "2026-12-07",
+   "date": "2026-12-02",
+   "story": "insilico-ism9528-trial-of-one",
+   "title": "Insilico's CEO was the first person dosed with its AI-discovered non-opioid painkiller",
+   "pillar": "frontier",
+   "outlet": "Insilico Medicine (PR Newswire)",
+   "url": "https://www.prnewswire.com/news-releases/establishing-local-rd-loop-in-abu-dhabi-insilico-medicine-completes-first-in-human-dosing-for-ism9528-302955438.html"
+  },
   {
    "fid": "2026-4",
    "key": "013e9185ef",

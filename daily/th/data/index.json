@@ -1,13 +1,48 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-05T23:13:25+00:00",
- "latest": "2026-12-06",
+ "updated": "2026-12-07T06:45:21+00:00",
+ "latest": "2026-12-07",
  "site": "https://peterxing.com/",
  "section": "https://peterxing.com/#/transhuman",
  "share": "https://peterxing.com/daily/transhuman",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2026-12-07",
+   "ep": 36,
+   "hook": "BABY STEPS.",
+   "day": "Monday 7 December 2026",
+   "tldr": "Baby steps: babies still out-learn AI at language, senolytics kept transplanted insulin cells working in mice, and a robot you can eat rolled into the week.",
+   "stories": 17,
+   "forecasts": 2,
+   "links": {
+    "supports": 0,
+    "early": 3,
+    "challenges": 0
+   },
+   "pillars": {
+    "longevity": 4,
+    "wellbeing": 5,
+    "intelligence": 5,
+    "frontier": 3
+   },
+   "titles": [
+    "Babies still out-learn AI at language, says a University of Sydney psychologist",
+    "Google DeepMind's AI turned thousands of maths papers into machine-checked proofs",
+    "China begins building a national data centre for brain-computer interfaces"
+   ],
+   "cover": "daily/th/media/2026-12-07/cover.webp",
+   "thumb": "daily/th/media/2026-12-07/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/th/media/2026-12-07/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-07/The-Transhuman-Daily_2026-12-07.mp4",
+    "mb": 55.4,
+    "bytes": 55419585,
+    "seconds": 180.01
+   }
+  },
   {
    "date": "2026-12-06",
    "ep": 35,
@@ -105,7 +140,7 @@
    "cover": "daily/th/media/2026-12-04/cover.webp",
    "thumb": "daily/th/media/2026-12-04/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/th/media/2026-12-04/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-04/The-Transhuman-Daily_2026-12-04.mp4",
     "mb": 56.7,

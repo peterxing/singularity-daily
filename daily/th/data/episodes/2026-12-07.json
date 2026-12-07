@@ -1,0 +1,529 @@
+{
+ "show": "The Transhuman Daily",
+ "date": "2026-12-07",
+ "ep": 36,
+ "hook": "BABY STEPS.",
+ "day": "Monday 7 December 2026",
+ "note": "LONGEVITY · WELLBEING · INTELLIGENCE · MONDAY 7 DECEMBER 2026",
+ "tldr": "Baby steps: babies still out-learn AI at language, senolytics kept transplanted insulin cells working in mice, and a robot you can eat rolled into the week.",
+ "chapters": [
+  "BABY STEPS.",
+  "SUPER INTELLIGENCE",
+  "SUPER LONGEVITY",
+  "SUPER WELLBEING",
+  "THE CATCH",
+  "THE FRONTIER"
+ ],
+ "window": "Window: the weekend's 72 hours to 09:51 AEDT, Mon 7 Dec 2026, plus four from earlier this week.",
+ "notes": [
+  "This week: the fatty-liver bacteria and Moon-sleep studies (1 Dec), the edible robot and Insilico's one-person painkiller test (2 Dec); the rest are from the last 72 hours.",
+  "Evidence: the senolytic, fatty-liver and ISM3167 results are in mice; the Moon study is an association; Qwen4's, Meta's and Insilico's figures are company claims; the 50,000x is the BabyLM author's own estimate.",
+  "Screenshots are the publishers' public pages as captured on 7 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "BABY STEPS. 👶\n\nThis week in transhumanism:\n- Babies still out-learn AI at language, says a Sydney expert 🦘\n- In mice, senolytics kept transplanted insulin cells working\n- People went to bed later near the Moon's peak pull\n- A rolling robot made of cookies you can eat",
+  "alt": "A 3-minute video recap of the week's best in transhumanism (7 Dec 2026): babies versus AI at learning language, DeepMind's machine-checked maths papers, China's brain-computer interface data centre, Alibaba's open Qwen4 model, Meta's teen accounts under Australia's ban, WA's AI smoke cameras, senolytics for insulin-cell transplants in mice, engineered gut bacteria for fatty liver in mice, Insilico's AI-designed drug for an ageing pathway, GI Innovation's Australian anti-ageing trial, the Moon and sleep timing, veterans' mental health research, psychedelic side effects, chatbots and eating disorders, an edible robot, China's Haima deep-sea robots and a one-person painkiller trial, with captions, sources and screenshots of the articles."
+ },
+ "ticker": [
+  "BABYLM CHALLENGE 4: 44 TEAMS TRAINED AI ON ABOUT 100 MILLION WORDS, ROUGHLY WHAT A 10-YEAR-OLD HEARS",
+  "DEEPMIND'S FORMAL PAPERS README: 'WE EXPECT THERE TO BE MISTAKES'",
+  "CHINA'S BCI DATA CENTRE IS LED BY SHANGHAI'S LINGANG LABORATORY, WITH PLATFORMS IN SHANGHAI AND BEIJING",
+  "QWEN4-35B-A3B: 35 BILLION PARAMETERS, ABOUT 3 BILLION ACTIVE AT A TIME",
+  "AUSTRALIA'S INTERNET REGULATOR HAD FOUND MOST TEENS STILL USING SOCIAL MEDIA DESPITE THE UNDER-16 BAN",
+  "WA'S AI SMOKE CAMERAS SIT 40 METRES UP NEAR WEST MANJIMUP, KIRUP, COLLIE AND NANNUP",
+  "THE SENOLYTICS WERE DASATINIB PLUS QUERCETIN, TESTED IN MICE GIVEN HUMAN ISLETS",
+  "THE FATTY-LIVER FIX IS AN ENGINEERED E. COLI THAT TURNS BILIRUBIN INTO STERCOBILINOGEN",
+  "INSILICO'S ISM3167 IS ITS 36TH AI-DESIGNED DRUG CANDIDATE SINCE 2021",
+  "GI INNOVATION'S TRIAL WOULD RUN 28 MONTHS, TO MARCH 2028, IF THE CHANGE IS APPROVED",
+  "MOON STUDY: 12,597 NIGHTS FROM SEATTLE, ARGENTINA'S TOBA/QOM COMMUNITIES AND TITI MONKEYS",
+  "ABOUT 6,000 PEOPLE LEAVE AUSTRALIA'S DEFENCE FORCE EVERY YEAR",
+  "NPR: RESEARCHERS SAY DATA ON PSYCHEDELIC SIDE EFFECTS HAS MAJOR GAPS",
+  "THE EDIBLE ROBOT IS 54% CARBOHYDRATE AND RUNS ON CITRIC ACID AND BAKING SODA",
+  "HAIMA WAS CHINA'S FIRST HOMEGROWN 4,500-METRE-CLASS DEEP-SEA ROBOT",
+  "ISM9528: SINGLE DOSES OF 25, 45 AND 90 MG IN ONE HEALTHY VOLUNTEER, ITS CEO",
+  "ANTHROPIC AND OPENAI SAY THEY'RE SPEEDING UP AI SAFEGUARDS AFTER THEIR ENCRYPTION FINDINGS",
+  "NEURIPS 2026 CONTINUES IN SYDNEY UNTIL 12 DECEMBER"
+ ],
+ "sources": [
+  "The Conversation",
+  "University of Sydney",
+  "Google DeepMind",
+  "GitHub",
+  "OfficeChai",
+  "MLQ.ai",
+  "Global Times",
+  "Shanghai Securities News",
+  "Alibaba Qwen",
+  "Hugging Face",
+  "Reuters",
+  "Newsreel",
+  "Meta",
+  "ABC News",
+  "Pano AI",
+  "Nature Metabolism",
+  "Joslin Diabetes Center",
+  "Bioengineer.org",
+  "Cell",
+  "ScienceAlert",
+  "Medical Xpress",
+  "Insilico Medicine",
+  "PR Newswire",
+  "Chosunbiz",
+  "GI Innovation",
+  "PNAS",
+  "7NEWS",
+  "Department of Health, Disability and Ageing",
+  "NPR",
+  "National Alliance for Eating Disorders",
+  "Nature Communications",
+  "Xinhua",
+  "Interesting Engineering"
+ ],
+ "scanned": 2026,
+ "stories": [
+  {
+   "id": "babies-beat-ai-language",
+   "title": "Babies still out-learn AI at language, says a University of Sydney psychologist",
+   "summary": "In the fourth BabyLM Challenge, 44 teams trained AI on about 100 million words, roughly what a 10-year-old hears, and scores on grammar stayed stuck at 2023 levels. The University of Sydney's Joshua Hartshorne estimates a typical AI model needs 50,000 times more words than a baby.",
+   "pillar": "intelligence",
+   "evidence": "Expert analysis (The Conversation)",
+   "chapter": "BABY STEPS.",
+   "badge": null,
+   "date": "2026-12-06",
+   "sources": [
+    {
+     "outlet": "The Conversation",
+     "url": "https://theconversation.com/human-babies-are-better-than-ai-at-learning-language-297507"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "deepmind-formal-papers",
+   "title": "Google DeepMind's AI turned thousands of maths papers into machine-checked proofs",
+   "summary": "DeepMind's Formal Papers collection holds Lean 4 versions of published maths and computer science papers that it says AI generated autonomously. A computer checks every proof step, but statements can still differ from the papers, and DeepMind says to expect mistakes. OfficeChai reports nearly 28,000 papers.",
+   "pillar": "intelligence",
+   "evidence": "Company release; the ~28,000 count is reported",
+   "chapter": "BABY STEPS.",
+   "badge": null,
+   "date": "2026-12-05",
+   "sources": [
+    {
+     "outlet": "Google DeepMind (GitHub)",
+     "url": "https://github.com/google-deepmind/formal-papers"
+    },
+    {
+     "outlet": "MLQ.ai",
+     "url": "https://mlq.ai/news/google-deepmind-posts-thousands-of-gemini-4-lean-versions-of-math-papers/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2037-0",
+     "key": "7413d2bddc",
+     "relation": "early",
+     "note": "AI systems autonomously turned thousands of published maths papers into machine-checked Lean proofs: one company's release, which DeepMind says will contain mistakes."
+    }
+   ]
+  },
+  {
+   "id": "china-bci-data-centre",
+   "title": "China begins building a national data centre for brain-computer interfaces",
+   "summary": "Led by Shanghai's Lingang Laboratory, the centre will pool clinical and research data from brain-computer interfaces and offer data management, analysis and AI model training, Chinese state media report. One expert says today's datasets cover only dozens to hundreds of people.",
+   "pillar": "intelligence",
+   "evidence": "Reported (Chinese state media); a plan",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "REPORTED",
+   "date": "2026-12-06",
+   "sources": [
+    {
+     "outlet": "Global Times",
+     "url": "https://www.globaltimes.cn/page/202612/1375719.shtml"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "qwen4-open-model",
+   "title": "Alibaba releases Qwen4-35B-A3B, an open AI model that takes in a million tokens at once",
+   "summary": "Alibaba's Qwen team published the weights on Hugging Face: 35 billion parameters with about 3 billion active at a time, and hybrid attention it says enables a native one-million-token context window, built for efficient, self-hosted use. The figures are the company's own.",
+   "pillar": "intelligence",
+   "evidence": "Company claim (model card)",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "COMPANY CLAIM",
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Hugging Face (Qwen)",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "meta-under16-accounts",
+   "title": "Meta says it has barred 1.5 million Australian under-16 accounts in the ban's first year",
+   "summary": "Meta's compliance report says 1,536,000 Facebook and Instagram accounts of under-16s were barred since Australia's social media ban began in December 2025, helped by 'proactive AI enforcement'. The ban was prompted by concerns for young people's health; the regulator had found most teens still using social media.",
+   "pillar": "wellbeing",
+   "evidence": "Company report (Meta)",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "COMPANY CLAIM",
+   "date": "2026-12-06",
+   "sources": [
+    {
+     "outlet": "Newsreel (Reuters)",
+     "url": "https://newsreel.com.au/article/education/meta-removes-1-5-million-child-social-media-accounts/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "wa-ai-smoke-cameras",
+   "title": "Western Australia trials AI cameras that watch for bushfire smoke from fire towers",
+   "summary": "Four Pano AI cameras, 40 metres up near West Manjimup, Kirup, Collie and Nannup, scan for smoke around the clock in a 12-month trial by WA's parks department and the Forest Products Commission. Each sees about 16 km, people check every alert, and they add night-time cover to the existing towers and planes.",
+   "pillar": "intelligence",
+   "evidence": "Trial launch (ABC News)",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": null,
+   "date": "2026-12-06",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "url": "https://www.abc.net.au/news/2026-12-06/artificial-intelligence-cameras-bushfire-smoke-western-australia/107458174"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "senolytics-islet-grafts",
+   "title": "In mice, senolytics kept transplanted insulin-making cells working longer",
+   "summary": "Joslin Diabetes Center researchers found worn-out (senescent) beta cells help transplanted islets fail. Clearing them improved insulin secretion in mice, and the senolytic drugs dasatinib and quercetin delayed graft failure in mice given human islets: a preclinical hint for type 1 diabetes care, not yet tried in patients.",
+   "pillar": "longevity",
+   "evidence": "Mouse study (Nature Metabolism)",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "IN MICE",
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Nature Metabolism",
+     "url": "https://www.nature.com/articles/s42255-026-01667-w"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "gut-bacteria-fatty-liver",
+   "title": "Engineered gut bacteria eased severe fatty liver disease in mice",
+   "summary": "Two Cell papers from teams in China found people with MASH have less stercobilinogen, a gut compound that protects the gut lining. An engineered E. coli that makes it reduced liver inflammation, scarring and fat in two mouse models: a preclinical proof of concept, with safety in people untested.",
+   "pillar": "longevity",
+   "evidence": "Mouse study (Cell)",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "IN MICE",
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/scientists-engineered-a-gut-bacterium-to-help-fight-fatty-liver-disease"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "insilico-ism3167-apj",
+   "title": "Insilico's AI-designed pill targets an ageing pathway; in obese mice it helped shed fat but keep muscle",
+   "summary": "ISM3167, an oral drug for the apelin receptor (APJ), part of a pathway that fades with age, is Insilico's 36th AI-designed preclinical candidate. With tirzepatide, obese mice lost 28% of their weight against 10.8% on tirzepatide alone while keeping lean muscle, the company says. Not yet tested in people.",
+   "pillar": "longevity",
+   "evidence": "Company claim; mouse data only",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "IN MICE",
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Insilico Medicine (PR Newswire)",
+     "url": "https://www.prnewswire.com/news-releases/ai-against-aging-target-insilico-medicine-nominates-oral-biased-apj-agonist-ism3167-as-preclinical-candidate-302957682.html"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2030-4",
+     "key": "10d59da620",
+     "relation": "early",
+     "note": "Insilico's AI-designed ISM3167 is a preclinical candidate with results in obese mice only, years from any regulator's approval."
+    }
+   ]
+  },
+  {
+   "id": "gi-innovation-healthspan-trial",
+   "title": "GI Innovation seeks to double its Australian anti-ageing trial, to 30 people, for XPRIZE Healthspan",
+   "summary": "Korea's GI Innovation applied to Australia's Bellberry ethics committee to amend its placebo-controlled Phase 2a trial of GI-102 plus GIB-7 in healthy adults and cancer survivors: from 15 to 30 participants, measuring ageing biomarkers and immune cells, running to March 2028. The change awaits approval; no results yet.",
+   "pillar": "longevity",
+   "evidence": "Reported company filing; no results yet",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "REPORTED",
+   "date": "2026-12-06",
+   "sources": [
+    {
+     "outlet": "Chosunbiz",
+     "url": "https://biz.chosun.com/en/en-science/2026/12/06/PIMSIVCGFJD57KCL67LQ6TPWVU/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "moon-gravity-sleep",
+   "title": "People went to bed 20-30 minutes later near the Moon's peak gravitational pull",
+   "summary": "A PNAS study of 12,597 nights from 116 people in Seattle, 192 Toba/Qom people in Argentina and captive titi monkeys linked later sleep onset to peaks in the Moon's and Sun's gravitational pull, about every 15 days, even where moonlight was masked. An association, not proof of cause.",
+   "pillar": "wellbeing",
+   "evidence": "Observational study (PNAS)",
+   "chapter": "SUPER WELLBEING",
+   "badge": "THIS WEEK",
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/the-moon-may-affect-your-sleep-in-a-way-scientists-didnt-expect"
+    },
+    {
+     "outlet": "PNAS",
+     "url": "https://www.pnas.org/doi/10.1073/pnas.2612981123"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "veterans-mental-health-research",
+   "title": "Australia puts $10 million into research on what helps veterans' mental health",
+   "summary": "The federal funding responds to the Royal Commission into Defence and Veterans Suicide. About 6,000 people leave the Defence Force each year; one funded project at Flinders University is building an online tool to match veterans with support programs that suit them.",
+   "pillar": "wellbeing",
+   "evidence": "Government funding announcement",
+   "chapter": "SUPER WELLBEING",
+   "badge": null,
+   "date": "2026-12-06",
+   "sources": [
+    {
+     "outlet": "7NEWS",
+     "url": "https://7news.com.au/news/public-health/federal-government-invests-10-million-in-veteran-mental-health-research-c-23260013"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "psychedelic-lingering-effects",
+   "title": "Some people in psychedelic treatment report side effects that linger for months, NPR reports",
+   "summary": "Researchers and advocates told NPR a minority of people struggle with persistent problems months or years after psychedelics, and that data on harms has major gaps. One London trial volunteer's depression lifted after 5-MeO-DMT, but intense anxiety and panic attacks followed.",
+   "pillar": "wellbeing",
+   "evidence": "Reported feature (NPR)",
+   "chapter": "THE CATCH",
+   "badge": "REPORTED",
+   "date": "2026-12-05",
+   "sources": [
+    {
+     "outlet": "NPR",
+     "url": "https://www.npr.org/2026/12/05/nx-s1-6065496/psychedelic-side-effects"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "chatbots-eating-disorders",
+   "title": "People with eating disorders are asking AI chatbots for diet advice, and it can make things worse",
+   "summary": "In a National Alliance for Eating Disorders survey of about 1,300 people, mostly people with eating disorders, carers and clinicians, nearly a quarter said they had turned to chatbots for their own or a loved one's eating disorder. Its helpline hears of chatbot advice feeding symptoms and relapses, NPR reports.",
+   "pillar": "wellbeing",
+   "evidence": "Reported; a charity's survey",
+   "chapter": "THE CATCH",
+   "badge": "REPORTED",
+   "date": "2026-12-06",
+   "sources": [
+    {
+     "outlet": "NPR",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-5985251/people-ask-ai-chatbots-for-diet-advice-it-could-be-making-their-eating-disorders-worse"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "edible-robot",
+   "title": "Researchers built a rolling robot from cookies and gelatin that you can eat",
+   "summary": "Published in Nature Communications by teams in China and Japan, the tensegrity robot uses food-grade cookies as struts and gelatin membranes, and rolls on puffs of carbon dioxide from citric acid and baking soda, with no electronics. It is 54% carbohydrate; ideas include emergency food drops and wildlife vaccines.",
+   "pillar": "frontier",
+   "evidence": "Lab prototype (Nature Communications)",
+   "chapter": "THE FRONTIER",
+   "badge": "THIS WEEK",
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "Nature Communications",
+     "url": "https://www.nature.com/articles/s41467-026-79994-5"
+    },
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/scientists-built-an-edible-robot-and-its-just-as-weird-as-it-sounds"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "haima-1000-dives",
+   "title": "China's Haima deep-sea robot subs completed their 1,000th dive",
+   "summary": "Haima, China's first homegrown 4,500-metre-class remotely operated vehicle, has grown into a three-robot series that reaches 6,000 metres; the series logged its 1,000th dive in the South China Sea, Chinese state media report.",
+   "pillar": "frontier",
+   "evidence": "Reported (Chinese state media)",
+   "chapter": "THE FRONTIER",
+   "badge": "REPORTED",
+   "date": "2026-12-06",
+   "sources": [
+    {
+     "outlet": "Xinhua",
+     "url": "https://english.news.cn/20261206/95687a8e11524c579693902d5126806f/c.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "insilico-ism9528-trial-of-one",
+   "title": "Insilico's CEO was the first person dosed with its AI-discovered non-opioid painkiller",
+   "summary": "In an exploratory early Phase 1 study in Abu Dhabi, one healthy volunteer, founder and CEO Alex Zhavoronkov, took single doses of 25, 45 and 90 mg of ISM9528 over nine days; the company reports a half-life of about 9 hours. Whether it eases pain in patients is untested.",
+   "pillar": "frontier",
+   "evidence": "Early trial, 1 volunteer (company claim)",
+   "chapter": "THE FRONTIER",
+   "badge": "THIS WEEK",
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "Insilico Medicine (PR Newswire)",
+     "url": "https://www.prnewswire.com/news-releases/establishing-local-rd-loop-in-abu-dhabi-insilico-medicine-completes-first-in-human-dosing-for-ism9528-302955438.html"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2030-4",
+     "key": "10d59da620",
+     "relation": "early",
+     "note": "Insilico's AI-discovered painkiller ISM9528 was first dosed in one healthy volunteer, its CEO: an exploratory step far short of approval."
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "It's Monday, December 7, and this is the Transhuman Daily."
+  },
+  {
+   "s": 6.56,
+   "t": "Here's what happened in transhumanism in the last 24 hours."
+  },
+  {
+   "s": 15.0,
+   "t": "Baby steps! Over the weekend, a Sydney scientist explained why babies still out-learn AI at language."
+  },
+  {
+   "s": 22.03,
+   "t": "And DeepMind's AI turned thousands of math s papers into proofs a computer can check."
+  },
+  {
+   "s": 31.88,
+   "t": "In Shanghai, China's begun a national data centre for brain-computer interfaces, pooling data to train AI."
+  },
+  {
+   "s": 38.91,
+   "t": "Alibaba's free, open Qwen4 AI model can take in a million tokens at once."
+  },
+  {
+   "s": 45.94,
+   "t": "Closer to home, Meta says its AI helped shut 1.5 million under-16 accounts."
+  },
+  {
+   "s": 52.97,
+   "t": "And in WA, AI cameras on fire towers now watch for bushfire smoke, day and night."
+  },
+  {
+   "s": 60.0,
+   "t": "Longevity now. Senolytics, drugs that clear worn-out cells, kept transplanted insulin cells working longer, in mice."
+  },
+  {
+   "s": 67.5,
+   "t": "This week, engineered gut bacteria eased severe fatty liver disease in mice, by protecting the gut lining."
+  },
+  {
+   "s": 75.0,
+   "t": "Insilico's AI-designed pill targets an ageing pathway."
+  },
+  {
+   "s": 78.43,
+   "t": "In obese mice, it helped shed fat but keep muscle."
+  },
+  {
+   "s": 82.5,
+   "t": "And GI Innovation wants to double its Aussie anti-ageing trial, to 30 people, for the XPRIZE."
+  },
+  {
+   "s": 90.0,
+   "t": "Wellbeing now. Near the Moon's peak pull, people went to bed 20 to 30 minutes later."
+  },
+  {
+   "s": 97.5,
+   "t": "And Australia's putting $10 million into res earch on what helps veterans' mental health."
+  },
+  {
+   "s": 105.0,
+   "t": "Now, the catch."
+  },
+  {
+   "s": 105.94,
+   "t": "NPR reports a minority of people in psychedelic therapy struggle for months afterwards."
+  },
+  {
+   "s": 112.5,
+   "t": "And in one survey, nearly a quarter used chatbots for eating-disorder help, which can make things worse."
+  },
+  {
+   "s": 121.88,
+   "t": "On the frontier, a rolling robot built from cookies and gelatin."
+  },
+  {
+   "s": 126.07,
+   "t": "Afterwards, you can eat it."
+  },
+  {
+   "s": 128.91,
+   "t": "China's Haima robot subs logged their 1,000th dive, in a series now reaching 6,000 metres."
+  },
+  {
+   "s": 135.94,
+   "t": "And Insilico's boss was first to take its AI-found painkiller. A trial of one!"
+  },
+  {
+   "s": 142.5,
+   "t": "Babies, cookie robots, a trial of one. Every big leap starts small. Baby steps!"
+  },
+  {
+   "s": 150.0,
+   "t": "Zoom out, and the line only goes up."
+  },
+  {
+   "s": 153.75,
+   "t": "Check the board: the future is running early."
+  },
+  {
+   "s": 157.5,
+   "t": "That was 24 hours. Tomorrow will be faster."
+  },
+  {
+   "s": 165.0,
+   "t": "You've been watching the Transhuman Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Stay curious. See you tomorrow."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-07/The-Transhuman-Daily_2026-12-07.mp4",
+  "mb": 55.4,
+  "bytes": 55419585,
+  "seconds": 180.01
+ },
+ "links": {}
+}
