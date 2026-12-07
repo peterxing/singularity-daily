@@ -1,0 +1,524 @@
+{
+ "date": "2026-12-08",
+ "ep": 65,
+ "hook": "SPEED LIMITS.",
+ "day": "Tuesday 8 December 2026",
+ "chapters": [
+  "THE BRAKES",
+  "THE LABS",
+  "THE MONEY",
+  "THE MUSIC",
+  "THE CATCH",
+  "THE MACHINES"
+ ],
+ "window": "Window: the 24 hours to 07:35 AEDT, Tue 8 Dec 2026.",
+ "notes": [
+  "Reported, not confirmed: Higgsfield's ~$15 billion valuation and Nvidia's compliance-chief search (Bloomberg, citing people familiar).",
+  "This week: Sam Altman's a16z podcast (released 6 Dec), Jamie Dimon's remarks to the FT (5 Dec), SoftBank's credit-risk high (as of 5 Dec) and China's mouse launch (2 Dec). The basketball result is the HKUST team's own demo; neither the LG Energy Solution nor the WHI attack has been attributed to AI.",
+  "Screenshots are the publishers' public article pages as captured on 8 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "SPEED LIMITS. 🚦\n\nThe last 24h in superintelligence:\n- Anthropic's Amodei: pause AI only if China pauses too\n- OpenAI's chief scientist: 'We must establish a stopping point'\n- Tesla and SpaceX hit the brakes on their merger\n\nShould AI have a speed limit?",
+  "alt": "A 3-minute, fast-cut motion-graphics showreel of the last day in superintelligence (8 Dec 2026), hosted by Claudia: Dario Amodei on pausing AI only with China, OpenAI's chief scientist calling for a stopping point, Sam Altman on the eve of the singularity, Meta's Muse agent in the EU, Nvidia, Microsoft and OpenAI connecting AI agents, Nvidia's compliance-chief search, the cancelled Tesla-SpaceX merger, Musk's case for superintelligent robots, Higgsfield's valuation, SoftBank's credit risk, Suno and unlabelled AI music, the LG and WHI cyberattacks, Jamie Dimon on AI security, mice with brain implants in orbit and basketball-shooting humanoid robots, with captions, sources and screenshots of the news articles."
+ },
+ "ticker": [
+  "AMODEI: 'IF THERE WAS A TRULY GLOBAL, VERIFIABLE PAUSE THAT INCLUDED CHINA, THEN YES, WE SHOULD DO IT'",
+  "AMODEI: A COORDINATED SLOWDOWN COULD GIVE SAFETY RESEARCHERS AT LEAST ANOTHER YEAR OR TWO",
+  "PACHOCKI: 'THE APPROACH WE NEED TO TAKE IS TO NOT TRAIN THINGS THAT WE CANNOT CONTROL'",
+  "PACHOCKI WANTS LABS TO COMPARE PROGRESS WITH ONE SHARED YARDSTICK: PERPLEXITY",
+  "ALTMAN: THE US GOVERNMENT WILL HAVE A SAY IN FRONTIER LABS' CRYPTOGRAPHY RESEARCH",
+  "ALTMAN: FUTURE AI COULD INVENT THINGS LIKE NANOBOTS AND A SPACE ELEVATOR",
+  "META'S MUSE ARRIVED IN THE EU AFTER MEETING DATA-PROTECTION REQUIREMENTS",
+  "INTEROPERABLE CONTEXT BUILDS ON MCP, AGENTS.MD, AGENT SKILLS AND AGENT PLUGINS",
+  "NVIDIA IS ALSO RECRUITING A CHIEF SECURITY OFFICER AND A VP FOR NATIONAL SECURITY",
+  "REUTERS: VANCE SAYS THE US TOLD NVIDIA'S JENSEN HUANG HE IS NOT UNDER INVESTIGATION",
+  "REUTERS: TAIWAN IS WORKING WITH THE US TO INVESTIGATE TRANSSHIPMENT OF AI SERVERS TO CHINA",
+  "TECHCRUNCH: TESLA SHARES WERE SET TO OPEN DOWN ABOUT 9% AFTER THE TALKS ENDED",
+  "MUSK: 'THE MOST LIKELY OUTCOME, I REALLY DO, IS UNIVERSAL HIGH INCOME'",
+  "REUTERS: AI DATA STARTUP DATOLOGY RAISES $100 MILLION AT A $1 BILLION VALUATION",
+  "TECHCRUNCH: COHERE UPDATES ITS OPEN-SOURCE TRANSCRIPTION MODEL AND LAUNCHES A NANO VERSION",
+  "SUNO SAYS MORE THAN 80% OF ITS TRACKS ARE MADE IN CUSTOM MODE",
+  "THE GUARDIAN: AI ARTISTS SIENNA ROSE AND ENLLY BLUE WENT UNLABELLED ON SOME PLATFORMS",
+  "LG ENERGY SOLUTION PLANS A STAGED RESTART AFTER SECURITY CHECKS",
+  "REUTERS SURVEY: ONE-THIRD OF JAPANESE FIRMS HAVE BEEN HIT BY CYBERATTACKS",
+  "BILL GATES: 'I WOULD BE STUNNED IF THERE'S ANY WEEK... THAT THERE ISN'T A SIGNIFICANT CYBER EVENT'",
+  "CHINA'S SPACE MICE HANGSI AND HANGLING CARRY XIAOYAO-1, A 32-CHANNEL WIRELESS BRAIN INTERFACE",
+  "ANYSHOT'S ROBOTS CAN PUMP-FAKE AND SHOOT FADEAWAYS"
+ ],
+ "sources": [
+  "Reuters",
+  "Bloomberg",
+  "ANI",
+  "The Economic Times",
+  "New York Post",
+  "MIT Technology Review",
+  "The Next Web",
+  "Al Jazeera",
+  "Newsweek",
+  "The Verge",
+  "BBC",
+  "AFP",
+  "TechCrunch",
+  "Investing.com",
+  "Fortune",
+  "Mediaite",
+  "TheWrap",
+  "NewsNation",
+  "The Guardian",
+  "The Korea Herald",
+  "The Korea Times",
+  "The Straits Times",
+  "Financial Times",
+  "South China Morning Post",
+  "Interesting Engineering",
+  "Tom's Hardware",
+  "CNA"
+ ],
+ "scanned": 4925,
+ "stories": [
+  {
+   "id": "amodei-pause-with-china",
+   "title": "Anthropic's Dario Amodei: no US pause on AI unless China pauses too",
+   "summary": "In a post on X, Anthropic CEO Dario Amodei said neither Anthropic nor the US AI industry should pause unilaterally, but 'if there was a truly global, verifiable pause that included China, then yes, we should do it.' He called the chances very low and urged a coordinated slowdown instead.",
+   "chapter": "THE BRAKES",
+   "badge": null,
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "ANI via The Economic Times",
+     "url": "https://brandequity.economictimes.indiatimes.com/news/digital/anthropic-ceo-dario-amodei-says-ai-development-should-pause-only-if-china-also-agrees/136527590"
+    },
+    {
+     "outlet": "Reuters"
+    },
+    {
+     "outlet": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/anthropic-ceo-says-us-shouldn-t-pause-ai-unless-china-joins"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2028-6",
+     "key": "3f3dfc17f1",
+     "relation": "early",
+     "note": "A frontier lab's CEO publicly backs a global, verifiable pause that includes China, plus US-China agreements such as incident hotlines."
+    }
+   ]
+  },
+  {
+   "id": "pachocki-stopping-point",
+   "title": "OpenAI's chief scientist: 'We must establish a stopping point'",
+   "summary": "OpenAI chief scientist Jakub Pachocki told MIT Technology Review that labs need an enforceable limit on how capable models get, a 'hard coordination problem' for the industry and internationally, and proposed perplexity as a shared yardstick for comparing progress.",
+   "chapter": "THE BRAKES",
+   "badge": null,
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "MIT Technology Review",
+     "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+    },
+    {
+     "outlet": "The Next Web"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2028-6",
+     "key": "3f3dfc17f1",
+     "relation": "early",
+     "note": "OpenAI's chief scientist calls for an enforceable stopping point on capability, agreed across labs and internationally, with a shared yardstick to check it."
+    }
+   ]
+  },
+  {
+   "id": "altman-eve-of-singularity",
+   "title": "Sam Altman says humanity is on 'the eve' of the singularity",
+   "summary": "On the a16z Show podcast, released Sunday, OpenAI CEO Sam Altman said humanity has reached 'the eve' of the singularity and that he can't make a confident prediction about 2029. He also said the US government will oversee frontier labs' cryptography research.",
+   "chapter": "THE LABS",
+   "badge": "THIS WEEK",
+   "date": "2026-12-06",
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/7/openai-ceo-sam-altman-says-humanity-on-the-eve-of-the-singularity"
+    },
+    {
+     "outlet": "Newsweek"
+    },
+    {
+     "outlet": "The Verge"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "meta-muse-eu",
+   "title": "Meta launches its Muse AI agent in the European Union",
+   "summary": "Meta launched Muse, its personal AI agent, in the EU and Switzerland on Monday for adults 18 and over, after meeting data-protection requirements; Mark Zuckerberg calls the goal 'personal superintelligence'. Not every feature is available yet.",
+   "chapter": "THE LABS",
+   "badge": null,
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "The Tech Buzz",
+     "url": "https://www.techbuzz.ai/articles/meta-launches-muse-ai-agent-in-eu-with-autonomous-task-powers"
+    },
+    {
+     "outlet": "Reuters"
+    },
+    {
+     "outlet": "Bloomberg"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "interoperable-context",
+   "title": "Nvidia, Microsoft, OpenAI and Notion back shared standards to connect AI agents",
+   "summary": "In a letter on Monday, OpenAI, Nvidia, Microsoft and Notion committed to adopting and extending 'Interoperable Context' standards so skills, plugins and instructions can move between AI agents, building on efforts such as MCP and AGENTS.md.",
+   "chapter": "THE LABS",
+   "badge": null,
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+    },
+    {
+     "outlet": "Bloomberg"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "nvidia-compliance-chief",
+   "title": "Nvidia is reportedly hunting for its first-ever chief compliance officer",
+   "summary": "Nvidia has hired Russell Reynolds Associates to find its first-ever chief compliance officer, who would report to both CEO Jensen Huang and the board, Bloomberg reported, citing people familiar. It is also recruiting a chief security officer.",
+   "chapter": "THE LABS",
+   "badge": "REPORTED",
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "Investing.com",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-taps-russell-reynolds-first-175811013.html"
+    },
+    {
+     "outlet": "Bloomberg"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "tesla-spacex-merger-off",
+   "title": "Tesla and SpaceX call off their merger talks over valuation",
+   "summary": "Tesla said in a regulatory filing that its talks with SpaceX ended after the two companies' special committees could not agree on terms, 'including... valuation'; Tesla's special committee was dissolved and its shares were set to open about 9% lower.",
+   "chapter": "THE MONEY",
+   "badge": null,
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+    },
+    {
+     "outlet": "Reuters"
+    },
+    {
+     "outlet": "Fortune"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "musk-superintelligence-robots",
+   "title": "Musk says only 'super intelligence robots' can save the US from bankruptcy",
+   "summary": "On Tim Pool's show on Sunday night, Elon Musk said senior-citizen entitlements would bankrupt the US even with no waste or fraud, and that 'the only solution to not going bankrupt is super intelligence robots'. His most likely outcome: 'universal high income'.",
+   "chapter": "THE MONEY",
+   "badge": null,
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "Mediaite",
+     "url": "https://www.mediaite.com/online/elon-musk-warns-the-only-thing-that-can-stop-total-societal-collapse-is-superintelligence-robots/"
+    },
+    {
+     "outlet": "TheWrap"
+    },
+    {
+     "outlet": "NewsNation"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "higgsfield-15b",
+   "title": "AI video startup Higgsfield reportedly nears a $15 billion valuation",
+   "summary": "Higgsfield is preparing to close new funding that would value the AI video startup at about $15 billion, almost triple its $5.4 billion valuation in August, Bloomberg reported, citing people familiar.",
+   "chapter": "THE MONEY",
+   "badge": "REPORTED",
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-video-startup-higgsfield-nears-15-billion-valuation"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "softbank-credit-risk",
+   "title": "SoftBank's credit risk hits its highest since 2009 on OpenAI worries",
+   "summary": "The cost of insuring SoftBank Group's debt against default for five years rose to its highest since August 2009 as of 5 December, as slowing revenue growth at OpenAI raised concerns about SoftBank recouping its investment, Bloomberg reported.",
+   "chapter": "THE MONEY",
+   "badge": "THIS WEEK",
+   "date": "2026-12-06",
+   "sources": [
+    {
+     "outlet": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/softbank-credit-risk-hits-highest-since-2009-on-openai-woes"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "suno-human-input-label",
+   "title": "Suno backs YouTube's move to demonetize fully AI-made songs",
+   "summary": "Suno CEO Mikey Shulman said Suno agrees with YouTube's decision to demonetize fully AI-generated tracks and that songs made from a single low-effort prompt should be disclosed; Suno plans a label showing some human involvement.",
+   "chapter": "THE MUSIC",
+   "badge": null,
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "unlabelled-ai-music",
+   "title": "AI-made songs with millions of plays stream unlabelled, leaked report finds",
+   "summary": "A leaked report from a major record company, seen by The Guardian, found AI-generated music with millions of plays unlabelled on services including Spotify, YouTube and Apple Music. Tidal, which says over 43% of recent uploads were AI-made, bans wholly AI tracks from 9 December.",
+   "chapter": "THE MUSIC",
+   "badge": null,
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "lg-whi-cyberattacks",
+   "title": "Cyberattacks halt LG's battery plants worldwide and scrap Japan's biggest IPO of the year",
+   "summary": "LG Energy Solution suspended production at all its plants worldwide after detecting a cyberattack on Sunday, and Bain-backed WHI Holdings cancelled its Tokyo IPO, which could have valued it at up to $2.38 billion, after a data breach. Neither attack has been attributed to AI.",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "The Korea Herald",
+     "url": "https://www.koreaherald.com/article/10961127"
+    },
+    {
+     "outlet": "The Straits Times",
+     "url": "https://www.straitstimes.com/business/bain-backed-software-firm-whi-cancels-ipo-after-cyberattack"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "dimon-arsonists",
+   "title": "Jamie Dimon: AI security from Big Tech is like 'buying a fire extinguisher from the arsonists'",
+   "summary": "JPMorgan CEO Jamie Dimon likened using frontier AI models to defend against cyber threats to 'buying a fire extinguisher from the arsonists', the Financial Times reported, as bankers fume over the cost of AI-era security.",
+   "chapter": "THE CATCH",
+   "badge": "THIS WEEK",
+   "date": "2026-12-05",
+   "sources": [
+    {
+     "outlet": "Financial Times",
+     "url": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1"
+    },
+    {
+     "outlet": "Fortune"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "mice-orbit-brain-implants",
+   "title": "China sends mice into orbit, two with wireless brain implants",
+   "summary": "China launched four mice into orbit on 2 December; two carry XiaoYao-1, a fully wireless implanted brain-computer interface with 32-channel recording, to study how microgravity affects sleep and stress, described as the first wireless brain recording from animals in space.",
+   "chapter": "THE MACHINES",
+   "badge": "THIS WEEK",
+   "date": "2026-12-06",
+   "sources": [
+    {
+     "outlet": "Interesting Engineering",
+     "url": "https://tech.yahoo.com/science/articles/world-first-china-sends-mice-131306584.html"
+    },
+    {
+     "outlet": "South China Morning Post"
+    },
+    {
+     "outlet": "Tom's Hardware"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "anyshot-basketball",
+   "title": "Humanoid robots sink 50 basketball shots in a row, a Hong Kong team says",
+   "summary": "HKUST's Spatial AI Lab says its AnyShot system let humanoid robots make 50 consecutive shots from multiple spots, with fadeaways and pump fakes, on Unitree G1 and AgiBot A3 robots.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "Interesting Engineering",
+     "url": "https://interestingengineering.com/ai-robotics/humanoid-robots-score-50-straight-baskets"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "Welcome to the Singularity Daily, Tuesday edition."
+  },
+  {
+   "s": 6.56,
+   "t": "Here are the last 24 hours in superintelligence, in 3 minutes."
+  },
+  {
+   "s": 15.0,
+   "t": "Speed limits! Anthropic's boss says America shouldn't pause AI alone, only if China pauses too."
+  },
+  {
+   "s": 22.5,
+   "t": "OpenAI's chief scientist goes further: we must establish a stopping point."
+  },
+  {
+   "s": 31.88,
+   "t": "Sam Altman said this week we're on the eve of the singularity."
+  },
+  {
+   "s": 36.39,
+   "t": "He can't confidently call 2029."
+  },
+  {
+   "s": 39.38,
+   "t": "Meta's Muse agent just launched across the European Union, for anyone 18 and over."
+  },
+  {
+   "s": 45.94,
+   "t": "Nvidia, Microsoft and OpenAI back shared standards, so your AI agents can swap skills and plugins."
+  },
+  {
+   "s": 52.97,
+   "t": "Meanwhile, Nvidia's hiring its first-ever compliance chief, reporting straight to Huang and the board."
+  },
+  {
+   "s": 60.0,
+   "t": "Now, the money."
+  },
+  {
+   "s": 60.97,
+   "t": "Tesla and SpaceX hit the brakes on their merger: they couldn't agree on price."
+  },
+  {
+   "s": 67.5,
+   "t": "Musk's answer to America's debt? The only solution, he says, is super intelligence robots."
+  },
+  {
+   "s": 75.0,
+   "t": "AI video startup Higgsfield is reportedly near a $15 billion valuation, almost triple August's."
+  },
+  {
+   "s": 82.5,
+   "t": "This week, insuring SoftBank's debt hit its priciest since 2009, on worries about OpenAI."
+  },
+  {
+   "s": 90.0,
+   "t": "In music, even Suno backs YouTube's plan to stop paying for fully AI-made songs."
+  },
+  {
+   "s": 97.5,
+   "t": "And a leaked report found AI songs with millions of plays streaming unlabelled on Spotify and YouTube."
+  },
+  {
+   "s": 105.0,
+   "t": "The catch?"
+  },
+  {
+   "s": 105.66,
+   "t": "Cyberattacks shut every LG battery plant and scrapped Japan's biggest listing this year."
+  },
+  {
+   "s": 111.56,
+   "t": "JPMorgan's boss: it's like buying a fire extinguisher from the arsonists."
+  },
+  {
+   "s": 116.72,
+   "t": "So... is it so over?"
+  },
+  {
+   "s": 119.06,
+   "t": "We're so back!"
+  },
+  {
+   "s": 121.88,
+   "t": "Earlier this week, China sent mice into orbit, two wearing wireless brain implants, to study sleep."
+  },
+  {
+   "s": 129.38,
+   "t": "And a Hong Kong team says its humanoid robots sank 50 basketball shots in a row."
+  },
+  {
+   "s": 135.94,
+   "t": "Today, everyone wanted speed limits: a pause with China, a stopping point, shared rules."
+  },
+  {
+   "s": 142.5,
+   "t": "Speed limits aren't the end of the road. They're how we all get home."
+  },
+  {
+   "s": 150.0,
+   "t": "Every day, the curve gets a little steeper."
+  },
+  {
+   "s": 153.75,
+   "t": "Somehow, the future keeps landing early."
+  },
+  {
+   "s": 157.5,
+   "t": "That's one day of news. Imagine what a year looks like."
+  },
+  {
+   "s": 165.0,
+   "t": "That's the Singularity Daily for today."
+  },
+  {
+   "s": 168.75,
+   "t": "Same time tomorrow?"
+  },
+  {
+   "s": 172.5,
+   "t": "Want the whole month? Hear more on January 29."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-08/Singularity-Daily_2026-12-08.mp4",
+  "mb": 73.5,
+  "bytes": 73511055,
+  "seconds": 180.01
+ },
+ "host": "Claudia, an open character by anabology (claudia.gallery)"
+}
