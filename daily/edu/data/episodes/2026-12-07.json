@@ -1,0 +1,477 @@
+{
+ "show": "Microsoft for Education Daily",
+ "name": "Microsoft for Education Daily",
+ "date": "2026-12-07",
+ "ep": 42,
+ "hook": "START WITH ONE NEED.",
+ "day": "Monday 7 December 2026",
+ "note": "FOR EDUCATION · MONDAY 7 DECEMBER 2026",
+ "tldr": "Start with one need: a Queensland teacher's AI writing coach, OneDrive videos in Teams, safer QR codes and Intune for personal PCs.",
+ "chapters": [
+  "ONE NEED",
+  "THE CLASSROOM",
+  "CAMPUS IT",
+  "SOMETHING CALM",
+  "THE FINE PRINT",
+  "AFTER HOURS"
+ ],
+ "window": "Window: the week's best from the 72 hours to 11:10 AEDT, Mon 7 Dec 2026 (Sunday 6 Dec in the US), plus Microsoft Education's K-12 AI post (2 Dec).",
+ "notes": [
+  "A quiet weekend for new education news: the lead is Microsoft Education's K-12 AI post of 2 Dec (This week) with The Cathedral College's, Fulton County's and Broward County's examples; The Cathedral College's agents run on CEnet's cechat platform, built on Azure OpenAI.",
+  "Status: the Teams features are generally available per Microsoft's October-December round-up (4 Dec), except the outbound external messaging limits, which are coming; Windows App's MAM support is in public preview; RemoteApp enhancements are generally available; the three Xbox games are due 9 Dec (There Are No Ghosts at the Grand as a Game Preview).",
+  "Screenshots are the publishers' public pages as captured on 7 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "START WITH ONE NEED. 🎯\n\nThe week's best at Microsoft for education:\n- A Queensland teacher's AI writing coach\n- Teams plays OneDrive videos without a screen share\n- Intune guards data on personal PCs (preview)\n- Teams hides outside QR codes until you reveal them",
+  "alt": "A 3-minute motion-graphics showreel of the week's best Microsoft updates for education (7 Dec 2026): The Cathedral College's teacher-built AI writing coach and agent maker, Fulton County Schools' coding students using Copilot Chat, Broward County's audio board briefings and Microsoft's K-12 AI e-book, OneDrive videos in Teams meetings, Ask Copilot from Teams mobile search, Windows App MAM support (preview), Azure Virtual Desktop RemoteApp enhancements, hidden QR codes and custom admin roles in Teams, coming external messaging limits and transcript access controls, and three Xbox games due 9 December, with captions, sources and article screenshots."
+ },
+ "ticker": [
+  "MICROSOFT'S K-12 AI E-BOOK: PLANNING QUESTIONS FOR FOUR USES, FROM INDEPENDENT LEARNING TO SECURE, GOVERNED AI",
+  "THE CATHEDRAL COLLEGE: A TEACHER LIBRARIAN'S REFERENCING AGENT ASKS STUDENTS FOR MISSING SOURCE DETAILS INSTEAD OF INVENTING THEM",
+  "THE CATHEDRAL COLLEGE: AN ASSISTANT PRINCIPAL READS THE QUESTIONS STUDENTS ASK HER LITERATURE STUDY BUDDY TO SPOT WHERE THE CLASS NEEDS HELP",
+  "COQUITLAM SCHOOL DISTRICT USED MICROSOFT PURVIEW, BUILDING ON MICROSOFT 365 EDUCATION A5, TO AUDIT FILE ACCESS AND DATA USE",
+  "STUDY AND LEARN IN MICROSOFT 365 COPILOT IS AVAILABLE TO ELIGIBLE MICROSOFT 365 EDUCATION USERS AGED 13 AND OLDER",
+  "TEAMS: MEETING RECORDINGS AND LOOP NOTES CAN INHERIT THE MEETING'S SENSITIVITY LABEL",
+  "TEAMS: FACILITATOR ON MOBILE TAKES NOTES OF IN-PERSON CONVERSATIONS, WITH SPEAKER ATTRIBUTION",
+  "TEAMS: ONE PANEL SHOWS ACTIVITY FROM YOUR OTHER ACCOUNTS AND ORGANIZATIONS",
+  "TEAMS: USERS CAN REPORT SUSPICIOUS MEETINGS AND CALLS, AND ADMINS SEE THE REPORTS IN THE TEAMS ADMIN CENTER",
+  "TEAMS: ADMINS CAN CHOOSE WHICH FILE TYPES WEAPONIZABLE FILE PROTECTION BLOCKS",
+  "TEAMS ADMIN CENTER: A NEW SECURITY DETECTIONS REPORT BRINGS IMPERSONATION, MALICIOUS LINK AND FILE DETECTIONS TOGETHER",
+  "WINDOWS 365 AND AZURE VIRTUAL DESKTOP: DISPLAY PROTECTION AGAINST SCREEN-CAPTURE MALWARE IS GENERALLY AVAILABLE",
+  "WINDOWS 365: WEBEX AND ZOOM VDI PLUGINS FOR CLOUD PC DEVICES ARE DUE IN PREVIEW IN DECEMBER",
+  "WINDOWS 11: OUT-OF-BAND SETUP UPDATE KB5130475 INSTALLS DURING SETUP WHEN THE PC IS ONLINE",
+  "GITHUB COPILOT IN VS CODE: CHATS CAN NOW OPEN IN THEIR OWN WINDOWS (PREVIEW)",
+  "GITHUB COPILOT IN VS CODE: AN EXPERIMENTAL INBOX MODE PUTS AGENT SESSIONS THAT NEED YOU AT THE TOP",
+  "XBOX: BEAUTY AND THE BEAST: HIDDEN OBJECTS ARRIVES 7 DECEMBER, FOR FAMILIES AND PUZZLE FANS",
+  "XBOX: PIZZA SLICE (8 DECEMBER) HANDS YOU A FAMILY PIZZERIA IN NEW YORK"
+ ],
+ "sources": [
+  "Microsoft Education Blog",
+  "Microsoft Teams Blog",
+  "Windows IT Pro Blog",
+  "Xbox Wire",
+  "GitHub Changelog",
+  "Microsoft Support"
+ ],
+ "scanned": 2555,
+ "stories": [
+  {
+   "id": "cathedral-writing-coach",
+   "title": "A Queensland teacher built an AI writing coach that coaches rather than writes",
+   "summary": "At The Cathedral College in Queensland, inclusion teacher Jade Warren built a writing agent from her own unit resources that answers with questions, short phrases and at most one suggested sentence, so students keep writing. Teachers there build agents on CEnet's cechat platform, which runs on Azure OpenAI.",
+   "for": "Teachers",
+   "status": "School example",
+   "edu": true,
+   "chapter": "ONE NEED",
+   "badge": "THIS WEEK",
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "Microsoft Education Blog",
+     "url": "https://www.microsoft.com/en-us/education/blog/2026/12/expanding-the-impact-of-ai-in-k12-education/"
+    },
+    {
+     "outlet": "Microsoft Customer Stories",
+     "url": "https://www.microsoft.com/en/customers/story/27715-the-cathedral-college-azure-openai-in-foundry-models"
+    }
+   ]
+  },
+  {
+   "id": "cathedral-agent-maker",
+   "title": "An agent maker helped a dean build a working Year 12 Business agent in about 70 minutes",
+   "summary": "At the same school, an 'agent maker' drafts an agent's instructions from a plain-language description: Academic Dean Louisa Fenton built a working Year 12 Business agent in about 70 minutes. A teacher librarian's referencing agent asks students for missing source details instead of inventing them.",
+   "for": "Teachers and school leaders",
+   "status": "School example",
+   "edu": true,
+   "chapter": "THE CLASSROOM",
+   "badge": "THIS WEEK",
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "Microsoft Education Blog",
+     "url": "https://www.microsoft.com/en-us/education/blog/2026/12/expanding-the-impact-of-ai-in-k12-education/"
+    },
+    {
+     "outlet": "Microsoft Customer Stories",
+     "url": "https://www.microsoft.com/en/customers/story/27715-the-cathedral-college-azure-openai-in-foundry-models"
+    }
+   ]
+  },
+  {
+   "id": "fulton-copilot-chat",
+   "title": "Fulton County Schools' coding students use Copilot Chat to troubleshoot",
+   "summary": "Students at Fulton County Schools use Microsoft 365 Copilot Chat to troubleshoot their code rather than wait for help; the district introduced it through a preview for students aged 13 and older, with educator training and safeguards. For K-12 students, Copilot Chat is off by default and needs an admin to turn it on, with age gating for ages 13-17.",
+   "for": "K-12 coding teachers and school IT",
+   "status": "School example",
+   "edu": true,
+   "chapter": "THE CLASSROOM",
+   "badge": "THIS WEEK",
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "Microsoft Education Blog",
+     "url": "https://www.microsoft.com/en-us/education/blog/2026/12/expanding-the-impact-of-ai-in-k12-education/"
+    },
+    {
+     "outlet": "Microsoft Customer Stories",
+     "url": "https://www.microsoft.com/en/customers/story/23797-fulton-county-schools-microsoft-365-copilot"
+    }
+   ]
+  },
+  {
+   "id": "teams-onedrive-video",
+   "title": "Teams events and managed meetings can play a video straight from OneDrive",
+   "summary": "Organizers and producers can load a video from OneDrive and share it with built-in play and pause, instead of sharing their screen while it plays. It works in events and meetings where an eligible organizer has turned on 'Manage what attendees see'; handy for an online lesson or a school assembly (our example).",
+   "for": "Teachers and school event organizers",
+   "status": "Generally available",
+   "edu": false,
+   "chapter": "THE CLASSROOM",
+   "badge": "THIS WEEK",
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Microsoft Teams Blog",
+     "url": "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--october---december-2026/4572650"
+    }
+   ]
+  },
+  {
+   "id": "teams-mobile-ask-copilot",
+   "title": "Teams on iOS and Android can turn any search into a conversation with Copilot",
+   "summary": "As you type in Teams search on your phone, an Ask Copilot option appears alongside the suggestions (or at the top of the results), and your search carries over so you can ask follow-up questions without starting again.",
+   "for": "Teams mobile users",
+   "status": "Generally available",
+   "edu": false,
+   "chapter": "THE CLASSROOM",
+   "badge": "THIS WEEK",
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Microsoft Teams Blog",
+     "url": "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--october---december-2026/4572650"
+    }
+   ]
+  },
+  {
+   "id": "windows-app-mam",
+   "title": "Intune can protect school data in Windows App on personal PCs, in preview",
+   "summary": "Windows App support for Windows MAM lets IT apply Intune app protection policies to data accessed through Windows App on personal and unmanaged Windows devices, without full device enrolment; useful where students and staff bring their own PCs (our example).",
+   "for": "University IT",
+   "status": "Public preview",
+   "edu": false,
+   "chapter": "CAMPUS IT",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Windows IT Pro Blog",
+     "url": "https://techcommunity.microsoft.com/blog/windows-itpro-blog/what%E2%80%99s-new-in-windows-365-november-2026-recap/4558779"
+    },
+    {
+     "outlet": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/intune/app-management/protection/enable-mam-windows"
+    }
+   ]
+  },
+  {
+   "id": "avd-remoteapp-local-feel",
+   "title": "Azure Virtual Desktop RemoteApps now snap, go full screen and span monitors like local apps",
+   "summary": "RemoteApp enhancements, now generally available, make single Windows apps delivered from Azure Virtual Desktop move, resize, snap, go full screen and work across monitors more like local apps; handy for streaming specialist lab software (our example).",
+   "for": "University IT",
+   "status": "Generally available",
+   "edu": false,
+   "chapter": "CAMPUS IT",
+   "badge": "THIS WEEK",
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/azure/virtual-desktop/remoteapp-enhancements"
+    },
+    {
+     "outlet": "Windows IT Pro Blog",
+     "url": "https://techcommunity.microsoft.com/blog/windows-itpro-blog/what%E2%80%99s-new-in-windows-365-november-2026-recap/4558779"
+    }
+   ]
+  },
+  {
+   "id": "teams-qr-codes-hidden",
+   "title": "Teams hides QR codes in outside messages until you choose to reveal them",
+   "summary": "Images containing QR codes in external messages are now obscured by default, and Teams detects malicious QR codes in messages in near real time. Admins can also choose which file types Weaponizable File Protection blocks.",
+   "for": "Students, staff and school IT",
+   "status": "Generally available",
+   "edu": false,
+   "chapter": "CAMPUS IT",
+   "badge": "THIS WEEK",
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Microsoft Teams Blog",
+     "url": "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--october---december-2026/4572650"
+    }
+   ]
+  },
+  {
+   "id": "teams-custom-admin-roles",
+   "title": "The Teams admin center gets custom admin roles",
+   "summary": "IT can create custom roles with granular permissions for managing Teams policies, so each administrator gets only the access their job needs.",
+   "for": "School IT",
+   "status": "Generally available",
+   "edu": false,
+   "chapter": "CAMPUS IT",
+   "badge": "THIS WEEK",
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Microsoft Teams Blog",
+     "url": "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--october---december-2026/4572650"
+    }
+   ]
+  },
+  {
+   "id": "broward-audio-briefings",
+   "title": "Broward County Public Schools turned board papers into short audio briefings with Copilot",
+   "summary": "With Microsoft 365 Copilot, the district's Information System Division summarised hundreds of pages of board materials into short audio briefings to identify action items; Superintendent Howard Hepburn reports less preparation and more focus on problem-solving.",
+   "for": "District leaders",
+   "status": "School example",
+   "edu": true,
+   "chapter": "SOMETHING CALM",
+   "badge": "THIS WEEK",
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "Microsoft Education Blog",
+     "url": "https://www.microsoft.com/en-us/education/blog/2026/12/expanding-the-impact-of-ai-in-k12-education/"
+    },
+    {
+     "outlet": "Microsoft Customer Stories",
+     "url": "https://www.microsoft.com/en/customers/story/26258-broward-county-public-schools-microsoft-365-copilot"
+    }
+   ]
+  },
+  {
+   "id": "k12-ai-ebook",
+   "title": "Microsoft's K-12 AI e-book maps four uses, with questions to pick your first",
+   "summary": "The e-book Expanding the Impact of AI in K-12 Education uses planning questions on four outcomes (independent learning, more educator capacity, better-informed operations, AI schools can secure and govern) to choose a first use case, its safeguards and the evidence to gather. Microsoft's advice: start with one need you can clearly describe.",
+   "for": "School and district leaders",
+   "status": "How-to",
+   "edu": true,
+   "chapter": "SOMETHING CALM",
+   "badge": "THIS WEEK",
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "Microsoft",
+     "url": "https://info.microsoft.com/ww-landing-k-12-use-cases-expanding-the-impact-of-ai-in-k-12-education.html"
+    },
+    {
+     "outlet": "Microsoft Education Blog",
+     "url": "https://www.microsoft.com/en-us/education/blog/2026/12/expanding-the-impact-of-ai-in-k12-education/"
+    }
+   ]
+  },
+  {
+   "id": "teams-external-messaging-limits",
+   "title": "Teams will limit bulk outside messaging for organisations using only onmicrosoft.com",
+   "summary": "Teams will introduce outbound external messaging limits for organisations that use only the default onmicrosoft.com domain, restricting high-volume external messaging while keeping normal collaboration working. No date has been given.",
+   "for": "School IT",
+   "status": "Coming, no date yet",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Microsoft Teams Blog",
+     "url": "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--october---december-2026/4572650"
+    }
+   ]
+  },
+  {
+   "id": "teams-transcript-access",
+   "title": "Admins can decide whether apps and agents can read Teams meeting transcripts",
+   "summary": "New settings let administrators control whether applications and agents can access meeting transcripts, with or without speaker annotation, through the Microsoft Graph API.",
+   "for": "School IT and privacy leads",
+   "status": "Generally available",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": "THIS WEEK",
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Microsoft Teams Blog",
+     "url": "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--october---december-2026/4572650"
+    }
+   ]
+  },
+  {
+   "id": "xbox-no-ghosts-at-the-grand",
+   "title": "There Are No Ghosts at the Grand comes to Game Pass on 9 December",
+   "summary": "A musical, Lovecraftian renovation adventure from indie studio Friday Sundae: restore a crumbling English hotel by day and face its ghosts by night. It arrives as a Game Preview with Chapter One's opening missions; the last two chapters are planned for 2027.",
+   "for": "Students, after hours",
+   "status": "Out 9 December",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/04/next-week-on-xbox-new-games-for-december-7-to-11/"
+    }
+   ]
+  },
+  {
+   "id": "xbox-mad-games-tycoon-2",
+   "title": "Mad Games Tycoon 2 starts your games studio in a tiny office in 1976",
+   "summary": "Out on Xbox on 9 December (Smart Delivery and Xbox Play Anywhere): grow a garage studio into a gaming empire, forming teams and surviving flops along the way; a fun one for students who want to make games (our framing).",
+   "for": "Students who want to make games",
+   "status": "Out 9 December",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/04/next-week-on-xbox-new-games-for-december-7-to-11/"
+    }
+   ]
+  },
+  {
+   "id": "xbox-wish-upon-a-llama",
+   "title": "Wish Upon a Llama: raise bunnies, capybaras and horses, then find them homes",
+   "summary": "As Llama Town's new rancher you raise generations of companions such as bunnies, capybaras and horses and help them find loving homes; out on Xbox on 9 December (Smart Delivery and Xbox Play Anywhere).",
+   "for": "Younger players, after hours",
+   "status": "Out 9 December",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/04/next-week-on-xbox-new-games-for-december-7-to-11/"
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "It's Monday, and this is the Microsoft for Education Daily."
+  },
+  {
+   "s": 6.56,
+   "t": "Let's catch you up on everything new from Microsoft."
+  },
+  {
+   "s": 15.0,
+   "t": "Start with one need: the week's best begins wi th a Queensland teacher's own AI writing coach."
+  },
+  {
+   "s": 22.03,
+   "t": "It coaches rather than writes: questions, short phrases, and one suggested sentence, at most."
+  },
+  {
+   "s": 31.88,
+   "t": "Colleagues use an agent maker too: a working Year 12 Business agent took about 70 minutes."
+  },
+  {
+   "s": 38.91,
+   "t": "At Fulton County Schools, coding students use Copilot Chat to troubleshoot, rather than wait for help."
+  },
+  {
+   "s": 45.94,
+   "t": "Teachers, in Teams events and managed meetings, you can now play a OneDrive video, no screen share."
+  },
+  {
+   "s": 52.97,
+   "t": "And on your phone, any Teams search can now turn into a chat with Copilot."
+  },
+  {
+   "s": 60.47,
+   "t": "Campus IT, a preview lets Intune protect data in Windows App on personal PCs, without enrolling them."
+  },
+  {
+   "s": 67.5,
+   "t": "And apps streamed from Azure Virtual Desktop now act local: they snap, go full screen and span monitors."
+  },
+  {
+   "s": 75.0,
+   "t": "In Teams, QR codes in messages from outside now stay hidden until you choose to reveal them."
+  },
+  {
+   "s": 82.5,
+   "t": "School IT, Teams now has custom admin roles, so each helper gets only the access they need."
+  },
+  {
+   "s": 90.0,
+   "t": "Now, something calmer."
+  },
+  {
+   "s": 91.36,
+   "t": "Broward County Public Schools used Copilot to turn board papers into short audio briefings."
+  },
+  {
+   "s": 97.5,
+   "t": "And Microsoft's K-12 e-book walks leaders through four uses, with questions to pick your first one."
+  },
+  {
+   "s": 105.0,
+   "t": "The fine print?"
+  },
+  {
+   "s": 105.88,
+   "t": "Teams will limit bulk outside messaging for schools that use only their onmicrosoft.com domain."
+  },
+  {
+   "s": 112.97,
+   "t": "And admins can now decide whether apps and agents can read meeting transcripts."
+  },
+  {
+   "s": 121.88,
+   "t": "After hours, a musical ghost story hits Game Pass on the 9th: restore a haunted English hotel."
+  },
+  {
+   "s": 129.38,
+   "t": "Future game makers, Mad Games Tycoon 2 starts you in a tiny office in 1976."
+  },
+  {
+   "s": 136.41,
+   "t": "And in Wish Upon a Llama, you raise bunnies, capybaras and horses, then find them loving homes."
+  },
+  {
+   "s": 143.91,
+   "t": "A coach that asks questions, a video that just plays: start with one need."
+  },
+  {
+   "s": 150.0,
+   "t": "Zoom out, and it never stops shipping."
+  },
+  {
+   "s": 153.75,
+   "t": "Check the board: shipped today, and more on the way."
+  },
+  {
+   "s": 157.5,
+   "t": "All of that, in one day. And it keeps on shipping."
+  },
+  {
+   "s": 165.0,
+   "t": "You've been watching the Microsoft for Education Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Go build something. See you tomorrow."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-07/Microsoft-for-Education-Daily_2026-12-07.mp4",
+  "mb": 55.2,
+  "bytes": 55190202,
+  "seconds": 180.01
+ },
+ "links": {}
+}
