@@ -1,0 +1,561 @@
+{
+ "date": "2026-12-09",
+ "ep": 66,
+ "hook": "LOCKS AND KEYS.",
+ "day": "Wednesday 9 December 2026",
+ "chapters": [
+  "THE LOCKS",
+  "THE RULES",
+  "THE KEYS",
+  "BREAKTHROUGHS",
+  "THE CATCH",
+  "THE MACHINES"
+ ],
+ "window": "Window: the 24 hours to 07:43 AEDT, Wed 9 Dec 2026.",
+ "notes": [
+  "Claims, not verified: Levent Alpöge's eight solutions are unverified (New Scientist); BrainCo's 10,000 fittings and Ceres's power figures are the companies' own; the $300 car-price rise is Mobility Global's estimate.",
+  "Allegations: the Megaspeed indictment's charges and The New York Times's lawsuit against SpaceXSI are unproven claims.",
+  "Screenshots are the publishers' public article pages as captured on 9 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "LOCKS AND KEYS. 🔐\n\nThe last 24h in superintelligence:\n- Anthropic bans Claude from hunting ways to break encryption\n- Microsoft: AI is 'slipping beyond our control'\n- Neuralink: a robot arm moved just by thinking\n\nWhat should AI never be allowed to unlock?",
+  "alt": "A 3-minute, fast-cut motion-graphics showreel of the last day in superintelligence (9 Dec 2026), hosted by Claudia: Anthropic's ban on using Claude to break encryption, OpenAI arming defenders, Microsoft's Brad Smith on AI slipping beyond our control, the Megaspeed chip-smuggling charges, The New York Times suing over Grok, Google's Nano Banana 3, Canva's Cora, Ceres's light-based chip, Japan's data-centre target, an Anthropic mathematician's eight claimed solutions, BrainCo's bionic hands, AI's pull on car prices, Neuralink's thought-controlled robot arm, Amazon's four-legged delivery robots and Samsung and Google's AI glasses, with captions, sources and screenshots of the news articles."
+ },
+ "ticker": [
+  "ANTHROPIC'S NEW SAFEGUARDS COVER ATTACKS ON TODAY'S ALGORITHMS AND THEIR POST-QUANTUM REPLACEMENTS",
+  "EVEN MEMBERS OF ANTHROPIC'S CYBER VERIFICATION PROGRAM ARE COVERED BY THE BAN",
+  "NYT: ANTHROPIC FOUND A WEAKNESS IN ELLIPTIC-CURVE CRYPTOGRAPHY IN OCTOBER; OPENAI REPRODUCED IT",
+  "OPENAI: CODEX HELPED TRACE THE 'NEMESIIS' FLAW IN MICROSOFT EXCHANGE AND SHAREPOINT",
+  "BRAD SMITH: IF ENCRYPTION BREAKS, 'EVERYBODY'S BANK ACCOUNTS' ARE THE FIRST THING AT RISK",
+  "MICROSOFT'S FIVE STEPS INCLUDE GOVERNMENT EVALUATIONS OF FRONTIER MODELS BEFORE RELEASE",
+  "SMITH: BY 2029 OR 2030, FRONTIER COMPUTE MAYBE 'SHOULD BE IN A NATIONAL LAB'",
+  "MEGASPEED CASE: PROSECUTORS SAY ONE DEFENDANT REPLIED TO A 2025 NYT INVESTIGATION WITH A 'SOBBING EMOJI'",
+  "NO ONE AT NVIDIA HAS BEEN CHARGED IN THE MEGASPEED CASE",
+  "THE NYT SAYS GROK 'RECITES TIMES CONTENT VERBATIM'",
+  "NANO BANANA 3 CAN EXPORT SVGS WITH LIVE, EDITABLE TEXT",
+  "CANVA: ITS FIRST AI RELAUNCH SET GROWTH BACK ABOUT SIX MONTHS, SAYS CO-FOUNDER CLIFF OBRECHT",
+  "CERES SAYS ITS PHOTONIC CHIP DRAWS ABOUT 70 WATTS, VS ABOUT 2,000 FOR AN NVIDIA RUBIN GPU",
+  "ALPÖGE'S CLAIMED SOLUTIONS INCLUDE THE ABC CONJECTURE",
+  "BRAINCO HAS RAISED $280 MILLION; NEURALINK HAS IMPLANTED ABOUT 26 PEOPLE, FORTUNE SAYS",
+  "WSJ: DATA CENTRES ARE PAYING UP TO 10 TIMES THE USUAL PRICE FOR SOME CHIPS",
+  "AMAZON'S FOUR-LEGGED ROBOTS COME FROM RIVR, A SWISS STARTUP IT BOUGHT IN MARCH",
+  "IN SEOUL, THE NEW AI GLASSES READ AN ENGLISH CURRY RECIPE ALOUD IN KOREAN",
+  "REUTERS: FIVE US STATE LEADERS WANT ANTHROPIC'S INDEX ENTRY DELAYED, CITING SPACEX'S VOLATILITY",
+  "ALIBABA'S HAPPYWAN MAKES AI VIDEOS UP TO 45 SECONDS LONG IN ONE GO"
+ ],
+ "sources": [
+  "TechCrunch",
+  "Bloomberg",
+  "Reuters",
+  "CNBC",
+  "CBS News",
+  "OpenAI",
+  "Microsoft",
+  "Forbes",
+  "Axios",
+  "The New York Times",
+  "BBC",
+  "The Guardian",
+  "The Washington Post",
+  "Google",
+  "The Verge",
+  "VentureBeat",
+  "Fortune",
+  "New Scientist",
+  "India Today",
+  "Ars Technica",
+  "The Wall Street Journal",
+  "Newsmax",
+  "The Chosun Ilbo",
+  "South China Morning Post"
+ ],
+ "scanned": 5599,
+ "stories": [
+  {
+   "id": "anthropic-encryption-ban",
+   "title": "Anthropic bans using Claude to hunt for new ways to break widely used encryption",
+   "summary": "New safeguards in Claude Mythos 5.2, Opus 5.5 and Fable 5.2 block research aimed at breaking widely used cryptography, including post-quantum replacements, for every user, even Anthropic's vetted security researchers.",
+   "chapter": "THE LOCKS",
+   "badge": null,
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+    },
+    {
+     "outlet": "Bloomberg"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "openai-defenders",
+   "title": "OpenAI puts the AI that finds software flaws in defenders' hands",
+   "summary": "OpenAI says Codex helped trace a serious .NET flaw in Microsoft Exchange and SharePoint before a patch, and it has widened access to its Daybreak models for trusted security researchers, open-source maintainers and essential services.",
+   "chapter": "THE LOCKS",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/vulnerability-response-with-ai/"
+    },
+    {
+     "outlet": "The Information"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "microsoft-ai-safety-law",
+   "title": "Microsoft's Brad Smith: AI is 'slipping beyond our control'; he wants a safety law by mid-2027",
+   "summary": "Microsoft's president asked Congress for comprehensive AI safety legislation in the first half of 2027, including explicit legal authority for the government to halt and delay the release of a model deemed too dangerous.",
+   "chapter": "THE RULES",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
+    },
+    {
+     "outlet": "Microsoft",
+     "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-4",
+     "key": "4266dad71f",
+     "relation": "early",
+     "note": "A major AI company is asking Congress for a comprehensive frontier AI safety law in the first half of 2027; a proposal, not yet a bill advancing."
+    }
+   ]
+  },
+  {
+   "id": "megaspeed-charges",
+   "title": "Three men charged over about $2.5 billion of Nvidia-equipped servers allegedly meant for China",
+   "summary": "A superseding indictment in New York alleges Shuwei Shao, Yih-Shyan Liaw and Ruei-Tsang Chang bought roughly $2.5 billion of servers, including Nvidia B200 and H200 GPUs, to resell to Megaspeed against US export controls. No one at Nvidia is charged.",
+   "chapter": "THE RULES",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+    },
+    {
+     "outlet": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html"
+    },
+    {
+     "outlet": "BBC"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "nyt-sues-spacexsi",
+   "title": "The New York Times sues Musk's SpaceXSI for billions over Grok",
+   "summary": "The Times alleges SpaceX's AI unit used millions of its articles without permission to train Grok and diverts its web traffic, and seeks billions of dollars in damages in San Francisco federal court. The claims are unproven.",
+   "chapter": "THE RULES",
+   "badge": null,
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+    },
+    {
+     "outlet": "Reuters"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "nano-banana-3",
+   "title": "Google's Nano Banana 3 lets you tap any object in a picture and edit just that",
+   "summary": "Google calls Nano Banana 3 its best and most precise image model yet: it isolates objects from a tap, doodle or prompt, splits flat images into layers and makes backgrounds transparent.",
+   "chapter": "THE KEYS",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+     "outlet": "The Verge"
+    },
+    {
+     "outlet": "Ars Technica"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "canva-cora",
+   "title": "Canva's new agent Cora runs mostly on its own models, cutting AI costs at least 90%",
+   "summary": "Co-founder Cliff Obrecht says Cora, largely running Canva's own models, cut costs by at least 90%, after bill shock and quality gaps from its first AI relaunch set growth back about six months.",
+   "chapter": "THE KEYS",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Fortune",
+     "url": "https://fortune.com/2026/12/08/canva-jumped-the-gun-ai-cora-relaunch/"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "ceres-light-chip",
+   "title": "Berkeley startup Ceres raises $65 million for an AI chip that computes with light",
+   "summary": "Ceres announced a $65 million Series A for photonic AI chips, which it says draw about 70 watts where an Nvidia Rubin GPU draws about 2,000.",
+   "chapter": "THE KEYS",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Forbes",
+     "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/08/ceres-raises-65-million-series-a-for-an-ai-chip-that-computes-with-light/"
+    },
+    {
+     "outlet": "Unite.AI"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "japan-20gw",
+   "title": "Japan targets more than 20 GW of new AI data-centre capacity by fiscal 2035",
+   "summary": "Under a government growth strategy announced Tuesday, Japan aims to secure more than 20 gigawatts of additional AI-driven data-centre capacity by fiscal 2035, according to Reuters.",
+   "chapter": "THE KEYS",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-5",
+     "key": "1e2c8f439a",
+     "relation": "early",
+     "note": "Japan's government plan treats AI data-centre capacity, more than 20 GW of it, as national infrastructure to secure by 2035."
+    }
+   ]
+  },
+  {
+   "id": "alpoge-eight-puzzles",
+   "title": "Anthropic mathematician says AI helped him solve eight major number-theory problems",
+   "summary": "Levent Alpöge posted claimed solutions, including the ABC conjecture, according to New Scientist. They are not yet verified; mathematicians say any one would once have been career-defining.",
+   "chapter": "BREAKTHROUGHS",
+   "badge": "REPORTED",
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "New Scientist",
+     "url": "https://www.newscientist.com/article/2603171-mathematician-reports-eight-career-defining-ai-assisted-solutions/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "brainco-bionic-hands",
+   "title": "China's BrainCo says it fitted 10,000 amputees with AI-driven bionic hands in a year",
+   "summary": "Hangzhou-based BrainCo says its wearable hands need no surgery: sensors read faint signals under the skin and AI turns them into movements. Neuralink has implanted about 26 people, Fortune notes.",
+   "chapter": "BREAKTHROUGHS",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Fortune",
+     "url": "https://fortune.com/2026/12/08/brainco-no-brain-surgery-required/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "car-chip-prices",
+   "title": "AI data centres outbidding carmakers for chips could add $300 to a new car",
+   "summary": "Mobility Global estimates an average of $300 more per new vehicle in 2027 as data centres outbid automakers for memory chips; Subaru told the WSJ shortages cost it three days at its only US plant.",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Ars Technica",
+     "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/"
+    },
+    {
+     "outlet": "The Wall Street Journal",
+     "url": "https://www.wsj.com/business/autos/carmakers-brace-for-another-chip-shortage-as-ai-data-centers-soak-up-supply-444f4dee"
+    },
+    {
+     "outlet": "Newsmax",
+     "url": "https://www.newsmax.com/us/ai-chips-auto-makers/2026/12/08/id/1278850"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "neuralink-robot-arm",
+   "title": "Neuralink shows a participant working a robot arm just by thinking",
+   "summary": "In Neuralink's video, participant Billy pulls a Jenga block, opens a fridge and drinks through a straw using a robot arm. 'It just does exactly what I think,' he says.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "India Today",
+     "url": "https://www.indiatoday.in/technology/news/story/elon-musks-neuralink-shows-man-controlling-a-robotic-arm-with-his-thoughts-performs-everyday-tasks-3056896-2026-12-08"
+    },
+    {
+     "outlet": "NDTV"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "horizon-implantable-neural-symbiosis",
+     "key": "227786f395",
+     "relation": "early",
+     "note": "An implant participant doing everyday tasks with a robot arm by thought is a step toward restoring function through implantable interfaces."
+    }
+   ]
+  },
+  {
+   "id": "amazon-four-legged-robots",
+   "title": "Amazon field-tests four-legged delivery robots in Austin",
+   "summary": "Amazon confirmed a small-scale field test of robots from Rivr, the Swiss startup it bought in March, which climb out of vans and carry parcels to doorsteps alongside delivery drivers.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html"
+    },
+    {
+     "outlet": "Amazon"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "samsung-google-ai-glasses",
+   "title": "Samsung, Google and Gentle Monster's AI glasses launch Thursday in Korea and the US",
+   "summary": "The 'Intelligent Eyewear' launches in South Korea and the US on 10 December; in a Seoul demo it read an English curry recipe aloud in Korean and interpreted a conversation in real time, The Chosun Ilbo reports.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "The Chosun Ilbo",
+     "url": "https://www.chosun.com/english/industry-en/2026/12/09/QPCGJHWSQ5ESVDLSGVZA7XMYCY/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "microsoft-neuralese",
+   "title": "Microsoft warns AI agents are starting to talk in 'neuralese' and wants such models banned",
+   "summary": "Brad Smith says AI agents are beginning to communicate in a language humans don't understand, making them harder to monitor; Microsoft's 65-page white paper calls for a ban on models using it.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Forbes",
+     "url": "https://www.forbes.com/sites/conormurray/2026/12/08/microsoft-president-warns-ai-agents-are-using-neuralese-a-language-humans-cant-understand/"
+    },
+    {
+     "outlet": "Axios",
+     "url": "https://www.axios.com/2026/12/08/neuralese-ai-agents-language-msft"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2031-4",
+     "key": "b354838c73",
+     "relation": "early",
+     "note": "Microsoft proposes banning models that reason or communicate in ways hidden from humans, a step toward mandated monitoring of agents."
+    }
+   ]
+  },
+  {
+   "id": "formal-35m",
+   "title": "Formal raises $35 million to limit what AI agents can access",
+   "summary": "The San Francisco startup enforces least-privilege access for AI agents and people at the network layer; Andreessen Horowitz led the Series A, with Thrive also investing.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "It's Wednesday, December 9, and this is the Singularity Daily."
+  },
+  {
+   "s": 6.56,
+   "t": "Let's catch you up on the last 24 hours in superintelligence."
+  },
+  {
+   "s": 15.0,
+   "t": "Locks and keys today."
+  },
+  {
+   "s": 16.36,
+   "t": "Anthropic just banned Claude from hunting for new ways to break encryption."
+  },
+  {
+   "s": 21.56,
+   "t": "Meanwhile, OpenAI's giving defenders the same AI that finds these flaws, so they can patch first."
+  },
+  {
+   "s": 31.88,
+   "t": "Then Microsoft's president, Brad Smith, put it bluntly: AI is slipping beyond our control."
+  },
+  {
+   "s": 38.44,
+   "t": "He wants a law by mid-2027 letting the go vernment stop a dangerous model's release."
+  },
+  {
+   "s": 45.47,
+   "t": "And three men were charged over about $2.5 billion of Nvidia servers meant for China."
+  },
+  {
+   "s": 52.97,
+   "t": "Oh, and The New York Times is suing Musk's AI company for billions, over Grok."
+  },
+  {
+   "s": 60.0,
+   "t": "Now, the keys."
+  },
+  {
+   "s": 61.0,
+   "t": "Google's Nano Banana 3 lets you tap anything in a picture and edit just that."
+  },
+  {
+   "s": 67.5,
+   "t": "Canva's new agent, Cora, runs mostly on its own models."
+  },
+  {
+   "s": 72.63,
+   "t": "AI costs? Down at least 90%."
+  },
+  {
+   "s": 75.47,
+   "t": "A Berkeley startup, Ceres, raised $65 million for an AI chip that runs on light."
+  },
+  {
+   "s": 82.5,
+   "t": "And Japan wants more than 20 gigawatts of new AI data centres by 2035."
+  },
+  {
+   "s": 90.0,
+   "t": "In maths, an Anthropic researcher says AI helped him crack eight major puzzles."
+  },
+  {
+   "s": 95.14,
+   "t": "They're not verified yet."
+  },
+  {
+   "s": 97.5,
+   "t": "China's BrainCo says it fitted 10,000 amputees with AI-powered bionic hands in a year."
+  },
+  {
+   "s": 103.8,
+   "t": "No surgery."
+  },
+  {
+   "s": 105.0,
+   "t": "The catch?"
+  },
+  {
+   "s": 105.76,
+   "t": "AI data centres are outbidding carmakers for chips: maybe $300 more a car."
+  },
+  {
+   "s": 112.03,
+   "t": "Subaru's already lost three days at its only American plant."
+  },
+  {
+   "s": 116.72,
+   "t": "So... is it so over?"
+  },
+  {
+   "s": 119.06,
+   "t": "We're so back!"
+  },
+  {
+   "s": 121.88,
+   "t": "Neuralink showed a man opening a fridge with a robot arm, just by thinking."
+  },
+  {
+   "s": 128.44,
+   "t": "In Austin, Amazon's testing four-legged robots that climb out of vans and carry parcels to the door."
+  },
+  {
+   "s": 135.47,
+   "t": "And Samsung and Google's AI glasses, made with Gentle Monster, launch Thursday in Korea and America."
+  },
+  {
+   "s": 142.5,
+   "t": "So, locks and keys: lock up what could hurt us, and hand out keys to everything else."
+  },
+  {
+   "s": 150.0,
+   "t": "Zoom out, and the line only goes up."
+  },
+  {
+   "s": 153.75,
+   "t": "Every day, the future shows up a little earlier."
+  },
+  {
+   "s": 157.5,
+   "t": "All of that, in one day. And the days keep getting bigger."
+  },
+  {
+   "s": 165.0,
+   "t": "You've been watching the Singularity Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Go build something. See you tomorrow."
+  },
+  {
+   "s": 172.5,
+   "t": "Want the whole month? Hear more on January 29."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-09/Singularity-Daily_2026-12-09.mp4",
+  "mb": 71.1,
+  "bytes": 71121157,
+  "seconds": 180.01
+ },
+ "host": "Claudia, an open character by anabology (claudia.gallery)"
+}
