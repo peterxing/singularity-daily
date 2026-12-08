@@ -1,0 +1,427 @@
+{
+ "show": "Microsoft for Education Daily",
+ "name": "Microsoft for Education Daily",
+ "date": "2026-12-08",
+ "ep": 43,
+ "hook": "CHECK YOUR SETTINGS.",
+ "day": "Tuesday 8 December 2026",
+ "note": "FOR EDUCATION · TUESDAY 8 DECEMBER 2026",
+ "tldr": "From 9 Dec, UK and European schools that haven't chosen get Claude in Copilot for everyone; plus OneNote dark mode, Azure Speech in 103 languages and an Exchange mitigation to switch on.",
+ "chapters": [
+  "DEFAULTS",
+  "STUDY TOOLS",
+  "CAMPUS IT",
+  "SOMETHING CALM",
+  "THE FINE PRINT",
+  "AFTER HOURS"
+ ],
+ "window": "Window: the 24 hours to 12:50 AEDT, Tue 8 Dec 2026 (Monday 7 Dec in the US), plus Microsoft's Exchange Server advisory (6 Dec, updated 7 Dec).",
+ "notes": [
+  "A thin day for education-specific news: the education press's Microsoft story is the 9 Dec Claude setting change (ETIH); the rest are campus-wide updates, framed for who on campus uses them (our examples are marked as examples).",
+  "Status: Claude's change takes effect 9 Dec (EU, EFTA, UK); OneNote dark mode (Jan), Teams 1080p tests (Jan), Planner goals (Dec), SharePoint settings (Mar) and Purview DLP for agents (preview Mar 2027) are roadmap items in development; Foundry on your own AKS is in preview; post-quantum TLS and Xbox sign-up are rolling out; the Exchange flaw (6 Dec, This week) has a mitigation, not a patch.",
+  "Screenshots are the publishers' public pages as captured on 8 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "CHECK YOUR SETTINGS. 🎓\n\nThe last 24h at Microsoft for education:\n- UK/EU: Claude in Copilot moves to all users on 9 Dec unless you set none or groups\n- OneNote for the web gets dark mode (Jan)\n- Azure Speech transcribes 103 languages\n- Exchange Server: exploited, no patch yet",
+  "alt": "A 3-minute motion-graphics showreel of Microsoft updates for education (8 Dec 2026): Claude in Copilot's 9 December default change for the UK, EU and EFTA, dark mode coming to OneNote for the web, Copilot Fusion Max topping an independent coding-agent index, Azure Speech in 103 languages, 1080p network tests for Teams events, post-quantum TLS for App Service and Functions, Foundry agents on your own AKS, Purview DLP for Foundry agents, measurable Planner goals, modern SharePoint settings pages, the exploited Exchange Server flaw and its mitigation, Apple and Google sign-up for Xbox and Tiny Bookshop's school expansion, with captions, sources and article screenshots."
+ },
+ "ticker": [
+  "UK, EU AND EFTA: CLAUDE IN COPILOT MOVES TO ALL USERS ON 9 DECEMBER FOR TENANTS THAT MADE NO CHOICE OR CHOSE APPS-ONLY",
+  "CLAUDE SETTING: 'NO USERS' AND 'SPECIFIC USERS AND GROUPS' STAY AS THEY ARE; ADMINS CAN CHANGE IT ANY TIME",
+  "MICROSOFT EDUCATION'S 'DO MORE IN LESS TIME WITH COPILOT' WEBINARS START 8 DECEMBER, TWICE A WEEK",
+  "ONENOTE FOR THE WEB: DARK MODE LEAVES NOTEBOOK CONTENT UNCHANGED AND REMEMBERS EACH PERSON'S CHOICE (DUE JANUARY)",
+  "COPILOT FUSION MAX: 71.2% ON TERMINAL-BENCH 4.1, GITHUB SAYS",
+  "AZURE SPEECH: NEW LANGUAGES INCLUDE HAUSA, YORUBA, TAJIK, TURKMEN, MALAGASY, FIJIAN AND TOK PISIN",
+  "AZURE SPEECH HANDLES CONVERSATIONS THAT SWITCH LANGUAGES MID-SENTENCE",
+  "TEAMS EVENTS: A 1080P SILENT NETWORK TEST USES ABOUT 4 MBPS (DUE JANUARY)",
+  "PURVIEW DLP FOR FOUNDRY AGENTS: PREVIEW IN MARCH 2027, GENERAL AVAILABILITY PLANNED FOR JUNE 2027",
+  "FOUNDRY ON YOUR OWN AKS: EACH AGENT SESSION RUNS IN ITS OWN POD IN A LIGHTWEIGHT VM",
+  "APP SERVICE AND FUNCTIONS: TLS 1.3 CLIENTS NEGOTIATE THE HYBRID X25519MLKEM768 KEY EXCHANGE",
+  "PLANNER GOALS: THE NEW VALUES COME ALONG WHEN YOU EXPORT GOALS TO EXCEL",
+  "SHAREPOINT: CLASSIC SITE SETTINGS PAGES GET A TWO-LEVEL MENU BY CATEGORY (DUE MARCH 2027)",
+  "EXCHANGE 2016 AND 2019 ARE OUT OF SUPPORT AND SHOULD BE CONSIDERED PERMANENTLY VULNERABLE, MICROSOFT SAYS",
+  "EXCHANGE'S EMERGENCY MITIGATION DOESN'T PROTECT OUTLOOK ON THE WEB IN INTERNET EXPLORER OR EDGE'S IE MODE",
+  "MICROSOFT RELEASES SICO-GUI, OPEN MODELS THAT OPERATE ANDROID APPS, ON HUGGING FACE",
+  "AZURE HORIZONDB: TERRAFORM SUPPORT IS GENERALLY AVAILABLE",
+  "XBOX: APPLE AND GOOGLE SIGN-UP FOR ALL NEW ACCOUNTS IS PLANNED FOR EARLY NEXT YEAR",
+  "TINY BOOKSHOP: 24 NEW SHOP PARTS AND MORE THAN 30 DECORATIONS FOR YOUR WAGON",
+  "BLIZZARD ANNOUNCES BLIZZCON 2028",
+  "NVIDIA, OPENAI AND MICROSOFT PLAN A CONSORTIUM TO MAKE AI AGENTS WORK TOGETHER, REUTERS REPORTS"
+ ],
+ "sources": [
+  "Microsoft Learn",
+  "EdTech Innovation Hub",
+  "Microsoft 365 Roadmap",
+  "GitHub Blog",
+  "Microsoft Foundry Blog",
+  "Azure Updates",
+  "MSRC",
+  "Exchange Team Blog",
+  "Xbox Wire",
+  "Microsoft Tech Community",
+  "Hugging Face",
+  "Reuters"
+ ],
+ "scanned": 1879,
+ "stories": [
+  {
+   "id": "claude-default",
+   "title": "Claude in Copilot moves to All users on 9 December for UK, EU and EFTA tenants that haven't chosen",
+   "summary": "From 9 December, Microsoft 365 tenants in the UK, EU and EFTA that made no choice, or chose 'All users for Microsoft 365 apps only', get Claude models in Copilot for all users. 'No users' and 'Specific users and groups' stay as they are, and admins can still change the setting afterwards.",
+   "for": "School and university IT in the UK and Europe",
+   "status": "From 9 December 2026",
+   "edu": false,
+   "chapter": "DEFAULTS",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/copilot/implement/copilot-anthropic-apps"
+    },
+    {
+     "outlet": "EdTech Innovation Hub",
+     "url": "https://www.edtechinnovationhub.com/news/microsoft-to-enable-claude-by-default-for-some-uk-copilot-users-from-december-9"
+    }
+   ]
+  },
+  {
+   "id": "onenote-dark-web",
+   "title": "Dark mode is coming to OneNote for the web",
+   "summary": "Turn it on from View > Dark Mode: the ribbon, navigation pane and page go dark, text and ink colours are adjusted to stay readable, and OneNote remembers each person's choice. Notebook content isn't changed.",
+   "for": "Students and teachers",
+   "status": "Due January 2027",
+   "edu": false,
+   "chapter": "STUDY TOOLS",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582579"
+    }
+   ]
+  },
+  {
+   "id": "copilot-fusion-index",
+   "title": "GitHub Copilot Fusion Max ranks first on an independent coding-agent index",
+   "summary": "GitHub says Copilot Fusion Max ranks first on the Artificial Analysis Coding Agent Index, at about a third of the cost per task of Claude Code with Claude Opus 5.5 (max). Fusion is on all Copilot plans: Standard for quick fixes, High for most feature work, Max for long, multi-step jobs.",
+   "for": "Student coders and coding teachers",
+   "status": "Generally available",
+   "edu": false,
+   "chapter": "STUDY TOOLS",
+   "badge": null,
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "GitHub Blog",
+     "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+    }
+   ]
+  },
+  {
+   "id": "azure-speech-103",
+   "title": "Azure Speech now transcribes 103 languages with one model",
+   "summary": "LLM Speech 11-2026 more than doubles coverage, from 50 languages to 103 across 166 locales, adding languages such as Hausa, Yoruba, Fijian and Tok Pisin; a 10-minute recording takes about 4 seconds. It rolls out automatically, with no code changes. Lecture captions and research interviews are our examples.",
+   "for": "University developers and researchers",
+   "status": "Rolling out",
+   "edu": false,
+   "chapter": "STUDY TOOLS",
+   "badge": null,
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "Microsoft Foundry Blog",
+     "url": "https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-11-2026/"
+    }
+   ]
+  },
+  {
+   "id": "teams-events-1080p",
+   "title": "Teams admins will be able to test event networks at 1080p",
+   "summary": "When scheduling a silent test for a Teams event in the Teams admin center, IT admins can choose 1080p (4 Mbps) as well as 720p, to check bandwidth and spot problems before the event. Handy before a school assembly or graduation (our examples).",
+   "for": "School IT",
+   "status": "Due January 2027",
+   "edu": false,
+   "chapter": "CAMPUS IT",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582565"
+    }
+   ]
+  },
+  {
+   "id": "pq-tls-app-service",
+   "title": "Post-quantum TLS key exchange for Azure App Service and Azure Functions",
+   "summary": "App Service and Functions are rolling out post-quantum TLS protection in public Azure: compatible TLS 1.3 clients automatically negotiate the hybrid X25519MLKEM768 key exchange, which combines classical X25519 with post-quantum ML-KEM-768.",
+   "for": "University web teams",
+   "status": "Generally available, rolling out",
+   "edu": false,
+   "chapter": "CAMPUS IT",
+   "badge": null,
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "Azure Updates",
+     "url": "https://azure.microsoft.com/updates?id=582748"
+    }
+   ]
+  },
+  {
+   "id": "foundry-own-aks",
+   "title": "Foundry hosted agents can now run on your own AKS cluster",
+   "summary": "Foundry Agent Service can deploy hosted agents to a Kubernetes cluster you operate: Foundry manages and invokes the agents, each session runs in its own pod in a lightweight VM, and you run the cluster, network and identities.",
+   "for": "University research computing",
+   "status": "Public preview",
+   "edu": false,
+   "chapter": "CAMPUS IT",
+   "badge": null,
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "Microsoft Foundry Blog",
+     "url": "https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/"
+    }
+   ]
+  },
+  {
+   "id": "purview-dlp-foundry",
+   "title": "Purview data loss prevention is coming for Foundry agents",
+   "summary": "Admins will be able to create a DLP policy scoped to specific Foundry agents and block sensitive information in prompts, responses and supported tool calls, with alerts flowing to Defender. Preview is planned for March 2027 and general availability for June 2027.",
+   "for": "University IT and security teams",
+   "status": "Preview from March 2027",
+   "edu": false,
+   "chapter": "CAMPUS IT",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582698"
+    }
+   ]
+  },
+  {
+   "id": "planner-goals",
+   "title": "Planner goals get measurable values",
+   "summary": "Set initial, target, current and aspirational values for goals in Planner, capture progress in notes, see current values in the Goals grid and export the new fields to Excel. A school improvement plan is our example.",
+   "for": "School leaders",
+   "status": "Due December 2026",
+   "edu": false,
+   "chapter": "SOMETHING CALM",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581741"
+    }
+   ]
+  },
+  {
+   "id": "sharepoint-settings",
+   "title": "SharePoint's classic site settings pages get the modern look",
+   "summary": "Site Settings will use a two-level menu by category instead of a list of links, so settings are easier to find; the settings and the data behind them won't change.",
+   "for": "School SharePoint admins",
+   "status": "Due March 2027",
+   "edu": false,
+   "chapter": "SOMETHING CALM",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581730"
+    }
+   ]
+  },
+  {
+   "id": "exchange-cve-2026-145693",
+   "title": "Exploited Exchange Server flaw has no patch yet: apply the emergency mitigation",
+   "summary": "CVE-2026-145693 (critical) lets a crafted email run script when it's opened in Outlook on the web on Exchange Server Subscription Edition; Exchange Online isn't affected. Servers with the Emergency Mitigation Service (June 2026 update or later) apply the mitigation automatically; confirm with Exchange Health Checker, or use the updated EOMT script.",
+   "for": "Schools that run their own Exchange",
+   "status": "Security advisory",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": "THIS WEEK",
+   "date": "2026-12-06",
+   "sources": [
+    {
+     "outlet": "Exchange Team Blog",
+     "url": "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588"
+    },
+    {
+     "outlet": "MSRC",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693"
+    }
+   ]
+  },
+  {
+   "id": "xbox-apple-google-signup",
+   "title": "Adults can now create an Xbox account with Apple or Google",
+   "summary": "Eligible adults can sign up with an Apple or Google account across Xbox on console, PC, web and mobile, including Minecraft on PC and console. It's rolling out over the next few days, and Xbox plans to bring it to all new accounts early next year.",
+   "for": "Students and families, after hours",
+   "status": "Rolling out",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/07/xbox-sign-in-faster-simpler-apple-google/"
+    }
+   ]
+  },
+  {
+   "id": "tiny-bookshop-expansion",
+   "title": "Tiny Bookshop's Arts & Crafts Expansion adds a primary school",
+   "summary": "At Puffin Primary you recommend reads to students and teachers and help design a playground; there's also an Artist Quarter, a missing-painting case and a gull called Cookie. Out now on Xbox Series X|S for $6.99.",
+   "for": "Students, after hours",
+   "status": "Out now",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/07/how-tiny-bookshops-new-expansion-hides-a-mystery/"
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "This is the Microsoft for Education Daily, for Tuesday."
+  },
+  {
+   "s": 6.56,
+   "t": "Here's your day in Microsoft updates, in 3 minutes flat."
+  },
+  {
+   "s": 15.0,
+   "t": "Check your settings: from Wednesday, UK and European schools that haven't chosen get Claude in Copilot for everyone."
+  },
+  {
+   "s": 22.03,
+   "t": "Chose no users, or set groups? That stays. Apps-only becomes everyone."
+  },
+  {
+   "s": 31.88,
+   "t": "Studying late? OneNote on the web gets dark mode in January, with ink colours kept readable."
+  },
+  {
+   "s": 38.91,
+   "t": "Teaching code? Copilot Fusion Max now ranks first among coding agents, at about a third of the cost."
+  },
+  {
+   "s": 45.94,
+   "t": "Building lecture captions?"
+  },
+  {
+   "s": 47.73,
+   "t": "Azure's speech model now transcribes 103 languages, including Tok Pisin."
+  },
+  {
+   "s": 52.97,
+   "t": "That's up from 50, and a 10-minute recording takes about 4 seconds."
+  },
+  {
+   "s": 60.47,
+   "t": "School IT, before a big Teams event, you can soon test your network at 1080p."
+  },
+  {
+   "s": 67.5,
+   "t": "Campus web apps on Azure App Service and Functions are getting post-quantum protection for connections, automatically."
+  },
+  {
+   "s": 75.0,
+   "t": "Research teams can now run Foundry's hosted agents on their own Azure Kubernetes cluster, in preview."
+  },
+  {
+   "s": 82.5,
+   "t": "And from March, in preview, Purview can block sensitive data in prompts and answers from Foundry agents."
+  },
+  {
+   "s": 90.0,
+   "t": "Something calmer: this month, Planner goals are due to get numbers, from starting point to target."
+  },
+  {
+   "s": 97.5,
+   "t": "And in March, SharePoint's old settings pages get a modern look."
+  },
+  {
+   "s": 101.38,
+   "t": "The settings themselves don't change."
+  },
+  {
+   "s": 105.0,
+   "t": "The fine print? An exploited, critical Exchange Server flaw has no patch yet."
+  },
+  {
+   "s": 110.33,
+   "t": "Exchange Online isn't affected."
+  },
+  {
+   "s": 112.5,
+   "t": "Got the Emergency Mitigation Service on?"
+  },
+  {
+   "s": 114.77,
+   "t": "It applies the mitigation itself, and Health Checker confirms it."
+  },
+  {
+   "s": 121.88,
+   "t": "After hours: adults can now create an Xbox account with Apple or Google, Minecraft included."
+  },
+  {
+   "s": 128.91,
+   "t": "Book lovers?"
+  },
+  {
+   "s": 129.69,
+   "t": "Tiny Bookshop's new expansion adds a primary school: recommend reads to students and teachers."
+  },
+  {
+   "s": 135.94,
+   "t": "There's a missing painting to solve, and a gull called Cookie. It's $6.99 on Xbox."
+  },
+  {
+   "s": 142.97,
+   "t": "Dark mode, a new default, a quick mitigation: whatever you run, check your settings."
+  },
+  {
+   "s": 150.0,
+   "t": "Day after day, the updates keep stacking up."
+  },
+  {
+   "s": 153.75,
+   "t": "Some of it's shipped. The rest is on its way."
+  },
+  {
+   "s": 157.5,
+   "t": "One day, all of this. Tomorrow, probably more."
+  },
+  {
+   "s": 165.0,
+   "t": "This has been the Microsoft for Education Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "See you tomorrow."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-08/Microsoft-for-Education-Daily_2026-12-08.mp4",
+  "mb": 57.7,
+  "bytes": 57731923,
+  "seconds": 180.01
+ },
+ "links": {}
+}
