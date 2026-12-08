@@ -1,8 +1,36 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-07T06:45:21+00:00",
- "episodes": 30,
+ "updated": "2026-12-08T00:35:18+00:00",
+ "episodes": 31,
  "links": [
+  {
+   "fid": "2028-6",
+   "key": "3f3dfc17f1",
+   "relation": "early",
+   "note": "OpenAI's chief scientist calls for a limit on how capable future models get: a proposal, not talks.",
+   "ep": 37,
+   "on": "2026-12-08",
+   "date": "2026-12-07",
+   "story": "pachocki-stopping-point",
+   "title": "OpenAI's chief scientist says the labs must set a stopping point for AI",
+   "pillar": "intelligence",
+   "outlet": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+  },
+  {
+   "fid": "2028-6",
+   "key": "3f3dfc17f1",
+   "relation": "early",
+   "note": "Anthropic's CEO backs a global, verifiable pause only if China joins, rating its chances very low.",
+   "ep": 37,
+   "on": "2026-12-08",
+   "date": "2026-12-07",
+   "story": "amodei-pause-with-china",
+   "title": "Anthropic's Dario Amodei would only pause AI if China pauses too",
+   "pillar": "intelligence",
+   "outlet": "ANI via ET BrandEquity",
+   "url": "https://brandequity.economictimes.indiatimes.com/news/digital/anthropic-ceo-dario-amodei-says-ai-development-should-pause-only-if-china-also-agrees/136527590"
+  },
   {
    "fid": "2037-0",
    "key": "7413d2bddc",

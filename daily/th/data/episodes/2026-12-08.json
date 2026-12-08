@@ -1,0 +1,544 @@
+{
+ "show": "The Transhuman Daily",
+ "date": "2026-12-08",
+ "ep": 37,
+ "hook": "KEEP GOING.",
+ "day": "Tuesday 8 December 2026",
+ "note": "LONGEVITY · WELLBEING · INTELLIGENCE · TUESDAY 8 DECEMBER 2026",
+ "tldr": "Keep going: stem cells that rescue their own telomeres, humanoid robots that sank 50 shots in a row and water bears that could last 1,000+ years on Mars.",
+ "chapters": [
+  "KEEP GOING.",
+  "SUPER INTELLIGENCE",
+  "SUPER LONGEVITY",
+  "SUPER WELLBEING",
+  "THE CATCH",
+  "THE FRONTIER"
+ ],
+ "window": "Window: the 24 hours to 09:36 AEDT, Tue 8 Dec 2026, plus five from earlier this week.",
+ "notes": [
+  "This week: Stanford's BRP3 peptide (1 Dec), the teen depression and tardigrade studies and China's orbiting mice (2 Dec) and the telomere study (4 Dec); the rest are from the last 24 hours.",
+  "Evidence: the pericyte and BRP3 results are in mice; the telomere, Parkinson's, teen depression and social media findings are observational; the TMS figures are retrospective clinic data; the retatrutide and AnyShot figures are the company's and team's own; the tardigrade estimate is a lab-based model.",
+  "Screenshots are the publishers' public pages as captured on 8 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "KEEP GOING. 💪\n\nThe last 24h in transhumanism:\n- Stem cells can mutate to rescue their own telomeres\n- FDA clears magnetic brain stimulation for depression + PTSD\n- OpenAI's chief scientist wants an AI stopping point\n- Water bears could last 1,000+ years on Mars (lab model)",
+  "alt": "A 3-minute video recap of the last 24 hours in transhumanism (8 Dec 2026): blood stem cells that rescue their own telomeres, magnetic brain stimulation cleared for depression with PTSD symptoms, shared standards for AI agents, Meta's Muse agent in the EU, China's mice with wireless brain implants in orbit, Australia's ageing supercomputers, lab-grown pericytes for the blood-brain barrier in mice, diabetes drugs and Parkinson's risk, retatrutide versus Zepbound, a natural appetite peptide in mice, falling teen depression in the US, Australia's social media ban a year on, OpenAI's call for a stopping point, Dario Amodei on pausing AI, humanoid robots sinking 50 shots in a row, CSIRO's cheapest grid and tardigrades on Mars, with captions, sources and screenshots of the articles."
+ },
+ "ticker": [
+  "TELOMERE RESCUE MUTATIONS USUALLY AROSE BEFORE AGE 10, AT ONE SPOT IN THE GENOME",
+  "IN ~400,000 PEOPLE, THOSE WITH THE SHORTEST TELOMERES WERE 8-10X LIKELIER TO CARRY RESCUE MUTATIONS",
+  "BRAINSWAY'S DEEP TMS WAS ALREADY CLEARED FOR DEPRESSION, ANXIOUS DEPRESSION AND TEEN DEPRESSION",
+  "INTEROPERABLE CONTEXT BUILDS ON MCP, AGENTS.MD, AGENT SKILLS AND AGENT PLUGINS",
+  "THE ORBITING MICE ARE HANGSI, HANGLING, HANGCHU AND HANGYUAN",
+  "IN 2026 AUSTRALIAN SCIENTISTS ASKED FOR 3X MORE SUPERCOMPUTER TIME THAN GADI AND SETONIX CAN SUPPLY",
+  "LAB-GROWN PERICYTES MATCHED REAL ONES IN 96% OF 8,344 PROTEINS MEASURED",
+  "ABOUT 3 IN 4 PEOPLE WITH REM SLEEP BEHAVIOUR DISORDER DEVELOP A NEURODEGENERATIVE DISEASE WITHIN 12 YEARS",
+  "TRIUMPH-5: 50% ON RETATRUTIDE NO LONGER MET THE BMI CRITERIA FOR OBESITY, VS 32.7% ON ZEPBOUND",
+  "LILLY PLANS TO FILE RETATRUTIDE WITH US REGULATORS BY THE END OF MARCH 2027",
+  "BRP3'S SISTER PEPTIDE, BRP, WAS FOUND WITH AN AI TOOL THAT SCANNED 20,000 HUMAN GENES",
+  "ESAFETY: ACCOUNT OWNERSHIP AMONG 10-15S FELL FROM 52% TO 42% IN THE BAN'S FIRST THREE MONTHS",
+  "PACHOCKI: 'THE APPROACH WE NEED TO TAKE IS TO NOT TRAIN THINGS THAT WE CANNOT CONTROL'",
+  "SAM ALTMAN SAYS HUMANITY IS ON 'THE EVE' OF THE SINGULARITY",
+  "DENALI REPORTS POSITIVE PIVOTAL RESULTS FOR ITS SANFILIPPO SYNDROME TYPE A THERAPY; FILING PLANNED FOR 2027",
+  "SNOWY 2.0 IS NOW SET TO COST UP TO $25 BILLION, THE ABC REPORTS",
+  "TARDIGRADES IN MARS-LIKE AIR SHOWED NO DROP IN SURVIVAL OVER FOUR WEEKS"
+ ],
+ "sources": [
+  "Cell Stem Cell",
+  "Johns Hopkins Medicine",
+  "Medical Xpress",
+  "BrainsWay",
+  "Patient Care Online",
+  "StreetInsider",
+  "The Verge",
+  "Bloomberg",
+  "Reuters",
+  "TechBuzz",
+  "Interesting Engineering",
+  "Yahoo Tech",
+  "ECNS",
+  "The Conversation",
+  "Nature Neuroscience",
+  "Keck School of Medicine of USC",
+  "Journal of Sleep Research",
+  "University of Florida",
+  "Eli Lilly",
+  "PR Newswire",
+  "BioPharma Dive",
+  "Cell",
+  "Stanford Medicine",
+  "Neuroscience News",
+  "JAMA Psychiatry",
+  "RAND",
+  "JAMA Pediatrics",
+  "MIT Technology Review",
+  "ET BrandEquity",
+  "HKUST",
+  "CSIRO",
+  "AEMO",
+  "ABC News",
+  "Astrobiology",
+  "Penn State",
+  "ScienceAlert"
+ ],
+ "scanned": 1740,
+ "stories": [
+  {
+   "id": "telomere-rescue-mutations",
+   "title": "Blood stem cells with worn-down telomeres can mutate to rescue themselves",
+   "summary": "Johns Hopkins researchers found 'rescue' mutations that boost telomerase in 1 in 4 of 100 people with inherited short-telomere disorders, and carriers were 82% less likely to develop leukaemia. A genetic study of people's blood that sheds light on how stem cells age, not a treatment.",
+   "pillar": "longevity",
+   "evidence": "Genetic study of 100 patients (Cell Stem Cell)",
+   "chapter": "KEEP GOING.",
+   "badge": "THIS WEEK",
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-cancer-linked-mutation-lengthen-short.html"
+    },
+    {
+     "outlet": "Cell Stem Cell",
+     "url": "https://doi.org/10.1016/j.stem.2026.11.011"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "deep-tms-depression-ptsd",
+   "title": "The FDA cleared BrainsWay's Deep TMS for depression with PTSD symptoms",
+   "summary": "The magnetic brain stimulation device is now cleared for adults 22 and over with major depression and PTSD symptoms whose antidepressants haven't worked well enough. In past clinic records, 76% of 424 patients saw meaningful drops in depression at six weeks, BrainsWay says; there was no placebo group.",
+   "pillar": "wellbeing",
+   "evidence": "FDA clearance; retrospective clinic data",
+   "chapter": "KEEP GOING.",
+   "badge": null,
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "Patient Care Online",
+     "url": "https://www.patientcareonline.com/view/fda-clears-deep-tms-system-for-depression-with-comorbid-ptsd-symptoms"
+    },
+    {
+     "outlet": "StreetInsider",
+     "url": "https://www.streetinsider.com/Corporate+News/FDA+clears+BrainsWay+Deep+TMS+for+depression+with+comorbid+PTSD/27443092.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "ai-agent-standards",
+   "title": "OpenAI, Nvidia, Microsoft and Notion back shared standards for AI agents",
+   "summary": "In a joint letter, the four companies committed to adopt and extend 'Interoperable Context' standards, building on MCP and AGENTS.md, so skills, plugins and instructions can move between different companies' AI agents. A commitment, not yet a shipped standard.",
+   "pillar": "intelligence",
+   "evidence": "Industry commitment (joint letter)",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": null,
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "meta-muse-eu",
+   "title": "Meta launches Muse, its personal AI agent, in the EU",
+   "summary": "Muse does tasks across connected apps and websites such as WhatsApp, and is now available to adults 18 and over in the EU and Switzerland, though not every feature is there yet. Mark Zuckerberg calls the goal 'personal superintelligence'.",
+   "pillar": "intelligence",
+   "evidence": "Product launch",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": null,
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "The Tech Buzz",
+     "url": "https://www.techbuzz.ai/articles/meta-launches-muse-ai-agent-in-eu-with-autonomous-task-powers"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "mice-orbit-brain-implants",
+   "title": "China sent four mice into orbit, two with wireless brain implants",
+   "summary": "Launched on 2 December, two of the mice carry XiaoYao-1, a fully wireless brain implant with 32-channel EEG and wireless charging, to track how microgravity affects their sleep and stress. The researchers bill it as the first wireless brain recording from animals in space.",
+   "pillar": "intelligence",
+   "evidence": "Animal experiment launched",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "THIS WEEK",
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "Interesting Engineering (Yahoo Tech)",
+     "url": "https://tech.yahoo.com/science/articles/world-first-china-sends-mice-131306584.html"
+    },
+    {
+     "outlet": "Interesting Engineering",
+     "url": "https://interestingengineering.com/science/china-tests-wireless-bci-space"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "australia-supercomputers-2028",
+   "title": "Australia's two national supercomputers both reach end of life in 2028",
+   "summary": "Gadi in Canberra and Setonix in Perth both hit end of life in 2028, and current funding buys a smaller new Gadi and no Setonix replacement, an academic warns in The Conversation. In 2026 scientists asked for three times the computing time the two can supply.",
+   "pillar": "intelligence",
+   "evidence": "Expert analysis (The Conversation)",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": null,
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "The Conversation",
+     "url": "https://theconversation.com/australia-is-running-out-of-time-to-replace-our-supercomputers-heres-what-we-stand-to-lose-297988"
+    },
+    {
+     "outlet": "NCI Australia",
+     "url": "https://nci.org.au/news-events/news/record-demand-highlights-australias-growing-need-supercomputing-power"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "lab-grown-pericytes",
+   "title": "Lab-grown pericytes patched a leaky blood-brain barrier in mice",
+   "summary": "USC researchers grew pericytes, cells that support the brain's blood vessels, from human stem cells. Transplanted into mice lacking them, they cut barrier leakage and left more neurons at the site after five days. Pericyte loss is linked to Alzheimer's, MS and stroke; this is a long way from patients.",
+   "pillar": "longevity",
+   "evidence": "Mouse study (Nature Neuroscience)",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "IN MICE",
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "Keck School of Medicine of USC",
+     "url": "https://keck.usc.edu/news/lab-grown-pericytes-help-restore-the-blood-brain-barrier-in-mice/"
+    },
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-lab-grown-pericytes-blood-brain.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "diabetes-drugs-parkinsons",
+   "title": "Two kinds of diabetes drugs were linked to lower Parkinson's risk in people with a sleep disorder",
+   "summary": "In Medicare records of older adults with type 2 diabetes and REM sleep behaviour disorder, an early warning sign, starting GLP-1 or SGLT2 drugs was linked to lower Parkinson's risk than DPP-4 drugs. A link, not proof: the researchers say randomised trials are needed.",
+   "pillar": "longevity",
+   "evidence": "Observational study (Medicare records)",
+   "chapter": "SUPER LONGEVITY",
+   "badge": null,
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-diabetes-drug-classes-linked-parkinson.html"
+    },
+    {
+     "outlet": "Journal of Sleep Research",
+     "url": "https://onlinelibrary.wiley.com/doi/10.1111/jsr.70490"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "retatrutide-beats-zepbound",
+   "title": "Lilly says retatrutide beat Zepbound head to head in a Phase 3 weight-loss trial",
+   "summary": "In TRIUMPH-5, adults with obesity lost 25.7% of their weight on average at 80 weeks on retatrutide versus 20.3% on Zepbound, Lilly says, with more side effects. Topline company results, not yet peer reviewed; Lilly plans a US filing by the end of March 2027.",
+   "pillar": "longevity",
+   "evidence": "Phase 3 trial, company topline",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "COMPANY CLAIM",
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "Eli Lilly (PR Newswire)",
+     "url": "https://www.prnewswire.com/news-releases/lillys-retatrutide-is-the-first-therapy-to-deliver-superior-weight-loss-vs-zepbound-tirzepatide-in-head-to-head-phase-3-trial-302958333.html"
+    },
+    {
+     "outlet": "BioPharma Dive",
+     "url": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "brp3-appetite-peptide",
+   "title": "A natural peptide, BRP3, curbed appetite in obese mice without signs of nausea",
+   "summary": "Stanford and University of Copenhagen researchers found that BRP3, a peptide made in the gut and brain, cut food intake and body weight in obese mice, working through different brain cells from semaglutide's. Not yet tested in people.",
+   "pillar": "longevity",
+   "evidence": "Mouse study (Cell)",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "IN MICE",
+   "date": "2026-12-01",
+   "sources": [
+    {
+     "outlet": "Neuroscience News",
+     "url": "https://neurosciencenews.com/brp-peptides-obesity-neuroscience-32459/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "us-teen-depression-falls",
+   "title": "Fewer US teens had major depression in 2024, and more of them got treatment",
+   "summary": "A JAMA Psychiatry research letter using a national survey of 45,618 US teens aged 12 to 17 found major depression fell from 2021 to 2024 across ages and sexes, while the share of affected teens getting any treatment rose from 41.8% to 52.2%.",
+   "pillar": "wellbeing",
+   "evidence": "Survey data, 45,618 teens",
+   "chapter": "SUPER WELLBEING",
+   "badge": "THIS WEEK",
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-population-shift-underlying-decline-major.html"
+    },
+    {
+     "outlet": "RAND",
+     "url": "https://www.rand.org/news/press/2026/12/adolescent-depression-trend-reversed-as-share-receiving.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "social-media-ban-study",
+   "title": "A year into Australia's social media ban, a small study finds most teens still scrolling",
+   "summary": "In a JAMA Pediatrics study of 14- and 15-year-olds, 136 surveyed in the ban's first eight months and 138 before it, 91% said their overall social media use hadn't changed and only 44% were asked to verify their age. They used less Instagram, Snapchat, Facebook and X, and more Reddit.",
+   "pillar": "wellbeing",
+   "evidence": "Small survey study (JAMA Pediatrics)",
+   "chapter": "SUPER WELLBEING",
+   "badge": null,
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "The Conversation",
+     "url": "https://theconversation.com/one-year-into-australias-social-media-ban-a-new-study-suggests-most-teens-are-still-scrolling-296931"
+    },
+    {
+     "outlet": "JAMA Pediatrics",
+     "url": "https://doi.org/10.1001/jamapediatrics.2026.5753"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "pachocki-stopping-point",
+   "title": "OpenAI's chief scientist says the labs must set a stopping point for AI",
+   "summary": "Jakub Pachocki told MIT Technology Review there must be a limit on how capable future models get, 'a hard coordination problem' that will need solving, and that labs should 'not train things that we cannot control'. A proposal in an interview, not an agreement.",
+   "pillar": "intelligence",
+   "evidence": "Interview (MIT Technology Review)",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "MIT Technology Review",
+     "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2028-6",
+     "key": "3f3dfc17f1",
+     "relation": "early",
+     "note": "OpenAI's chief scientist calls for a limit on how capable future models get: a proposal, not talks."
+    }
+   ]
+  },
+  {
+   "id": "amodei-pause-with-china",
+   "title": "Anthropic's Dario Amodei would only pause AI if China pauses too",
+   "summary": "In a post on X, Anthropic's CEO said neither Anthropic nor the US AI industry should pause alone, but 'if there was a truly global, verifiable pause that included China, then yes, we should do it.' He rates the chances as very low and prefers a coordinated slowdown.",
+   "pillar": "intelligence",
+   "evidence": "Opinion (post on X)",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "ANI via ET BrandEquity",
+     "url": "https://brandequity.economictimes.indiatimes.com/news/digital/anthropic-ceo-dario-amodei-says-ai-development-should-pause-only-if-china-also-agrees/136527590"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2028-6",
+     "key": "3f3dfc17f1",
+     "relation": "early",
+     "note": "Anthropic's CEO backs a global, verifiable pause only if China joins, rating its chances very low."
+    }
+   ]
+  },
+  {
+   "id": "anyshot-basketball",
+   "title": "Humanoid robots sank 50 basketball shots in a row, a Hong Kong team says",
+   "summary": "HKUST's Spatial AI Lab says its AnyShot system let Unitree G1 and AgiBot A3 humanoids make 50 straight shots from several spots, with fadeaways and pump fakes, and catch a pass before shooting. The team's own demo, reported by Interesting Engineering.",
+   "pillar": "frontier",
+   "evidence": "The team's own demo",
+   "chapter": "THE FRONTIER",
+   "badge": null,
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "Interesting Engineering",
+     "url": "https://interestingengineering.com/ai-robotics/humanoid-robots-score-50-straight-baskets"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "gencost-renewable-grid",
+   "title": "CSIRO says a mostly renewable grid is Australia's cheapest for 2050, even ignoring emissions",
+   "summary": "The draft GenCost report by CSIRO and the market operator AEMO modelled, for the first time, the cheapest 2050 grid with no emissions goal at all, and renewables still made up the bulk. Solar and onshore wind stay the cheapest new builds; the final report is due in July.",
+   "pillar": "frontier",
+   "evidence": "Draft report (CSIRO and AEMO)",
+   "chapter": "THE FRONTIER",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "url": "https://www.abc.net.au/news/2026-12-08/renewable-dominant-grid-cheapest-gencost-shows/107462426"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "tardigrades-on-mars",
+   "title": "Dried-out tardigrades could last over 1,000 years on Mars if shielded, a lab model suggests",
+   "summary": "Penn State-led researchers kept nearly 6,000 dried-out tardigrades, tiny water bears, for 28 days in simulated Martian soil, air and radiation. The soil and radiation hurt survival, but a statistical model suggests they could last over 1,000 years if shielded from UV.",
+   "pillar": "frontier",
+   "evidence": "Lab simulation plus a model",
+   "chapter": "THE FRONTIER",
+   "badge": "THIS WEEK",
+   "date": "2026-12-02",
+   "sources": [
+    {
+     "outlet": "Penn State",
+     "url": "https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars"
+    },
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/tardigrades-could-survive-more-than-1000-years-on-mars-experiments-show"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "This is the Transhuman Daily, for Tuesday, December 8."
+  },
+  {
+   "s": 6.56,
+   "t": "Here are the last 24 hours in transhumanism, in 3 minutes."
+  },
+  {
+   "s": 15.0,
+   "t": "Keep going! Stem cells with worn-down telomeres, our chromosome caps, can mutate to save themselves."
+  },
+  {
+   "s": 22.5,
+   "t": "And the FDA cleared magnetic brain stimu lation for depression with PTSD symptoms."
+  },
+  {
+   "s": 31.88,
+   "t": "OpenAI, Nvidia, Microsoft and Notion backed shared standards, so AI agents can share skills and plugins."
+  },
+  {
+   "s": 38.91,
+   "t": "Meta's Muse, an AI agent that does tasks across your apps, just launched in the EU."
+  },
+  {
+   "s": 45.94,
+   "t": "China sent four mice into orbit, two with wireless brain implants, to track their sleep in space."
+  },
+  {
+   "s": 52.97,
+   "t": "Closer to home, Australia's two national supercomputers both hit end of life in 2028."
+  },
+  {
+   "s": 60.0,
+   "t": "Longevity now. Lab-grown pericytes, the brain's blood-vessel helpers, patched a leaky blood-brain barrier in mice."
+  },
+  {
+   "s": 67.97,
+   "t": "Two kinds of diabetes drugs were linked to lower Parkinson's risk, in people with an early-warning sleep disorder."
+  },
+  {
+   "s": 75.0,
+   "t": "Lilly says retatrutide beat Zepbound head to head: about 26% weight loss, versus 20%."
+  },
+  {
+   "s": 82.5,
+   "t": "And a natural peptide, BRP3, curbed appetite in obese mice without signs of nausea."
+  },
+  {
+   "s": 90.0,
+   "t": "Wellbeing now. Fewer US teens had major depression in 2024, and more of them got treatment."
+  },
+  {
+   "s": 97.5,
+   "t": "Closer to home, nine in ten teens in a small study say the social media ban didn't change their scrolling."
+  },
+  {
+   "s": 105.0,
+   "t": "Now, the catch."
+  },
+  {
+   "s": 106.0,
+   "t": "OpenAI's chief scientist says the labs must set a stopping point for AI."
+  },
+  {
+   "s": 112.5,
+   "t": "And Anthropic's boss, Dario Amodei, would only pause AI if China pauses too."
+  },
+  {
+   "s": 121.88,
+   "t": "On the frontier, humanoid robots sank 50 basketball shots in a row, a Hong Kong team says."
+  },
+  {
+   "s": 128.91,
+   "t": "The CSIRO says a mostly renewable grid is Australia's cheapest for 2050, even ignoring emissions."
+  },
+  {
+   "s": 135.94,
+   "t": "And dried-out tardigrades, tiny water bears, could last over 1,000 years on Mars, if shielded."
+  },
+  {
+   "s": 142.97,
+   "t": "Stem cells that won't quit, robots that don't miss, water bears that outlast Mars. Keep going!"
+  },
+  {
+   "s": 150.0,
+   "t": "Day after day, the curve keeps bending upward."
+  },
+  {
+   "s": 153.75,
+   "t": "Somehow, the future keeps landing early."
+  },
+  {
+   "s": 157.5,
+   "t": "That's one day of news. Imagine what a year looks like."
+  },
+  {
+   "s": 165.0,
+   "t": "This has been the Transhuman Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Stay well. Same time tomorrow?"
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-08/The-Transhuman-Daily_2026-12-08.mp4",
+  "mb": 57.3,
+  "bytes": 57270865,
+  "seconds": 180.01
+ },
+ "links": {}
+}

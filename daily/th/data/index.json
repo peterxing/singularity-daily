@@ -1,13 +1,48 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-07T06:45:21+00:00",
- "latest": "2026-12-07",
+ "updated": "2026-12-08T00:35:18+00:00",
+ "latest": "2026-12-08",
  "site": "https://peterxing.com/",
  "section": "https://peterxing.com/#/transhuman",
  "share": "https://peterxing.com/daily/transhuman",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2026-12-08",
+   "ep": 37,
+   "hook": "KEEP GOING.",
+   "day": "Tuesday 8 December 2026",
+   "tldr": "Keep going: stem cells that rescue their own telomeres, humanoid robots that sank 50 shots in a row and water bears that could last 1,000+ years on Mars.",
+   "stories": 17,
+   "forecasts": 1,
+   "links": {
+    "supports": 0,
+    "early": 2,
+    "challenges": 0
+   },
+   "pillars": {
+    "longevity": 5,
+    "wellbeing": 3,
+    "intelligence": 6,
+    "frontier": 3
+   },
+   "titles": [
+    "Blood stem cells with worn-down telomeres can mutate to rescue themselves",
+    "The FDA cleared BrainsWay's Deep TMS for depression with PTSD symptoms",
+    "OpenAI, Nvidia, Microsoft and Notion back shared standards for AI agents"
+   ],
+   "cover": "daily/th/media/2026-12-08/cover.webp",
+   "thumb": "daily/th/media/2026-12-08/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/th/media/2026-12-08/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-08/The-Transhuman-Daily_2026-12-08.mp4",
+    "mb": 57.3,
+    "bytes": 57270865,
+    "seconds": 180.01
+   }
+  },
   {
    "date": "2026-12-07",
    "ep": 36,
@@ -105,7 +140,7 @@
    "cover": "daily/th/media/2026-12-05/cover.webp",
    "thumb": "daily/th/media/2026-12-05/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/th/media/2026-12-05/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-05/The-Transhuman-Daily_2026-12-05.mp4",
     "mb": 56.2,
