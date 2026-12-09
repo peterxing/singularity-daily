@@ -1,0 +1,449 @@
+{
+ "show": "Microsoft for Education Daily",
+ "name": "Microsoft for Education Daily",
+ "date": "2026-12-09",
+ "ep": 44,
+ "hook": "PRACTICE MAKES PROGRESS.",
+ "day": "Wednesday 9 December 2026",
+ "note": "FOR EDUCATION · WEDNESDAY 9 DECEMBER 2026",
+ "tldr": "Study and Learn is rolling out study guides built from students' own notes; plus Speaker Coach practice, Teach in OneNote, no forced move to new Outlook and December's security updates.",
+ "chapters": [
+  "STUDY GUIDES",
+  "IN CLASS",
+  "CAMPUS IT",
+  "SOMETHING CALM",
+  "THE FINE PRINT",
+  "AFTER HOURS"
+ ],
+ "window": "Window: the 24 hours to 14:00 AEDT, Wed 9 Dec 2026 (Tuesday 8 Dec in the US), plus Minecraft Education's Computer Science Education Week post (7 Dec) and Microsoft's updated Outlook migration page (4 Dec).",
+ "notes": [
+  "This week: Microsoft's Outlook migration page (updated 4 Dec, reported 8 Dec) and Minecraft Education's Computer Science Education Week post (7 Dec), which points students to the Velocity Prize (open since 13 Oct).",
+  "Status: study guides are rolling out (available mid-December); Speaker Coach in Learning Activities is due this month (roadmap: in development, rollout start December 2026); Teach in Class Notebook is on Windows now, with web, Mac and iPad coming soon; Learning Activities in OneNote's Insert tab is due in January; the Exchange Server flaw still has a mitigation, not a patch.",
+  "Screenshots are the publishers' public pages as captured on 9 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "PRACTICE MAKES PROGRESS. 🎓\n\nThe last 24h at Microsoft for education:\n- Study and Learn builds study guides from your notes (rolling out)\n- Speaker Coach in Learning Activities (due Dec)\n- Teach unit plans now worldwide\n- Classic Outlook: no forced switch, supported to 2029+",
+  "alt": "A 3-minute motion-graphics showreel of Microsoft updates for education (9 Dec 2026): study guides in Study and Learn, Speaker Coach in Learning Activities, Teach in OneNote Class Notebook, unit plans and Keep Going in Teach, no automatic move to new Outlook, the Entra Connect SyncJacking fix, gh secure, Learning Activities in OneNote's Insert tab, Microsoft's Learning by Design questions, December's Patch Tuesday, the unpatched Exchange Server flaw, Minecraft Education's Velocity Prize and The Planet Crafter's Magnetaris, with captions, sources and article screenshots."
+ },
+ "ticker": [
+  "STUDY AND LEARN: SCHOOL IT CAN LOCK STUDENTS' COPILOT CHAT TO IT, AVAILABLE MID-DECEMBER FOR STUDENTS 13 AND OLDER",
+  "TEACHERS CAN NOW ASSIGN STUDY AND LEARN: IT ALREADY HAS THE ASSIGNMENT'S TITLE, INSTRUCTIONS AND FILES",
+  "STUDY GUIDES ALSO OFFER TOPIC PAGES, FLASHCARDS, FILL-IN-THE-BLANKS AND MATCHING",
+  "TEACH IN ONENOTE CLASS NOTEBOOK: WEB, MAC AND IOS ARE COMING SOON",
+  "LEARNING ACTIVITIES: NEW FIRST-RUN GUIDES AND SAMPLE ACTIVITIES ARE AVAILABLE NOW",
+  "SPEAKER COACH REPORTS COVER PACE, PITCH, FILLER WORDS AND BODY LANGUAGE",
+  "MINECRAFT EDUCATION'S FREE FIELD AGENT TUTORIAL TEACHES DATA WITH A SIMULATED AGENT, NO AI TOOLS NEEDED",
+  "ELEVATE YOUR HOUR OF AI: A FREE 30-MINUTE MODULE THAT EARNS EDUCATORS THE HOUR OF AI EDUCATOR CREDENTIAL",
+  "NEW OUTLOOK: MICROSOFT RECOMMENDS ADMINS START THE OPT-OUT PHASE FROM MARCH 2027, AT THEIR OWN PACE",
+  "ENTRA CONNECT: WATCH FOR INVALIDHARDMATCH SYNC ERRORS AFTER THE DECEMBER CHANGE",
+  "GITHUB NOW PAUSES DEPENDABOT ALERTS ON REPOS WITH NO ACTIVITY FOR A YEAR; A PUSH TURNS THEM BACK ON",
+  "SECRET SCANNING FOR GITHUB ACTIONS WORKFLOW LOGS IS GENERALLY AVAILABLE ON GITHUB ENTERPRISE CLOUD",
+  "GH SECURE PREVIEWS EVERY CHANGE WITH --DRY-RUN AND CHANGES SETTINGS, NOT CODE",
+  "DEPENDABOT SELF-HOSTED RUNNERS WILL REQUIRE DOCKER 23 OR LATER",
+  "PATCH TUESDAY: 811 OF DECEMBER'S 1,329 CVES AFFECT WINDOWS AND 220 AFFECT OFFICE",
+  "AZURE API MANAGEMENT CLASSIC: ROTATE EXPOSED CREDENTIALS; THE NOVEMBER FIX DOESN'T INVALIDATE THEM",
+  "MICROSOFT AZURE IS NOW AVAILABLE FROM A NEW CLOUD REGION IN TAIWAN",
+  "FOUNDRY HOSTED AGENTS CAN RUN OPEN-SOURCE CODING AGENTS LIKE OPENCODE AND PI, MICROSOFT SHOWS",
+  "MICROSOFT CALLS FOR AI SAFETY LAWS IN ITS 'AI SAFETY CAN'T WAIT' POST",
+  "THE PLANET CRAFTER: MAGNETARIS IS $9.99 ON XBOX SERIES X|S AND WINDOWS; ONE COPY COVERS CO-OP",
+  "CAIRN, A 'SURVIVAL-CLIMBER' ADVENTURE, IS COMING TO XBOX"
+ ],
+ "sources": [
+  "Microsoft Tech Community",
+  "Microsoft 365 Roadmap",
+  "Microsoft Learn",
+  "XDA",
+  "Ars Technica",
+  "Windows Latest",
+  "iTnews",
+  "GitHub Blog",
+  "Microsoft Education Blog",
+  "SecurityWeek",
+  "The Stack",
+  "Minecraft Education",
+  "Xbox Wire"
+ ],
+ "scanned": 2372,
+ "stories": [
+  {
+   "id": "study-and-learn-study-guides",
+   "title": "Study and Learn is rolling out study guides built from students' own class materials",
+   "summary": "Students choose Study guide, describe a topic and attach their own handouts, lecture slides and notes from OneDrive; Copilot builds a guide with an overview, the original diagrams, key topics, a glossary and common misconceptions, then flashcards, fill-in-the-blanks, matching and a quiz that explains each answer. Available mid-December.",
+   "for": "Students",
+   "status": "Rolling out",
+   "edu": true,
+   "chapter": "STUDY GUIDES",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Microsoft Tech Community",
+     "url": "https://techcommunity.microsoft.com/blog/educationblog/whats-new-in-microsoft-edu---december-2026/4576019"
+    }
+   ]
+  },
+  {
+   "id": "speaker-coach-learning-activities",
+   "title": "Speaker Coach is coming to Learning Activities, so students can rehearse presentations on their own",
+   "summary": "Students practise speeches at their own pace and get Speaker Coach rehearsal reports on pace, pitch, filler words and body language, plus AI feedback on what they say; teachers can set up practice too. Microsoft says it rolls out in December; the roadmap lists it as in development with a December 2026 rollout start.",
+   "for": "Students and teachers",
+   "status": "Due December 2026",
+   "edu": true,
+   "chapter": "IN CLASS",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Microsoft Tech Community",
+     "url": "https://techcommunity.microsoft.com/blog/educationblog/whats-new-in-microsoft-edu---december-2026/4576019"
+    },
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=578880"
+    }
+   ]
+  },
+  {
+   "id": "teach-in-class-notebook",
+   "title": "Copilot's Teach is rolling out inside OneNote Class Notebook",
+   "summary": "A new Copilot Teaching Tools button opens Teach in a sidebar, for curriculum planning, Learning Activities and adapting materials, so teachers can create lesson plans and activities without leaving Class Notebook. Available on OneNote for Windows now, with web, Mac and iOS coming soon.",
+   "for": "Teachers",
+   "status": "Rolling out",
+   "edu": true,
+   "chapter": "IN CLASS",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Microsoft Tech Community",
+     "url": "https://techcommunity.microsoft.com/blog/educationblog/whats-new-in-microsoft-edu---december-2026/4576019"
+    }
+   ]
+  },
+  {
+   "id": "teach-unit-plans-worldwide",
+   "title": "Unit plans in Teach, its most requested tool, are now available worldwide",
+   "summary": "Set the unit length and weekly teaching schedule and ground it on your standards and materials: Teach builds a week-by-week sequence, maps standards to lessons and places assessments across the unit, which you can then reorder and refine.",
+   "for": "Teachers",
+   "status": "Available worldwide",
+   "edu": true,
+   "chapter": "IN CLASS",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Microsoft Tech Community",
+     "url": "https://techcommunity.microsoft.com/blog/educationblog/whats-new-in-microsoft-edu---december-2026/4576019"
+    }
+   ]
+  },
+  {
+   "id": "teach-keep-going",
+   "title": "Keep Going in Teach lets you carry on in Copilot Chat with your materials in context",
+   "summary": "After creating or modifying content in Teach, carry on in Copilot Chat without uploading it again: make a student worksheet for your lesson plan, turn a rubric into a parent-friendly explanation or build a student self-assessment checklist.",
+   "for": "Teachers",
+   "status": "Available now",
+   "edu": true,
+   "chapter": "IN CLASS",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Microsoft Tech Community",
+     "url": "https://techcommunity.microsoft.com/blog/educationblog/whats-new-in-microsoft-edu---december-2026/4576019"
+    }
+   ]
+  },
+  {
+   "id": "classic-outlook-no-forced-switch",
+   "title": "Microsoft won't automatically move classic Outlook users to new Outlook in March 2027",
+   "summary": "From March 2027 Microsoft recommends admins start the opt-out phase with the admin-controlled migration policy, at their own pace, and users can still switch back. Classic Outlook stays supported until at least 2029, with at least 12 months' notice before the final cutover.",
+   "for": "School IT",
+   "status": "Supported until at least 2029",
+   "edu": false,
+   "chapter": "CAMPUS IT",
+   "badge": "THIS WEEK",
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "outlet": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/microsoft-365-apps/outlook/get-started/guide-product-availability"
+    },
+    {
+     "outlet": "XDA",
+     "url": "https://www.xda-developers.com/microsoft-gives-up-on-moving-people-to-new-outlook-as-the-classic-version-will-live-on/"
+    }
+   ]
+  },
+  {
+   "id": "entra-connect-syncjacking",
+   "title": "December's update blocks 'SyncJacking' in Entra Connect (CVE-2026-20961)",
+   "summary": "The publicly disclosed flaw, first reported in 2022, let someone with on-premises Active Directory access take over a privileged cloud account through hard matching. The block now also covers accounts eligible for an Entra role and accounts already linked on-premises; watch for InvalidHardMatch sync errors.",
+   "for": "School IT that syncs accounts to Entra ID",
+   "status": "Security update",
+   "edu": false,
+   "chapter": "CAMPUS IT",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "iTnews",
+     "url": "https://www.itnews.com.au/news/microsoft-fixes-by-design-entra-connect-syncjacking-flaw-from-2022-630996"
+    },
+    {
+     "outlet": "MSRC",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-20961"
+    }
+   ]
+  },
+  {
+   "id": "gh-secure",
+   "title": "gh secure turns on five core security settings for a public GitHub repository",
+   "summary": "A free GitHub CLI extension from the GitHub Security Lab switches on branch protection, private vulnerability reporting, secret scanning with push protection, Dependabot alerts and updates, and CodeQL code scanning. It changes settings, not code, and --dry-run previews every change.",
+   "for": "Students and teachers who code",
+   "status": "Available now",
+   "edu": false,
+   "chapter": "CAMPUS IT",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "GitHub Blog",
+     "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/"
+    }
+   ]
+  },
+  {
+   "id": "onenote-insert-learning-activities",
+   "title": "Learning Activities is coming to OneNote's Insert ribbon",
+   "summary": "Create flashcards, fill-in-the-blanks or matching activities and insert them right onto a OneNote page, or add ones you've already made from your history. New first-run guides and sample activities in Learning Activities are available now.",
+   "for": "Teachers",
+   "status": "Due January 2027",
+   "edu": true,
+   "chapter": "SOMETHING CALM",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Microsoft Tech Community",
+     "url": "https://techcommunity.microsoft.com/blog/educationblog/whats-new-in-microsoft-edu---december-2026/4576019"
+    }
+   ]
+  },
+  {
+   "id": "learning-by-design-questions",
+   "title": "Microsoft's Learning by Design offers questions for judging game-based activities",
+   "summary": "For Computer Science Education Week, Minecraft Education applies the Learning by Design paper to games: does the activity adapt to what students know, keep meaningful effort, get students explaining their reasoning, and let them apply it to a new challenge?",
+   "for": "Teachers",
+   "status": "How-to",
+   "edu": true,
+   "chapter": "SOMETHING CALM",
+   "badge": "THIS WEEK",
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "Microsoft Education Blog",
+     "url": "https://www.microsoft.com/en-us/education/blog/2026/12/empowering-active-learning-and-creative-thinking-this-computer-science-education-week/"
+    }
+   ]
+  },
+  {
+   "id": "patch-tuesday-december-2026",
+   "title": "December's Patch Tuesday fixes 1,329 Microsoft CVEs, including a Narrator lock-screen bypass",
+   "summary": "811 affect Windows and 220 Office, and none of the new flaws is known to be exploited. Two were public before the fix, including CVE-2026-135312, which let someone with physical access use Narrator to get past the lock screen on PCs offering Microsoft-account sign-in. Shared PCs are our example.",
+   "for": "School IT",
+   "status": "Security update",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "SecurityWeek",
+     "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/"
+    },
+    {
+     "outlet": "The Stack",
+     "url": "https://www.thestack.technology/microsoft-closes-out-2026-with-second-largest-patch-tuesday-drop-of-the-year/"
+    }
+   ]
+  },
+  {
+   "id": "exchange-still-unpatched",
+   "title": "The exploited Exchange Server flaw still has no patch: keep the mitigation on",
+   "summary": "December's updates don't fix CVE-2026-145693; Microsoft's advisory still offers an emergency mitigation rather than a security update, so keep it in place until a patch ships. Exchange Online isn't affected.",
+   "for": "Schools that run their own Exchange",
+   "status": "Security advisory",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "SecurityWeek",
+     "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/"
+    },
+    {
+     "outlet": "iTnews",
+     "url": "https://www.itnews.com.au/news/microsoft-fixes-by-design-entra-connect-syncjacking-flaw-from-2022-630996"
+    }
+   ]
+  },
+  {
+   "id": "minecraft-velocity-prize",
+   "title": "Minecraft Education's Velocity Prize: find a hidden flag that moves every time you start",
+   "summary": "Developed with Microsoft's Digital Crimes Unit and inspired by capture-the-flag cybersecurity challenges, it has students find a hidden flag in a Minecraft world by hand or by writing code, then explain and reproduce their solution. Open since 13 October; Microsoft Education highlighted it for Computer Science Education Week.",
+   "for": "Students",
+   "status": "Open since October 2026",
+   "edu": true,
+   "chapter": "AFTER HOURS",
+   "badge": "THIS WEEK",
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "Microsoft Education Blog",
+     "url": "https://www.microsoft.com/en-us/education/blog/2026/12/empowering-active-learning-and-creative-thinking-this-computer-science-education-week/"
+    },
+    {
+     "outlet": "Minecraft Education",
+     "url": "https://education.minecraft.net/en-us/blog/launching-the-velocity-prize"
+    }
+   ]
+  },
+  {
+   "id": "planet-crafter-magnetaris",
+   "title": "The Planet Crafter: Magnetaris has you build a Dyson sphere to tame a magnetic planet",
+   "summary": "The game's third add-on, inspired by magnetars, has players launch hundreds of satellites to build a magnetic-stabilisation Dyson sphere. Out now on Xbox Series X|S and Windows for $9.99; one copy covers multiplayer co-op.",
+   "for": "Students, after hours",
+   "status": "Out now",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/08/dyson-spheres-and-magnetism-in-the-planet-crafter-magnetaris/"
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "Welcome to the Microsoft for Education Daily, Wednesday edition."
+  },
+  {
+   "s": 6.56,
+   "t": "Here's what shipped at Microsoft in the last 24 hours."
+  },
+  {
+   "s": 15.0,
+   "t": "Practice makes progress: Study and Learn is rolling out study guides, built from students' own notes and slides."
+  },
+  {
+   "s": 22.03,
+   "t": "Each guide has a glossary and common misconceptions, then a quiz that explains every answer."
+  },
+  {
+   "s": 31.88,
+   "t": "Speech coming up? Speaker Coach is due in Learning Activities this month, so students can rehearse alone."
+  },
+  {
+   "s": 38.91,
+   "t": "Copilot's Teach is rolling out inside OneNote Class Noteb ook: plan lessons and build activities without leaving it."
+  },
+  {
+   "s": 45.94,
+   "t": "And unit plans, Teach's most-requested tool, are now out worldwide, planned week by week."
+  },
+  {
+   "s": 52.97,
+   "t": "Then keep going in Copilot Chat, materials included: turn your rubric into a note for parents."
+  },
+  {
+   "s": 60.47,
+   "t": "School IT, good news on Outlook: Microsoft won't move anyone to the new Outlook automatically in March."
+  },
+  {
+   "s": 67.5,
+   "t": "Classic stays supported until at least 2029, with a year's notice before the final cutover."
+  },
+  {
+   "s": 75.0,
+   "t": "Syncing accounts with Entra Connect?"
+  },
+  {
+   "s": 77.4,
+   "t": "December's update blocks SyncJacking, a takeover trick from 2022."
+  },
+  {
+   "s": 82.5,
+   "t": "Students on GitHub?"
+  },
+  {
+   "s": 83.77,
+   "t": "Free new gh secure turns on five security settings for a public repo in one go."
+  },
+  {
+   "s": 90.0,
+   "t": "Something calmer: from January, OneNote's Insert tab can drop flashcards straight onto your page."
+  },
+  {
+   "s": 97.5,
+   "t": "For game-based lessons, Microsoft's Learning by Design asks: does it adapt, keep the effort, and get students explaining?"
+  },
+  {
+   "s": 105.0,
+   "t": "The fine print? Patch Tuesday fixes over 1,300 flaws, including a Narrator trick past the lock screen."
+  },
+  {
+   "s": 112.5,
+   "t": "But the exploited Exchange Server flaw still has no patch, so keep Microsoft's mitigation switched on."
+  },
+  {
+   "s": 121.88,
+   "t": "After hours: Minecraft Education's Velocity Pri ze hides a flag that moves every time you start."
+  },
+  {
+   "s": 128.91,
+   "t": "Microsoft's Digital Crimes Unit helped build it: search by hand or write code, then explain how."
+  },
+  {
+   "s": 135.94,
+   "t": "Science fans? In The Planet Crafter's Magnetaris add-on, a Dyson sphere tames a magnetic planet."
+  },
+  {
+   "s": 142.97,
+   "t": "Study guides, speech rehearsals, a flag to find: keep at it, because practice makes progress."
+  },
+  {
+   "s": 150.0,
+   "t": "Every day, the changelog gets a little longer."
+  },
+  {
+   "s": 153.75,
+   "t": "On the release board: shipped, and still shipping."
+  },
+  {
+   "s": 157.5,
+   "t": "That was 24 hours at Microsoft. Tomorrow, there's more."
+  },
+  {
+   "s": 165.0,
+   "t": "That's the Microsoft for Education Daily for today."
+  },
+  {
+   "s": 168.75,
+   "t": "Stay curious. See you tomorrow."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-09/Microsoft-for-Education-Daily_2026-12-09.mp4",
+  "mb": 58.9,
+  "bytes": 58947355,
+  "seconds": 180.01
+ },
+ "links": {}
+}
