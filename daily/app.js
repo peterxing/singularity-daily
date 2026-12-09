@@ -745,7 +745,8 @@
   }
   function pathCard(p, i, dims) {
     const pc = v => (v >= 1 ? `${Math.round(v)}%` : '<1%');
-    return h('li', { class: `path${i === 0 ? ' top' : ''}`, id: `path-${p.id}` },
+    // 'leading', not 'top': .top is the sticky site header, and the most likely path's card used to inherit it
+    return h('li', { class: `path${i === 0 ? ' leading' : ''}`, id: `path-${p.id}` },
       h('div', { class: 'sh' }, pc(p.share_posterior), h('small', { class: 'mono', text: `forecasters alone ${pc(p.share_prior)}` })),
       h('div', null,
         h('h3', { text: p.name }), h('p', { class: 'sum', text: p.summary }),

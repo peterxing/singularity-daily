@@ -313,10 +313,10 @@ a:hover { color: var(--orange); }
 .dim .src a { color: var(--bone); }
 .path-list { list-style: none; margin: 10px 0 16px; padding: 0; display: grid; gap: 10px; }
 .path { background: var(--ink-2); border: 1px solid var(--line); border-left: 4px solid var(--line-2); border-radius: var(--radius); padding: 14px 16px; display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 6px 16px; }
-.path.top { border-left-color: var(--cool); }
+.path.leading { border-left-color: var(--cool); }
 .path.flash { border-color: var(--orange); }
 .path .sh { font: 400 38px/1 var(--display); }
-.path.top .sh { color: var(--cool); }
+.path.leading .sh { color: var(--cool); }
 .path .sh small { display: block; font-size: 11px; line-height: 1.3; color: var(--faint); margin-top: 6px; }
 .path h3 { margin: 0; font: 700 17px/1.3 var(--sans); }
 .path .sum { margin: 4px 0 8px; color: var(--dim); font-size: 14.5px; line-height: 1.5; }
