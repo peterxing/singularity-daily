@@ -130,7 +130,7 @@
    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
   },
   {
-   "fid": "horizon-implantable-neural-symbiosis",
+   "fid": "2035-7",
    "key": "227786f395",
    "relation": "early",
    "note": "A closed-loop implant that both reads brain activity and stimulates in response helped six patients: a small, reported step for two-way implanted interfaces.",
@@ -144,7 +144,7 @@
    "url": "https://interestingengineering.com/science/chinese-brain-implant-achieves-100-response"
   },
   {
-   "fid": "horizon-non-invasive-neural-symbiosis",
+   "fid": "2040-3",
    "key": "04fc97cca9",
    "relation": "early",
    "note": "A scalp-EEG model picked one of 40 concept categories about 36% of the time from 10-second recordings: a company claim, not yet independently tested.",
@@ -326,7 +326,7 @@
    "url": "https://www.saffarazzi.com/motoring/volvo-brings-hexagon-humanoid-robots-ghent-car-plant/"
   },
   {
-   "fid": "horizon-implantable-neural-symbiosis",
+   "fid": "2035-7",
    "key": "227786f395",
    "relation": "early",
    "note": "A wireless implant restored speech for one woman with ALS in an early trial: a step for implantable interfaces, far from two-way symbiosis.",
@@ -354,7 +354,7 @@
    "url": "https://biz.chosun.com/en/en-science/2026/11/26/EXPCYYXICRHH7HEHTPTULTUQ6Y/"
   },
   {
-   "fid": "horizon-implantable-neural-symbiosis",
+   "fid": "2035-7",
    "key": "227786f395",
    "relation": "early",
    "note": "Implants in 14 people recorded brain signals for up to 7.3 years: durability evidence for implantable interfaces, still far from two-way symbiosis.",
@@ -368,7 +368,7 @@
    "url": "https://www.nature.com/articles/s41591-026-04530-3"
   },
   {
-   "fid": "horizon-implantable-neural-symbiosis",
+   "fid": "2035-7",
    "key": "227786f395",
    "relation": "early",
    "note": "A regulator-approved pivotal trial moves implantable BCIs toward approved use, still far from high-bandwidth, two-way symbiosis.",
@@ -452,7 +452,7 @@
    "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
   },
   {
-   "fid": "horizon-implantable-neural-symbiosis",
+   "fid": "2035-7",
    "key": "227786f395",
    "relation": "early",
    "note": "A speech-decoding brain implant is set to move from a cart of electronics to a box on the user's wheelchair, using Nvidia hardware.",
@@ -564,7 +564,7 @@
    "url": "https://gizmodo.com/international-talks-on-autonomous-killer-robots-achieve-historic-deal-to-think-it-over-for-2-more-years-2000843554"
   },
   {
-   "fid": "horizon-implantable-neural-symbiosis",
+   "fid": "2035-7",
    "key": "227786f395",
    "relation": "early",
    "note": "A Neuralink trial participant played GTA 6 by imagining small movements, in a company video with no published latency or accuracy figures.",
@@ -606,7 +606,7 @@
    "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/"
   },
   {
-   "fid": "horizon-non-invasive-neural-symbiosis",
+   "fid": "2040-3",
    "key": "04fc97cca9",
    "relation": "early",
    "note": "A no-surgery EEG cap with an AI helper let healthy volunteers get sentences across nearly twice as fast; trials with people with ALS are planned.",
@@ -648,7 +648,7 @@
    "url": "https://techcrunch.com/2026/11/19/at-nasdaq-opening-bell-anthropic-ceo-recommits-to-pacing-ai-development/"
   },
   {
-   "fid": "horizon-implantable-neural-symbiosis",
+   "fid": "2035-7",
    "key": "227786f395",
    "relation": "early",
    "note": "In a person with severe paralysis, activity in a newly mapped speech-planning region helped decode attempted words, a possible new target for speech implants.",
@@ -732,7 +732,7 @@
    "url": "https://techcrunch.com/2026/11/16/openai-will-embed-apollo-researchers-to-investigate-ai-subversion/"
   },
   {
-   "fid": "horizon-implantable-neural-symbiosis",
+   "fid": "2035-7",
    "key": "227786f395",
    "relation": "early",
    "note": "A 384-electrode implant turned a woman's attempts to sing into a voice that changes pitch; early-trial results presented at a conference, not yet in a journal.",
@@ -746,7 +746,7 @@
    "url": "https://www.nytimes.com/2026/11/14/science/brain-implants-als-voice.html"
   },
   {
-   "fid": "horizon-implantable-neural-symbiosis",
+   "fid": "2035-7",
    "key": "227786f395",
    "relation": "early",
    "note": "A completely locked-in person communicated independently for more than a year through a brain implant, in an early trial reported at Neuroscience 2026.",
@@ -760,7 +760,7 @@
    "url": "https://medicalxpress.com/news/2026-11-brain-interfaces-voice-people-paralysis.html"
   },
   {
-   "fid": "horizon-non-invasive-neural-symbiosis",
+   "fid": "2040-3",
    "key": "04fc97cca9",
    "relation": "early",
    "note": "A non-invasive EEG cap let 10 volunteers pick commands for extra robot arms about 70% of the time while both hands stayed busy, in a small lab study.",
@@ -858,7 +858,7 @@
    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
   },
   {
-   "fid": "horizon-non-invasive-neural-symbiosis",
+   "fid": "2040-3",
    "key": "04fc97cca9",
    "relation": "early",
    "note": "A comfortable EEG cap reached over 94% accuracy at visual mind-typing across a day of use: an early step toward practical non-invasive communication.",
@@ -914,7 +914,7 @@
    "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
   },
   {
-   "fid": "horizon-implantable-neural-symbiosis",
+   "fid": "2035-7",
    "key": "227786f395",
    "relation": "early",
    "note": "In gerbils, light-based cochlear implants gave more distinct hearing-nerve signals than electrical ones, a step toward sensory restoration with more channels; it needs gene therapy and isn't in people yet.",
@@ -928,7 +928,7 @@
    "url": "https://link.springer.com/article/10.1038/s44321-026-00541-2"
   },
   {
-   "fid": "horizon-non-invasive-neural-symbiosis",
+   "fid": "2040-3",
    "key": "04fc97cca9",
    "relation": "early",
    "note": "Cognixion is enrolling 30 adults with ALS to test its non-invasive wearable brain interface for communication at home over 12 weeks: a study starting, with no results yet.",
@@ -998,7 +998,7 @@
    "url": "https://the-decoder.com/ai-agents-take-over-at-setis-allen-telescope-array-scanning-for-extraterrestrial-intelligence/"
   },
   {
-   "fid": "horizon-implantable-neural-symbiosis",
+   "fid": "2035-7",
    "key": "227786f395",
    "relation": "early",
    "note": "A third blind volunteer got a wireless visual-cortex implant aimed at restoring some sight: an early feasibility study with no vision results yet.",
@@ -1012,7 +1012,7 @@
    "url": "https://medicalxpress.com/news/2026-11-surgeons-major-artificial-vision.html"
   },
   {
-   "fid": "horizon-implantable-neural-symbiosis",
+   "fid": "2035-7",
    "key": "227786f395",
    "relation": "early",
    "note": "A Neuralink user with ALS runs his robot vacuum, laptop and TV by thought at home: patient videos and a company claim, not a published study.",
@@ -1040,7 +1040,7 @@
    "url": "https://www.gadgetreview.com/meta-just-built-a-105-pound-humanoid-robot-that-could-one-day-do-your-household-chores"
   },
   {
-   "fid": "horizon-implantable-neural-symbiosis",
+   "fid": "2035-7",
    "key": "227786f395",
    "relation": "early",
    "note": "A five-year NIH-backed study targets one of the horizon's prerequisites, implants that last without scarring; it has animal data only so far.",
@@ -1096,7 +1096,7 @@
    "url": "https://www.nature.com/articles/s41467-026-77498-w"
   },
   {
-   "fid": "horizon-implantable-neural-symbiosis",
+   "fid": "2035-7",
    "key": "227786f395",
    "relation": "early",
    "note": "Musk says Neuralink's vision implant is ready and awaits approval: a company claim about sensory restoration, not yet a result.",

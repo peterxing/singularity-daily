@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T00:36:03+00:00",
+ "updated": "2026-12-09T03:09:28+00:00",
  "base": "https://peterxing.com/daily/forecast/",
  "image_base": "https://peterxing.github.io/singularity-daily/daily/forecast/",
  "items": {
@@ -955,6 +955,20 @@
    "v": "b571fca321",
    "url": "https://peterxing.com/daily/forecast/2035-6"
   },
+  "2035-7": {
+   "key": "ca504892b2",
+   "kind": "dated",
+   "t": "Implantable neural interfaces support high-bandwidth, bidirectional human–AI symbiosis and sensory restoration",
+   "when": "Jun 2035",
+   "window": "Jul 2034–May 2036",
+   "odds": "45%",
+   "domain": "Technology",
+   "state": "live",
+   "verdict": null,
+   "past": false,
+   "v": "c46cbaa8af",
+   "url": "https://peterxing.com/daily/forecast/2035-7"
+  },
   "2036-0": {
    "key": "7453661e18",
    "kind": "dated",
@@ -1347,33 +1361,33 @@
    "v": "bf071a2bf2",
    "url": "https://peterxing.com/daily/forecast/2040-2"
   },
-  "horizon-implantable-neural-symbiosis": {
-   "key": "227786f395",
-   "kind": "horizon",
-   "t": "Implantable neural interfaces could support high-bandwidth, bidirectional human–AI symbiosis and sensory restoration",
-   "when": "around 2035",
-   "window": "2032–2038",
-   "odds": "72%",
+  "2040-3": {
+   "key": "45234477ef",
+   "kind": "dated",
+   "t": "Genuinely non-invasive neural interfaces become a separate, lower-risk path to communication and augmentation",
+   "when": "Jun 2040",
+   "window": "Feb 2039–Oct 2041",
+   "odds": "30%",
    "domain": "Technology",
    "state": "live",
    "verdict": null,
    "past": false,
-   "v": "c76e32220a",
-   "url": "https://peterxing.com/daily/forecast/horizon-implantable-neural-symbiosis"
+   "v": "26b4b500a2",
+   "url": "https://peterxing.com/daily/forecast/2040-3"
   },
-  "horizon-non-invasive-neural-symbiosis": {
-   "key": "04fc97cca9",
-   "kind": "horizon",
-   "t": "Genuinely non-invasive neural interfaces could become a separate, lower-risk path to communication and augmentation",
-   "when": "around 2040",
-   "window": "2036–2044",
-   "odds": "40%",
+  "2040-4": {
+   "key": "bac04fae65",
+   "kind": "dated",
+   "t": "Ruliad research yields discriminating, testable physical predictions or engineering consequences",
+   "when": "Jun 2040",
+   "window": "Feb 2039–Oct 2041",
+   "odds": "7%",
    "domain": "Technology",
    "state": "live",
    "verdict": null,
    "past": false,
-   "v": "ccb759e260",
-   "url": "https://peterxing.com/daily/forecast/horizon-non-invasive-neural-symbiosis"
+   "v": "9e5b867766",
+   "url": "https://peterxing.com/daily/forecast/2040-4"
   },
   "horizon-whole-brain-emulation-and-uploading": {
    "key": "df50f4c8ef",
@@ -1430,20 +1444,6 @@
    "past": false,
    "v": "29566511da",
    "url": "https://peterxing.com/daily/forecast/horizon-transcension-hypothesis"
-  },
-  "horizon-ruliad-testable-physics": {
-   "key": "684c2ccec5",
-   "kind": "horizon",
-   "t": "Ruliad research could become forecast-relevant only if it yields discriminating, testable physical predictions or engineering consequences",
-   "when": "around 2040",
-   "window": "2036–2044",
-   "odds": "10%",
-   "domain": "Technology",
-   "state": "live",
-   "verdict": null,
-   "past": false,
-   "v": "d2b7e43eda",
-   "url": "https://peterxing.com/daily/forecast/horizon-ruliad-testable-physics"
   }
  }
 }

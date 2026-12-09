@@ -227,7 +227,7 @@
    ],
    "predictions": [
     {
-     "id": "horizon-non-invasive-neural-symbiosis",
+     "id": "2040-3",
      "key": "04fc97cca9",
      "relation": "early",
      "note": "Scalp EEG let some seemingly unresponsive patients control a sound, a small first step toward non-invasive communication."
@@ -252,7 +252,7 @@
    ],
    "predictions": [
     {
-     "id": "horizon-implantable-neural-symbiosis",
+     "id": "2035-7",
      "key": "227786f395",
      "relation": "early",
      "note": "A participant played a fast 3D game with only an implant: a demo of rich control, not yet bidirectional symbiosis."
