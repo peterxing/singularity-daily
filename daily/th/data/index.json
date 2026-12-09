@@ -1,13 +1,48 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-08T00:35:18+00:00",
- "latest": "2026-12-08",
+ "updated": "2026-12-09T00:36:28+00:00",
+ "latest": "2026-12-09",
  "site": "https://peterxing.com/",
  "section": "https://peterxing.com/#/transhuman",
  "share": "https://peterxing.com/daily/transhuman",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2026-12-09",
+   "ep": 38,
+   "hook": "HANDLE WITH CARE.",
+   "day": "Wednesday 9 December 2026",
+   "tldr": "Handle with care: Microsoft says humanity has lost control of AI, Alzheimer's blood tests are catching on fast and AI backpacks steer cyborg cockroaches.",
+   "stories": 16,
+   "forecasts": 2,
+   "links": {
+    "supports": 0,
+    "early": 3,
+    "challenges": 0
+   },
+   "pillars": {
+    "longevity": 4,
+    "wellbeing": 3,
+    "intelligence": 6,
+    "frontier": 3
+   },
+   "titles": [
+    "Microsoft's president says humanity has lost control of AI, and asks Congress for safety laws",
+    "OpenAI says its AI disproved a century-old maths riddle about four-dimensional spheres",
+    "One Claude prompt helped a Toronto student find a likely dwarf planet in public data"
+   ],
+   "cover": "daily/th/media/2026-12-09/cover.webp",
+   "thumb": "daily/th/media/2026-12-09/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/th/media/2026-12-09/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-09/The-Transhuman-Daily_2026-12-09.mp4",
+    "mb": 56.4,
+    "bytes": 56423830,
+    "seconds": 180.01
+   }
+  },
   {
    "date": "2026-12-08",
    "ep": 37,
@@ -105,7 +140,7 @@
    "cover": "daily/th/media/2026-12-06/cover.webp",
    "thumb": "daily/th/media/2026-12-06/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/th/media/2026-12-06/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-06/The-Transhuman-Daily_2026-12-06.mp4",
     "mb": 55.3,

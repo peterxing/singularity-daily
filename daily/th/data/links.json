@@ -1,8 +1,50 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-08T00:35:18+00:00",
- "episodes": 31,
+ "updated": "2026-12-09T00:36:28+00:00",
+ "episodes": 32,
  "links": [
+  {
+   "fid": "2027-4",
+   "key": "4266dad71f",
+   "relation": "early",
+   "note": "Microsoft asks Congress to pass comprehensive, bipartisan AI safety legislation in the first half of 2027: a company's proposal, not yet a bill.",
+   "ep": 38,
+   "on": "2026-12-09",
+   "date": "2026-12-08",
+   "story": "microsoft-lost-control",
+   "title": "Microsoft's president says humanity has lost control of AI, and asks Congress for safety laws",
+   "pillar": "intelligence",
+   "outlet": "Microsoft",
+   "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+  },
+  {
+   "fid": "2037-0",
+   "key": "7413d2bddc",
+   "relation": "early",
+   "note": "OpenAI says its AI disproved a maths conjecture going back to 1904, in a 177-page proof that no outside mathematicians have checked yet.",
+   "ep": 38,
+   "on": "2026-12-09",
+   "date": "2026-12-08",
+   "story": "openai-poincare-claim",
+   "title": "OpenAI says its AI disproved a century-old maths riddle about four-dimensional spheres",
+   "pillar": "intelligence",
+   "outlet": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/08/openai-claims-century-old-mathematics-question-breakthrough"
+  },
+  {
+   "fid": "2037-0",
+   "key": "7413d2bddc",
+   "relation": "early",
+   "note": "One prompt and about five hours of Claude's search in public telescope data turned up a dwarf-planet candidate, though another team had already claimed it.",
+   "ep": 38,
+   "on": "2026-12-09",
+   "date": "2026-12-08",
+   "story": "claude-dwarf-planet",
+   "title": "One Claude prompt helped a Toronto student find a likely dwarf planet in public data",
+   "pillar": "intelligence",
+   "outlet": "Scientific American",
+   "url": "https://www.scientificamerican.com/article/astronomer-discovers-new-dwarf-planet-with-anthropics-claude/"
+  },
   {
    "fid": "2028-6",
    "key": "3f3dfc17f1",

@@ -1,0 +1,579 @@
+{
+ "show": "The Transhuman Daily",
+ "date": "2026-12-09",
+ "ep": 38,
+ "hook": "HANDLE WITH CARE.",
+ "day": "Wednesday 9 December 2026",
+ "note": "LONGEVITY · WELLBEING · INTELLIGENCE · WEDNESDAY 9 DECEMBER 2026",
+ "tldr": "Handle with care: Microsoft says humanity has lost control of AI, Alzheimer's blood tests are catching on fast and AI backpacks steer cyborg cockroaches.",
+ "chapters": [
+  "HANDLE WITH CARE.",
+  "SUPER INTELLIGENCE",
+  "SUPER LONGEVITY",
+  "SUPER WELLBEING",
+  "THE CATCH",
+  "THE FRONTIER"
+ ],
+ "window": "Window: the 24 hours to 09:57 AEDT, Wed 9 Dec 2026, plus five from earlier this week.",
+ "notes": [
+  "This week: OpenAI's Poincaré claim (posted 4 Dec), NASA's Roman images, the brain CAR T and exercise-vesicle studies and XellSmart's RMAT news (all 7 Dec); the rest are from the last 24 hours.",
+  "Evidence: OpenAI's proof is unverified; the CAR T and vesicle results are in mice; XS411's figures are open-label Phase 1 data from 9 patients; the DMT result is reported by Endpoints only; BrainCo's 10,000 is its own figure; the seizure map is a proof of concept and the blood-test and drinking findings are observational.",
+  "Screenshots are the publishers' public pages as captured on 9 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "HANDLE WITH CARE. 📦\n\nThe last 24h in transhumanism:\n- Microsoft says humanity has 'lost control' of AI\n- US Alzheimer's blood test orders up 6.5x in 18 months\n- A DMT cheek film beat placebo for depression (reported)\n- AI backpacks steer cyborg cockroaches, 25 for 25",
+  "alt": "A 3-minute video recap of the last 24 hours in transhumanism (9 Dec 2026): Microsoft's warning that humanity has lost control of AI and its proposed fix, OpenAI's unverified Poincaré claim, a dwarf planet candidate found with Claude, Mayo Clinic's shared brain map before seizures, Canva's Cora agent, the rise of Alzheimer's blood tests, brain-dwelling immune cells and exercise vesicles in mice, a Parkinson's stem-cell therapy's FDA designation, a DMT cheek film for depression, Japanese students drinking less, Anthropic's ban on code-breaking research, a magnesium hype check, NASA's Roman telescope's first images, BrainCo's bionic hands and AI-steered cyborg cockroaches, with captions, sources and screenshots of the articles."
+ },
+ "ticker": [
+  "MICROSOFT WANTS CONGRESS TO PASS BIPARTISAN AI SAFETY LAWS IN THE FIRST HALF OF 2027",
+  "ANTHROPIC EXPECTS ITS NEW CRYPTANALYSIS SAFEGUARDS TO AFFECT UNDER 0.006% OF OPUS SESSIONS",
+  "THE INSTITUTE FOR ADVANCED STUDY SAYS IT DOESN'T ENDORSE TESTING TOP MATHS PROBLEMS ON PROPRIETARY AI",
+  "THE DWARF PLANET CANDIDATE TESS TNO-2 MAY BE THE 20TH LARGEST KNOWN",
+  "MAYO'S BRAIN-STATE MODEL LEARNED FROM 405 DAYS OF RECORDINGS: OVER 17.9 BILLION DATA POINTS",
+  "CANVA SAYS CORA COSTS OVER 90% LESS TO RUN THAN ITS APRIL AI ASSISTANT",
+  "ABOUT 70,000 OF 36 MILLION US ADULTS 50+ HAD AN ALZHEIMER'S BLOOD TEST ORDERED IN 18 MONTHS",
+  "XS411'S RANDOMISED PHASE 2 IN CHINA FINISHED ENROLLING 30 PEOPLE IN JULY",
+  "NICE BACKS WEGOVY AS THE FIRST MEDICINE FOR MASH, A SERIOUS FATTY LIVER DISEASE: ~64,000 PEOPLE IN YEAR ONE",
+  "WHO'S CANCER AGENCY NOW RATES SMOKING CANNABIS 'PROBABLY CARCINOGENIC TO HUMANS'",
+  "AT TSUKUBA, HIGH-RISK DRINKING HELD STEADY AND TRACKED WITH DEPRESSIVE SYMPTOMS AND SMOKING",
+  "IN A US STUDY OF 4,169 ADULTS AGED 50-64, VOLUNTEERS HAD 14% LESS HIGH BLOOD PRESSURE",
+  "ROMAN'S CARINA MOSAIC TOOK 9 HOURS; OLDER TELESCOPES WOULD HAVE NEEDED A MONTH",
+  "A SHANGHAI START-UP SAYS ITS HH70 TOKAMAK HELD PLASMA FOR 11,339 SECONDS, INTERESTING ENGINEERING REPORTS",
+  "AMAZON IS TESTING STAIR-CLIMBING DELIVERY ROBOTS WITH ITS DRIVERS IN AUSTIN, TEXAS",
+  "A CHINESE DRAFT STANDARD WOULD LET USERS SWITCH OFF HUMANOID ROBOTS' EMOTIONAL INTERACTION",
+  "NEURALINK'S BILLY NOW USES A ROBOT ARM BY THOUGHT FOR EVERYDAY TASKS, A COMPANY VIDEO SHOWS",
+  "UNASSISTED COCKROACHES ESCAPED THE SAME COURSE 6 TIMES IN 25",
+  "GOOGLE RELEASED NANO BANANA 3, ITS NEW IMAGE MODEL, WITH LAYERS AND 8K UPSCALING"
+ ],
+ "sources": [
+  "Microsoft",
+  "The Verge",
+  "BBC",
+  "Reuters",
+  "CNBC",
+  "The Guardian",
+  "Nature",
+  "NDTV",
+  "Scientific American",
+  "Anthropic",
+  "Business Insider",
+  "Mayo Clinic",
+  "Medical Xpress",
+  "Communications AI & Computing",
+  "TechCrunch",
+  "Yale School of Medicine",
+  "News-Medical",
+  "JAMA",
+  "Cell",
+  "Gladstone Institutes",
+  "Nature Aging",
+  "New Atlas",
+  "XellSmart",
+  "Clinical Trial Vanguard",
+  "Endpoints News",
+  "University of Tsukuba",
+  "Neuropsychopharmacology Reports",
+  "AP",
+  "NASA",
+  "ScienceAlert",
+  "Fortune",
+  "ROBOMECH Journal",
+  "Tech Xplore",
+  "University of Osaka",
+  "NICE",
+  "Interesting Engineering",
+  "Mashable",
+  "Seoul Economic Daily",
+  "Washington University in St. Louis"
+ ],
+ "scanned": 2111,
+ "stories": [
+  {
+   "id": "microsoft-lost-control",
+   "title": "Microsoft's president says humanity has lost control of AI, and asks Congress for safety laws",
+   "summary": "Brad Smith told a Washington crowd 'Humanity has lost control, collectively, over the AI we have created' and asked Congress for bipartisan AI safety laws in the first half of 2027, with legal limits on the riskiest AI and government tests of frontier models. A company's proposal for keeping AI under human control, not law.",
+   "pillar": "intelligence",
+   "evidence": "Policy proposal (Microsoft)",
+   "chapter": "HANDLE WITH CARE.",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Microsoft",
+     "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+    },
+    {
+     "outlet": "The Verge",
+     "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-4",
+     "key": "4266dad71f",
+     "relation": "early",
+     "note": "Microsoft asks Congress to pass comprehensive, bipartisan AI safety legislation in the first half of 2027: a company's proposal, not yet a bill."
+    }
+   ]
+  },
+  {
+   "id": "openai-poincare-claim",
+   "title": "OpenAI says its AI disproved a century-old maths riddle about four-dimensional spheres",
+   "summary": "In a 177-page proof posted on 4 December, OpenAI says its AI showed that the smooth four-dimensional Poincaré conjecture, a question going back to 1904, is false. No outside mathematicians have checked it yet; if it holds, it's a sign of AI pushing into pure maths.",
+   "pillar": "intelligence",
+   "evidence": "Company claim, not yet verified",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "COMPANY CLAIM",
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/08/openai-claims-century-old-mathematics-question-breakthrough"
+    },
+    {
+     "outlet": "Nature",
+     "url": "https://www.nature.com/articles/d41586-026-03994-0"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2037-0",
+     "key": "7413d2bddc",
+     "relation": "early",
+     "note": "OpenAI says its AI disproved a maths conjecture going back to 1904, in a 177-page proof that no outside mathematicians have checked yet."
+    }
+   ]
+  },
+  {
+   "id": "claude-dwarf-planet",
+   "title": "One Claude prompt helped a Toronto student find a likely dwarf planet in public data",
+   "summary": "University of Toronto PhD student Nolan Koblischke's single prompt sent Claude searching public datasets, and about five hours later it flagged TESS TNO-2, which may be the 20th-largest dwarf planet known. Another team had already claimed it and it's still a candidate, but it shows how far one prompt can now take a researcher.",
+   "pillar": "intelligence",
+   "evidence": "Candidate, not yet formally confirmed",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Scientific American",
+     "url": "https://www.scientificamerican.com/article/astronomer-discovers-new-dwarf-planet-with-anthropics-claude/"
+    },
+    {
+     "outlet": "Anthropic",
+     "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2037-0",
+     "key": "7413d2bddc",
+     "relation": "early",
+     "note": "One prompt and about five hours of Claude's search in public telescope data turned up a dwarf-planet candidate, though another team had already claimed it."
+    }
+   ]
+  },
+  {
+   "id": "mayo-seizure-brain-map",
+   "title": "Mayo Clinic's AI put many epilepsy patients' brain activity on one map and found a pre-seizure pattern",
+   "summary": "Trained on 405 days of brain recordings from 45 people with hard-to-treat epilepsy and tested on 13 more, the model placed everyone's activity on one shared map and found a region linked to the four hours before seizures. A proof of concept on past recordings: one model that needn't start over with every patient, though it can't predict seizures yet.",
+   "pillar": "intelligence",
+   "evidence": "Published proof of concept, 58 patients",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Communications AI & Computing",
+     "url": "https://www.nature.com/articles/s44488-026-00036-6"
+    },
+    {
+     "outlet": "Medical Xpress (Mayo Clinic)",
+     "url": "https://medicalxpress.com/news/2026-12-brain-patients-ai-patterns-seizures.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "canva-cora",
+   "title": "Australia's Canva launched Cora, an AI agent that designs across its whole platform",
+   "summary": "Cora builds presentations, docs, sheets, websites, social posts and videos from multistep instructions, replacing Canva's April assistant at over 90% less running cost, Canva says. Canva pays creators when Cora uses their templates, and Cora is rolling out in Australia, New Zealand, the US, Canada and the UK.",
+   "pillar": "intelligence",
+   "evidence": "Product launch",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "The Verge",
+     "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
+    },
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "alzheimers-blood-tests-rise",
+   "title": "US orders for Alzheimer's blood tests rose about six-and-a-half-fold in 18 months",
+   "summary": "In records of nearly 36 million US adults aged 50+, orders rose from about 27 to about 180 per 100,000 between January 2025 and June 2026, a Yale study in JAMA found. The FDA has approved four such tests since 2025; they're a first look that could make early checks easier, and positives need confirming.",
+   "pillar": "longevity",
+   "evidence": "Records study, ~36 million adults (JAMA)",
+   "chapter": "SUPER LONGEVITY",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Yale School of Medicine",
+     "url": "https://medicine.yale.edu/news-article/alzheimers-disease-blood-tests-are-catching-on/"
+    },
+    {
+     "outlet": "News-Medical",
+     "url": "https://www.news-medical.net/news/20261208/Doctors-increasingly-order-simple-blood-tests-to-detect-Alzheimers-disease.aspx"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "brain-car-t-mice",
+   "title": "Engineered immune cells settled in mouse brains for months, cut plaques and improved memory",
+   "summary": "Gladstone and UC San Francisco researchers engineered long-lived CAR T cells that persisted at least 90 days in the mouse brain after one dose; plaque-targeting versions reduced amyloid plaques and improved memory in Alzheimer's mice (Cell). A possible new route against brain disease, not yet tested in people.",
+   "pillar": "longevity",
+   "evidence": "Mouse study (Cell)",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "IN MICE",
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "News-Medical",
+     "url": "https://www.news-medical.net/news/20261207/Brain-penetrating-CAR-T-cells-clear-amyloid-plaques-in-mice.aspx"
+    },
+    {
+     "outlet": "Medical Xpress (Gladstone Institutes)",
+     "url": "https://medicalxpress.com/news/2026-12-immune-cells-possibilities-alzheimer-diseases.html"
+    },
+    {
+     "outlet": "Cell",
+     "url": "https://doi.org/10.1016/j.cell.2026.11.019"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "exercise-vesicles-memory-mice",
+   "title": "Tiny bubbles from exercised mice's blood boosted old mice's memory, thanks to a muscle hormone",
+   "summary": "In mice, exercise raised the irisin, a hormone muscles release, carried in blood vesicles; vesicles from exercised mice improved memory in aged mice and prevented memory deficits in Alzheimer's models (Nature Aging). In 14 young men, interval training raised the same cargo, but memory wasn't tested in people.",
+   "pillar": "longevity",
+   "evidence": "Mouse study (Nature Aging)",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "IN MICE",
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "New Atlas",
+     "url": "https://newatlas.com/brain/alzheimers-dementia/blood-donations-dementia-benefits-exercise/"
+    },
+    {
+     "outlet": "Medical Xpress (D'Or Institute)",
+     "url": "https://medicalxpress.com/news/2026-12-benefits-brain-irisin.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "xs411-parkinsons-rmat",
+   "title": "An off-the-shelf stem-cell therapy for Parkinson's won an FDA designation that can speed its review",
+   "summary": "XellSmart's XS411, dopamine-neuron precursors made from stem cells with no tissue matching, got the FDA's RMAT designation. In an open-label Phase 1 of 9 patients, motor scores improved by more than 30 points on average with no serious treatment-related side effects, the company says; a designation, not an approval.",
+   "pillar": "longevity",
+   "evidence": "Phase 1 trial, 9 patients (company data)",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "EARLY TRIAL",
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "XellSmart (PR Newswire)",
+     "url": "https://www.prnewswire.com/news-releases/xellsmarts-xs411-receives-fda-rmat-designation-marking-a-new-milestone-in-the-global-clinical-development-of-ipsc-derived-cell-therapy-for-parkinsons-disease-302958860.html"
+    },
+    {
+     "outlet": "Clinical Trial Vanguard",
+     "url": "https://www.clinicaltrialvanguard.com/news/xs411-ipsc-cell-therapy-receives-fda-rmat-designation-for-parkinsons-disease/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "lilly-dmt-cheek-film",
+   "title": "Lilly's psychedelic cheek film beat placebo for depression in a Phase 2 trial, Endpoints reports",
+   "summary": "VLS-01, a fast-acting psychedelic (DMT) in a film that dissolves in the cheek, beat placebo by 6.1 points on a depression scale, Endpoints News reports; Lilly got it by buying AtaiBeckley for $2.8 billion upfront, and a bigger study is set for 2027. Topline only: full results aren't published yet.",
+   "pillar": "wellbeing",
+   "evidence": "Phase 2 topline, reported (Endpoints)",
+   "chapter": "SUPER WELLBEING",
+   "badge": "REPORTED",
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Endpoints News",
+     "url": "https://endpoints.news/lillys-psychedelic-cheek-film-clears-phase-2-with-bigger-study-set-for-2027/"
+    },
+    {
+     "outlet": "AtaiBeckley (trial background)",
+     "url": "https://www.nasdaq.com/press-release/ataibeckley-doses-last-patient-vls-01-phase-2b-trd-study-plans-phase-3-major"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "tsukuba-never-drinkers",
+   "title": "At a Japanese university, the share of undergrads who've never had a drink nearly tripled",
+   "summary": "In 17,734 health-check surveys at the University of Tsukuba, never-drinkers among undergrads aged 20+ rose from 13% in 2022 to 37% in 2024, while graduate students stayed at about 4-5%. High-risk drinking held steady and tracked with depressive symptoms and smoking; survey data from one university.",
+   "pillar": "wellbeing",
+   "evidence": "Survey data, 17,734 responses",
+   "chapter": "SUPER WELLBEING",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Medical Xpress (University of Tsukuba)",
+     "url": "https://medicalxpress.com/news/2026-12-undergraduate-students-rose.html"
+    },
+    {
+     "outlet": "Neuropsychopharmacology Reports",
+     "url": "https://doi.org/10.1002/npr2.70187"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "anthropic-cryptanalysis-ban",
+   "title": "Anthropic now bans using Claude to find new ways to break widely used encryption",
+   "summary": "From 8 December, Anthropic's usage policy prohibits using Claude to develop new or improved methods to break widely used cryptography, including post-quantum replacements; the safeguards are live on Opus 5.5, Fable 5.2 and Mythos 5.2 and expected to affect under 0.006% of Opus sessions. Adding encryption to apps is still fine.",
+   "pillar": "intelligence",
+   "evidence": "Company policy",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Anthropic",
+     "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+    },
+    {
+     "outlet": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "magnesium-hype-check",
+   "title": "Magnesium for sleep and anxiety? Experts told AP the evidence doesn't match the hype",
+   "summary": "Sleep experts told AP the studies showing better sleep were small, short or flawed and benefits for anxiety are unproven; most adults need 310-420 mg a day, which a varied diet almost certainly provides. Healthy people taking supplements may 'just make expensive urine', said Indiana University's Dr Muhammad Rishi.",
+   "pillar": "wellbeing",
+   "evidence": "Expert commentary (AP)",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "AP (via Medical Xpress)",
+     "url": "https://medicalxpress.com/news/2026-12-magnesium-supplements-anxiety-evidence-doesnt.html"
+    },
+    {
+     "outlet": "AP (via The Sentinel)",
+     "url": "https://sentinelcolorado.com/uncategorized/magnesium-supplements-promise-better-sleep-and-less-anxiety-but-the-evidence-doesnt-match-the-hype/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "roman-first-images",
+   "title": "NASA's Roman telescope sent its first science images, including a 1.3-billion-pixel mosaic",
+   "summary": "The Nancy Grace Roman Space Telescope captured about 2.5 million stars in the Carina Nebula in 9 hours, where older telescopes would have needed a month. With a field of view at least 100 times Hubble's, NASA says it will provide a vast new atlas of the universe.",
+   "pillar": "frontier",
+   "evidence": "First science images (NASA)",
+   "chapter": "THE FRONTIER",
+   "badge": "THIS WEEK",
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "NASA",
+     "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/"
+    },
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/nasas-brand-new-space-telescope-just-delivered-its-first-scintillating-images"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "brainco-bionic-hands",
+   "title": "China's BrainCo says it fitted 10,000 amputees with bionic hands in a year, no brain surgery needed",
+   "summary": "The Hangzhou neurotech firm told Fortune it fitted 10,000 amputees with its bionic hands in a year, without brain surgery: the company's own figure, with no independent count yet. Fortune reports BrainCo raised $280 million in a round co-led by IDG Capital and Walden International.",
+   "pillar": "frontier",
+   "evidence": "Company claim (via Fortune)",
+   "chapter": "THE FRONTIER",
+   "badge": "COMPANY CLAIM",
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "Fortune (via MSN)",
+     "url": "https://www.msn.com/en-au/health/general/china-s-brainco-says-it-fitted-10-000-amputees-with-bionic-hands-in-a-year-no-brain-surgery-required/ar-AA2j5OSR"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "ai-cyborg-cockroaches",
+   "title": "AI backpacks helped cyborg cockroaches escape an obstacle course in all 25 tries",
+   "summary": "University of Osaka and Diponegoro University researchers fitted Madagascar hissing cockroaches with sensor backpacks whose AI gives brief zaps only when an insect gets stuck; assisted insects escaped in all 25 trials, versus 6 of 25 unmodified ones. Built for search and rescue, it's a lab test for now: rubble is untested.",
+   "pillar": "frontier",
+   "evidence": "Lab study (ROBOMECH Journal)",
+   "chapter": "THE FRONTIER",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "ROBOMECH Journal",
+     "url": "https://doi.org/10.1186/s40648-026-00366-1"
+    },
+    {
+     "outlet": "Tech Xplore (University of Osaka)",
+     "url": "https://techxplore.com/news/2026-12-ai-cyborg-cockroaches-camera-tracking.html"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "Welcome to the Transhuman Daily, Wednesday edition."
+  },
+  {
+   "s": 6.56,
+   "t": "Let's catch you up on the last 24 hours in transhumanism."
+  },
+  {
+   "s": 15.0,
+   "t": "Handle with care. Microsoft's president says humanity has lost control, collectively, over the AI we've created."
+  },
+  {
+   "s": 22.5,
+   "t": "His fix: legal limits on the riskiest AI, and government safety tests."
+  },
+  {
+   "s": 31.88,
+   "t": "OpenAI says its AI disproved a century-old maths riddle about four-dimensional spheres."
+  },
+  {
+   "s": 37.51,
+   "t": "It's unverified."
+  },
+  {
+   "s": 38.91,
+   "t": "One prompt, five hours: Claude helped a Toronto student find a likely dwarf planet in public data."
+  },
+  {
+   "s": 45.94,
+   "t": "Mayo Clinic's AI put many patients' brain activity on one map, and found a pattern before seizures."
+  },
+  {
+   "s": 52.97,
+   "t": "Closer to home, Australia's Canva launched Cora, an AI agent that designs across its whole platform."
+  },
+  {
+   "s": 60.0,
+   "t": "Longevity now."
+  },
+  {
+   "s": 60.95,
+   "t": "Alzheimer's blood tests are catching on fast in the US: orders rose more than six-fold."
+  },
+  {
+   "s": 67.5,
+   "t": "In mice, engineered immune cells settled in the brain for months, cut plaques and improved memory."
+  },
+  {
+   "s": 75.0,
+   "t": "And tiny bubbles from exercised mice's blood boosted old mice's memory, thanks to a muscle hormone."
+  },
+  {
+   "s": 82.5,
+   "t": "Plus, an off-the-shelf stem-cell therapy for Parkinson's won an FDA label that can speed its review."
+  },
+  {
+   "s": 90.0,
+   "t": "Wellbeing now. Lilly's psychedelic cheek film beat placebo for depression in a mid-stage trial, Endpoints reports."
+  },
+  {
+   "s": 97.5,
+   "t": "At one Japanese university, the share of undergrads who've never had a drink nearly tripled, to 37%."
+  },
+  {
+   "s": 105.0,
+   "t": "Now, the catch."
+  },
+  {
+   "s": 106.0,
+   "t": "Anthropic now bans using Claude to find new ways to break encryption."
+  },
+  {
+   "s": 112.5,
+   "t": "And magnesium for sleep and anxiety?"
+  },
+  {
+   "s": 114.71,
+   "t": "Experts told the AP the evidence doesn't match the hype."
+  },
+  {
+   "s": 121.88,
+   "t": "On the frontier, NASA's new Roman telescope sent its first science images, one over a billion pixels."
+  },
+  {
+   "s": 128.91,
+   "t": "China's BrainCo says it fitted 10,000 amputees with bionic hands in a year, no brain surgery needed."
+  },
+  {
+   "s": 135.94,
+   "t": "And AI backpacks helped cyborg cockroaches escape an obstacle course, all 25 times."
+  },
+  {
+   "s": 142.97,
+   "t": "Smarter machines, bolder medicine, braver science."
+  },
+  {
+   "s": 146.37,
+   "t": "That's real power, so handle with care."
+  },
+  {
+   "s": 150.0,
+   "t": "Every day, the curve gets a little steeper."
+  },
+  {
+   "s": 153.75,
+   "t": "Every day, the future shows up a little earlier."
+  },
+  {
+   "s": 157.5,
+   "t": "All of that, in one day. And the days keep getting bigger."
+  },
+  {
+   "s": 165.0,
+   "t": "That's the Transhuman Daily for today."
+  },
+  {
+   "s": 168.75,
+   "t": "Go build the future. See you tomorrow."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-09/The-Transhuman-Daily_2026-12-09.mp4",
+  "mb": 56.4,
+  "bytes": 56423830,
+  "seconds": 180.01
+ },
+ "links": {}
+}
