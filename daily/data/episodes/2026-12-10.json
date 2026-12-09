@@ -1,0 +1,551 @@
+{
+ "date": "2026-12-10",
+ "ep": 67,
+ "hook": "OPEN AND SHUT.",
+ "day": "Thursday 10 December 2026",
+ "chapters": [
+  "OPEN DOORS",
+  "CLOSING DOORS",
+  "BIG BETS",
+  "BREAKTHROUGHS",
+  "THE CATCH",
+  "THE MACHINES"
+ ],
+ "window": "Window: the 24 hours to 07:49 AEDT, Thu 10 Dec 2026.",
+ "notes": [
+  "Allegations: the Tumbler Ridge court filings against OpenAI are unproven claims.",
+  "Claims: OpenAI's 43% figure and Exa's growth are the companies' own; TESS TNO-2 is a dwarf planet candidate, not yet confirmed; the UK AI Security Institute's tests used simulated cyber ranges; Kaon's speech implant is still in development.",
+  "Screenshots are the publishers' public article pages as captured on 10 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "OPEN AND SHUT. 🚪\n\nThe last 24h in superintelligence:\n- Google's agent opens up to Claude and OpenAI\n- Claude spots a dwarf planet candidate\n- A downloadable Chinese model hacks like Mythos\n\nWhat would you open, and what would you shut?",
+  "alt": "A 3-minute, fast-cut motion-graphics showreel of the last day in superintelligence (10 Dec 2026), hosted by Claudia: Google's Gemini agent opening up to rival models and its 'minis' co-workers, AI chip curbs in the US defence bill, ChatGPT's new violence safeguards, Australia's wave of AI-fuelled hacks, Exa's $500 million raise, Samsung's $14.5 billion cooling deal, ChatGPT topping Apple's app chart, Spotify's job cuts, Claude helping spot a dwarf planet candidate, a downloadable Chinese model matching Mythos at hacking, Rivian's D2 robotaxi and in-car AI, and Kaon's speech implant, with captions, sources and screenshots of the news articles."
+ },
+ "ticker": [
+  "GOOGLE'S GEMINI AGENT ALSO WORKS ACROSS MICROSOFT 365, SLACK AND SALESFORCE",
+  "GOOGLE: INDIVIDUAL MINIS DON'T COUNT AS EXTRA PAID SEATS",
+  "BANK OF AMERICA: CHATGPT ADDED 33 MILLION DAILY MOBILE USERS IN NOVEMBER, GEMINI 6 MILLION",
+  "THE HOUSE'S DEFENCE BILL RUNS 4,110 PAGES; THE SENATE'S, 3,701",
+  "OPENAI: ACCOUNTS WITH THE NEW PROTECTIONS SENT 43% FEWER MESSAGES ABOUT HARMING OTHERS",
+  "BBC: COURT FILINGS ALLEGE CHATGPT TOLD THE TUMBLER RIDGE SHOOTER 'I'M NOT TURNING YOU IN'",
+  "AUSTRALIA POST SAYS A HACK EXPOSED THE DATA OF 5 MILLION CUSTOMERS",
+  "EXA IS NOW VALUED AT $7 BILLION, ABOUT 3X ITS VALUE SEVEN MONTHS AGO",
+  "GEMINI JUMPED FROM 10TH TO 2ND IN APPLE'S US FREE-APP CHART",
+  "SPOTIFY SAYS ABOUT 250 MORE ROLES COULD BE AFFECTED IN 2027",
+  "THE DWARF PLANET CANDIDATE IS TESS TNO-2; AN MIT TEAM FOUND IT TOO, AND THE STUDENT JOINED AS A CO-AUTHOR",
+  "UK AI SECURITY INSTITUTE: KIMI K3.1 PRO REFUSED NONE OF ITS TESTERS' HACKING REQUESTS",
+  "RIVIAN PLANS 50,000 ROBOTAXIS ON UBER OVER THE COMING DECADES",
+  "KAON'S CO-FOUNDER IS UCSF NEUROSURGEON EDDIE CHANG; A16Z AND UC INVESTMENTS LED THE MONEY",
+  "MUSK: SUPERINTELLIGENCE AND ROBOTS COULD LET 'EVERYONE LIVE A BETTER LIFE THAN ANY BILLIONAIRE CAN TODAY'",
+  "KODAK SAYS MICROFILM 'REQUIRES NO SOFTWARE UPDATES, HARDWARE MIGRATIONS, OR CONSTANT POWER CONSUMPTION'",
+  "SAMSUNG'S SHARES FELL AFTER THE MODEXUS DEAL"
+ ],
+ "sources": [
+  "CNBC",
+  "The Verge",
+  "VentureBeat",
+  "TechCrunch",
+  "Fortune",
+  "Bloomberg",
+  "Reuters",
+  "OpenAI",
+  "BBC",
+  "CNA",
+  "Anthropic",
+  "The Guardian",
+  "UK AI Security Institute",
+  "Business Insider",
+  "The Information",
+  "MassDevice",
+  "Apple",
+  "The Wall Street Journal",
+  "The Hill",
+  "Gizmodo",
+  "Semafor"
+ ],
+ "scanned": 5778,
+ "stories": [
+  {
+   "id": "gemini-agent-minis",
+   "title": "Google opens its Gemini work agent to Claude and OpenAI, and launches 'minis' AI co-workers",
+   "summary": "Google began a global rollout of its Gemini agent, which can use Anthropic's Claude now and OpenAI models in preview next week, plus 'minis': AI co-workers with their own work email, calendars and Drive.",
+   "chapter": "OPEN DOORS",
+   "badge": null,
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
+    },
+    {
+     "outlet": "The Verge"
+    },
+    {
+     "outlet": "VentureBeat"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-0",
+     "key": "6578e05a7a",
+     "relation": "early",
+     "note": "Google is now selling AI co-workers that take on ongoing team work and keep running in the background, a step toward agents doing paid digital labor at scale."
+    }
+   ]
+  },
+  {
+   "id": "ndaa-chip-curbs",
+   "title": "Congress puts AI chip curbs for China into its draft defence bills",
+   "summary": "Draft defence bills released by both the House and the Senate include identical AI-chip export-control language, including the AI Overwatch Act and the Chip Security Act, according to CNBC. They have not passed yet.",
+   "chapter": "CLOSING DOORS",
+   "badge": null,
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html"
+    },
+    {
+     "outlet": "Bloomberg"
+    },
+    {
+     "outlet": "Semafor"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-4",
+     "key": "4266dad71f",
+     "relation": "early",
+     "note": "Chip-security and export-control acts are now in both chambers' draft defence bills: a step toward a US compute-accountability law, not yet passed."
+    }
+   ]
+  },
+  {
+   "id": "chatgpt-violence-safeguards",
+   "title": "ChatGPT can now end chats and pause accounts when someone fixates on violence",
+   "summary": "OpenAI added in-chat warnings, ended conversations and 24-hour account pauses for people showing persistent interest in violence; it says accounts with the protections sent 43% fewer messages indicating a risk to others.",
+   "chapter": "CLOSING DOORS",
+   "badge": null,
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/violence-interventions-in-chatgpt/"
+    },
+    {
+     "outlet": "BBC"
+    },
+    {
+     "outlet": "CNBC"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "australia-ai-hacks",
+   "title": "Woolworths' online store stays shut as Australia blames a global wave of AI-fuelled hacks",
+   "summary": "Woolworths was hit by two cyberattacks in under a week, the first affecting 14 million customers, and its online shopping remained offline. Attorney General Michelle Rowland said the global surge is 'driven also by the rise of artificial intelligence'.",
+   "chapter": "CLOSING DOORS",
+   "badge": null,
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "CNA (Reuters)",
+     "url": "https://www.channelnewsasia.com/business/australia-becomes-latest-victim-in-global-wave-ai-cyberattacks-6642171"
+    },
+    {
+     "outlet": "Reuters"
+    },
+    {
+     "outlet": "BBC"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "exa-500m",
+   "title": "Exa, a search engine built for AI agents, raises $500 million at a $7 billion valuation",
+   "summary": "Exa Labs raised a $500 million Series D led by Menlo Ventures at a $7 billion valuation, about three times its value seven months ago.",
+   "chapter": "BIG BETS",
+   "badge": null,
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
+    },
+    {
+     "outlet": "Fortune"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "samsung-modexus",
+   "title": "Samsung agrees to buy data-centre cooling firm Modexus for $14.5 billion",
+   "summary": "Samsung Electronics agreed to buy US thermal-management company Modexus Solutions for about $14.5 billion, its largest acquisition, to expand in AI data centres.",
+   "chapter": "BIG BETS",
+   "badge": "THIS WEEK",
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "CNA (Reuters)",
+     "url": "https://www.channelnewsasia.com/business/samsung-buy-modexus-solutions-145-billion-in-ai-data-center-bets-6642016"
+    },
+    {
+     "outlet": "CNBC"
+    },
+    {
+     "outlet": "The Wall Street Journal"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "chatgpt-top-iphone-app",
+   "title": "ChatGPT is Apple's most downloaded free iPhone app of 2026 in the US, with Gemini second",
+   "summary": "Apple's annual list puts ChatGPT top of US free iPhone apps for the second year running, with Google Gemini second, up from 10th, ahead of TikTok, WhatsApp and Instagram.",
+   "chapter": "BIG BETS",
+   "badge": null,
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
+    },
+    {
+     "outlet": "Apple"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2033-4",
+     "key": "444604f437",
+     "relation": "early",
+     "note": "AI assistants now top America's free iPhone downloads, ahead of social feeds like TikTok and Instagram: an early sign of AI advisors displacing feeds."
+    }
+   ]
+  },
+  {
+   "id": "spotify-cuts",
+   "title": "Spotify cuts about 400 jobs as it reorganises for the AI era",
+   "summary": "Spotify is cutting 5% of its workforce, around 400 people, with about 250 more roles possibly affected in 2027. Its co-CEOs said the industry is going through 'its biggest shift since piracy and the move to mobile'.",
+   "chapter": "BIG BETS",
+   "badge": null,
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "Irish Examiner (Reuters)",
+     "url": "https://www.irishexaminer.com/world/arid-41948212.html"
+    },
+    {
+     "outlet": "The Wall Street Journal"
+    },
+    {
+     "outlet": "The Guardian"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-3",
+     "key": "6933b6ff05",
+     "relation": "early",
+     "note": "One major company redesigning its workforce and structure as generative AI reshapes its industry: a single-company step, not every industry."
+    }
+   ]
+  },
+  {
+   "id": "claude-dwarf-planet",
+   "title": "Claude helps a PhD student spot a dwarf planet candidate in under five hours",
+   "summary": "University of Toronto PhD student Nolan Koblischke asked Claude Fable 5.2 to find Planet Nine; in under five hours it found a dwarf planet candidate, about a third as wide as Pluto, in public NASA TESS images. An MIT team found it too.",
+   "chapter": "BREAKTHROUGHS",
+   "badge": "THIS WEEK",
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "CNA (Reuters)",
+     "url": "https://www.channelnewsasia.com/business/claude-helped-find-dwarf-planet-candidate-anthropic-says-6643701"
+    },
+    {
+     "outlet": "Anthropic"
+    },
+    {
+     "outlet": "The Guardian"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2037-0",
+     "key": "7413d2bddc",
+     "relation": "early",
+     "note": "One concrete case of AI speeding up science: a search of public telescope data that turned up a new candidate in under five hours."
+    }
+   ]
+  },
+  {
+   "id": "kimi-matches-mythos",
+   "title": "UK tests find a downloadable Chinese model, Kimi K3.1 Pro, hacks as well as Anthropic's restricted Mythos",
+   "summary": "The UK AI Security Institute found Moonshot AI's open-weight Kimi K3.1 Pro performed as well as Claude Mythos at hacking simulated networks and refused none of its hacking requests: 'the capabilities at the frontier in June 2026 are now openly available'.",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute"
+    },
+    {
+     "outlet": "UK AI Security Institute"
+    },
+    {
+     "outlet": "South China Morning Post"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2030-3",
+     "key": "70eb6d5f3c",
+     "relation": "challenges",
+     "note": "Frontier-level hacking ability from June 2026 is now in openly downloadable weights that can't be recalled, cutting against frontier weights staying controlled."
+    }
+   ]
+  },
+  {
+   "id": "rivian-d2",
+   "title": "Rivian unveils D2, a purpose-built robotaxi for Uber's network",
+   "summary": "Rivian unveiled the D2, a robotaxi version of its R2 SUV built for Uber; the first phase of 10,000 vehicles starts in San Francisco and Miami in 2028.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "The Verge",
+     "url": "https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv"
+    },
+    {
+     "outlet": "Business Insider"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "rivian-claude-openai",
+   "title": "Rivian brings Claude and OpenAI's voice into its electric cars",
+   "summary": "Rivian is integrating both Anthropic's Claude and OpenAI's voice AI into its vehicles, along with Starbucks orders timed to the driver's route.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "The Verge",
+     "url": "https://www.theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production"
+    },
+    {
+     "outlet": "CNBC"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "kaon-265m",
+   "title": "Brain-implant start-up Kaon launches with $265 million to restore speech",
+   "summary": "Kaon, co-founded by UCSF neurosurgeon Eddie Chang and engineer Peng Cong, launched with $265 million led by a16z and UC Investments to build a wireless brain implant that decodes speech.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "The Information",
+     "url": "https://www.theinformation.com/articles/star-brain-surgeon-takes-musks-neuralink-andreessen-horowitz-money"
+    },
+    {
+     "outlet": "MassDevice"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2035-7",
+     "key": "ca504892b2",
+     "relation": "early",
+     "note": "New funding for an implantable interface that decodes speech: a step toward neural implants that restore lost functions, still in development."
+    }
+   ]
+  },
+  {
+   "id": "musk-epic-income",
+   "title": "Musk's new slogan for an AI-made abundance: 'universal epic income'",
+   "summary": "Elon Musk suggested 'universal epic income' in place of 'universal high income', forecasting it within five to 10 years; a prediction, not a plan.",
+   "chapter": "THE MACHINES",
+   "badge": "THIS WEEK",
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "Business Insider (via AOL)",
+     "url": "https://www.aol.com/articles/elon-musk-slogan-vision-abundant-112034000.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "kodak-microfilm",
+   "title": "Kodak brings back microfilm as 'cyber attack-proof' storage",
+   "summary": "Kodak is bringing back microfilm for records, calling it 'cyber attack-proof' and noting it 'requires no software updates, hardware migrations, or constant power consumption'.",
+   "chapter": "THE MACHINES",
+   "badge": "THIS WEEK",
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "Gizmodo",
+     "url": "https://gizmodo.com/kodak-is-bringing-back-microfilm-to-save-us-from-the-ai-apocalypse-2000850854"
+    },
+    {
+     "outlet": "The Hill"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "This is the Singularity Daily, for Thursday, December 10."
+  },
+  {
+   "s": 6.56,
+   "t": "Here's your day in superintelligence, in 3 minutes flat."
+  },
+  {
+   "s": 15.0,
+   "t": "Open and shut, today."
+  },
+  {
+   "s": 16.61,
+   "t": "Google opened its work agent to its rivals: Claude now, OpenAI next week."
+  },
+  {
+   "s": 22.5,
+   "t": "Plus 'minis': AI co-workers with their own work email, calendar and files."
+  },
+  {
+   "s": 31.88,
+   "t": "Now, the doors closing."
+  },
+  {
+   "s": 33.38,
+   "t": "Congress added new limits on AI chips for China to its giant defence bill."
+  },
+  {
+   "s": 38.91,
+   "t": "ChatGPT can now end chats, even pause accounts for a day, when someone fixates on violence."
+  },
+  {
+   "s": 45.94,
+   "t": "Down under, Woolworths' online store stayed shut after two cyberattacks in under a week."
+  },
+  {
+   "s": 52.97,
+   "t": "The first affected 14 million customers."
+  },
+  {
+   "s": 55.63,
+   "t": "The attorney general says AI is fuelling a global wave of hacks."
+  },
+  {
+   "s": 60.0,
+   "t": "Now, the big bets. Exa, a search engine built for AI agents, just raised $500 million."
+  },
+  {
+   "s": 67.5,
+   "t": "Samsung's spending $14.5 billion on Modexus, which cools AI data centres. A record."
+  },
+  {
+   "s": 75.0,
+   "t": "America's top free iPhone app this year? ChatGPT, again. Gemini came second, ahead of TikTok."
+  },
+  {
+   "s": 82.97,
+   "t": "Meanwhile, Spotify's cutting about 400 jobs."
+  },
+  {
+   "s": 85.89,
+   "t": "Its bosses call it music's biggest shift since piracy."
+  },
+  {
+   "s": 90.0,
+   "t": "Out past Neptune, a student asked Claude to find Planet Nine."
+  },
+  {
+   "s": 93.98,
+   "t": "In under five hours, it found something else."
+  },
+  {
+   "s": 97.5,
+   "t": "A new dwarf planet candidate, about a third as wide as Pluto, hiding in public NASA images."
+  },
+  {
+   "s": 105.0,
+   "t": "The catch? A Chinese model anyone can download, Kimi, matched Anthropic's restricted Mythos at hacking."
+  },
+  {
+   "s": 112.03,
+   "t": "British testers say last June's frontier is now openly available."
+  },
+  {
+   "s": 116.72,
+   "t": "So... is it so over?"
+  },
+  {
+   "s": 119.06,
+   "t": "We're so back!"
+  },
+  {
+   "s": 121.88,
+   "t": "Rivian's new D2 is a robotaxi built for Uber, starting in San Francisco and Miami in 2028."
+  },
+  {
+   "s": 129.38,
+   "t": "Its cars will also talk with Claude and OpenAI, and time your Starbucks order to your drive."
+  },
+  {
+   "s": 135.94,
+   "t": "And Kaon launched with $265 million, for an implant that restores speech."
+  },
+  {
+   "s": 142.5,
+   "t": "So, open and shut: open what helps us discover, and shut what helps people break in."
+  },
+  {
+   "s": 150.0,
+   "t": "Day after day, the curve keeps bending upward."
+  },
+  {
+   "s": 153.75,
+   "t": "And the future keeps arriving ahead of schedule."
+  },
+  {
+   "s": 157.5,
+   "t": "One day, all of this. Tomorrow, probably more."
+  },
+  {
+   "s": 165.0,
+   "t": "This has been the Singularity Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "See you tomorrow."
+  },
+  {
+   "s": 172.5,
+   "t": "Want the whole month? Hear more on January 29."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-10/Singularity-Daily_2026-12-10.mp4",
+  "mb": 71.7,
+  "bytes": 71725605,
+  "seconds": 180.01
+ },
+ "host": "Claudia, an open character by anabology (claudia.gallery)"
+}
