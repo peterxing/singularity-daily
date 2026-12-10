@@ -1,0 +1,127 @@
+WEBVTT
+
+00:00:01.880 --> 00:00:05.750
+It's Thursday, and this is the Microsoft for Education Daily.
+
+00:00:06.560 --> 00:00:10.270
+Here are the last 24 hours at Microsoft, in 3 minutes.
+
+00:00:15.000 --> 00:00:20.590
+Finish strong: a critical flaw that hits Microsoft's IIS web servers is under attack,
+
+00:00:20.590 --> 00:00:21.640
+so patch today.
+
+00:00:22.030 --> 00:00:28.130
+Over 1,400 organisations are hit. Patch, restart, then check for intruders.
+
+00:00:31.880 --> 00:00:32.800
+Coding class?
+
+00:00:32.800 --> 00:00:38.770
+VS Code's newest experiment lets you scan a QR code and answer your agent by phone.
+
+00:00:38.910 --> 00:00:41.940
+Stuck on a bug? Attach your paused debugger to chat,
+
+00:00:41.940 --> 00:00:44.400
+so the agent sees what actually happened.
+
+00:00:45.940 --> 00:00:47.380
+Marking code on GitHub?
+
+00:00:47.380 --> 00:00:52.380
+Copilot's code review can now skip the nitpicks and post only serious comments.
+
+00:00:52.970 --> 00:00:57.880
+Uni developers can serve open models with vLLM beside their .NET apps,
+
+00:00:57.880 --> 00:00:59.420
+in a few lines of C#.
+
+00:01:00.470 --> 00:01:03.150
+For school IT, from January in preview,
+
+00:01:03.150 --> 00:01:07.190
+Purview can keep sensitive files out of Copilot's answers.
+
+00:01:07.500 --> 00:01:09.960
+Files attached to a prompt get checked too,
+
+00:01:09.960 --> 00:01:13.050
+and retention rules for Copilot's memory are out now.
+
+00:01:15.000 --> 00:01:18.040
+And SharePoint's admin agent is out: ask it,
+
+00:01:18.040 --> 00:01:21.090
+in plain English, to find overshared sites.
+
+00:01:22.500 --> 00:01:27.490
+Auto-labelling scales up too: Purview can now label 500,000 files a day,
+
+00:01:27.490 --> 00:01:28.670
+five times more.
+
+00:01:30.000 --> 00:01:31.040
+Something calmer,
+
+00:01:31.040 --> 00:01:37.090
+for budding security researchers: GitHub's bug bounty has paid nearly a million dollars this year.
+
+00:01:37.500 --> 00:01:41.210
+Reports more than doubled, partly thanks to AI helpers,
+
+00:01:41.210 --> 00:01:43.910
+and the top single reward hit $100,000.
+
+00:01:45.000 --> 00:01:49.330
+The fine print? Teams' AI interpreter for town halls and webinars,
+
+00:01:49.330 --> 00:01:52.550
+like parent nights, arrives late March to April.
+
+00:01:52.500 --> 00:01:53.700
+Planning the break?
+
+00:01:53.700 --> 00:01:59.260
+There's no optional Windows preview update later this month; updates resume in January.
+
+00:02:01.880 --> 00:02:05.170
+After hours: Microsoft says many slim laptops built
+
+00:02:05.170 --> 00:02:08.530
+for school and work now play modern games smoothly.
+
+00:02:08.910 --> 00:02:12.030
+Advanced Shader Delivery loads games like Forza
+
+00:02:12.030 --> 00:02:15.220
+Horizon 6 up to 10 times faster the first time.
+
+00:02:15.940 --> 00:02:20.860
+Xbox Insiders can now design their own dynamic console background on a PC,
+
+00:02:20.860 --> 00:02:22.660
+then carry it over on USB.
+
+00:02:22.970 --> 00:02:26.660
+Patch the servers, guard the data, then enjoy the break.
+
+00:02:26.660 --> 00:02:29.440
+Whatever's left this year, finish strong.
+
+00:02:30.000 --> 00:02:32.350
+Zoom out, and it never stops shipping.
+
+00:02:33.750 --> 00:02:37.340
+Today's board: shipped. Tomorrow's: already building.
+
+00:02:37.500 --> 00:02:40.970
+That's one day of updates. Imagine a whole year.
+
+00:02:45.000 --> 00:02:47.870
+You've been watching the Microsoft for Education Daily.
+
+00:02:48.750 --> 00:02:50.120
+Same time tomorrow?

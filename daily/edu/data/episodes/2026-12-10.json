@@ -1,0 +1,413 @@
+{
+ "show": "Microsoft for Education Daily",
+ "name": "Microsoft for Education Daily",
+ "date": "2026-12-10",
+ "ep": 45,
+ "hook": "FINISH STRONG.",
+ "day": "Thursday 10 December 2026",
+ "note": "FOR EDUCATION · THURSDAY 10 DECEMBER 2026",
+ "tldr": "A critical flaw that hits IIS web servers is under attack, so patch today; plus VS Code's phone hand-off, Purview's coming Copilot protections, Teams' interpreter dates and games on school laptops.",
+ "chapters": [
+  "PATCH TODAY",
+  "CODING CLASS",
+  "CAMPUS IT",
+  "SOMETHING CALM",
+  "THE FINE PRINT",
+  "AFTER HOURS"
+ ],
+ "window": "Window: the 24 hours to 11:25 AEDT, Thu 10 Dec 2026 (Wednesday 9 Dec in the US), plus Microsoft's Copilot security post and Teams' Interpreter notice (both 8 Dec, reported 9 Dec) and Windows' December update notes (8 Dec).",
+ "notes": [
+  "A thin day for education-specific news: today's stories are campus-wide updates, framed for who on campus uses them (our examples are marked as examples); NemesIIS exploitation counts are Huntress's, as reported by The Register.",
+  "Status: Purview's Copilot grounding and attachment checks are previews due January 2027; Teams' event Interpreter rolls out from late February (Frontier) and late March to April 2027 (worldwide) and needs a Copilot licence; VS Code's phone hand-off is experimental; the Xbox backgrounds app is for Insiders.",
+  "Screenshots are the publishers' public pages as captured on 10 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "FINISH STRONG. 🎓\n\nThe last 24h at Microsoft for education:\n- Patch IIS web servers now: NemesIIS is under attack\n- VS Code: answer your coding agent by phone (experimental)\n- Purview keeps sensitive files out of Copilot (preview, Jan)\n- Teams event interpreter: late Mar to Apr",
+  "alt": "A 3-minute motion-graphics showreel of Microsoft updates for education (10 Dec 2026): the exploited NemesIIS flaw in IIS and ASP.NET and what school IT should do, VS Code 1.150's phone hand-off and debugger context, Copilot code review's severity filter, open models with vLLM and .NET Aspire, Purview's coming Copilot data protections, the SharePoint Admin Agent, faster auto-labelling, GitHub's bug bounty year, Teams' event Interpreter dates, the December Windows preview pause, gaming on school laptops and Xbox's custom backgrounds, with captions, sources and article screenshots."
+ },
+ "ticker": [
+  "SCHOOL IT: NEMESIIS (CVE-2026-142748, CVSS 9.8) HITS ASP.NET APPS ON .NET FRAMEWORK; NEWER .NET ISN'T AFFECTED",
+  "NEMESIIS: CISA GAVE US FEDERAL AGENCIES UNTIL SATURDAY TO PATCH; THE UK'S NCSC URGES PATCHING TOO",
+  "AZURE WAF HAS RULES THAT BLOCK KNOWN NEMESIIS ATTACKS: MICROSOFT SAYS THEY COMPLEMENT PATCHING, NOT REPLACE IT",
+  "AFTER PATCHING, MANDIANT ADVISES ROTATING ASP.NET MACHINE KEYS AND ANY EXPOSED APP SECRETS",
+  "TEAMS EVENT INTERPRETER: UP TO 10 LANGUAGES, FROM MANDARIN TO PORTUGUESE; VOICE SAMPLES ARE NEVER STORED",
+  "PURVIEW: OVER 400 BUILT-IN SENSITIVE INFORMATION TYPES GET MORE ACCURATE FROM JANUARY 2027",
+  "COPILOT COMPLIANT WEB SEARCH: GENERAL AVAILABILITY IN THE COMMERCIAL CLOUD IN Q1 2027",
+  "SHAREPOINT'S CONTENT GOVERNANCE HUB IS GENERALLY AVAILABLE: DRY-RUN BEFORE YOU COMMIT",
+  "VS CODE 1.150: AGENT SESSIONS NOW CARRY ON BY THEMSELVES AFTER AN UPDATE RESTARTS VS CODE",
+  "VS CODE 1.150: WORK ACROSS SEVERAL FOLDERS AND REPOS IN ONE AGENTS WINDOW SESSION (EXPERIMENTAL)",
+  "GITHUB COPILOT DAY STREAMS LIVE ON 15 DECEMBER",
+  "COPILOT CODE REVIEW'S SEVERITY FILTER WORKS WITH COPILOT PRO, PRO+, MAX, BUSINESS AND ENTERPRISE",
+  "VLLM AND ASPIRE: DEPLOY OPEN MODELS TO AZURE CONTAINER APPS SERVERLESS GPUS WITH 'ASPIRE DEPLOY'",
+  "GITHUB'S BUG BOUNTY HAS PAID OVER $7.2 MILLION THROUGH HACKERONE SINCE 2016",
+  "WINDOWS 11'S DECEMBER UPDATE FIXES PRINTING FOR WORD DOCUMENTS WITH ZERO-SIZE IMAGES",
+  "WINDOWS 11: THE COPILOT KEY NOW OPENS MICROSOFT 365 COPILOT FOR NEW USERS, NOT SETTINGS",
+  "WINDOWS SERVER 2025: EMERGENCY HOTPATCH KB5143439 DELIVERS A FIX DECEMBER'S HOTPATCH MISSED ON SOME SERVERS",
+  "XBOX MODE NOW RUNS ON MORE WINDOWS LAPTOPS, DESKTOPS AND TABLETS IN SELECT MARKETS",
+  "LOST TWINS 2, A PUZZLE GAME WITH NO TIMERS, ENEMIES OR DEATHS, NOW HAS ONLINE CO-OP ON XBOX AND PC",
+  "XBOX: A TIERED MYTHIC ACHIEVEMENT BADGE COMES TO ALL PLAYERS LATER THIS WEEK"
+ ],
+ "sources": [
+  "Microsoft Tech Community",
+  "The Register",
+  "CyberScoop",
+  "Visual Studio Code",
+  "GitHub Changelog",
+  ".NET Blog",
+  "GitHub Blog",
+  "Microsoft 365 Message Center",
+  "Microsoft 365 Roadmap",
+  "Microsoft Support",
+  "Windows Experience Blog",
+  "Xbox Wire"
+ ],
+ "scanned": 2444,
+ "stories": [
+  {
+   "id": "nemesiis-iis-under-attack",
+   "title": "A critical flaw that hits Microsoft's IIS web servers (NemesIIS) is under active attack: patch today",
+   "summary": "CVE-2026-142748, rated 9.8, lets an attacker run code on a server hosting ASP.NET apps on .NET Framework with one crafted web request, no login. Huntress counted 1,437 organisations hit. Install the .NET Framework update, restart, then check for intruders: patching won't evict them.",
+   "for": "School and university IT",
+   "status": "Security update, exploited",
+   "edu": false,
+   "chapter": "PATCH TODAY",
+   "badge": null,
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "Microsoft Tech Community",
+     "url": "https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-cve-2026-142748-upgrade-guidance-and-azure-waf-mitigations/4580359"
+    },
+    {
+     "outlet": "The Register",
+     "url": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704"
+    },
+    {
+     "outlet": "CyberScoop",
+     "url": "https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/"
+    }
+   ]
+  },
+  {
+   "id": "vscode-1-150-phone-and-debugger",
+   "title": "VS Code 1.150 lets you answer your coding agent by phone and attach a paused debugger to chat",
+   "summary": "An experimental option lets you scan a QR code to pick up an agent session in GitHub Mobile or check its progress in a browser, and you can now attach a debug session or paused debugger items to chat so the agent can help diagnose a bug without you copying runtime details.",
+   "for": "Students and teachers who code",
+   "status": "Out now; phone hand-off experimental",
+   "edu": false,
+   "chapter": "CODING CLASS",
+   "badge": null,
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "Visual Studio Code",
+     "url": "https://code.visualstudio.com/updates/v1_150"
+    }
+   ]
+  },
+  {
+   "id": "copilot-code-review-severity",
+   "title": "GitHub Copilot code review can now post only medium- and high-severity comments",
+   "summary": "A new repository setting (Settings > Copilot > Code review, for repo admins) chooses between all comments, the default, medium and high, or high only, so minor suggestions don't bury the important ones. Handy when marking student code on GitHub (our example).",
+   "for": "Teachers and students who code",
+   "status": "Generally available",
+   "edu": false,
+   "chapter": "CODING CLASS",
+   "badge": null,
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "GitHub Changelog",
+     "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/"
+    }
+   ]
+  },
+  {
+   "id": "vllm-dotnet-aspire",
+   "title": "Serve open models next to .NET apps with vLLM and Aspire, in a few lines of C#",
+   "summary": "New vLLM integrations in the Aspire Community Toolkit run the open-source vLLM inference server beside your .NET apps, on your machine or in Azure, so open models from Hugging Face run on GPUs you control and your data stays in infrastructure you own.",
+   "for": "University developers and research teams",
+   "status": "New in the Aspire Community Toolkit",
+   "edu": false,
+   "chapter": "CODING CLASS",
+   "badge": null,
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": ".NET Blog",
+     "url": "https://devblogs.microsoft.com/dotnet/vllm-dotnet-aspire/"
+    }
+   ]
+  },
+  {
+   "id": "purview-dlp-for-copilot",
+   "title": "Purview will keep files with sensitive information out of Copilot's answers, no label needed",
+   "summary": "Copilot will leave out content matching the sensitive information types you choose, even unlabelled files, and scan files attached to prompts: both in public preview from January 2027. Retention and deletion rules for Copilot's memory are available now.",
+   "for": "School IT",
+   "status": "Public preview from January 2027",
+   "edu": false,
+   "chapter": "CAMPUS IT",
+   "badge": "THIS WEEK",
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Microsoft Copilot Blog",
+     "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/secure-and-govern-microsoft-copilot-and-cowork-ignite-2026-updates/4580096"
+    },
+    {
+     "outlet": "Yahoo Tech",
+     "url": "https://tech.yahoo.com/ai/copilot/articles/microsoft-purview-block-copilot-sensitive-191300014.html"
+    }
+   ]
+  },
+  {
+   "id": "sharepoint-admin-agent",
+   "title": "The SharePoint Admin Agent is generally available: find overshared sites in plain English",
+   "summary": "Admins can detect oversharing, manage content lifecycle and manage storage by asking in plain language, for example 'Find overshared sites in my tenant'. It's part of SharePoint Advanced Management.",
+   "for": "School and university IT",
+   "status": "Generally available",
+   "edu": false,
+   "chapter": "CAMPUS IT",
+   "badge": "THIS WEEK",
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Microsoft Copilot Blog",
+     "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/secure-and-govern-microsoft-copilot-and-cowork-ignite-2026-updates/4580096"
+    }
+   ]
+  },
+  {
+   "id": "purview-auto-labelling-500k",
+   "title": "Purview auto-labelling now covers 500,000 SharePoint and OneDrive files a day, up from 100,000",
+   "summary": "Admins can automatically label up to 500,000 files per tenant per day, five times more than before, with simulations of up to 20 million matched items and adaptive scopes that target sites by their attributes.",
+   "for": "School IT",
+   "status": "Generally available",
+   "edu": false,
+   "chapter": "CAMPUS IT",
+   "badge": "THIS WEEK",
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Microsoft Copilot Blog",
+     "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/secure-and-govern-microsoft-copilot-and-cowork-ignite-2026-updates/4580096"
+    }
+   ]
+  },
+  {
+   "id": "github-bug-bounty-2026",
+   "title": "GitHub's bug bounty paid $967,280 in 2026, with a record $100,000 reward",
+   "summary": "From January to November, GitHub's Security Bug Bounty paid more than in all of 2025 and received over 4,100 reports, more than double, partly thanks to AI-assisted research. The record reward went to Wiz for a git push flaw fixed in under two hours.",
+   "for": "Budding security researchers",
+   "status": "Year in review",
+   "edu": false,
+   "chapter": "SOMETHING CALM",
+   "badge": null,
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "GitHub Blog",
+     "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/"
+    }
+   ]
+  },
+  {
+   "id": "teams-interpreter-events-dates",
+   "title": "Teams' AI interpreter for town halls and webinars now has dates: late March to April 2027",
+   "summary": "Organisers can turn on interpretation in up to 10 languages before an event, and attendees pick a language and balance it with the original audio. Frontier rollout starts late February; worldwide, late March to late April. It needs a Microsoft Copilot licence. Parent nights are our example.",
+   "for": "School and university event organisers",
+   "status": "Due late March to April 2027",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=576711"
+    },
+    {
+     "outlet": "Message Center archive",
+     "url": "https://mc.merill.net/message/MC1584666"
+    }
+   ]
+  },
+  {
+   "id": "windows-no-late-december-preview",
+   "title": "No optional Windows 11 preview update in the second half of December",
+   "summary": "Because of the Western holidays and the new year, Microsoft won't ship a December non-security preview update later this month; normal monthly servicing resumes in January 2027. Useful when planning patching over the break.",
+   "for": "School IT",
+   "status": "Resumes January 2027",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": "THIS WEEK",
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Microsoft Support",
+     "url": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5135566-windows-11-24h2-25h2-26h2-security-update"
+    }
+   ]
+  },
+  {
+   "id": "windows-gaming-school-laptops",
+   "title": "Microsoft says many slim laptops built for school and work can now play modern games",
+   "summary": "Auto Super Resolution and Advanced Shader Delivery help thin-and-light PCs run many modern games smoothly, Microsoft says, and Advanced Shader Delivery loads games like Forza Horizon 6 and Gears of War: E-Day up to 10 times faster on first launch.",
+   "for": "Students, after hours",
+   "status": "Available now",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "Windows Experience Blog",
+     "url": "https://blogs.windows.com/windowsexperience/2026/12/09/windows-pc-gaming-in-2026-more-playing-less-waiting/"
+    }
+   ]
+  },
+  {
+   "id": "xbox-custom-dynamic-backgrounds",
+   "title": "Xbox Insiders can design their own dynamic console backgrounds on a Windows 11 PC",
+   "summary": "The new XBOX Dynamic Backgrounds app turns any image into a dynamic Home background: save it to a USB drive and pick it on your Xbox Series X|S. It's for Xbox Insiders in the Alpha Skip-Ahead and Alpha rings.",
+   "for": "Students, after hours",
+   "status": "Insiders",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/09/xbox-insiders-february-2027-console-features-2/"
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "It's Thursday, and this is the Microsoft for Education Daily."
+  },
+  {
+   "s": 6.56,
+   "t": "Here are the last 24 hours at Microsoft, in 3 minutes."
+  },
+  {
+   "s": 15.0,
+   "t": "Finish strong: a critical flaw that hits Microsoft's IIS web servers is under attack, so patch today."
+  },
+  {
+   "s": 22.03,
+   "t": "Over 1,400 organisations are hit. Patch, restart, then check for intruders."
+  },
+  {
+   "s": 31.88,
+   "t": "Coding class?"
+  },
+  {
+   "s": 32.8,
+   "t": "VS Code's newest experiment lets you scan a QR code and answer your agent by phone."
+  },
+  {
+   "s": 38.91,
+   "t": "Stuck on a bug? Attach your paused debugger to chat, so the agent sees what actually happened."
+  },
+  {
+   "s": 45.94,
+   "t": "Marking code on GitHub?"
+  },
+  {
+   "s": 47.38,
+   "t": "Copilot's code review can now skip the nitpicks and post only serious comments."
+  },
+  {
+   "s": 52.97,
+   "t": "Uni developers can serve open models with vLLM beside their .NET apps, in a few lines of C#."
+  },
+  {
+   "s": 60.47,
+   "t": "For school IT, from January in preview, Purview can keep sensitive files out of Copilot's answers."
+  },
+  {
+   "s": 67.5,
+   "t": "Files attached to a prompt get checked too, and retention rules for Copilot's memory are out now."
+  },
+  {
+   "s": 75.0,
+   "t": "And SharePoint's admin agent is out: ask it, in plain English, to find overshared sites."
+  },
+  {
+   "s": 82.5,
+   "t": "Auto-labelling scales up too: Purview can now label 500,000 files a day, five times more."
+  },
+  {
+   "s": 90.0,
+   "t": "Something calmer, for budding security researchers: GitHub's bug bounty has paid nearly a million dollars this year."
+  },
+  {
+   "s": 97.5,
+   "t": "Reports more than doubled, partly thanks to AI helpers, and the top single reward hit $100,000."
+  },
+  {
+   "s": 105.0,
+   "t": "The fine print? Teams' AI interpreter for town halls and webinars, like parent nights, arrives late March to April."
+  },
+  {
+   "s": 112.5,
+   "t": "Planning the break?"
+  },
+  {
+   "s": 113.7,
+   "t": "There's no optional Windows preview update later this month; updates resume in January."
+  },
+  {
+   "s": 121.88,
+   "t": "After hours: Microsoft says many slim laptops built for school and work now play modern games smoothly."
+  },
+  {
+   "s": 128.91,
+   "t": "Advanced Shader Delivery loads games like Forza Horizon 6 up to 10 times faster the first time."
+  },
+  {
+   "s": 135.94,
+   "t": "Xbox Insiders can now design their own dynamic console background on a PC, then carry it over on USB."
+  },
+  {
+   "s": 142.97,
+   "t": "Patch the servers, guard the data, then enjoy the break."
+  },
+  {
+   "s": 146.66,
+   "t": "Whatever's left this year, finish strong."
+  },
+  {
+   "s": 150.0,
+   "t": "Zoom out, and it never stops shipping."
+  },
+  {
+   "s": 153.75,
+   "t": "Today's board: shipped. Tomorrow's: already building."
+  },
+  {
+   "s": 157.5,
+   "t": "That's one day of updates. Imagine a whole year."
+  },
+  {
+   "s": 165.0,
+   "t": "You've been watching the Microsoft for Education Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Same time tomorrow?"
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-10/Microsoft-for-Education-Daily_2026-12-10.mp4",
+  "mb": 59.1,
+  "bytes": 59142687,
+  "seconds": 180.01
+ },
+ "links": {}
+}

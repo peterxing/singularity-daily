@@ -1,13 +1,37 @@
 {
  "show": "Microsoft for Education Daily",
- "updated": "2026-12-09T03:51:39+00:00",
- "latest": "2026-12-09",
+ "updated": "2026-12-10T02:38:14+00:00",
+ "latest": "2026-12-10",
  "site": "https://peterxing.com/",
  "section": "https://peterxing.com/#/education",
  "share": "https://peterxing.com/daily/education",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2026-12-10",
+   "ep": 45,
+   "hook": "FINISH STRONG.",
+   "day": "Thursday 10 December 2026",
+   "name": "Microsoft for Education Daily",
+   "stories": 12,
+   "edu": 0,
+   "titles": [
+    "A critical flaw that hits Microsoft's IIS web servers (NemesIIS) is under active attack: patch today",
+    "VS Code 1.150 lets you answer your coding agent by phone and attach a paused debugger to chat",
+    "GitHub Copilot code review can now post only medium- and high-severity comments"
+   ],
+   "cover": "daily/edu/media/2026-12-10/cover.webp",
+   "thumb": "daily/edu/media/2026-12-10/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/edu/media/2026-12-10/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-10/Microsoft-for-Education-Daily_2026-12-10.mp4",
+    "mb": 59.1,
+    "bytes": 59142687,
+    "seconds": 180.01
+   }
+  },
   {
    "date": "2026-12-09",
    "ep": 44,
@@ -72,7 +96,7 @@
    "cover": "daily/edu/media/2026-12-07/cover.webp",
    "thumb": "daily/edu/media/2026-12-07/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/edu/media/2026-12-07/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-07/Microsoft-for-Education-Daily_2026-12-07.mp4",
     "mb": 55.2,
