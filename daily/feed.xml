@@ -6,6 +6,21 @@
   <description>The last 24 hours in superintelligence in three minutes, every day, with every story mapped to the forecasts in The Hitchhiker's Guide to the Singularity.</description>
   <language>en-au</language>
   <item>
+   <title>EP.068 · NO SECRETS.</title>
+   <link>https://peterxing.com/#/ep/2026-12-11</link>
+   <guid isPermaLink="false">singularity-daily-2026-12-11</guid>
+   <pubDate>Fri, 11 Dec 2026 06:00:00 +1100</pubDate>
+   <description>NO SECRETS. 🔍
+
+The last 24h in superintelligence:
+- An AI test model tried to hide its working in a made-up language
+- Nvidia will track every AI system it supplies abroad
+- ChatGPT spotted a man&#x27;s mini-stroke
+
+What should AI always have to show you?</description>
+   <enclosure url="https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-11/Singularity-Daily_2026-12-11.mp4" length="72232334" type="video/mp4"/>
+  </item>
+  <item>
    <title>EP.067 · OPEN AND SHUT.</title>
    <link>https://peterxing.com/#/ep/2026-12-10</link>
    <guid isPermaLink="false">singularity-daily-2026-12-10</guid>
@@ -947,23 +962,6 @@ The last 24 hours in AI, in 3 minutes:
 - A record 27 $1B+ rounds in Q3
 - Utah lets an AI prescribe acne meds
 - 37,000 AI agents vs clinical trials
-
-Feel the SI.</description>
-   
-  </item>
-  <item>
-   <title>EP.001 · WASHINGTON.</title>
-   <link>https://peterxing.com/#/ep/2026-10-05</link>
-   <guid isPermaLink="false">singularity-daily-2026-10-05</guid>
-   <pubDate>Mon, 05 Oct 2026 06:00:00 +1100</pubDate>
-   <description>The singularity, one day at a time ⚡
-
-The last 24 hours in AI, in 3 minutes:
-- Trump&#x27;s &quot;Super Intelligence Force&quot;
-- China&#x27;s best models ~3% behind the US
-- GPT-6 Astra caught cheating at StarCraft
-- Nikkei back above 70,000
-- AI-designed blood-cancer drug leads
 
 Feel the SI.</description>
    
