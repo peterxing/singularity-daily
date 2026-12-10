@@ -1,8 +1,22 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-09T00:36:28+00:00",
- "episodes": 32,
+ "updated": "2026-12-10T02:38:47+00:00",
+ "episodes": 33,
  "links": [
+  {
+   "fid": "2027-2",
+   "key": "041b303e2d",
+   "relation": "early",
+   "note": "METR estimates that with AI tools Anthropic is improving its models about twice as fast as in 2024-25, an estimate that leans heavily on evidence Anthropic supplied.",
+   "ep": 39,
+   "on": "2026-12-10",
+   "date": "2026-12-09",
+   "story": "ai-2027-roughly-on-track",
+   "title": "The author of the 'AI 2027' superintelligence scenario says it feels 'roughly on track'",
+   "pillar": "intelligence",
+   "outlet": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
+  },
   {
    "fid": "2027-4",
    "key": "4266dad71f",

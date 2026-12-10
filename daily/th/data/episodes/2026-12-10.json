@@ -1,0 +1,546 @@
+{
+ "show": "The Transhuman Daily",
+ "date": "2026-12-10",
+ "ep": 39,
+ "hook": "STILL IN THERE.",
+ "day": "Thursday 10 December 2026",
+ "note": "LONGEVITY · WELLBEING · INTELLIGENCE · THURSDAY 10 DECEMBER 2026",
+ "tldr": "Still in there: spinal stimulation got paralysed legs moving, an RNA drug slowed a rare ALS and young-cell bubbles boosted vaccines in old mice.",
+ "chapters": [
+  "STILL IN THERE.",
+  "SUPER INTELLIGENCE",
+  "SUPER LONGEVITY",
+  "SUPER WELLBEING",
+  "THE CATCH",
+  "THE FRONTIER"
+ ],
+ "window": "Window: the 24 hours to 10:51 AEDT, Thu 10 Dec 2026, plus five from earlier this week.",
+ "notes": [
+  "This week: the dementia-bursts study, AISI's Kimi test and NASA's IMAP results (8 Dec), BrainsWay's FDA clearance and the basketball robot (7 Dec); the rest are from the last 24 hours.",
+  "Evidence: the no-surgery result is one person; the vaccine and drainage findings are in mice (with human cells and tissue); ulefnersen's 73-person Phase 3 data were presented at a symposium; the TMS clearance rests on retrospective company data; the dementia and pokies findings are observational.",
+  "Screenshots are the publishers' public pages as captured on 10 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "STILL IN THERE. ⚡\n\nThe last 24h in transhumanism:\n- Spinal stimulation let 47 of 47 paralysed people move their legs\n- A drug for a rare ALS cut death or major decline by 72%\n- Blank minds can show sleep-like brain waves, even awake\n- Rivian's D2 robotaxi joins Uber from 2028",
+  "alt": "A 3-minute video recap of the last 24 hours in transhumanism (10 Dec 2026): spinal stimulation that let paralysed people move their legs, a check on the AI 2027 forecast, Google's Gemini agent, an open AI model that hacks like Anthropic's Mythos, ChatGPT's new violence safeguards, short activity bursts and dementia, a drug for a rare genetic ALS, young-cell vesicles boosting vaccines in old mice, Parkinson's clumps in the brain's lining, deep TMS for depression with PTSD symptoms, what happens when your mind goes blank, AI-fuelled hacks in Australia, pokies closures and suicides, Rivian's D2 robotaxi, NASA's IMAP at the solar system's edge and a basketball-shooting humanoid, with captions, sources and screenshots of the articles."
+ },
+ "ticker": [
+  "KESSLER'S 47 PARTICIPANTS WERE AGED 20 TO 61, FROM 6 MONTHS TO 38 YEARS AFTER INJURY",
+  "KAON, CO-FOUNDED BY UCSF NEUROSURGEON EDDIE CHANG, LAUNCHED WITH $265M TO BUILD A SPEECH-RESTORING BRAIN IMPLANT",
+  "AN INDEPENDENT TRACKER PUT REAL PROGRESS AT ABOUT 70% OF AI 2027'S 66 TESTABLE PREDICTIONS",
+  "GOOGLE'S GEMINI AGENT CAN USE CLAUDE OPUS 5.5 AND SONNET 5.5 NOW, WITH OPENAI MODELS IN PREVIEW NEXT WEEK",
+  "AISI: NEITHER KIMI K3.1 PRO NOR CLAUDE MYTHOS 5 CRACKED ITS HARDEST CYBER RANGE",
+  "EPOCH AI: GEMINI 4 CARBON GAINED 7.2 OBJECTIVES IN A BOARD GAME AFTER 8 PRACTICE RUNS, 80% OF HUMANS' GAIN",
+  "OPENAI: PARENTS WITH LINKED ACCOUNTS MAY BE TOLD IF A TEEN'S CHAT IS CLOSED OVER VIOLENCE CONCERNS",
+  "BJSM: AS LITTLE AS 13 MINUTES A WEEK OF VIGOROUS BURSTS MAY HELP THE BRAIN, RESEARCHERS SUGGEST",
+  "ULEFNERSEN HALVED NFL, A BLOOD MARKER OF NERVE DAMAGE, IN THE PHASE 3 FUSION TRIAL",
+  "PENN'S YOUNG-CELL VESICLES ALSO HELPED IMMUNE CELLS FROM PEOPLE IN THEIR 80S AND 90S, IN A DISH",
+  "RUBEDO DOSED THE FIRST PATIENT IN A PHASE 2A TRIAL OF ITS TOPICAL SENOTHERAPEUTIC FOR PATTERN HAIR LOSS",
+  "SERENITY MEDICAL WON FDA APPROVAL FOR A PIVOTAL TRIAL OF ITS BRAIN STENT FOR PULSATILE TINNITUS",
+  "BRAINSWAY'S CLEARANCE RESTS ON A LOOK-BACK AT 661 PATIENTS ACROSS 28 US CENTRES",
+  "MIND-BLANKING WAS MORE COMMON WHEN VOLUNTEERS FELT DROWSY",
+  "WOOLWORTHS SHUT ONLINE SHOPPING AFTER HACKERS REACHED A DATABASE OF 14 MILLION CUSTOMER RECORDS",
+  "AUSTRALIA POST SAYS 5 MILLION CUSTOMER RECORDS WERE EXPOSED; NAB WAS HIT BY A DDOS ATTACK",
+  "FROM TODAY, AUSTRALIAN BUSINESSES MUST DISCLOSE CERTAIN AI AND ALGORITHM USE IN THEIR PRIVACY POLICIES",
+  "RIVIAN PLANS 50,000 ROBOTAXIS ON UBER OVER THE COMING DECADES",
+  "RIVIAN'S D2 HIDES ITS LIDAR IN THE ROOF AND GLOWS RGB WHEN IT'S DRIVING ITSELF",
+  "NASA'S IMAP SAYS WE SIT WHERE TWO INTERSTELLAR CLOUDS CONVERGE",
+  "IMAP FOUND THE HELIOSPHERE'S 'RIBBON' IS NARROWER THAN THOUGHT"
+ ],
+ "sources": [
+  "PNAS",
+  "Kessler Foundation",
+  "Medical Xpress",
+  "Neurotrauma Reports",
+  "MIT Technology Review",
+  "The Verge",
+  "Google",
+  "AI Security Institute",
+  "The Guardian",
+  "The Record",
+  "OpenAI",
+  "CNBC",
+  "British Journal of Sports Medicine",
+  "Euronews",
+  "Ionis",
+  "Otsuka",
+  "pharmaphorum",
+  "Nature",
+  "University of Pennsylvania",
+  "The Conversation",
+  "Journal of Experimental Medicine",
+  "University of Auckland",
+  "BrainsWay",
+  "Healio",
+  "Neuroscience News",
+  "Nature Communications",
+  "University of Liège",
+  "Monash University",
+  "Reuters",
+  "The Straits Times",
+  "Health Economics",
+  "University of Manchester",
+  "Rivian",
+  "NASA",
+  "ScienceAlert",
+  "Interesting Engineering",
+  "heise online",
+  "MassDevice",
+  "Longevity.Technology",
+  "BioSpace",
+  "Dynamic Business",
+  "Crypto Briefing"
+ ],
+ "scanned": 2136,
+ "stories": [
+  {
+   "id": "spinal-stimulation-47-of-47",
+   "title": "Spinal stimulation let all 47 people with complete paralysis in one study move their legs on command",
+   "summary": "In a Kessler Foundation study in PNAS, implanted spinal stimulators let every one of 47 people with motor-complete spinal cord injury, aged 20 to 61 and up to 38 years after injury, move their legs voluntarily. A second paper, a case study, saw a 35-year-old man do it with skin electrodes, no surgery. Movement, not walking: lasting benefit is unproven.",
+   "pillar": "intelligence",
+   "evidence": "Peer-reviewed study, 47 people (+1 case study)",
+   "chapter": "STILL IN THERE.",
+   "badge": null,
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-spinal-cord-people-paralysis-legs.html"
+    },
+    {
+     "outlet": "PNAS",
+     "url": "https://doi.org/10.1073/pnas.2617723123"
+    },
+    {
+     "outlet": "Neurotrauma Reports",
+     "url": "https://journals.sagepub.com/doi/10.1177/2689288X261473773"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "ai-2027-roughly-on-track",
+   "title": "The author of the 'AI 2027' superintelligence scenario says it feels 'roughly on track'",
+   "summary": "MIT Technology Review checked the 2025 'AI 2027' scenario and found its numbers on AI revenue, power use, coding and hacking mostly on track, its social effects less so. Lead author Daniel Kokotajlo: 'Unfortunately, it feels roughly on track.' METR estimates AI tools have Anthropic improving its models about twice as fast as in 2024-25.",
+   "pillar": "intelligence",
+   "evidence": "Forecaster's assessment (MIT Tech Review)",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": null,
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "MIT Technology Review",
+     "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
+    },
+    {
+     "outlet": "AI 2027",
+     "url": "https://ai-2027.com/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-2",
+     "key": "041b303e2d",
+     "relation": "early",
+     "note": "METR estimates that with AI tools Anthropic is improving its models about twice as fast as in 2024-25, an estimate that leans heavily on evidence Anthropic supplied."
+    }
+   ]
+  },
+  {
+   "id": "gemini-agent-minis",
+   "title": "Google rolls out its Gemini agent for work, and previews 'Minis' AI teammates",
+   "summary": "Google's Gemini agent works from the cloud across Gmail, Docs, Calendar and connected tools like Slack, and can run Claude Opus 5.5 and Sonnet 5.5 as well as Gemini, with OpenAI models in preview next week. Team 'Minis', agents with set jobs you tag in Chat or Docs, are in preview.",
+   "pillar": "intelligence",
+   "evidence": "Product launch",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": null,
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "The Verge",
+     "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+    },
+    {
+     "outlet": "Google Workspace",
+     "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "kimi-matches-mythos-cyber",
+   "title": "UK testers found an open Chinese AI model hacks test networks as well as Anthropic's Mythos 5",
+   "summary": "The UK AI Security Institute found Moonshot AI's open-weight Kimi K3.1 Pro, which anyone can download and run, broke into a simulated company network with live antivirus in 3 of 10 tries, against 2 of 10 for Claude Mythos 5, and refused none of its hacking tasks. Neither cracked AISI's hardest range.",
+   "pillar": "intelligence",
+   "evidence": "Government evaluation (UK AISI)",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "THIS WEEK",
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "AI Security Institute",
+     "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+    },
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "chatgpt-violence-interventions",
+   "title": "ChatGPT will now warn, end chats or pause accounts when talk keeps turning violent",
+   "summary": "OpenAI, working with the violence-prevention group Moonshot, added in-chat warnings, ending a conversation and a 24-hour account pause for chats showing a persistent, concerning interest in violence, and may notify parents of linked teen accounts. Discussing violence alone isn't a reason to end a chat.",
+   "pillar": "intelligence",
+   "evidence": "Company announcement",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": null,
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/violence-interventions-in-chatgpt/"
+    },
+    {
+     "outlet": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "activity-bursts-dementia",
+   "title": "Five minutes a day of vigorous bursts, like stairs, went with half the dementia risk",
+   "summary": "In UK Biobank adults who did no structured exercise, about 5 minutes a day of 1-2 minute vigorous bursts, like stairs or carrying heavy shopping, was linked to around 50% lower dementia risk over about 7 years, and about 2 minutes a day to 28% lower. An observational link, not proof of cause, in the British Journal of Sports Medicine.",
+   "pillar": "longevity",
+   "evidence": "Observational study (UK Biobank)",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "THIS WEEK",
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-short-incidental-vigorous-physical-substantially.html"
+    },
+    {
+     "outlet": "British Journal of Sports Medicine",
+     "url": "https://doi.org/10.1136/bjsports-2026-111776"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "ulefnersen-fus-als",
+   "title": "An RNA drug for a rare genetic ALS cut the risk of death or major decline by 72% in a Phase 3 trial",
+   "summary": "Ionis and Otsuka's ulefnersen, the first drug designed to target the genetic cause of FUS-ALS, cut the risk of death, permanent ventilation or major decline by 72% against placebo in a 73-person Phase 3 trial, and halved a blood marker of nerve damage. Data presented at a symposium, not yet in a journal; not approved.",
+   "pillar": "longevity",
+   "evidence": "Phase 3 trial, 73 people (symposium data)",
+   "chapter": "SUPER LONGEVITY",
+   "badge": null,
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "Ionis (Business Wire)",
+     "url": "https://www.financialcontent.com/article/bizwire-2026-12-9-ionis-presents-positive-phase-3-data-for-ulefnersen-in-fus-als-at-the-international-symposium-on-alsmnd"
+    },
+    {
+     "outlet": "pharmaphorum",
+     "url": "https://pharmaphorum.com/news/ionisotsuka-drug-rare-form-als-aces-phase-3-trial"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "young-vesicles-old-mice-vaccines",
+   "title": "Bubbles from young immune cells boosted vaccines in old mice",
+   "summary": "Penn engineers report in Nature that vesicles, tiny particles released by young immune cells, improved old mice's response to an experimental mRNA COVID-19 vaccine; with an mRNA melanoma vaccine, 7 of 12 aged mice cleared their tumours. They also helped immune cells from people in their 80s and 90s, in a dish. Not tested in people.",
+   "pillar": "longevity",
+   "evidence": "Mouse study (plus human cells in a dish)",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "IN MICE",
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-approach-aging-people-vaccines.html"
+    },
+    {
+     "outlet": "Nature",
+     "url": "https://www.nature.com/articles/s41586-026-11131-0"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "parkinsons-clumps-brain-lining",
+   "title": "Parkinson's protein clumps turned up in the brain's lining, a possible new drug target",
+   "summary": "University of Auckland researchers found alpha-synuclein clumps in the meninges, the layers around the brain, in donated tissue from 7 people with severe Parkinson's but not in 7 without. In mice the clumps made the brain's waste drain twice as slowly. A small study; drugs may reach the lining more easily than the brain.",
+   "pillar": "longevity",
+   "evidence": "Tissue from 14 people, plus mice",
+   "chapter": "SUPER LONGEVITY",
+   "badge": null,
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "The Conversation",
+     "url": "https://theconversation.com/discovery-of-toxic-buildup-outside-the-brain-opens-new-path-for-treatment-of-parkinsons-297479"
+    },
+    {
+     "outlet": "Journal of Experimental Medicine",
+     "url": "https://rupress.org/jem/article/223/11/e20251245/283091/Cerebrospinal-fluid-and-dural-accumulation-of"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "deep-tms-depression-ptsd",
+   "title": "The FDA cleared BrainsWay's magnetic brain stimulation for depression with PTSD symptoms",
+   "summary": "BrainsWay's Deep TMS, magnetic pulses through a helmet with no surgery, is now FDA-cleared for adults 22 and over with major depression and PTSD symptoms whom antidepressants haven't helped enough. In the company's look-back at 424 patients, 76% had meaningful depression relief at 6 weeks; retrospective data, not a randomised trial.",
+   "pillar": "wellbeing",
+   "evidence": "FDA clearance (retrospective company data)",
+   "chapter": "SUPER WELLBEING",
+   "badge": "THIS WEEK",
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "Healio",
+     "url": "https://www.healio.com/news/psychiatry/20261209/deep-tms-approved-for-comorbid-ptsd-major-depressive-disorder"
+    },
+    {
+     "outlet": "BrainsWay (GlobeNewswire)",
+     "url": "https://www.manilatimes.net/2026/12/07/tmt-newswire/globenewswire/brainsway-announces-fda-clearance-expanding-deep-tms-indications-to-treat-major-depression-and-comorbid-ptsd-symptoms/2485061"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "mind-blanking-sleep-waves",
+   "title": "When your mind goes blank, your brain can show sleep-like waves, even wide awake",
+   "summary": "Scanning 38 volunteers with fMRI and EEG at once, a team from the University of Liège, Paris Brain Institute and Monash University found blank-mind moments come from different brain states: more often when drowsy, but also when alert, with sleep-like slow waves. Basic science, in Nature Communications.",
+   "pillar": "wellbeing",
+   "evidence": "Peer-reviewed study, 38 people",
+   "chapter": "SUPER WELLBEING",
+   "badge": null,
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "Neuroscience News",
+     "url": "https://neurosciencenews.com/mind-blanking-consciousness-neuroscience-32469/"
+    },
+    {
+     "outlet": "Nature Communications",
+     "url": "https://dx.doi.org/10.1038/s41467-026-79783-0"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "australia-ai-hacks-31-minutes",
+   "title": "With AI, some hackers now exploit a flaw in 31 minutes, Australia's home affairs minister says",
+   "summary": "As hacks hit Woolworths, Australia Post and NAB this week, Home Affairs Minister Tony Burke blamed a global rise in AI-enabled hacking: the time to find and exploit a vulnerability fell from 2.5 years to 10 hours by early 2026, and he's been briefed on cases taking 31 minutes.",
+   "pillar": "intelligence",
+   "evidence": "Minister's statement",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "The Straits Times",
+     "url": "https://www.straitstimes.com/asia/australianz/australian-bank-confirms-cyberattack-as-supermarkets-also-fight-hack"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "pokies-closures-fewer-suicides",
+   "title": "Closing one pokies venue was linked to about 10% fewer suicides nearby",
+   "summary": "A Health Economics study of Victoria and Queensland, 2001 to 2018, linked removing one electronic gaming machine venue from a 2 km neighbourhood with 9.8% fewer suicides a year there. Observational: a link, not proof of cause. Need support? Lifeline: 13 11 14.",
+   "pillar": "wellbeing",
+   "evidence": "Observational study (2001-2018 data)",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-gambling-venues-linked-suicides.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "rivian-d2-robotaxi",
+   "title": "Rivian unveiled the D2, a robotaxi with no driver, for Uber from 2028",
+   "summary": "Rivian's D2 is a purpose-built robotaxi version of its R2 SUV, with lidar built into the roof. Rivian plans 10,000 on Uber in a first phase starting in San Francisco and Miami in 2028, and 50,000 over the coming decades. A plan for now: none carry riders yet.",
+   "pillar": "frontier",
+   "evidence": "Company announcement",
+   "chapter": "THE FRONTIER",
+   "badge": null,
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "The Verge",
+     "url": "https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "imap-solar-system-edge",
+   "title": "NASA's IMAP probe spotted a wispy filament at the solar system's edge",
+   "summary": "In its first six months, NASA's Interstellar Mapping and Acceleration Probe found a 'filament' suggesting the edge of the heliosphere, the Sun's bubble that shields us from cosmic radiation, is scalloped, perhaps by giant swirls in the solar wind. It also placed us where two interstellar clouds meet.",
+   "pillar": "frontier",
+   "evidence": "Early mission results (NASA)",
+   "chapter": "THE FRONTIER",
+   "badge": "THIS WEEK",
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "NASA",
+     "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/"
+    },
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/a-nasa-probe-has-detected-a-mysterious-structure-at-the-edge-of-the-solar-system"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "anyshot-humanoid-50-baskets",
+   "title": "A humanoid robot in Hong Kong sank 50 basketball shots in a row",
+   "summary": "AnyShot, a shooting system from researchers at the Hong Kong University of Science and Technology, let a Unitree G1 humanoid sink 50 consecutive shots from different spots without a miss. A research demo for now.",
+   "pillar": "frontier",
+   "evidence": "Research demo",
+   "chapter": "THE FRONTIER",
+   "badge": "THIS WEEK",
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "heise online",
+     "url": "https://www.heise.de/en/news/Basketball-Humanoid-robots-make-50-shots-in-a-row-11553212.html"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "It's Thursday, December 10, and this is the Transhuman Daily."
+  },
+  {
+   "s": 6.56,
+   "t": "Here's your day in transhumanism, in 3 minutes flat."
+  },
+  {
+   "s": 15.0,
+   "t": "Still in there. With spinal stimulation, all 47 people in one paralysis study moved their legs on command."
+  },
+  {
+   "s": 22.5,
+   "t": "Another man did it with skin electrodes, no surgery, 13 years after his injury."
+  },
+  {
+   "s": 31.88,
+   "t": "The author of the 'AI 2027' superintelligence forecast says it feels, unfortunately, roughly on track."
+  },
+  {
+   "s": 38.91,
+   "t": "Google's rolling out its Gemini agent for work, and testing 'Minis', AI teammates you tag in chats."
+  },
+  {
+   "s": 45.94,
+   "t": "Britain's AI Security Institute found an open Chinese model now hacks test networks like Anthropic's Mythos."
+  },
+  {
+   "s": 52.97,
+   "t": "And ChatGPT will now warn, end chats or pause accounts for a day when talk keeps turning violent."
+  },
+  {
+   "s": 60.0,
+   "t": "Longevity now. Five minutes a day of vigorous bursts, like stairs, went with half the dementia risk."
+  },
+  {
+   "s": 67.5,
+   "t": "A drug for a rare genetic ALS cut the risk of death or serious decline by 72%."
+  },
+  {
+   "s": 75.0,
+   "t": "In old mice, bubbles from young immune cells boosted vaccines: tumours cleared in 7 of 12."
+  },
+  {
+   "s": 82.5,
+   "t": "Across the Tasman, Parkinson's clumps turned up in the brain's lining; in mice, they halved its drainage."
+  },
+  {
+   "s": 90.0,
+   "t": "Wellbeing now."
+  },
+  {
+   "s": 90.93,
+   "t": "The FDA cleared BrainsWay's magnetic brain stimulation for depression with PTSD symptoms."
+  },
+  {
+   "s": 97.5,
+   "t": "And when your mind goes blank?"
+  },
+  {
+   "s": 99.61,
+   "t": "Scans of 38 people found sleep-like waves, even when wide awake."
+  },
+  {
+   "s": 105.0,
+   "t": "Now, the catch. With AI, some hackers now exploit a flaw in 31 minutes, an Australian minister says."
+  },
+  {
+   "s": 112.5,
+   "t": "And closing one pokies venue was linked to about 10% fewer suicides nearby, in Victoria and Queensland."
+  },
+  {
+   "s": 121.88,
+   "t": "On the frontier, Rivian unveiled the D2, a robotaxi with no driver, for Uber from 2028."
+  },
+  {
+   "s": 128.91,
+   "t": "NASA's IMAP probe spotted a wispy filament at the solar system's edge, perhaps giant solar-wind swirls."
+  },
+  {
+   "s": 135.94,
+   "t": "And in Hong Kong, a humanoid robot sank 50 basketball shots in a row, without a miss."
+  },
+  {
+   "s": 142.97,
+   "t": "From paralysed legs to ageing immune systems, the potential's still in there. Let's switch it on."
+  },
+  {
+   "s": 150.0,
+   "t": "Zoom out, and the line only goes up."
+  },
+  {
+   "s": 153.75,
+   "t": "And the future keeps arriving ahead of schedule."
+  },
+  {
+   "s": 157.5,
+   "t": "One day, all of this. Tomorrow, probably more."
+  },
+  {
+   "s": 165.0,
+   "t": "You've been watching the Transhuman Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Live long. See you tomorrow."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-10/The-Transhuman-Daily_2026-12-10.mp4",
+  "mb": 55.4,
+  "bytes": 55391415,
+  "seconds": 180.01
+ },
+ "links": {}
+}

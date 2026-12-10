@@ -1,13 +1,48 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-09T00:36:28+00:00",
- "latest": "2026-12-09",
+ "updated": "2026-12-10T02:38:47+00:00",
+ "latest": "2026-12-10",
  "site": "https://peterxing.com/",
  "section": "https://peterxing.com/#/transhuman",
  "share": "https://peterxing.com/daily/transhuman",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2026-12-10",
+   "ep": 39,
+   "hook": "STILL IN THERE.",
+   "day": "Thursday 10 December 2026",
+   "tldr": "Still in there: spinal stimulation got paralysed legs moving, an RNA drug slowed a rare ALS and young-cell bubbles boosted vaccines in old mice.",
+   "stories": 16,
+   "forecasts": 1,
+   "links": {
+    "supports": 0,
+    "early": 1,
+    "challenges": 0
+   },
+   "pillars": {
+    "longevity": 4,
+    "wellbeing": 3,
+    "intelligence": 6,
+    "frontier": 3
+   },
+   "titles": [
+    "Spinal stimulation let all 47 people with complete paralysis in one study move their legs on command",
+    "The author of the 'AI 2027' superintelligence scenario says it feels 'roughly on track'",
+    "Google rolls out its Gemini agent for work, and previews 'Minis' AI teammates"
+   ],
+   "cover": "daily/th/media/2026-12-10/cover.webp",
+   "thumb": "daily/th/media/2026-12-10/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/th/media/2026-12-10/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-10/The-Transhuman-Daily_2026-12-10.mp4",
+    "mb": 55.4,
+    "bytes": 55391415,
+    "seconds": 180.01
+   }
+  },
   {
    "date": "2026-12-09",
    "ep": 38,
@@ -105,7 +140,7 @@
    "cover": "daily/th/media/2026-12-07/cover.webp",
    "thumb": "daily/th/media/2026-12-07/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/th/media/2026-12-07/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-07/The-Transhuman-Daily_2026-12-07.mp4",
     "mb": 55.4,
