@@ -1,0 +1,561 @@
+{
+ "show": "The Transhuman Daily",
+ "date": "2026-12-11",
+ "ep": 40,
+ "hook": "IN THE FOOTHILLS.",
+ "day": "Friday 11 December 2026",
+ "note": "LONGEVITY · WELLBEING · INTELLIGENCE · FRIDAY 11 DECEMBER 2026",
+ "tldr": "In the foothills: an Anthropic paper's authors guess superhuman AI is likelier than not by 2028, Australians live a little longer and calmer CAR-T cells cleared plaques in mice.",
+ "chapters": [
+  "IN THE FOOTHILLS.",
+  "SUPER INTELLIGENCE",
+  "SUPER LONGEVITY",
+  "SUPER WELLBEING",
+  "THE CATCH",
+  "THE FRONTIER"
+ ],
+ "window": "Window: the 24 hours to 10:57 AEDT, Fri 11 Dec 2026, plus four from earlier this week.",
+ "notes": [
+  "This week: the CAR-T and attention studies (7 Dec), the bionic-hand magnets (8 Dec) and the electron-photon entanglement (9 Dec); the rest are from the last 24 hours.",
+  "Evidence: the 2028 view is a working paper's authors' subjective guess; OpenAI's and DeepMind's results are their own, not yet peer reviewed; the CAR-T and bone results are in mice; the cravings study is a 22-person pilot; the exomoons are candidates; the bionic hand was tested in one person.",
+  "Screenshots are the publishers' public pages as captured on 11 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "IN THE FOOTHILLS. ⛰️\n\nThe last 24h in transhumanism:\n- Anthropic paper's authors: >50% odds of superhuman AI by 2028\n- Australians' life expectancy up again: 85.3 F, 81.3 M\n- Calmer CAR-T cells cleared ~90% of plaques in mice\n- Webb spots 3 possible moons around a young planet",
+  "alt": "A 3-minute video recap of the last 24 hours in transhumanism (11 Dec 2026): an Anthropic paper on superhuman AI by 2028, TIME's Person of the Year, OpenAI's AI-run cryo-EM analysis, DeepMind's AlphaFold Kinome, Claude Duet, attention's hexagonal rhythm, Australia's rising life expectancy, CAR-T cells clearing plaques in mice, the immortal jellyfish, bone rebuilt in old mice, 3,000 years of sleep history, brain stimulation and food cravings, a failed tau antibody, cannabis versus placebo for stress, three candidate exomoons, magnets that let an amputee feel a bionic hand and electron-photon entanglement, with captions, sources and screenshots of the articles."
+ },
+ "ticker": [
+  "ANTHROPIC PAPER: AI MAY NOW BE DOUBLING ANTHROPIC'S OVERALL RATE OF CAPABILITIES PROGRESS",
+  "THE PAPER'S 219 SCENARIOS ARE A PARAMETER GRID, NOT PROBABILITIES, ITS AUTHORS STRESS",
+  "TIME: AMODEI IS AN OPTIMIST WHO BELIEVES AI COULD CURE MOST DISEASES WITHIN A DECADE",
+  "TIME: AMODEI ONCE PUT THE RISK OF AI CAUSING HUMAN EXTINCTION AT 25%",
+  "OPENAI'S CRYOANALYSISBENCH, BUILT WITH LIGO BIOSCIENCES, HAS 100 CRYO-EM TASKS",
+  "ALPHAFOLD KINOME RANKS A KNOWN KINASE IN ITS TOP 12 OF 372, VS TOP 33 FOR LAB PEPTIDE SCREENS",
+  "CLAUDE DUET STILL ASKS BEFORE PAYMENTS OR DELETIONS, AND ISN'T YET IN THE EEA, UK OR SWITZERLAND",
+  "THE BONN ATTENTION STUDY: 20 ADULTS, 3,000 TRIALS EACH",
+  "THE ACT HAS AUSTRALIA'S HIGHEST LIFE EXPECTANCY: 82.4 FOR MALES, 86.2 FOR FEMALES",
+  "IN 1976, AUSTRALIAN LIFE EXPECTANCY WAS 69.4 FOR MALES AND 76.4 FOR FEMALES",
+  "ABS: COVID-19 DEATHS FELL FROM ABOUT 5,000 IN 2023 TO JUST UNDER 2,000 IN 2025",
+  "UCSF AND GLADSTONE'S '4X3' CAR-T CELLS STAYED IN MOUSE BRAINS FOR MONTHS",
+  "THE IMMORTAL JELLYFISH HAS MORE RAS GENES THAN ANY OTHER ANIMAL STUDIED SO FAR",
+  "PENN: AI READ 400,000+ REDDIT POSTS ON GLP-1 DRUGS; NEARLY 4% OF USERS REPORTED MENSTRUAL CHANGES",
+  "UNC MAPPED THE BRAIN'S 'DIMMER SWITCH' RECEPTORS, LINKED TO DEPRESSION AND SCHIZOPHRENIA, IN MOUSE BRAIN TISSUE",
+  "PLINY THE ELDER'S SLEEP AID: A CUCKOO WRAPPED IN HARE'S FUR, FASTENED TO THE FOREHEAD",
+  "THE CRAVINGS PILOT: 11 WOMEN GOT ACTIVE STIMULATION, 11 GOT A SHAM",
+  "VOYAGER NOW PINS ITS TAU HOPES ON VY1706, A ONE-TIME GENE THERAPY",
+  "IN THE CANNABIS TRIAL, ACTIVE DOSES BRIEFLY LOWERED CORTISOL BUT RAISED HEART RATE AT THE HIGH DOSE",
+  "STORM 58'S THREE CANDIDATE MOONS WOULD ORBIT EVERY 0.8, 1.5 AND 3 DAYS",
+  "NO CONFIRMED MOON HAS YET BEEN FOUND AMONG NEARLY 6,500 CONFIRMED EXOPLANETS",
+  "THE MAGNET IMPLANT WAS BUILT TO LAST SIX WEEKS; THE TEAM NOW WANTS A PERMANENT ONE",
+  "THE FDA GAVE TIRABRUTINIB ACCELERATED APPROVAL ON 3 DEC FOR RELAPSED BRAIN LYMPHOMA"
+ ],
+ "sources": [
+  "Anthropic",
+  "TestingCatalog",
+  "Crypto Briefing",
+  "TIME",
+  "CNET",
+  "Forbes Australia",
+  "Reuters",
+  "OpenAI",
+  "Google DeepMind",
+  "EMBL-EBI",
+  "iClarified",
+  "9to5Mac",
+  "University Hospital Bonn",
+  "JNeurosci",
+  "EurekAlert",
+  "ScienceAlert",
+  "Australian Bureau of Statistics",
+  "Cell",
+  "UC San Francisco",
+  "Gladstone Institutes",
+  "Neuroscience News",
+  "Phys.org",
+  "Gizmodo",
+  "Bone Research",
+  "UC San Diego",
+  "Medical Xpress",
+  "University of Cambridge",
+  "ScienceDaily",
+  "Physiology & Behavior",
+  "FAPESP",
+  "Voyager Therapeutics",
+  "GlobeNewswire",
+  "Neuropsychopharmacology",
+  "PsyPost",
+  "Washington State University",
+  "Center for Astrophysics | Harvard & Smithsonian",
+  "The Astrophysical Journal Letters",
+  "Science Advances",
+  "Sant'Anna School of Advanced Studies",
+  "Cleveland Clinic",
+  "Nature Physics",
+  "Max Planck Institute for Multidisciplinary Sciences",
+  "Nature Health",
+  "University of Pennsylvania"
+ ],
+ "scanned": 2179,
+ "stories": [
+  {
+   "id": "superhuman-ai-by-2028",
+   "title": "An Anthropic working paper's authors guess better-than-even odds of superhuman AI by end-2028",
+   "summary": "An Anthropic Institute working paper's authors guess, absent further pacing, better than even odds that by end-2028 AI is vastly more capable than the best humans at most cognitive tasks; the post names upsides in medicine and mental health, and risks like cyberattacks. A subjective guess in a working paper, not peer reviewed.",
+   "pillar": "intelligence",
+   "evidence": "Working paper, not peer reviewed",
+   "chapter": "IN THE FOOTHILLS.",
+   "badge": "PREPRINT",
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "Anthropic",
+     "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
+    },
+    {
+     "outlet": "TestingCatalog",
+     "url": "https://www.testingcatalog.com/anthropic-paper-names-unreleased-model-7-at-186-aeci/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-2",
+     "key": "041b303e2d",
+     "relation": "early",
+     "note": "The paper's latest estimates suggest AI may now be doubling Anthropic's overall rate of capabilities progress, a company figure in a working paper that isn't peer reviewed."
+    },
+    {
+     "id": "2028-5",
+     "key": "ce72d639ae",
+     "relation": "early",
+     "note": "Its authors' subjective guess is a better than even chance that, absent further pacing, AI is vastly more capable than the best humans at most cognitive tasks by end-2028."
+    }
+   ]
+  },
+  {
+   "id": "amodei-person-of-the-year",
+   "title": "TIME names Anthropic CEO Dario Amodei its 2026 Person of the Year",
+   "summary": "TIME picked Dario Amodei, 43, co-founder and CEO of Claude maker Anthropic, a company created less than six years ago. TIME calls him an optimist who believes AI could cure most diseases within a decade, though he once put the risk of AI causing human extinction at 25%. Recognition, not a technical result.",
+   "pillar": "intelligence",
+   "evidence": "Magazine recognition",
+   "chapter": "IN THE FOOTHILLS.",
+   "badge": null,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "TIME",
+     "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/"
+    },
+    {
+     "outlet": "CNET",
+     "url": "https://www.cnet.com/tech/services-and-software/time-person-of-the-year-2026-dario-amodei/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "astra-cryo-em",
+   "title": "OpenAI's GPT-6.2 Astra turned raw cryo-EM data into molecular structures, at times matching experts",
+   "summary": "On CryoAnalysisBench, 100 tasks built with Ligo Biosciences, GPT-6.2 Astra turned raw microscope movies into density maps and atomic models, approaching or matching experts without specialised software; some analyses took hours, work that can take weeks. Structures like these guide drug design. OpenAI's own benchmark, a preprint.",
+   "pillar": "intelligence",
+   "evidence": "Company benchmark, preprint",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "PREPRINT",
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "alphafold-kinome",
+   "title": "Google DeepMind's AlphaFold Kinome maps how kinases switch proteins on and off: 150M+ predictions",
+   "summary": "Built on AlphaFold 3 with EMBL-EBI, it predicts which kinase tags which protein site, the cell's wiring: 150 million+ predictions across humans and five model organisms, free in the AlphaFold Database. For 95%+ of known sites, scientists don't know which kinase flips the switch; it could help decode diseases like cancer. Not yet peer reviewed.",
+   "pillar": "intelligence",
+   "evidence": "Company model, not yet peer reviewed",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "PREPRINT",
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "Google DeepMind",
+     "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "claude-duet-waitlist",
+   "title": "Anthropic drops the waitlist for Claude Duet, its work agent, in 150+ countries",
+   "summary": "Out of research preview for Claude Pro, Max, Ultra and Team subscribers, Duet checks connected email and calendars, sends a morning brief and drafts replies and decks on its own cloud computer, asking before routine work about a third less often. It still asks before payments or deletions; not yet in the EEA, UK or Switzerland.",
+   "pillar": "intelligence",
+   "evidence": "Product launch",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": null,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "Claude",
+     "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+    },
+    {
+     "outlet": "iClarified",
+     "url": "https://www.iclarified.com/104319/anthropic-drops-claude-duet-waitlist-expands-access-to-over-150-countries"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "attention-hexagon-rhythm",
+   "title": "Attention isn't a steady spotlight: it pulses 4-5 times a second along a hexagon-like pattern",
+   "summary": "In a University Hospital Bonn study in JNeurosci, 20 adults each did 3,000 reaction-time trials, and their reaction times rose and fell about 4-5 times a second, more strongly along six directions 60 degrees apart, like the brain's navigation grid. A small lab study of how we pay attention.",
+   "pillar": "intelligence",
+   "evidence": "Lab study, 20 people",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "THIS WEEK",
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "EurekAlert",
+     "url": "https://www.eurekalert.org/news-releases/1154825"
+    },
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/your-attention-flickers-5-times-per-second-in-a-weird-hexagon-pattern-study-finds"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "australian-life-expectancy",
+   "title": "Australians are living a little longer: life expectancy rises to 85.3 for women and 81.3 for men",
+   "summary": "The ABS says life expectancy at birth for 2023-2025 rose 0.2 years, to 81.3 for males and 85.3 for females, highest in the ACT and lowest in the NT. Over the past decade it's up 0.9 years for males and 0.8 for females, and 2025 mortality is back to pre-pandemic trends. Official statistics.",
+   "pillar": "longevity",
+   "evidence": "Official statistics (ABS)",
+   "chapter": "SUPER LONGEVITY",
+   "badge": null,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "Australian Bureau of Statistics",
+     "url": "https://www.abs.gov.au/statistics/people/population/life-expectancy/latest-release"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "car-t-clears-plaques-mice",
+   "title": "Calmer CAR-T cells crossed into the brain and cleared nearly 90% of amyloid plaques in Alzheimer's mice",
+   "summary": "UCSF and Gladstone Institutes researchers toned down CAR-T cells so they don't attack; after one IV injection they crossed the blood-brain barrier, stayed for months, and prompted the brain's own clean-up cells to clear nearly 90% of plaques within weeks, improving memory without brain inflammation. In mice only, published this week in Cell.",
+   "pillar": "longevity",
+   "evidence": "Mouse study",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "IN MICE",
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "Neuroscience News",
+     "url": "https://neurosciencenews.com/car-t-bbb-alzhimers-plaques-32473/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "immortal-jellyfish-reverse",
+   "title": "The 'immortal jellyfish' reverses its life cycle through new cell states, and pathway tweaks can trigger it",
+   "summary": "In Cell, lead author Evgeny Rogaev and colleagues found Turritopsis dohrnii turns from an adult back into a juvenile polyp through cell states never described before; tweaking key signalling pathways and the epigenome can trigger it, and the FoxO longevity pathway switches on. Basic biology in jellyfish, not a treatment.",
+   "pillar": "longevity",
+   "evidence": "Jellyfish study",
+   "chapter": "SUPER LONGEVITY",
+   "badge": null,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "Gizmodo",
+     "url": "https://gizmodo.com/this-jellyfish-is-basically-immortal-scientists-finally-know-how-it-works-2000851316"
+    },
+    {
+     "outlet": "Phys.org",
+     "url": "https://phys.org/news/2026-12-unraveling-anti-aging-secrets-immortal.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "nitric-oxide-bone-old-mice",
+   "title": "A nitric oxide compound rebuilt bone in old mice: over 50% more spongy thigh bone in three months",
+   "summary": "UC San Diego researchers gave nitrosyl-cobinamide, which releases nitric oxide, to 22-month-old mice, roughly 70 in human years. After three months treated males had over 50% more spongy thigh bone than untreated mice, and stronger bones with fewer signs of cell ageing. A mouse study in Bone Research; untested in people.",
+   "pillar": "longevity",
+   "evidence": "Mouse study",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "IN MICE",
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "Bone Research",
+     "url": "https://www.nature.com/articles/s41413-026-00586-6"
+    },
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-compound-bone-health-older-mice.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "history-of-sleep",
+   "title": "A 3,000-year history of sleep finds people never just slept 'naturally'",
+   "summary": "A six-volume cultural history of sleep and dreaming by 56 scholars across 3,000 years, co-edited by Cambridge's Brigitte Steger, traces remedies from Pliny's cuckoo in hare's fur to opium and laudanum. As Steger puts it, people have never just 'naturally' gone to sleep: sleepless nights are nothing new. A history, not a clinical study.",
+   "pillar": "wellbeing",
+   "evidence": "Cultural history (six volumes)",
+   "chapter": "SUPER WELLBEING",
+   "badge": null,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "brain-stimulation-cravings",
+   "title": "Five days of gentle brain stimulation plus nutrition classes cut food cravings for six months in a pilot",
+   "summary": "In a University of São Paulo pilot, 22 women aged 20-40 with obesity got nutrition classes plus either a weak 2 mA current over the prefrontal cortex, three 20-minute sessions a day for five days, or a sham. Active stimulation cut food cravings right after and through six months, but weight didn't change. Pilot trial, 22 people.",
+   "pillar": "wellbeing",
+   "evidence": "Pilot trial, 22 women",
+   "chapter": "SUPER WELLBEING",
+   "badge": "EARLY TRIAL",
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-brain-combined-nutrition-food-cravings.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "voyager-tau-antibody-dropped",
+   "title": "Voyager drops its anti-tau Alzheimer's antibody after it failed to slow tau build-up on brain scans",
+   "summary": "In a placebo-controlled trial in 56 people with early Alzheimer's, VY7523 was safe and cut tau in spinal fluid by more than 70%, but didn't slow tau accumulation on PET scans, so Voyager discontinued it and turns to VY1706, a one-time gene therapy to lower tau production. Early-stage company topline data.",
+   "pillar": "longevity",
+   "evidence": "Early trial, 56 people (company data)",
+   "chapter": "THE CATCH",
+   "badge": "EARLY TRIAL",
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "Voyager Therapeutics (GlobeNewswire)",
+     "url": "https://www.manilatimes.net/2026/12/10/tmt-newswire/globenewswire/voyager-reports-topline-data-from-vy7523-multiple-ascending-dose-trial-in-alzheimers-disease/2487654"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "cannabis-stress-placebo",
+   "title": "Vaping cannabis eased stress no more than a placebo in 120 regular users",
+   "summary": "In a randomised, double-blind Washington State University trial, 120 healthy adults who use cannabis at least weekly vaped a placebo, 20 mg or 40 mg of THC; perceived stress fell no more than with the placebo, though active doses briefly lowered cortisol. Expectation may do much of the calming. Stress was a secondary measure, at rest.",
+   "pillar": "wellbeing",
+   "evidence": "Randomised trial, 120 people",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "PsyPost",
+     "url": "https://www.psypost.org/expectations-may-play-a-bigger-role-in-cannabis-stress-relief-than-thc-itself-study-suggests/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "three-candidate-exomoons",
+   "title": "Webb spots three candidate moons around a young giant planet in the Orion Nebula",
+   "summary": "Around STORM 58, about eight times Jupiter's mass and roughly a million years old, 1,500 light-years away, astronomers found three candidate moons puffed up to about three, five and seven times Earth's size. No exomoon has yet been confirmed among nearly 6,500 confirmed exoplanets. Candidates only, in The Astrophysical Journal Letters.",
+   "pillar": "frontier",
+   "evidence": "Candidate moons, peer reviewed",
+   "chapter": "THE FRONTIER",
+   "badge": null,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "Center for Astrophysics | Harvard & Smithsonian",
+     "url": "https://www.cfa.harvard.edu/news/star-nursery-close-earth-signs-three-newborn-moons"
+    },
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/huge-discovery-could-be-the-first-moons-ever-seen-outside-our-solar-system"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "magnets-bionic-hand-feel",
+   "title": "Magnets implanted in forearm muscles let an amputee feel a bionic hand open and close",
+   "summary": "Sant'Anna School of Advanced Studies researchers implanted small magnets in one amputee's remaining forearm muscles; vibrating them recreated the sense of a Mia bionic hand opening and closing, without touching the skin. Results matched Cleveland Clinic's different system; a permanent implant is next. One person, six weeks, in Science Advances.",
+   "pillar": "frontier",
+   "evidence": "One person, six weeks",
+   "chapter": "THE FRONTIER",
+   "badge": "THIS WEEK",
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261208005152.htm"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "electron-photon-entanglement",
+   "title": "Physicists entangled a single free electron with the photon it emitted, a first",
+   "summary": "Inside an electron microscope, Max Planck and Göttingen physicists sent electrons past a metal-coated prism on two paths at once, entangled one free electron with the photon it emitted and measured the link directly, a first. It could one day help microscopes see fragile samples with less damage. Lab physics, in Nature Physics.",
+   "pillar": "frontier",
+   "evidence": "Lab physics, peer reviewed",
+   "chapter": "THE FRONTIER",
+   "badge": "THIS WEEK",
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/world-first-quantum-entanglement-achieved-between-a-free-electron-and-a-photon"
+    },
+    {
+     "outlet": "Max Planck Institute for Multidisciplinary Sciences",
+     "url": "https://www.mpinat.mpg.de/5383807/pr_2622"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "This is the Transhuman Daily, for Friday, December 11."
+  },
+  {
+   "s": 6.56,
+   "t": "Here's what happened in transhumanism in the last 24 hours."
+  },
+  {
+   "s": 15.0,
+   "t": "In the foothills."
+  },
+  {
+   "s": 16.21,
+   "t": "An Anthropic paper's authors guess better-than-even odds of superhuman AI by 2028."
+  },
+  {
+   "s": 22.5,
+   "t": "And TIME named Anthropic's boss, Dario Amodei, its Person of the Year."
+  },
+  {
+   "s": 31.88,
+   "t": "OpenAI's Astra model turned raw microscope movies into molecule maps, at times matching human experts."
+  },
+  {
+   "s": 38.91,
+   "t": "DeepMind's new AlphaFold maps how cells flip proteins on and off: 150 million predictions."
+  },
+  {
+   "s": 45.94,
+   "t": "Anthropic's work agent, Claude Duet, dropped its waitlist in over 150 countries."
+  },
+  {
+   "s": 52.97,
+   "t": "And attention isn't a steady spotlight: it pulses four or five times a second, in a hexagon pattern."
+  },
+  {
+   "s": 60.0,
+   "t": "Longevity now."
+  },
+  {
+   "s": 61.06,
+   "t": "Australians are living a little longer: about 85 years for women, 81 for men."
+  },
+  {
+   "s": 67.5,
+   "t": "In Alzheimer's mice, calmer engineered immune cells slipped into the brain and cleared nearly 90% of plaques."
+  },
+  {
+   "s": 75.0,
+   "t": "The 'immortal' jellyfish can turn back into its young form, and scientists found switches that trigger it."
+  },
+  {
+   "s": 82.5,
+   "t": "And in old mice, a nitric oxide compound built up bone: over 50% more in three months."
+  },
+  {
+   "s": 90.0,
+   "t": "Wellbeing now. Can't sleep?"
+  },
+  {
+   "s": 92.0,
+   "t": "A 3,000-year history of bedtimes says nobody ever slept 'naturally'."
+  },
+  {
+   "s": 97.5,
+   "t": "And in a small Brazilian trial, five days of gentle brain stimulation cut food cravings for six months."
+  },
+  {
+   "s": 105.0,
+   "t": "Now, the catch."
+  },
+  {
+   "s": 105.96,
+   "t": "Voyager dropped an Alzheimer's drug that cut tau in spinal fluid but didn't slow brain build-up."
+  },
+  {
+   "s": 112.5,
+   "t": "And for 120 regular users, vaping cannabis eased stress no better than a placebo."
+  },
+  {
+   "s": 121.88,
+   "t": "On the frontier, the Webb telescope spotted three possible moons circling one young giant planet in Orion."
+  },
+  {
+   "s": 128.91,
+   "t": "In Italy, magnets implanted in one amputee's forearm let them feel a robot hand open and shut."
+  },
+  {
+   "s": 135.94,
+   "t": "And in Germany, physicists entangled a single electron with the flash of light it gave off, a first."
+  },
+  {
+   "s": 142.97,
+   "t": "From smarter machines to longer lives, we're only in the foothills. Let's keep climbing."
+  },
+  {
+   "s": 150.0,
+   "t": "Day after day, the curve keeps bending upward."
+  },
+  {
+   "s": 153.75,
+   "t": "Check the board: the future is running early."
+  },
+  {
+   "s": 157.5,
+   "t": "That was 24 hours. Tomorrow will be faster."
+  },
+  {
+   "s": 165.0,
+   "t": "This has been the Transhuman Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Stay curious. See you tomorrow."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-11/The-Transhuman-Daily_2026-12-11.mp4",
+  "mb": 53.1,
+  "bytes": 53131203,
+  "seconds": 180.01
+ },
+ "links": {}
+}

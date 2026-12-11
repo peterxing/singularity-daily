@@ -1,13 +1,48 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-10T02:38:47+00:00",
- "latest": "2026-12-10",
+ "updated": "2026-12-11T08:39:39+00:00",
+ "latest": "2026-12-11",
  "site": "https://peterxing.com/",
  "section": "https://peterxing.com/#/transhuman",
  "share": "https://peterxing.com/daily/transhuman",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2026-12-11",
+   "ep": 40,
+   "hook": "IN THE FOOTHILLS.",
+   "day": "Friday 11 December 2026",
+   "tldr": "In the foothills: an Anthropic paper's authors guess superhuman AI is likelier than not by 2028, Australians live a little longer and calmer CAR-T cells cleared plaques in mice.",
+   "stories": 17,
+   "forecasts": 2,
+   "links": {
+    "supports": 0,
+    "early": 2,
+    "challenges": 0
+   },
+   "pillars": {
+    "longevity": 5,
+    "wellbeing": 3,
+    "intelligence": 6,
+    "frontier": 3
+   },
+   "titles": [
+    "An Anthropic working paper's authors guess better-than-even odds of superhuman AI by end-2028",
+    "TIME names Anthropic CEO Dario Amodei its 2026 Person of the Year",
+    "OpenAI's GPT-6.2 Astra turned raw cryo-EM data into molecular structures, at times matching experts"
+   ],
+   "cover": "daily/th/media/2026-12-11/cover.webp",
+   "thumb": "daily/th/media/2026-12-11/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/th/media/2026-12-11/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-11/The-Transhuman-Daily_2026-12-11.mp4",
+    "mb": 53.1,
+    "bytes": 53131203,
+    "seconds": 180.01
+   }
+  },
   {
    "date": "2026-12-10",
    "ep": 39,
@@ -105,7 +140,7 @@
    "cover": "daily/th/media/2026-12-08/cover.webp",
    "thumb": "daily/th/media/2026-12-08/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/th/media/2026-12-08/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-08/The-Transhuman-Daily_2026-12-08.mp4",
     "mb": 57.3,

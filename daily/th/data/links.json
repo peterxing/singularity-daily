@@ -1,8 +1,36 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-10T02:38:47+00:00",
- "episodes": 33,
+ "updated": "2026-12-11T08:39:39+00:00",
+ "episodes": 34,
  "links": [
+  {
+   "fid": "2027-2",
+   "key": "041b303e2d",
+   "relation": "early",
+   "note": "The paper's latest estimates suggest AI may now be doubling Anthropic's overall rate of capabilities progress, a company figure in a working paper that isn't peer reviewed.",
+   "ep": 40,
+   "on": "2026-12-11",
+   "date": "2026-12-10",
+   "story": "superhuman-ai-by-2028",
+   "title": "An Anthropic working paper's authors guess better-than-even odds of superhuman AI by end-2028",
+   "pillar": "intelligence",
+   "outlet": "Anthropic",
+   "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
+  },
+  {
+   "fid": "2028-5",
+   "key": "ce72d639ae",
+   "relation": "early",
+   "note": "Its authors' subjective guess is a better than even chance that, absent further pacing, AI is vastly more capable than the best humans at most cognitive tasks by end-2028.",
+   "ep": 40,
+   "on": "2026-12-11",
+   "date": "2026-12-10",
+   "story": "superhuman-ai-by-2028",
+   "title": "An Anthropic working paper's authors guess better-than-even odds of superhuman AI by end-2028",
+   "pillar": "intelligence",
+   "outlet": "Anthropic",
+   "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
+  },
   {
    "fid": "2027-2",
    "key": "041b303e2d",
