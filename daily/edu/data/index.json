@@ -1,13 +1,37 @@
 {
  "show": "Microsoft for Education Daily",
- "updated": "2026-12-10T02:38:14+00:00",
- "latest": "2026-12-10",
+ "updated": "2026-12-11T04:30:12+00:00",
+ "latest": "2026-12-11",
  "site": "https://peterxing.com/",
  "section": "https://peterxing.com/#/education",
  "share": "https://peterxing.com/daily/education",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2026-12-11",
+   "ep": 46,
+   "hook": "PATCH, THEN PLAY.",
+   "day": "Friday 11 December 2026",
+   "name": "Microsoft for Education Daily",
+   "stories": 15,
+   "edu": 3,
+   "titles": [
+    "Microsoft ships a second emergency fix for its IIS web servers, for a flaw already under attack",
+    "Exam week felt this week's flaws: ExamSoft pulled exam downloads and the University of Tennessee moved grading",
+    "OneNote gets a fresh look, real to-do checkboxes and a Copilot that can edit your notebook"
+   ],
+   "cover": "daily/edu/media/2026-12-11/cover.webp",
+   "thumb": "daily/edu/media/2026-12-11/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/edu/media/2026-12-11/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-11/Microsoft-for-Education-Daily_2026-12-11.mp4",
+    "mb": 56.4,
+    "bytes": 56394844,
+    "seconds": 180.01
+   }
+  },
   {
    "date": "2026-12-10",
    "ep": 45,
@@ -72,7 +96,7 @@
    "cover": "daily/edu/media/2026-12-08/cover.webp",
    "thumb": "daily/edu/media/2026-12-08/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/edu/media/2026-12-08/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-08/Microsoft-for-Education-Daily_2026-12-08.mp4",
     "mb": 57.7,

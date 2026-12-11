@@ -1,0 +1,464 @@
+{
+ "show": "Microsoft for Education Daily",
+ "name": "Microsoft for Education Daily",
+ "date": "2026-12-11",
+ "ep": 46,
+ "hook": "PATCH, THEN PLAY.",
+ "day": "Friday 11 December 2026",
+ "note": "FOR EDUCATION · FRIDAY 11 DECEMBER 2026",
+ "tldr": "A second emergency IIS fix as exams felt this week's flaws; plus OneNote's fresh look, Study and Learn holding back, GitHub Desktop 4.0 and Minecraft Education at ten.",
+ "chapters": [
+  "EXAM WEEK",
+  "THE CLASSROOM",
+  "CAMPUS BUILDERS",
+  "SOMETHING CALM",
+  "THE FINE PRINT",
+  "AFTER HOURS"
+ ],
+ "window": "Window: the 24 hours to 14:30 AEDT, Fri 11 Dec 2026 (Thursday 10 Dec in the US), plus OneNote's Insider post (9 Dec) and two Message Center notices (9 Dec), all reported 10 Dec.",
+ "notes": [
+  "ExamSoft's and the University of Tennessee's outages are as reported by DysruptionHub, Neowin, Knox News and WBIR: neither named the CVE. Our examples (school and personal accounts, a school portal, uni data teams) are marked as examples.",
+  "Status: OneNote's new look and Copilot editing are for Insiders (Copilot editing needs a commercial Copilot licence); Office files in the GitHub Copilot app are a preview; Edge retires Manifest V2 for organisations from late January to late April 2027.",
+  "Screenshots are the publishers' public pages as captured on 11 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "PATCH, THEN PLAY. 🎓\n\nThe last 24h at Microsoft for education:\n- Second emergency IIS fix: install it, then restart\n- OneNote's fresh look reaches Insiders\n- Study and Learn asks \"what have you tried?\" first\n- GitHub Desktop 4.0 keeps school and personal commits apart",
+  "alt": "A 3-minute motion-graphics showreel of Microsoft updates for education (11 Dec 2026): Microsoft's second emergency IIS fix and how ExamSoft and the University of Tennessee were hit in exam week, OneNote's refresh and Copilot editing for Insiders, how Copilot's Study and Learn agent holds back, GitHub Desktop 4.0, Office files and image generation in GitHub Copilot, Edge's Web Install API, Minecraft Education at ten, Power BI to VS Code, Microsoft 365 Apps on Windows 10, Edge's Manifest V2 retirement, and The Game Awards' Simpsons and Spyro news, with captions, sources and article screenshots."
+ },
+ "ticker": [
+  "EXAMSOFT: STUDENTS WHO DOWNLOADED EXAMS BEFORE THE OUTAGE COULD STILL TAKE THEM OFFLINE",
+  "NEW YORK'S BAR EXAM BOARD WILL SET REVISED PRE-EXAM DEADLINES ONCE EXAMSOFT'S SITE RETURNS",
+  "UNIVERSITY OF TENNESSEE: NO EVIDENCE DATA WAS COMPROMISED, AND ITS WEBSITES ARE BACK ONLINE",
+  "STUDY AND LEARN HAS BEEN FREE FOR EDUCATION CUSTOMERS' STUDENTS AGED 13 AND OLDER SINCE MAY",
+  "MICROSOFT'S LEARNING BY DESIGN PAPER: SCAFFOLDING, PRODUCTIVE STRUGGLE, ACTIVE LEARNING AND TRANSFER",
+  "ONENOTE: APTOS BECOMES THE DEFAULT FONT ON WINDOWS, MAC, IPAD, IPHONE AND ANDROID",
+  "COPILOT IN ONENOTE READS HANDWRITTEN INK, PRINTOUTS AND EMBEDDED PDF AND OFFICE FILES",
+  "MICROSOFT'S EMERGENCY IIS UPDATE IS CUMULATIVE: IT ALSO INSTALLS TUESDAY'S NEMESIIS FIX",
+  "IIS FIX: YOU'RE NOT PROTECTED UNTIL THE RESTART IS COMPLETE, MICROSOFT WARNS",
+  "AZURE FRONT DOOR'S WAF CAN CUT IIS EXPOSURE WHILE YOU DEPLOY, BUT IT DOESN'T REPLACE THE UPDATE",
+  "GITHUB DESKTOP IS FREE; COPILOT-ASSISTED COMMITS WORK ON ALL GITHUB COPILOT PLANS",
+  "GITHUB COPILOT'S IMAGES USE GPT IMAGE 2.5 FLARE AND COUNT TOWARD YOUR AI CREDITS",
+  "WEB APPS INSTALLED FROM EDGE GET THEIR OWN START MENU ICON AND RESPECT YOUR ORGANISATION'S POLICIES",
+  "POWER BI DESKTOP NOW RELOADS PROJECT CHANGES MADE IN VS CODE: GENERALLY AVAILABLE",
+  "FABRIC IQ SHARING CAN NOW SHARE ONTOLOGIES WITH OTHER ORGANISATIONS (PREVIEW)",
+  "WINDOWS 11 26H2 IS AUTO-INSTALLING ON 24H2 AND 25H2 PCS THAT IT DOESN'T MANAGE",
+  "MICROSOFT 365 APPS ON WINDOWS 10 KEEP GETTING SECURITY UPDATES UNTIL 10 OCTOBER 2028",
+  "EDGE: CONSUMERS CAN NO LONGER RE-ENABLE MANIFEST V2 EXTENSIONS",
+  "MINECRAFT EDUCATION'S HOUR OF AI: FIELD AGENT DEMO IS FREE AND NEEDS NO LICENCE",
+  "THE SIMPSONS: HIT & RUN REMASTER COMES FROM BEENOX; MORE NEWS ON WORLD SIMPSONS DAY, 19 APRIL",
+  "FREE PLAY DAYS: GAME PASS ULTIMATE, PREMIUM AND ESSENTIAL MEMBERS CAN ALSO TRY F1 25 UNTIL SUNDAY"
+ ],
+ "sources": [
+  "MSRC",
+  "BleepingComputer",
+  "DysruptionHub",
+  "Neowin",
+  "Knoxville News Sentinel",
+  "WBIR",
+  "Microsoft 365 Insider Blog",
+  "Forbes",
+  "Yahoo Tech",
+  "GitHub Changelog",
+  "Microsoft Edge Blog",
+  "Power BI Blog",
+  "Minecraft",
+  "Microsoft 365 Message Center",
+  "Xbox Wire"
+ ],
+ "scanned": 2399,
+ "stories": [
+  {
+   "id": "iis-out-of-band-cve-2026-105519",
+   "title": "Microsoft ships a second emergency fix for its IIS web servers, for a flaw already under attack",
+   "summary": "CVE-2026-105519 can let an attacker get past an app's access restrictions and, depending on setup, read sensitive data, cause outages or run code. Microsoft rates it Critical and has seen it exploited. Install the out-of-band Windows update, starting with internet-facing IIS servers, and restart: you're not protected until you do.",
+   "for": "School and university IT",
+   "status": "Security update, exploited",
+   "edu": false,
+   "chapter": "EXAM WEEK",
+   "badge": null,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "Microsoft Security Response Center",
+     "url": "https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519"
+    },
+    {
+     "outlet": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
+    }
+   ]
+  },
+  {
+   "id": "examsoft-tennessee-exam-week",
+   "title": "Exam week felt this week's flaws: ExamSoft pulled exam downloads and the University of Tennessee moved grading",
+   "summary": "Turnitin took ExamSoft offline after Microsoft disclosed a .NET Framework flaw and is investigating unauthorized activity; students who had downloaded exams could still take them offline. The University of Tennessee took websites offline over a Microsoft security issue and moved grade entry; it found no sign its data was compromised.",
+   "for": "University IT, exam offices and students",
+   "status": "Reported",
+   "edu": true,
+   "chapter": "EXAM WEEK",
+   "badge": "REPORTED",
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "DysruptionHub",
+     "url": "https://dysruptionhub.com/examsoft-cyber-incident-exam-outage/"
+    },
+    {
+     "outlet": "Neowin",
+     "url": "https://www.neowin.net/news/examsoft-cites-microsoft-net-flaw-for-outage-making-it-impossible-for-students-to-download/"
+    },
+    {
+     "outlet": "Knoxville News Sentinel",
+     "url": "https://www.knoxnews.com/story/news/education/2026/12/10/campus-websites-down-for-university-tennessee-students-professors-check-grades-microsoft/93177162007/"
+    }
+   ]
+  },
+  {
+   "id": "onenote-refresh-copilot",
+   "title": "OneNote gets a fresh look, real to-do checkboxes and a Copilot that can edit your notebook",
+   "summary": "A cleaner OneNote for Windows and iPad is rolling out to Insiders, while the Aptos font and new checkbox to-do tags roll out to every OneNote app. Insiders with a commercial Copilot licence can let Copilot edit pages and sections, or turn rough notes into Word, Excel or PowerPoint files.",
+   "for": "Teachers, students and staff who take notes",
+   "status": "Insiders; new font and tags rolling out",
+   "edu": false,
+   "chapter": "THE CLASSROOM",
+   "badge": null,
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Insider Blog",
+     "url": "https://techcommunity.microsoft.com/blog/microsoft365insiderblog/do-more-in-the-refreshed-onenote/4580408"
+    },
+    {
+     "outlet": "Windows Report",
+     "url": "https://windowsreport.com/microsoft-gives-onenote-a-major-refresh-with-more-powerful-copilot-features/"
+    }
+   ]
+  },
+  {
+   "id": "study-and-learn-holds-back",
+   "title": "Ask Copilot's Study and Learn agent for an answer and it starts with: what have you tried?",
+   "summary": "In Microsoft's demo, Study and Learn met x + 4 = 9 with \"Before we start, what have you tried so far?\" instead of the answer. It was built with teachers: three educators met Microsoft's team every week, and student feedback taught it when to stop asking questions. It's free for education customers' students aged 13 and older.",
+   "for": "Students and teachers",
+   "status": "Generally available since May 2026",
+   "edu": true,
+   "chapter": "THE CLASSROOM",
+   "badge": null,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "Forbes via Yahoo Tech",
+     "url": "https://tech.yahoo.com/ai/copilot/articles/microsoft-study-learn-agent-teaches-144906227.html"
+    },
+    {
+     "outlet": "Microsoft Support",
+     "url": "https://support.microsoft.com/en-us/education/copilot/learning-science-foundation-study-learn-agent"
+    }
+   ]
+  },
+  {
+   "id": "github-desktop-4",
+   "title": "GitHub Desktop 4.0 gives each account its own commit identity, and Copilot splits changes into tidy commits",
+   "summary": "Set a commit name and email for each account, so repositories commit as the right one: handy for students with a school and a personal account (our example). Copilot-assisted commits plan, split and create focused commits, each with its own message, on all GitHub Copilot plans. Desktop itself is free.",
+   "for": "Students and teachers who code",
+   "status": "Generally available",
+   "edu": false,
+   "chapter": "CAMPUS BUILDERS",
+   "badge": null,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "GitHub Changelog",
+     "url": "https://github.blog/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/"
+    }
+   ]
+  },
+  {
+   "id": "github-copilot-app-office-files",
+   "title": "The GitHub Copilot app can now open Word, Excel and PowerPoint files beside your code",
+   "summary": "Create a file or open one from OneDrive or SharePoint in a canvas next to your chat, and co-edit it in real time. It's on by default for Copilot individual plans and off by default for Business and Enterprise during the preview; Copilot editing files directly needs a Microsoft 365 Copilot licence.",
+   "for": "Students and staff who code",
+   "status": "Public preview",
+   "edu": false,
+   "chapter": "CAMPUS BUILDERS",
+   "badge": null,
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "GitHub Changelog",
+     "url": "https://github.blog/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/"
+    }
+   ]
+  },
+  {
+   "id": "github-copilot-image-generation",
+   "title": "GitHub Copilot can now generate images for your projects, with an optional AI watermark",
+   "summary": "Describe a mockup or a README illustration and Copilot makes it with GPT Image 2.5 Flare and saves it to your project; you can refine it in the same chat and opt in to a visible 'Made with AI' watermark. For Copilot Pro, Pro+, Business and Enterprise; it counts toward AI credits.",
+   "for": "Students and developers",
+   "status": "Generally available",
+   "edu": false,
+   "chapter": "CAMPUS BUILDERS",
+   "badge": null,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "GitHub Changelog",
+     "url": "https://github.blog/changelog/2026-12-10-image-generation-in-copilot-ga/"
+    }
+   ]
+  },
+  {
+   "id": "edge-web-install-api",
+   "title": "Web apps can now offer their own install button in Edge",
+   "summary": "With the new Web Install API, a web app, such as a school portal (our example), can put an install button in its own page; Edge then runs its familiar install prompt, with no silent installs. Installed apps get their own Start menu icon and window and still follow your organisation's policies.",
+   "for": "School web teams and IT",
+   "status": "Available now in Edge",
+   "edu": false,
+   "chapter": "CAMPUS BUILDERS",
+   "badge": null,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "Microsoft Edge Blog",
+     "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/"
+    }
+   ]
+  },
+  {
+   "id": "minecraft-education-ten-years",
+   "title": "Minecraft Education turns ten, in 40,000 school systems",
+   "summary": "Minecraft Education celebrated its tenth birthday last month, after a decade that took it to 40,000 school systems in more than 186 countries, and marked it with new challenges for students in time for Computer Science Education Week.",
+   "for": "Teachers and students",
+   "status": "Anniversary",
+   "edu": true,
+   "chapter": "SOMETHING CALM",
+   "badge": "THIS WEEK",
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "Minecraft",
+     "url": "https://www.minecraft.net/en-us/article/a-decade-of-minecraft-education"
+    }
+   ]
+  },
+  {
+   "id": "power-bi-open-in-vs-code",
+   "title": "Power BI Desktop can now open your project in VS Code, where Copilot helps build the report",
+   "summary": "With a Power BI Project and VS Code installed, 'Open in VS Code' launches it with GitHub Copilot and the Power BI authoring plugin, carrying your report and model along, so Copilot can help add visuals and edit semantic models. It needs GitHub Copilot access and the right organisation permissions.",
+   "for": "University data teams (our example)",
+   "status": "New in Power BI Desktop",
+   "edu": false,
+   "chapter": "SOMETHING CALM",
+   "badge": null,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "Power BI Blog",
+     "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Agentic-Analytics-Launcher-from-Power-BI-Desktop-with-VS-Code/ba-p/5438369"
+    }
+   ]
+  },
+  {
+   "id": "m365-apps-windows-10-rollback",
+   "title": "Microsoft 365 Apps on Windows 10 roll back to version 2608, their last feature update",
+   "summary": "Version 2608 is the last Microsoft 365 Apps release with new features on Windows 10 and Windows Server 2019 and 2022. Devices that went past it roll back between early December and late January, then keep getting security updates until 10 October 2028.",
+   "for": "School IT with Windows 10 devices",
+   "status": "Rolling out December to January",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": "THIS WEEK",
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Message Center (MC1585908)",
+     "url": "https://mc.merill.net/message/MC1585908"
+    }
+   ]
+  },
+  {
+   "id": "edge-manifest-v2-enterprise",
+   "title": "Edge starts switching off old Manifest V2 extensions at work and school from late January",
+   "summary": "Edge is retiring Manifest V2 browser extensions for organisations: the switch-off is planned to start by the end of January 2027 and finish by the end of April 2027, after which MV2 extensions won't run. Check your extensions and move to Manifest V3 versions.",
+   "for": "School IT",
+   "status": "Due late January to late April 2027",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": "THIS WEEK",
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Message Center (MC1585913)",
+     "url": "https://mc.merill.net/message/MC1585913"
+    },
+    {
+     "outlet": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/microsoft-edge/extensions/developer-guide/manifest-v3"
+    }
+   ]
+  },
+  {
+   "id": "simpsons-hit-and-run-remaster",
+   "title": "The Simpsons: Hit & Run is getting a remaster, out in summer 2027",
+   "summary": "Revealed at The Game Awards, Beenox's remaster comes to Xbox Series X|S, PlayStation 5, Nintendo Switch 2 and Steam in summer 2027, with more news on World Simpsons Day, 19 April.",
+   "for": "Students, after hours",
+   "status": "Due summer 2027",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/10/the-simpsons-hit-run-returns-summer-2027/"
+    }
+   ]
+  },
+  {
+   "id": "spyro-a-realm-beyond",
+   "title": "Spyro: A Realm Beyond, the series' first truly open world, lands on 2 April 2027",
+   "summary": "Toys for Bob swaps Spyro's level-based worlds for one vast, connected realm, Emestria, with full flight; the launch date came with a new trailer at The Game Awards.",
+   "for": "Students, after hours",
+   "status": "Due 2 April 2027",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/10/spyro-a-realm-beyond-arrives-april-2-2027/"
+    }
+   ]
+  },
+  {
+   "id": "xbox-free-play-days-ea-sports",
+   "title": "FC 27, Madden NFL 27 and NHL 27 are free to try on Xbox until Sunday",
+   "summary": "An EA SPORTS takeover of Free Play Days lets Xbox members try FC 27, Madden NFL 27, College Football 27, NHL 27, UFC 6, PGA TOUR and Super Mega Baseball 4 until Sunday 13 December; Game Pass Ultimate, Premium and Essential members can also try F1 25.",
+   "for": "Students, after hours",
+   "status": "Free to try until 13 December",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/10/free-play-days-ea-sports-takeover-december-2026/"
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "This is the Microsoft for Education Daily, for Friday."
+  },
+  {
+   "s": 6.56,
+   "t": "Let's catch you up on everything new from Microsoft."
+  },
+  {
+   "s": 15.0,
+   "t": "Patch, then play: Microsoft rushed out a second emergency IIS fix, for a flaw already under attack."
+  },
+  {
+   "s": 22.03,
+   "t": "Exams felt it: ExamSoft pulled exam downloads, and the University of Tennessee moved grading."
+  },
+  {
+   "s": 31.88,
+   "t": "For class notes, OneNote's fresh new look is reaching Insiders, and to-dos become real checkboxes."
+  },
+  {
+   "s": 38.91,
+   "t": "Insiders with a Copilot licence can now let it edit pages, or turn rough notes into slides."
+  },
+  {
+   "s": 45.94,
+   "t": "Ask Copilot's Study and Learn agent for an answer, and it starts with: what have you tried?"
+  },
+  {
+   "s": 52.97,
+   "t": "It was built with teachers: three educators me t Microsoft's team every week as it took shape."
+  },
+  {
+   "s": 60.47,
+   "t": "Coding class? GitHub Desktop 4.0 keeps school and personal commits apart, and Copilot splits big changes neatly."
+  },
+  {
+   "s": 67.5,
+   "t": "In preview, the GitHub Copilot app can open Word, Excel and PowerPoint files right beside your code."
+  },
+  {
+   "s": 75.0,
+   "t": "Need a mock-up for your project?"
+  },
+  {
+   "s": 77.06,
+   "t": "GitHub Copilot now makes images too, with an optional AI watermark."
+  },
+  {
+   "s": 82.5,
+   "t": "And web apps, like a school portal, can now offer their own install button in Edge."
+  },
+  {
+   "s": 90.0,
+   "t": "Something calmer: Minecraft Education just turned ten, and it's now in 40,000 school systems."
+  },
+  {
+   "s": 97.5,
+   "t": "Data teams can now jump from Power BI Desktop into VS Code, where Copilot helps build the report."
+  },
+  {
+   "s": 105.0,
+   "t": "The fine print? On Windows 10, Microsoft 365 apps roll back to their final feature version."
+  },
+  {
+   "s": 112.5,
+   "t": "And Edge starts switching off old Manifest V2 e xtensions at work and school from late January."
+  },
+  {
+   "s": 121.88,
+   "t": "After hours: The Simpsons: Hit & Run is getting a remaster, out in summer 2027."
+  },
+  {
+   "s": 128.91,
+   "t": "And Spyro's first truly open world, A Realm Beyond, lands on April 2."
+  },
+  {
+   "s": 135.94,
+   "t": "This weekend, FC 27, Madden and NHL are free to try on Xbox, until Sunday."
+  },
+  {
+   "s": 142.97,
+   "t": "Install the fix, finish the exams, then rest up. Patch, then play."
+  },
+  {
+   "s": 150.0,
+   "t": "Day after day, the updates keep stacking up."
+  },
+  {
+   "s": 153.75,
+   "t": "Check the board: shipped today, and more on the way."
+  },
+  {
+   "s": 157.5,
+   "t": "All of that, in one day. And it keeps on shipping."
+  },
+  {
+   "s": 165.0,
+   "t": "This has been the Microsoft for Education Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Go build something. See you tomorrow."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-11/Microsoft-for-Education-Daily_2026-12-11.mp4",
+  "mb": 56.4,
+  "bytes": 56394844,
+  "seconds": 180.01
+ },
+ "links": {}
+}
