@@ -6,6 +6,21 @@
   <description>The last 24 hours in superintelligence in three minutes, every day, with every story mapped to the forecasts in The Hitchhiker's Guide to the Singularity.</description>
   <language>en-au</language>
   <item>
+   <title>EP.069 · THINK IT THROUGH.</title>
+   <link>https://peterxing.com/#/ep/2026-12-12</link>
+   <guid isPermaLink="false">singularity-daily-2026-12-12</guid>
+   <pubDate>Sat, 12 Dec 2026 06:00:00 +1100</pubDate>
+   <description>THINK IT THROUGH. 🧠
+
+The last 24h in superintelligence:
+- OpenAI&#x27;s new model can take up to a day per problem
+- Anthropic delayed training its next model by 6+ weeks
+- A grandmother spoke again in her own cloned voice
+
+What would you give an AI a day to solve?</description>
+   <enclosure url="https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-12/Singularity-Daily_2026-12-12.mp4" length="70012426" type="video/mp4"/>
+  </item>
+  <item>
    <title>EP.068 · NO SECRETS.</title>
    <link>https://peterxing.com/#/ep/2026-12-11</link>
    <guid isPermaLink="false">singularity-daily-2026-12-11</guid>
@@ -945,23 +960,6 @@ The last 24 hours in AI, in 3 minutes:
 - DOJ staff told: say &quot;super intelligence&quot;
 - SpaceX reportedly wants $40B for chips
 - Boston Dynamics&#x27; new CEO
-
-Feel the SI.</description>
-   
-  </item>
-  <item>
-   <title>EP.002 · OPEN SEASON.</title>
-   <link>https://peterxing.com/#/ep/2026-10-06</link>
-   <guid isPermaLink="false">singularity-daily-2026-10-06</guid>
-   <pubDate>Tue, 06 Oct 2026 06:00:00 +1100</pubDate>
-   <description>The singularity, one day at a time ⚡
-
-The last 24 hours in AI, in 3 minutes:
-- Reflection&#x27;s 501B open-weight Beam
-- OpenAI watermarks ChatGPT text in the EU
-- A record 27 $1B+ rounds in Q3
-- Utah lets an AI prescribe acne meds
-- 37,000 AI agents vs clinical trials
 
 Feel the SI.</description>
    

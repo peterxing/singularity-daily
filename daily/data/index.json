@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T03:41:47+00:00",
- "latest": "2026-12-11",
+ "updated": "2026-12-11T21:18:23+00:00",
+ "latest": "2026-12-12",
  "site": "https://peterxing.com/",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "repo": "https://github.com/peterxing/singularity-daily",
@@ -18,8 +18,36 @@
   "price": "Free",
   "url": "https://www.eventbrite.com.au/e/ai-singularity-syndicate-monthly-meetup-tickets-2004177233055"
  },
- "data": "06eb0057299e",
+ "data": "53e3abd72db0",
  "episodes": [
+  {
+   "date": "2026-12-12",
+   "ep": 69,
+   "hook": "THINK IT THROUGH.",
+   "day": "Saturday 12 December 2026",
+   "stories": 13,
+   "forecasts": 4,
+   "links": {
+    "supports": 0,
+    "early": 4,
+    "challenges": 0
+   },
+   "titles": [
+    "OpenAI's GPT-6.3 Astra can spend up to a day on one problem, and hears sound directly",
+    "Anthropic raises its risk ratings and delays its next model's training by six weeks",
+    "MiniMax locks away its M4 model's full codebreaking skills"
+   ],
+   "cover": "daily/media/2026-12-12/cover.webp",
+   "thumb": "daily/media/2026-12-12/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/media/2026-12-12/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-12/Singularity-Daily_2026-12-12.mp4",
+    "mb": 70.0,
+    "bytes": 70012426,
+    "seconds": 180.01
+   }
+  },
   {
    "date": "2026-12-11",
    "ep": 68,
@@ -208,7 +236,7 @@
    "cover": "daily/media/2026-12-05/cover.webp",
    "thumb": "daily/media/2026-12-05/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/media/2026-12-05/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-05/Singularity-Daily_2026-12-05.mp4",
     "mb": 71.3,

@@ -1,0 +1,467 @@
+{
+ "date": "2026-12-12",
+ "ep": 69,
+ "hook": "THINK IT THROUGH.",
+ "day": "Saturday 12 December 2026",
+ "chapters": [
+  "THINK IT THROUGH",
+  "THE BRAKES",
+  "THE MONEY",
+  "HER VOICE",
+  "THE CATCH",
+  "THE SCIENCE"
+ ],
+ "window": "Window: the 24 hours to 07:39 AEDT, Sat 12 Dec 2026.",
+ "notes": [
+  "This week: Anthropic's risk report (10 Dec), MiniMax's M4 restrictions (first reported by the Financial Times on 10 Dec), Meta's Brain Perception Decoder (10 Dec) and Samsung's Modexus deal (10 Dec).",
+  "Claims: OpenAI's 78.5% is from its own internal evaluation, given up to 24 hours per problem, and persistent mode works 'for hours, sometimes for more than a day'; the tennis rally was an AI-generated video; Anthropic's ratings are its own assessment; DeepMind's millisecond results come from simulations; Meta's decoder was tested on four volunteers; the brain-implant trial is early, with one participant described; 'every six minutes' is the Australian government's figure.",
+  "Screenshots are the publishers' public article pages as captured on 12 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "THINK IT THROUGH. 🧠\n\nThe last 24h in superintelligence:\n- OpenAI's new model can take up to a day per problem\n- Anthropic delayed training its next model by 6+ weeks\n- A grandmother spoke again in her own cloned voice\n\nWhat would you give an AI a day to solve?",
+  "alt": "A 3-minute, fast-cut motion-graphics showreel of the last day in superintelligence (12 Dec 2026), hosted by Claudia: OpenAI's GPT-6.3 Astra, which can spend up to a day on one problem and hears sound and sees motion directly, Sam Altman on the last version, Anthropic's raised risk ratings and delayed training, MiniMax locking away its model's codebreaking skills, Tom Brown's gift of a share to nearly 20 million American children, OpenAI's first mainland China company, Elon Musk's 64-foot noise wall, a grandmother talking again through a brain implant in her own cloned voice, Australia's wave of cyberattacks, DeepMind's grid models, Google's million AI eye checks and Meta's brain-scan decoder, with captions, sources and screenshots of the news articles."
+ },
+ "ticker": [
+  "OPENAI: GPT-6.3 ASTRA GETS 3X THE USAGE OF 6.2 FOR PLUS, PRO AND BUSINESS USERS",
+  "OPENAI: ASTRA RUNS 25% FASTER IN THE API",
+  "ALTMAN: GPT-6.2 HAD 'REALLY SPIKY BRILLIANCE'",
+  "ANTHROPIC: ITS AUTOMATED AI RESEARCH RISK IS NOW 'UNCERTAIN', UP FROM 'LOW'",
+  "ANTHROPIC'S RISK REPORT CITES ITS UNRELEASED 'MODEL 7'",
+  "MINIMAX'S M4 HAS 2.74 TRILLION PARAMETERS",
+  "TOM BROWN IS ANTHROPIC'S CHIEF COMPUTE OFFICER",
+  "OPENAI'S SHANGHAI COMPANY, AOLIAN, WAS REGISTERED IN OCTOBER",
+  "BRAIN IMPLANT PATIENT MARY CALLED HER GRANDCHILDREN LIVE, IN HER OWN CLONED VOICE",
+  "WOOLWORTHS WAS OFFLINE FOR A FOURTH DAY AFTER A CYBERATTACK",
+  "ALBANESE WILL MEET AI BOSSES AT NEXT WEEK'S G20 IN FLORIDA",
+  "BILL GATES: CYBERATTACKS WILL BE 'HAPPENING EVERY WEEK' AS AI SPREADS",
+  "DEEPMIND: US GRID CONGESTION COST OVER $17 BILLION IN 2025",
+  "GOOGLE'S DIABETIC EYE SCREENING AI: 10 YEARS AFTER ITS 2016 PAPER",
+  "META'S BRAIN DECODER BEAT SPECIALISED MODELS ON 16 OF 17 MEASURES",
+  "ERCOT DISQUALIFIES 18 DATA CENTRE PROJECTS AFTER A REVIEW",
+  "CHINA'S DRAFT RULES: HUMANOID ROBOTS MUST SAY THEY'RE ROBOTS",
+  "FOUR ROBOT DUCKS SING MUSE'S 'UPRISING' AS A CHOIR",
+  "SK GROUP'S CHEY: AI AGENTS AND HUMANOIDS WILL DRIVE MEMORY CHIP DEMAND"
+ ],
+ "sources": [
+  "OpenAI",
+  "CNBC",
+  "Fortune",
+  "Reuters",
+  "Outlook India",
+  "Al Jazeera",
+  "Financial Times",
+  "Crypto Briefing",
+  "The Straits Times",
+  "SCMP",
+  "Bisnow",
+  "Fox News",
+  "CNA",
+  "Google DeepMind",
+  "Google Research",
+  "The Daily Jagran",
+  "IEEE Spectrum",
+  "WSJ",
+  "News18"
+ ],
+ "scanned": 5793,
+ "stories": [
+  {
+   "id": "gpt-6-3-astra",
+   "title": "OpenAI's GPT-6.3 Astra can spend up to a day on one problem, and hears sound directly",
+   "summary": "OpenAI says its new flagship's persistent mode can work for hours, sometimes more than a day; given 24 hours per problem it scored 78.5% on once-open maths research problems in its own tests. For the first time it perceives sound and motion directly. Sam Altman: \"Clearly, there was stuff people didn't like about 6.2.\"",
+   "chapter": "THINK IT THROUGH",
+   "badge": null,
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "anthropic-risk-report",
+   "title": "Anthropic raises its risk ratings and delays its next model's training by six weeks",
+   "summary": "Anthropic raised its misalignment risk rating from 'very low' to 'low' and its automated AI research risk from 'low' to 'uncertain', citing its internal Model 7. It delayed training its next frontier model by at least six weeks and moved over 100 staff to alignment and security work.",
+   "chapter": "THE BRAKES",
+   "badge": "THIS WEEK",
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "Outlook India",
+     "url": "https://www.outlookindia.com/international/ai-risks-grow-anthropic-delays-next-frontier-model-moves-100-staff-to-safety-work"
+    },
+    {
+     "outlet": "Reuters"
+    },
+    {
+     "outlet": "Al Jazeera"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-2",
+     "key": "041b303e2d",
+     "relation": "early",
+     "note": "Anthropic now rates the risk from automated AI research 'uncertain', up from 'low', citing its internal Model 7's improved abilities."
+    }
+   ]
+  },
+  {
+   "id": "minimax-m4-codebreaking",
+   "title": "MiniMax locks away its M4 model's full codebreaking skills",
+   "summary": "After M4 proved unexpectedly strong at cryptography, MiniMax ships its public version with reduced cyber capabilities and keeps a fuller 'Cyber edition' for approved institutions, according to the Financial Times and Crypto Briefing.",
+   "chapter": "THE BRAKES",
+   "badge": "THIS WEEK",
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/minimax-restricts-m4-ai-cryptography/"
+    },
+    {
+     "outlet": "Financial Times"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "tom-brown-shares",
+   "title": "Anthropic co-founder Tom Brown gives nearly 20 million American kids a share each",
+   "summary": "Tom Brown and his wife Michelle are gifting their own Anthropic shares to nearly 20 million American children: every child born from 2022 to 2026 gets one through a Trump Account.",
+   "chapter": "THE MONEY",
+   "badge": null,
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html"
+    },
+    {
+     "outlet": "Axios"
+    },
+    {
+     "outlet": "Fortune"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "openai-china-subsidiary",
+   "title": "OpenAI sets up its first mainland China company, in Shanghai",
+   "summary": "OpenAI's first mainland China subsidiary, the Shanghai-based Aolian, registered in October, is focused on hardware and supply chains as it expands into consumer electronics.",
+   "chapter": "THE MONEY",
+   "badge": null,
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "The Straits Times",
+     "url": "https://www.straitstimes.com/business/companies-markets/openai-sets-up-first-mainland-china-subsidiary-as-it-expands-into-consumer-hardware"
+    },
+    {
+     "outlet": "Reuters"
+    },
+    {
+     "outlet": "SCMP"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "musk-colossus-wall",
+   "title": "Elon Musk plans a 64-foot wall around his AI power plant after noise complaints",
+   "summary": "Musk plans a 64-foot sound wall around a Mississippi power plant serving his Colossus data centres, after neighbours' complaints and lawsuits over the noise.",
+   "chapter": "THE MONEY",
+   "badge": null,
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "Bisnow",
+     "url": "https://www.bisnow.com/news/national/data-center/elon-musk-building-64-foot-wall-to-buffer-his-mississippi-data-center-noise"
+    },
+    {
+     "outlet": "CBS News"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-5",
+     "key": "1e2c8f439a",
+     "relation": "early",
+     "note": "Complaints and lawsuits over a power plant serving AI data centres pushed its owner to plan a 64-foot noise wall: a local fight over datacenter power."
+    }
+   ]
+  },
+  {
+   "id": "paradromics-cloned-voice",
+   "title": "A grandmother who lost her speech talks again through a brain implant, in her own voice",
+   "summary": "Mary, in her 60s, who has primary lateral sclerosis, is the first participant to reach real-time synthesized speech with Paradromics' Connexus implant, in a voice cloned from an old home video. Her first free sentence: \"OK, I have a lot to say.\"",
+   "chapter": "HER VOICE",
+   "badge": null,
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "Fox News",
+     "url": "https://www.foxnews.com/health/michigan-grandmother-speaks-again-using-her-own-cloned-voice-groundbreaking-brain-implant-trial"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2035-7",
+     "key": "ca504892b2",
+     "relation": "early",
+     "note": "An implant in a trial restored real-time speech for one participant: one-way and early, short of bidirectional, high-bandwidth symbiosis."
+    }
+   ]
+  },
+  {
+   "id": "australia-cyberattacks",
+   "title": "Australia says a cyberattack is attempted every six minutes; its PM will meet AI bosses",
+   "summary": "After hacks at Woolworths, Bunnings and the postal service, Anthony Albanese said a cyberattack is attempted every six minutes and he will meet Sam Altman, Dario Amodei and Sundar Pichai at next week's G20 in Florida.",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "CNA",
+     "url": "https://www.channelnewsasia.com/business/australia-pm-meet-ai-ceos-cyberattacks-threatens-economy-6708931"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "deepmind-canos-grid",
+   "title": "Google DeepMind models find ways around power-grid jams in milliseconds",
+   "summary": "Google DeepMind's CANOS-PST and CANOS-Switch found routing options for congested grids in milliseconds in simulations of realistic networks; US grid congestion cost over $17 billion in 2025.",
+   "chapter": "THE SCIENCE",
+   "badge": null,
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "Google DeepMind",
+     "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "google-eye-screenings",
+   "title": "Google's diabetic eye-screening AI passes a million screenings",
+   "summary": "Ten years after its 2016 paper, Google's diabetic retinopathy model has been used for over one million AI screenings in hundreds of clinics in India, Thailand and Australia.",
+   "chapter": "THE SCIENCE",
+   "badge": null,
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "Google Research",
+     "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "meta-brain-decoder",
+   "title": "Meta's decoder rebuilds the video and sound people watched from brain scans",
+   "summary": "Meta's Brain Perception Decoder turned up to 30 seconds of fMRI scans into a 30-second video, soundtrack and dialogue transcript of what four volunteers were watching, in lab research.",
+   "chapter": "THE SCIENCE",
+   "badge": "THIS WEEK",
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "The Daily Jagran",
+     "url": "https://www.thedailyjagran.com/world/news/metas-brain-reading-ai-can-reconstruct-what-people-watch-hear-from-mri-scans-heres-how-10339566"
+    },
+    {
+     "outlet": "NDTV"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2040-3",
+     "key": "45234477ef",
+     "relation": "early",
+     "note": "A non-invasive fMRI decoder rebuilt what four volunteers watched and heard, in the lab: an early step for non-invasive brain decoding."
+    }
+   ]
+  },
+  {
+   "id": "pal-kangaroo-beach",
+   "title": "PAL Robotics' two-legged Kangaroo robot heads for the beach",
+   "summary": "PAL Robotics took its bipedal research robot Kangaroo off the lab floor in Barcelona, walking, jumping and jogging on pavement, grass, dirt and sand.",
+   "chapter": "THE SCIENCE",
+   "badge": null,
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "IEEE Spectrum",
+     "url": "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "samsung-modexus",
+   "title": "Samsung to buy Modexus for $14.5 billion for AI data-centre cooling",
+   "summary": "Samsung agreed to buy Modexus for $14.5 billion in cash to expand into AI data-centre cooling; the deal is set to close in mid-2027, pending approvals.",
+   "chapter": "THE SCIENCE",
+   "badge": "THIS WEEK",
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "News18",
+     "url": "https://www.news18.com/tech/samsung-to-acquire-modexus-for-14-5-billion-makes-major-push-into-ai-data-centre-cooling-10461722.html"
+    },
+    {
+     "outlet": "WSJ"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "It's Saturday, December 12, and this is the Singularity Daily."
+  },
+  {
+   "s": 6.56,
+   "t": "Here are the last 24 hours in superintelligence, in 3 minutes."
+  },
+  {
+   "s": 15.0,
+   "t": "Think it through."
+  },
+  {
+   "s": 16.08,
+   "t": "OpenAI's new Astra model can now spend up to a day on one problem."
+  },
+  {
+   "s": 22.03,
+   "t": "And for the first time, it hears sound and sees motion directly."
+  },
+  {
+   "s": 31.88,
+   "t": "Sam Altman, on the last version: \"Clearly, there was stuff people didn't like.\""
+  },
+  {
+   "s": 38.91,
+   "t": "Anthropic raised its risk ratings, and delayed training its next big model by at least six weeks."
+  },
+  {
+   "s": 46.41,
+   "t": "It's also moving more than 100 staff onto safety and security work."
+  },
+  {
+   "s": 52.97,
+   "t": "And in China, MiniMax locked away its new model's best codebreaking skills, for vetted researchers only."
+  },
+  {
+   "s": 60.0,
+   "t": "Now, money."
+  },
+  {
+   "s": 60.76,
+   "t": "Anthropic co-founder Tom Brown is giving nearly 20 million American kids a share each."
+  },
+  {
+   "s": 67.5,
+   "t": "Every child born from 2022 to 2026 gets one, through a Trump Account."
+  },
+  {
+   "s": 75.0,
+   "t": "Over in Shanghai, OpenAI has set up its first mainland China company, for its hardware supply chain."
+  },
+  {
+   "s": 82.5,
+   "t": "And Elon Musk plans a 64-foot wall around his AI power plant, after complaints about the noise."
+  },
+  {
+   "s": 90.0,
+   "t": "Meanwhile, a grandmother who lost her speech to a rare disease is talking again, with a brain implant."
+  },
+  {
+   "s": 97.5,
+   "t": "Her voice was cloned from an old home video."
+  },
+  {
+   "s": 100.46,
+   "t": "First sentence? \"OK, I have a lot to say.\""
+  },
+  {
+   "s": 105.0,
+   "t": "The catch? Australia says someone tries a cyberattack there every six minutes."
+  },
+  {
+   "s": 111.09,
+   "t": "Its Prime Minister wants a word with Altman, Amodei and Pichai."
+  },
+  {
+   "s": 116.72,
+   "t": "So... is it so over?"
+  },
+  {
+   "s": 119.06,
+   "t": "We're so back!"
+  },
+  {
+   "s": 121.88,
+   "t": "Now, the science."
+  },
+  {
+   "s": 122.99,
+   "t": "Google DeepMind built two AI models that could unjam power grids in milliseconds."
+  },
+  {
+   "s": 128.44,
+   "t": "Google's AI eye checks for diabetics just passed a million, in India, Thailand and Australia."
+  },
+  {
+   "s": 135.0,
+   "t": "And Meta rebuilt the video and sound people were watching, just from their brain scans."
+  },
+  {
+   "s": 141.56,
+   "t": "So, think it through: today, the smartest moves were the ones that took their time."
+  },
+  {
+   "s": 150.0,
+   "t": "Zoom out, and the line only goes up."
+  },
+  {
+   "s": 153.75,
+   "t": "Somehow, the future keeps landing early."
+  },
+  {
+   "s": 157.5,
+   "t": "That's one day of news. Imagine what a year looks like."
+  },
+  {
+   "s": 165.0,
+   "t": "You've been watching the Singularity Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Same time tomorrow?"
+  },
+  {
+   "s": 172.5,
+   "t": "Want the whole month? Hear more on January 29."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-12/Singularity-Daily_2026-12-12.mp4",
+  "mb": 70.0,
+  "bytes": 70012426,
+  "seconds": 180.01
+ },
+ "host": "Claudia, an open character by anabology (claudia.gallery)"
+}
