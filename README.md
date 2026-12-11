@@ -45,7 +45,9 @@ forwarded to peterxing.com (add `?stay` to the URL to view the copy itself).
   price and a link to its system card or model card. Scores come from [Artificial Analysis](https://artificialanalysis.ai/)
   (its Intelligence Index, HLE-Diamond, Terminal-Bench 4.1, FrontierCode 2.0, GDPval-AA) and
   [Epoch AI](https://epoch.ai/benchmarks) (the Epoch Capabilities Index, GPQA Diamond, ARC-AGI-2, SimpleQA Verified,
-  FrontierMath Tiers 1–3 and 4, FrontierSWE; data under CC BY 4.0), refreshed every day by the site sync.
+  FrontierMath Tiers 1–3 and 4, FrontierSWE; data under CC BY 4.0), refreshed every day by the site sync. The board keeps
+  up with each lab's latest releases (since 12 December 2026): a new model joins as soon as Artificial Analysis scores it
+  and replaces the one of its line it supersedes, and models their labs have deprecated or withdrawn come off.
 - **The Guide** — *The Hitchhiker's Guide to the Singularity* on the same page (`#/guide`): its chapters, read in place
   (`#/guide/chapter-N`), and the author. The chapters and author notes are read live from the Guide's published page and
   data on the same origin (`/guide` and `/author.json`), so they never go stale. The site no longer links to the legacy
