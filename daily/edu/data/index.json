@@ -1,13 +1,37 @@
 {
  "show": "Microsoft for Education Daily",
- "updated": "2026-12-11T04:30:12+00:00",
- "latest": "2026-12-11",
+ "updated": "2026-12-12T01:35:28+00:00",
+ "latest": "2026-12-12",
  "site": "https://peterxing.com/",
  "section": "https://peterxing.com/#/education",
  "share": "https://peterxing.com/daily/education",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2026-12-12",
+   "ep": 47,
+   "hook": "SOLVE THE NEXT ONE.",
+   "day": "Saturday 12 December 2026",
+   "name": "Microsoft for Education Daily",
+   "stories": 14,
+   "edu": 1,
+   "titles": [
+    "Microsoft helps fund a new APA center asking whether AI help lets students solve the next problem alone",
+    "Clipchamp's new recorder will let you narrate while your video plays",
+    "Fix a slide mid-presentation and PowerPoint Live in Teams will refresh it, no resharing"
+   ],
+   "cover": "daily/edu/media/2026-12-12/cover.webp",
+   "thumb": "daily/edu/media/2026-12-12/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/edu/media/2026-12-12/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-12/Microsoft-for-Education-Daily_2026-12-12.mp4",
+    "mb": 58.0,
+    "bytes": 58033606,
+    "seconds": 180.01
+   }
+  },
   {
    "date": "2026-12-11",
    "ep": 46,
@@ -72,7 +96,7 @@
    "cover": "daily/edu/media/2026-12-09/cover.webp",
    "thumb": "daily/edu/media/2026-12-09/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/edu/media/2026-12-09/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-09/Microsoft-for-Education-Daily_2026-12-09.mp4",
     "mb": 58.9,

@@ -1,0 +1,430 @@
+{
+ "show": "Microsoft for Education Daily",
+ "name": "Microsoft for Education Daily",
+ "date": "2026-12-12",
+ "ep": 47,
+ "hook": "SOLVE THE NEXT ONE.",
+ "day": "Saturday 12 December 2026",
+ "note": "FOR EDUCATION · SATURDAY 12 DECEMBER 2026",
+ "tldr": "A new APA center, co-funded by Microsoft, asks whether AI help lets students solve the next problem alone; plus Clipchamp voiceovers, GPT-6.3 Astra and a Copilot Studio deadline.",
+ "chapters": [
+  "THE BIG QUESTION",
+  "THE CLASSROOM",
+  "CAMPUS BUILDERS",
+  "SOMETHING CALM",
+  "THE FINE PRINT",
+  "AFTER HOURS"
+ ],
+ "window": "Window: the 24 hours to 11:50 AEDT, Sat 12 Dec 2026 (Friday 11 Dec in the US), plus APA's 3 Dec announcement as the education press covered it on 10-11 Dec, and a OneDrive roadmap item added early on 11 Dec.",
+ "notes": [
+  "A thin day for education-specific news: the week's education posts (What's New in EDU, the AI for Schools guide, CS Education Week, Minecraft Education at ten) were covered 3-11 Dec. This week: APA's Center for Behavioral Science and AI (announced 3 Dec; ETIH covered it 10-11 Dec).",
+  "Status: Clipchamp's recorder and PowerPoint Live's Refresh are due January 2027, Teams Workflows' natural-language builder and OneDrive's PDF pages on iOS February 2027, Purview DLP for Cowork in preview from January; GPT-6.3 Astra is rolling out gradually; Copilot Studio's real-time protection is a preview. Our examples are marked as examples.",
+  "Screenshots are the publishers' public pages as captured on 12 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "SOLVE THE NEXT ONE. 🎓\n\nToday at Microsoft for education:\n- Microsoft co-funds APA's new center on AI and young people\n- Narrate as your video plays in Clipchamp (due Jan)\n- GPT-6.3 Astra rolls out in GitHub Copilot\n- Copilot Studio: rebuild Defender blocking rules by 23 Dec",
+  "alt": "A 3-minute motion-graphics showreel of Microsoft updates for education (12 Dec 2026): the American Psychological Association's new Center for Behavioral Science and AI and its question of whether AI help lets students solve the next problem on their own, Clipchamp's coming voiceover recorder, PowerPoint Live's Refresh, PDF page editing in OneDrive on iOS, GPT-6.3 Astra and fairer usage reports in GitHub Copilot, natural-language Teams Workflows, Purview DLP for Cowork, Microsoft's 175 NeurIPS papers, Copilot Studio's 23 December deadline, VBScript's next phase, new Windows wallpapers and next week's Xbox games, with captions, sources and article screenshots."
+ },
+ "ticker": [
+  "APA'S CENTER FOR BEHAVIORAL SCIENCE AND AI IS RECRUITING EXPERTS FOR ITS PANELS, STARTING WITH YOUTH SAFETY",
+  "APA: ANTHROPIC, GOOGLE, MICROSOFT AND OPENAI EACH GIVE $1 MILLION A YEAR FOR THREE YEARS; APA RUNS THE RESEARCH INDEPENDENTLY",
+  "THE CENTER WILL ALSO ASK WHETHER YOUNG PEOPLE KNOW WHEN THEY'RE TALKING TO AN AI, AND WHEN ITS ANSWERS NEED CHECKING",
+  "CLIPCHAMP'S NEW RECORDER CAPTURES YOUR SCREEN, CAMERA OR AUDIO WITHOUT LEAVING THE EDITOR (DUE JANUARY)",
+  "TEAMS: AN AI INTERPRETER FOR TOWN HALLS AND WEBINARS IS DUE IN FEBRUARY",
+  "TEAMS: NEW COPILOT AND AI CONTROLS FOR MEETINGS, IN PREVIEW FROM JANUARY",
+  "POWER AUTOMATE FOR DESKTOP: DESCRIBE A TASK AND AN AI MODEL CLICKS THROUGH THE SCREENS (PREVIEW FROM JANUARY)",
+  "GPT-6.3 ASTRA CAUGHT NEARLY TWICE AS MANY REAL ISSUES AS GPT-6.1 SOL IN GITHUB'S CODE REVIEW TESTS",
+  "GITHUB COPILOT'S USAGE METRICS GET NEW AI ADOPTION PHASES IN JANUARY",
+  "MICROSOFT'S IIS GUIDANCE: REBOOT THE SERVER; RESTARTING IIS OR RECYCLING APP POOLS ISN'T ENOUGH",
+  "SUSPECT A BREAK-IN? REPLACE YOUR ASP.NET MACHINE KEYS: PATCHING ALONE DOESN'T REMOVE STOLEN-KEY ACCESS, MICROSOFT SAYS",
+  "MICROSOFT SAW THE ARTEX ATTACK FRAMEWORK IN MANY NEMESIIS ATTACKS",
+  "WINDOWS HELLO: KB5135566 CAN BREAK SIGN-IN ON SOME INTUNE-MANAGED PCS WITH AN ESS POLICY, AS REPORTED; A FIX IS IN THE WORKS",
+  "VBSCRIPT: EVENT ID 4096 FROM VBSCRIPTDEPRECATIONALERT SHOWS WHAT STILL USES IT",
+  "WINDOWS VERSIONS RELEASED IN OR BEFORE 2023 KEEP VBSCRIPT AS IS UNTIL THEIR END OF SUPPORT",
+  "COPILOT STUDIO AGENTS WITHOUT A BLOCKING RULE RUN IN AUDIT MODE AFTER 23 DECEMBER: ALERTS, NO BLOCKING",
+  "VIVA: MICROSOFT ISN'T MOVING AHEAD WITH COPILOT ANALYTICS' AGENT DASHBOARD FOR NOW",
+  "NEURIPS 2026: SEVEN MICROSOFT PAPERS WERE CHOSEN FOR ORAL PRESENTATIONS",
+  "WINDOWS' NEW DREAMSCAPE WALLPAPERS FOLLOW THE LIGHT FROM EARLY MORNING TO NIGHT",
+  "SURFACE'S NEW WALLPAPERS TURN BLOOM INTO ONE CONTINUOUS LINE, COLOURED TO MATCH EACH DEVICE",
+  "NEXT WEEK ON XBOX: ROCK, PAPER, RUMBLE (15 DEC) AND PBA PRO BOWLING 2027 (17 DEC)",
+  "GALLIPOLI'S FREE HANNA EXPEDITION MOVES THE FIGHT TO THE FLOODED BANKS OF THE TIGRIS"
+ ],
+ "sources": [
+  "American Psychological Association",
+  "EdTech Innovation Hub",
+  "Becker's Behavioral Health",
+  "Microsoft 365 Roadmap",
+  "GitHub Changelog",
+  "Microsoft Research Blog",
+  "Microsoft Learn",
+  "Computerworld",
+  "Windows IT Pro Blog",
+  "Microsoft Security Blog",
+  "BleepingComputer",
+  "Windows Experience Blog",
+  "Xbox Wire"
+ ],
+ "scanned": 2225,
+ "stories": [
+  {
+   "id": "apa-center-behavioral-science-ai",
+   "title": "Microsoft helps fund a new APA center asking whether AI help lets students solve the next problem alone",
+   "summary": "Anthropic, Google, Microsoft and OpenAI each give $1 million a year for three years to the American Psychological Association's new Center for Behavioral Science and AI. It starts with young people: when a hint beats a full answer, and how to check students can apply what they learned. APA runs the research and will publish guidance for educators.",
+   "for": "Teachers, school leaders and families",
+   "status": "Research center launched 3 Dec",
+   "edu": true,
+   "chapter": "THE BIG QUESTION",
+   "badge": "THIS WEEK",
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "American Psychological Association",
+     "url": "https://www.centerforbehavioralscience.ai/apa-brings-psychological-science-to-the-decisions-shaping-ai"
+    },
+    {
+     "outlet": "EdTech Innovation Hub",
+     "url": "https://www.edtechinnovationhub.com/news/four-ai-companies-pledge-12-million-to-apa-center-that-will-examine-student-learning"
+    }
+   ]
+  },
+  {
+   "id": "clipchamp-voiceover-recorder",
+   "title": "Clipchamp's new recorder will let you narrate while your video plays",
+   "summary": "A new recorder built into the Clipchamp editor captures your screen, camera or audio, and its voiceover mode lets you record narration while your timeline plays. Handy for video lessons and student projects (our examples). It's on the Microsoft 365 roadmap, in development for January 2027.",
+   "for": "Teachers and students who make videos",
+   "status": "Due January 2027",
+   "edu": false,
+   "chapter": "THE CLASSROOM",
+   "badge": null,
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581722"
+    }
+   ]
+  },
+  {
+   "id": "powerpoint-live-refresh",
+   "title": "Fix a slide mid-presentation and PowerPoint Live in Teams will refresh it, no resharing",
+   "summary": "If someone fixes a number or updates a slide while you present with PowerPoint Live in a Teams meeting, click Refresh and the deck updates in place, so you keep going without sharing it again. Useful when co-teaching (our example). In development for Teams on desktop and Mac, due January 2027.",
+   "for": "Teachers and lecturers who present in Teams",
+   "status": "Due January 2027",
+   "edu": false,
+   "chapter": "THE CLASSROOM",
+   "badge": null,
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582951"
+    }
+   ]
+  },
+  {
+   "id": "onedrive-ios-pdf-pages",
+   "title": "OneDrive on iOS will let you add, reorder and delete pages in a PDF",
+   "summary": "The OneDrive app on iOS devices is getting PDF page tools: add blank pages, reorder pages and delete them right inside the PDF, without switching to a separate editing app. Handy for sorting a worksheet pack (our example). In development, due February 2027.",
+   "for": "Teachers and students on Apple devices",
+   "status": "Due February 2027",
+   "edu": false,
+   "chapter": "THE CLASSROOM",
+   "badge": null,
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582960"
+    }
+   ]
+  },
+  {
+   "id": "gpt-6-3-astra-github-copilot",
+   "title": "GPT-6.3 Astra, OpenAI's newest Astra model, is rolling out in GitHub Copilot",
+   "summary": "Built for agentic coding, long-running tasks and terminal work, it matched or beat GPT-6.2 Astra on terminal tasks in GitHub's early tests while using significantly fewer tokens and steps. It's for Copilot Pro+, Max, Business and Enterprise, billed under usage-based billing, and rolling out gradually.",
+   "for": "University developers and research software teams",
+   "status": "Generally available, rolling out",
+   "edu": false,
+   "chapter": "CAMPUS BUILDERS",
+   "badge": null,
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "GitHub Changelog",
+     "url": "https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/"
+    }
+   ]
+  },
+  {
+   "id": "github-copilot-usage-reporting",
+   "title": "GitHub Copilot's usage reports now count each code review once",
+   "summary": "A bug counted Copilot code review as cloud agent activity, and one review could count as several sessions. From reports for 10 December, each review counts once and isn't counted as agent work. Billing and actual usage don't change, but 28-day totals will mix old and new counts for a while.",
+   "for": "IT teams that report on Copilot use",
+   "status": "Generally available",
+   "edu": false,
+   "chapter": "CAMPUS BUILDERS",
+   "badge": null,
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "GitHub Changelog",
+     "url": "https://github.blog/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/"
+    }
+   ]
+  },
+  {
+   "id": "teams-workflows-natural-language",
+   "title": "Describe a chore and Teams Workflows will draft the automation for you",
+   "summary": "When you build a workflow from scratch in the Teams Workflows app, you'll describe what you want to automate in plain words, and AI drafts the steps for you to review and refine. Think of a school office's routine tasks (our example). In development for Teams on desktop and Mac, due February 2027.",
+   "for": "School office staff and IT",
+   "status": "Due February 2027",
+   "edu": false,
+   "chapter": "CAMPUS BUILDERS",
+   "badge": null,
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583104"
+    }
+   ]
+  },
+  {
+   "id": "purview-dlp-cowork",
+   "title": "Purview will stop Microsoft Cowork from reading files with sensitive data",
+   "summary": "Data Loss Prevention policies will check files people upload, link or attach in Cowork prompts. If a file matches, such as one with student details (our example), Cowork blocks it before it reaches the model and keeps it out of web search, reusing your Copilot DLP setup. Preview from January 2027, generally available from February.",
+   "for": "School and university IT",
+   "status": "Preview from January 2027",
+   "edu": false,
+   "chapter": "CAMPUS BUILDERS",
+   "badge": null,
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580459"
+    }
+   ]
+  },
+  {
+   "id": "microsoft-neurips-2026",
+   "title": "Microsoft researchers have 175 papers at NeurIPS 2026, seven of them orals",
+   "summary": "One oral tests AI agents that follow a written direction like 'stop at the second door' from a single view, without being shown the destination, using a benchmark of 39,016 routes and 117,048 human-checked instructions. Every accepted paper is listed on Microsoft's NeurIPS page.",
+   "for": "University AI students and researchers",
+   "status": "Research",
+   "edu": false,
+   "chapter": "SOMETHING CALM",
+   "badge": null,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "Microsoft Research Blog",
+     "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/"
+    }
+   ]
+  },
+  {
+   "id": "copilot-studio-defender-deadline",
+   "title": "Copilot Studio agents protected by Defender: rebuild your blocking rules by 23 December",
+   "summary": "Defender's existing onboarding for Copilot Studio agents retires on 23 December 2026, and blocking settings won't migrate. Disable it under Settings > Security for AI > Get started > Copilot Studio, then re-create your blocking rules; otherwise agents run in audit mode, with alerts but no blocking. The protection itself is a preview.",
+   "for": "University IT teams with Copilot Studio agents",
+   "status": "Action needed by 23 Dec 2026",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": null,
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-real-time-protection"
+    },
+    {
+     "outlet": "Computerworld",
+     "url": "https://www.computerworld.com/article/4259987/microsoft-gives-copilot-studio-customers-until-december-23-to-preserve-real-time-ai-agent-protections.html"
+    }
+   ]
+  },
+  {
+   "id": "vbscript-phase-two",
+   "title": "Next year's Windows 11 update switches VBScript off by default",
+   "summary": "In phase two of VBScript's deprecation, the next annual Windows 11 feature update, planned for 2027, and Windows Server 2028 make VBScript an optional feature that's off by default; you can add it back. Find what still uses it in Event Viewer: event ID 4096 from VBScriptDeprecationAlert. Windows released in or before 2023 isn't affected.",
+   "for": "School IT",
+   "status": "Off by default from 2027",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": null,
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "Windows IT Pro Blog",
+     "url": "https://techcommunity.microsoft.com/blog/windows-itpro-blog/vbscript-deprecation-frequently-asked-questions/4581478"
+    }
+   ]
+  },
+  {
+   "id": "windows-wallpapers-dreamscape",
+   "title": "Windows has new wallpapers, and Dreamscape nods to the hill from XP's Bliss",
+   "summary": "Three collections grow out of Bloom, the Windows 11 wallpaper: Dreamscape follows the light through a day across five wallpapers, with thanks to the late Charles O'Rear, who took the Bliss photo; Horizons is for work PCs; and Surface turns Bloom into a single line. They're in the Microsoft Store.",
+   "for": "Students and staff, after hours",
+   "status": "Available now",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "Windows Experience Blog",
+     "url": "https://blogs.windows.com/windowsexperience/2026/12/11/a-new-collection-of-windows-wallpapers-designed-for-you/"
+    }
+   ]
+  },
+  {
+   "id": "haul-yeah-xbox",
+   "title": "Haul Yeah!, a delivery-driving sandbox, arrives on Xbox and PC on 15 December",
+   "summary": "Stack awkward cargo, strap it down and get it across a mountain county in one piece, solo or with a friend in split-screen co-op. It's an Xbox Play Anywhere game, from Next Week on Xbox's line-up for 14-18 December.",
+   "for": "Students, after hours",
+   "status": "Out 15 December",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/11/next-week-on-xbox-new-games-for-december-14-to-18/"
+    }
+   ]
+  },
+  {
+   "id": "my-life-safari-vet",
+   "title": "My Life: Safari Vet lets you treat lions, giraffes and rhinos from 14 December",
+   "summary": "Examine savanna animals, work out what's wrong, give vaccinations and run your own animal clinic. It's one of next week's new games on Xbox, alongside Haul Yeah!, Rock, Paper, Rumble and PBA Pro Bowling 2027.",
+   "for": "Students, after hours",
+   "status": "Out 14 December",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/11/next-week-on-xbox-new-games-for-december-14-to-18/"
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "Welcome to the Microsoft for Education Daily, Saturday edition."
+  },
+  {
+   "s": 6.56,
+   "t": "Here's your day in Microsoft updates, in 3 minutes flat."
+  },
+  {
+   "s": 15.0,
+   "t": "Solve the next one."
+  },
+  {
+   "s": 16.2,
+   "t": "Microsoft is helping fund the American Psychological Association's new AI center."
+  },
+  {
+   "s": 21.56,
+   "t": "It starts with young people: does AI help th em learn enough to solve the next one alone?"
+  },
+  {
+   "s": 31.88,
+   "t": "It'll look at when a hint beats a full answer, and what students should still work out."
+  },
+  {
+   "s": 38.91,
+   "t": "Making video lessons? From January, Clipchamp's new recorder lets you narrate while your timeline plays."
+  },
+  {
+   "s": 45.94,
+   "t": "Presenting in Teams? From January, if someone fixes a slide, just click Refresh. No resharing."
+  },
+  {
+   "s": 52.97,
+   "t": "And from February, OneDrive on iOS should let you add, reorder and delete pages in a PDF."
+  },
+  {
+   "s": 60.0,
+   "t": "Uni dev teams on Copilot Business or Enterprise are getting GPT-6.3 Astra, rolling out now."
+  },
+  {
+   "s": 67.5,
+   "t": "And Copilot's usage reports now count each code review once, not as agent work. Billing's unchanged."
+  },
+  {
+   "s": 75.0,
+   "t": "School office? From February, describe a chore and Teams Workflows will draft the steps for you to check."
+  },
+  {
+   "s": 82.5,
+   "t": "And from January, in preview, Purview can stop Cowork reading files with sensitive data, like student details."
+  },
+  {
+   "s": 90.0,
+   "t": "Something calmer. Microsoft researchers have 175 papers at NeurIPS, the big AI conference."
+  },
+  {
+   "s": 97.5,
+   "t": "One tests agents that follow directions like 'stop at the second door', without seeing the destination first."
+  },
+  {
+   "s": 105.0,
+   "t": "The fine print? If Defender guards your Copilot Studio agents, rebuild its blocking rules by December 23."
+  },
+  {
+   "s": 112.5,
+   "t": "And next year's Windows 11 update switches VBScript off by default, so check old scripts now."
+  },
+  {
+   "s": 121.88,
+   "t": "After hours, Windows has new wallpapers, and Dreamscape nods to Bliss, the green hill from XP."
+  },
+  {
+   "s": 128.91,
+   "t": "On Xbox and PC, Haul Yeah! arrives December 15: stack it, strap it, drive it."
+  },
+  {
+   "s": 135.94,
+   "t": "And from December 14, My Life: Safari Vet lets you treat lions, giraffes and rhinos."
+  },
+  {
+   "s": 142.97,
+   "t": "A hint, a check, a try on your own: that's how you solve the next one."
+  },
+  {
+   "s": 150.0,
+   "t": "Every day, the changelog gets a little longer."
+  },
+  {
+   "s": 153.75,
+   "t": "Some of it's shipped. The rest is on its way."
+  },
+  {
+   "s": 157.5,
+   "t": "One day, all of this. Tomorrow, probably more."
+  },
+  {
+   "s": 165.0,
+   "t": "That's the Microsoft for Education Daily for today."
+  },
+  {
+   "s": 168.75,
+   "t": "See you tomorrow."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-12/Microsoft-for-Education-Daily_2026-12-12.mp4",
+  "mb": 58.0,
+  "bytes": 58033606,
+  "seconds": 180.01
+ },
+ "links": {}
+}
