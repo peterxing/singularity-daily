@@ -4,6 +4,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      fresh:
+        description: Deploy under a fresh build version (for a commit whose deploy GitHub Pages left stuck)
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -17,12 +22,15 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      artifact_id: ${{ steps.upload.outputs.artifact_id }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/configure-pages@v6
       - name: Assemble the site (newest episodes' videos come from their releases)
         run: python3 tools/assemble_pages.py --out _site
-      - uses: actions/upload-pages-artifact@v5
+      - id: upload
+        uses: actions/upload-pages-artifact@v5
         with:
           path: _site
 
@@ -31,7 +39,47 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.fresh.outputs.page_url }}
     steps:
       - id: deployment
+        if: ${{ !inputs.fresh }}
         uses: actions/deploy-pages@v5
+        continue-on-error: true
+      # GitHub Pages names each deployment after its build version (the commit) and now and then never starts one, so
+      # deploy-pages gives up after its 10-minute maximum, and another try for the same commit stalls the same way (12 Dec
+      # 2026: twice for one commit, while the next commit deployed in 24 seconds). So a failed deploy is made again here, under
+      # a build version of its own, through the same Pages API deploy-pages uses; a run started with "fresh" goes straight here.
+      - id: fresh
+        name: Deploy under a fresh build version
+        if: steps.deployment.outcome != 'success'
+        uses: actions/github-script@v9
+        env:
+          ARTIFACT_ID: ${{ needs.build.outputs.artifact_id }}
+        with:
+          script: |
+            const version = `${context.sha}-${context.runId}-${process.env.GITHUB_RUN_ATTEMPT}`
+            const { data: d } = await github.request('POST /repos/{owner}/{repo}/pages/deployments', {
+              ...context.repo, artifact_id: Number(process.env.ARTIFACT_ID), pages_build_version: version,
+              oidc_token: await core.getIDToken() })
+            const id = d.id || String(d.status_url || '').split('/').pop() || version
+            core.info(`Created deployment ${id} (build version ${version})`)
+            const path = '/repos/{owner}/{repo}/pages/deployments/{pages_deployment_id}'
+            const failed = ['deployment_failed', 'deployment_content_failed', 'deployment_cancelled', 'deployment_lost']
+            const start = Date.now()
+            let errors = 0
+            while (Date.now() - start < 600000 && errors < 10) {
+              await new Promise(r => setTimeout(r, 10000))
+              try {
+                const { data: s } = await github.request(`GET ${path}`, { ...context.repo, pages_deployment_id: id })
+                errors = 0
+                core.info(`Current status: ${s.status}`)
+                if (s.status === 'succeed') { core.setOutput('page_url', d.page_url || ''); return }
+                if (failed.includes(s.status)) { core.setFailed(`Deployment ${s.status}`); return }
+              } catch (e) {
+                errors += 1
+                core.warning(`Reading the deployment's status failed: ${e.message}`)
+              }
+            }
+            await github.request(`POST ${path}/cancel`, { ...context.repo, pages_deployment_id: id })
+              .catch(e => core.warning(`Cancelling it failed: ${e.message}`))
+            core.setFailed('The deployment did not finish within 10 minutes')

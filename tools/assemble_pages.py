@@ -5,10 +5,16 @@ and edu-ep-YYYY-MM-DD for the Microsoft for Education Daily section under daily/
 serves release assets as application/octet-stream downloads, which Safari on iPhone won't play inline, so the newest
 `videosOnPages` episodes of each show are copied into the Pages site, where they're served as video/mp4 with range requests.
 Older episodes stream from the release.
+
+It also writes daily/build.json, the commit the site was built from (with the workflow run), so a publisher can tell when its
+push is live: `publish.py sync` waits for it and redeploys a deploy that failed (since 12 Dec 2026).
 """
 import argparse
+import datetime as dt
 import json
+import os
 import shutil
+import subprocess
 import sys
 import time
 import urllib.request
@@ -47,6 +53,11 @@ def main():
             shutil.copy2(ROOT / f, out / f)
     shutil.copytree(ROOT / "daily", out / "daily")
     (out / ".nojekyll").write_text("", encoding="utf-8")
+    sha = os.environ.get("GITHUB_SHA") or subprocess.run(["git", "-C", str(ROOT), "rev-parse", "HEAD"], capture_output=True,
+                                                         text=True).stdout.strip()
+    build = {"sha": sha or None, "run": os.environ.get("GITHUB_RUN_ID"), "attempt": os.environ.get("GITHUB_RUN_ATTEMPT"),
+             "built": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")}
+    (out / "daily" / "build.json").write_text(json.dumps(build) + "\n", encoding="utf-8")
     total = 0
     # the Singularity Daily, then the Transhuman Daily and the Microsoft for Education Daily sections (each absent until its
     # first episode)

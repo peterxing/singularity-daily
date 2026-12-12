@@ -101,7 +101,9 @@ production project:
    forecast's share page and card (`daily/forecast/`, drawn by `engine/build/sharepages.py` with the site's own fonts, and
    redrawn only when a forecast's words, date, odds or verdict change) and the feeds (`daily/feed.xml`, `daily/weekly.xml`);
 4. commits and pushes; [`.github/workflows/pages.yml`](.github/workflows/pages.yml) then builds GitHub Pages with
-   [`tools/assemble_pages.py`](tools/assemble_pages.py).
+   [`tools/assemble_pages.py`](tools/assemble_pages.py), which also writes `daily/build.json` (the commit the site was built
+   from). If GitHub Pages leaves the deploy unstarted, the workflow deploys again under a fresh build version (since
+   12 December 2026: it had left one commit's deploy stuck twice, while the next commit deployed in seconds).
 
 The tests and verdicts live in the production project's `scorecard.json`, and the weekly digests in its `weekly/` folder;
 `publish.py` checks both against the forecasts and the published episodes before they reach the site. The show's mapping
@@ -151,7 +153,8 @@ reality, `/#post-superintelligence` the horizons, `/?fd=economic` Predictions vs
 A second daily automation ("Singularity Daily — site sync", early afternoon Sydney time) is the safety net: it publishes
 any rendered episode the show's own run didn't, writes the verdict for any forecast that has just fallen due (and the
 Friday digest), refreshes the forecast snapshot from the Guide and records any revision (`publish.py sync`), and checks
-that peterxing.com serves the newest episode.
+that peterxing.com serves the newest commit: `sync` waits for GitHub Pages to deploy it (reading `daily/build.json`) and, if
+the deploy failed, starts a fresh one (the workflow run with "fresh" set).
 
 The Microsoft for Education Daily section is published by its own production project (`engine/build/publish.py` in
 Microsoft-Daily), which touches only `daily/edu/`: it uploads the web-encoded video as the release `edu-ep-YYYY-MM-DD`
