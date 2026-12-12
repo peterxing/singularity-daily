@@ -49,7 +49,11 @@ forwarded to peterxing.com (add `?stay` to the URL to view the copy itself).
   FrontierMath Tiers 1–3 and 4, FrontierSWE; data under CC BY 4.0), refreshed every day by the site sync. The board keeps
   up with each lab's latest releases (since 12 December 2026): a new model joins as soon as Artificial Analysis scores it,
   and an older one comes off when its lab supersedes, deprecates or withdraws it, but never while it still has the best
-  score among the board's models on any benchmark.
+  score among the board's models on any benchmark. A score its source stops publishing stays too (since 12 December 2026,
+  Peter's request: "make sure older models like gpt-6.2 astra retain their previous benchmark scores like AA Index"):
+  Artificial Analysis takes deprecated models off its leaderboard (GPT-6.2 Astra on 11 December 2026), so the board shows
+  the last score it published, marked "as of" that date, and a model it no longer lists keeps the context window and price
+  it last listed (`benchmarks.py` keeps them in a ledger in `benchmarks.sources.json`).
 - **The Guide** — *The Hitchhiker's Guide to the Singularity* on the same page (`#/guide`): its chapters, read in place
   (`#/guide/chapter-N`), and the author. The chapters and author notes are read live from the Guide's published page and
   data on the same origin (`/guide` and `/author.json`), so they never go stale. The site no longer links to the legacy

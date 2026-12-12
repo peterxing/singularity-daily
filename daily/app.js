@@ -766,7 +766,9 @@
   // daily/data/benchmarks.json (engine\build\benchmarks.py, refreshed every day by the site sync): the frontier models on the
   // benchmarks that matter most, from Artificial Analysis and Epoch AI, each score the model's best across its reasoning-effort
   // settings; each model's parameters (the lab's own figure, else LifeArchitect.ai's, "est." when estimated), context window,
-  // price and system card; and each benchmark's state of the art over time, across every model the sources score.
+  // price and system card; and each benchmark's state of the art over time, across every model the sources score. A score a source
+  // has stopped publishing (Artificial Analysis takes deprecated models off its leaderboard) is the last one it published, with that
+  // date ("kept"; since 12 Dec 2026), and a model it no longer lists keeps the context window and price it last listed ("aa_seen").
   const bench = { col: 'aa-index', dir: -1 };
   const SRC_NAME = { aa: 'Artificial Analysis', epoch: 'Epoch AI' };
   const EFFORT = { max: 'max', xhigh: 'extra-high', high: 'high', medium: 'medium', low: 'low', minimal: 'minimal' };
@@ -873,20 +875,22 @@
           h('span', { class: 'by' }, outLink(p.url, p.by === 'lab' ? 'lab' : p.est ? 'est.' : 'LA')),
           p.active ? h('span', { class: 'sub', text: `${bsize(p.active)} active` }) : null);
       }
-      if (c.id === 'ctx') return h('td', { class: cls }, h('span', { class: 'num', text: v ? bctx(v) : '\u2014' }));
-      if (c.id === 'price') return h('td', { class: cls, title: 'US dollars per million input / output tokens (Artificial Analysis)' }, h('span', { class: 'num', text: bprice(m.price) }));
+      if (c.id === 'ctx') return h('td', { class: cls, title: v && m.aa_seen ? `As Artificial Analysis last listed it, on ${dayMonthYear(m.aa_seen)}` : null }, h('span', { class: 'num', text: v ? bctx(v) : '\u2014' }));
+      if (c.id === 'price') return h('td', { class: cls, title: `US dollars per million input / output tokens (Artificial Analysis${m.aa_seen && m.price ? `, as it last listed them on ${dayMonthYear(m.aa_seen)}` : ''})` }, h('span', { class: 'num', text: bprice(m.price) }));
       const s = m.scores[c.id], b = c.b;
       if (!s) return h('td', { class: cls, title: `Not yet scored by ${SRC_NAME[b.src]}` }, h('span', { class: 'num', text: '\u2014' }));
-      const tip = [`${m.name}: ${bfmt(b, s.v)} on ${b.name}`, s.set ? `at ${EFFORT[s.set] || s.set} reasoning effort` : '', SRC_NAME[b.src],
+      const tip = [`${m.name}: ${bfmt(b, s.v)} on ${b.name}`, s.set ? `at ${EFFORT[s.set] || s.set} reasoning effort` : '',
+        s.kept ? `${SRC_NAME[b.src]}, as of ${dayMonthYear(s.kept)}: the last score it listed for this model` : SRC_NAME[b.src],
         s.ci ? `90% interval ${s.ci[0].toFixed(1)}\u2013${s.ci[1].toFixed(1)}` : ''].filter(Boolean).join(' \u00b7 ');
-      return h('td', { class: cls, title: tip }, h('span', { class: 'num', text: bfmt(b, s.v) }));
+      return h('td', { class: cls, title: tip }, h('span', { class: 'num', text: bfmt(b, s.v) }), s.kept ? h('span', { class: 'sub', text: `as of ${short(s.kept)}` }) : null);
     };
     const rows = models.map(m => h('tr', { id: `bm-${m.id}` },
       h('th', { class: 'm', scope: 'row' },
         h('span', { class: 'mname', text: m.name }), m.open ? h('span', { class: 'chip', text: 'Open weights' }) : null,
         h('span', { class: 'mmeta' }, [m.lab, bmonth(m.released)].filter(Boolean).join(' \u00b7 '), m.card ? ' \u00b7 ' : '',
           m.card ? h('a', { href: m.card.url, target: '_blank', rel: 'noopener', title: m.card.title, text: /model card/i.test(m.card.title) ? 'Model card \u2197' : /system card/i.test(m.card.title) ? 'System card \u2197' : 'Announcement \u2197' }) : null),
-        m.note ? h('span', { class: 'mnote', text: m.note }) : null),
+        m.note ? h('span', { class: 'mnote', text: m.note }) : null,
+        m.aa_seen ? h('span', { class: 'mnote', text: `Off Artificial Analysis\u2019s leaderboard since ${short(m.aa_seen)}` }) : null),
       cols.map(c => cell(c, m))));
     $('benchTable').replaceChildren(head, h('tbody', null, rows));
     const f = B.fetched || {};
@@ -896,6 +900,7 @@
       'Each score is the model\u2019s best across its reasoning-effort settings; hover over it for which one and where it\u2019s from. ',
       outLink(B.sources.aa.url, 'Artificial Analysis'), ' runs its evaluations the same way on every model, and ',
       outLink(B.sources.epoch.url, 'Epoch AI'), ' runs or compiles the rest (its data is shared under CC BY 4.0); a dash means that source hasn\u2019t scored the model yet. ',
+      'A date under a score means its source has stopped publishing it (Artificial Analysis takes models off its leaderboard once they\u2019re deprecated), so the board keeps the last score it published. ',
       'Parameters are the lab\u2019s own figure where it gives one (\u201clab\u201d); otherwise they come from the ', outLink(B.sources.la.url, 'LifeArchitect.ai Models Table'),
       ' (\u201cLA\u201d), marked \u201cest.\u201d where they\u2019re its estimate: most labs don\u2019t disclose their models\u2019 size. Prices are from Artificial Analysis. ',
       'The state of the art is the best score any model has posted, on this board or not; for Epoch AI\u2019s long-running benchmarks its line shows the climb since early 2024. ',
