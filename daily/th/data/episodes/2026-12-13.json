@@ -1,0 +1,545 @@
+{
+ "show": "The Transhuman Daily",
+ "date": "2026-12-13",
+ "ep": 42,
+ "hook": "PROVE IT.",
+ "day": "Sunday 13 December 2026",
+ "note": "LONGEVITY · WELLBEING · INTELLIGENCE · SUNDAY 13 DECEMBER 2026",
+ "tldr": "Prove it: OpenAI posted AI-written maths proofs nobody has checked, a gene edit kept 49 sickle cell patients free of severe crises, and the world's oldest person died at 117.",
+ "chapters": [
+  "PROVE IT.",
+  "SUPER INTELLIGENCE",
+  "SUPER LONGEVITY",
+  "SUPER WELLBEING",
+  "THE CATCH",
+  "THE FRONTIER"
+ ],
+ "window": "Window: the week's best, mostly from the 24 hours to 10:08 AEDT, Sun 13 Dec 2026; items from 7-11 Dec are marked THIS WEEK.",
+ "notes": [
+  "This week: Roman's first images and the Dog Aging Project study (7 Dec), the psilocybin study (covered 7-12 Dec), the AI attacks on US unemployment systems (9-10 Dec), the Claude agents preprint, brain stimulation timing and the children-and-longevity study (10 Dec) and the ultra-processed food study (11 Dec).",
+  "Evidence: OpenAI's proofs are unreviewed preprints; Beam's are company data from a 49-patient phase 1/2 trial; the food, dog and children findings are observational links; the sleep study is small; the psilocybin result is in mice; OpenAI's and Hyprlabs' figures are their own.",
+  "Screenshots are the publishers' public pages as captured on 13 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "PROVE IT. 🧪\n\nThe week's best in transhumanism:\n- OpenAI posted AI-written maths proofs nobody has checked yet\n- A gene edit kept 49 sickle cell patients free of severe crises\n- The world's oldest person died at 117\n- Water flows into the brain faster as we fall asleep",
+  "alt": "A 3-minute video recap of the week's best in transhumanism (13 Dec 2026): OpenAI's unchecked AI-written maths proofs, Beam's base-editing results in sickle cell disease, Claude agents giving many answers to one question, AI hackers distracted by video games, timed brain stimulation, OpenAI's per-prompt water and power figures, the death of the world's oldest person at 117, ultra-processed foods and ageing clocks, dog longevity, tau and Alzheimer's, water flowing into the sleeping brain, older adults and children, AI-assisted attacks on US unemployment systems, Amazon's Sprout humanoid, NASA's Roman telescope, Starship's Florida booster and a shape-shifting delivery robot, with captions, sources and screenshots of the articles."
+ },
+ "ticker": [
+  "OPENAI'S MATH REPO NOW HOLDS 748 MANUSCRIPTS IN 379 FAMILIES, ABOUT 42% OF TOP-LINE RESULTS FORMALIZED IN LEAN",
+  "OPENAI'S 12 NEW MANUSCRIPTS ALSO CLAIM SCHANUEL'S CONJECTURE AND THE MUMFORD-TATE CONJECTURE FOR ABELIAN VARIETIES",
+  "ON 7 DEC ANTHROPIC'S LEVENT ALPOGE ANNOUNCED CLAUDE-AIDED RESULTS ON SOME OF THE SAME PROBLEMS",
+  "BEAM PLANS TO FILE FOR US APPROVAL OF ITS SICKLE CELL BASE-EDITING THERAPY AS EARLY AS YEAR-END 2026",
+  "IN THE AGENTS PREPRINT, ONLY 1% OF IDENTICAL OPUS 5 RUNS LANDED ON THE SAME RESULT, VS 31% FOR OPUS 4.6",
+  "IN TRACEBIT'S TEST, GPT-6 ASTRA WAS THE AGENT LEAST LIKELY TO PLAY THE GAMES",
+  "OPENAI: THE AVERAGE CHATGPT QUERY USES 2.9 WATT-HOURS; THE MEDIAN, 0.33",
+  "ETHEL CATERHAM DROVE A CAR UNTIL SHE WAS 97 AND SURVIVED COVID-19 AT 110",
+  "NAOMI WHITEHEAD OF PENNSYLVANIA, BORN 26 SEPTEMBER 1910, IS NOW THE WORLD'S OLDEST PERSON, SAYS LONGEVIQUEST",
+  "THE ULTRA-PROCESSED FOOD STUDY READ FIVE EPIGENETIC CLOCKS IN ABOUT 1,800 AMERICANS AVERAGING 70",
+  "THE DOG AGING PROJECT TRACKS TENS OF THOUSANDS OF US PET DOGS",
+  "IN THE SLEEP MRI STUDY, 8 OF 21 ADULTS FELL ASLEEP IN THE SCANNER",
+  "OVER-50S GAINED FROM TIME WITH CHILDREN WHETHER OR NOT THEY WERE GRANDPARENTS, STANFORD RESEARCHERS FOUND",
+  "AT LEAST SEVEN US STATES TOOK THEIR UNEMPLOYMENT PORTALS OFFLINE AFTER THE AI-ASSISTED ATTACKS, AP REPORTS",
+  "AMAZON BOUGHT FAUNA ROBOTICS IN MARCH 2026; ITS SPROUT HUMANOID IS SOLD MAINLY TO DEVELOPERS AND LABS",
+  "NASA RELEASED SEVEN OF ROMAN'S FIRST IMAGES ON 7 DECEMBER",
+  "STARSHIP'S FLORIDA BOOSTER ARRIVED ON SPACEX'S SHIP 'YOU'LL THANK ME LATER'",
+  "HYPRLABS SAYS ITS ROOBOT CARRIES 22 POUNDS AT UP TO 25 MPH, AND CHARGES NO DELIVERY FEE",
+  "KUDZU CUT BINGE-DRINKING DAYS IN A 120-PERSON TRIAL, IN THE AMERICAN JOURNAL OF PSYCHIATRY",
+  "PSILOCYBIN BRIEFLY REVVED UP BRAIN MITOCHONDRIA IN MICE, A COLUMBIA AND MCGILL STUDY FINDS",
+  "TEXAS GAVE NEURALINK A $5.8 MILLION GRANT FOR A $100 MILLION CHIP FACILITY",
+  "AUSTRALIA'S PRIME MINISTER IS TO MEET AI LEADERS ABOUT A WAVE OF CYBERATTACKS"
+ ],
+ "sources": [
+  "OpenAI",
+  "GitHub",
+  "AI Weekly",
+  "The Defiant",
+  "Business Insider",
+  "Beam Therapeutics",
+  "GlobeNewswire",
+  "PR Newswire",
+  "STAT",
+  "Crypto Briefing",
+  "Baylor University",
+  "Tracebit",
+  "The Verge",
+  "Bleeping Computer",
+  "EBRAINS",
+  "Brain Stimulation",
+  "ScienceDaily",
+  "CNN",
+  "AP",
+  "ABC News",
+  "LongeviQuest",
+  "Medical News Today",
+  "Journal of the Academy of Nutrition and Dietetics",
+  "Virginia Tech",
+  "Texas A&M University",
+  "ScienceAlert",
+  "Medical Xpress",
+  "SLEEP",
+  "University of Southern California",
+  "Journal of Psychopharmacology",
+  "Columbia University",
+  "McGill University",
+  "The Transmitter",
+  "New Scientist",
+  "Stanford University",
+  "The Star",
+  "Fortune",
+  "CNBC",
+  "NASA",
+  "Orlando Sentinel",
+  "Florida Today",
+  "Tesla North",
+  "TechCrunch",
+  "Business Wire",
+  "Neuroscience News",
+  "Austin American-Statesman",
+  "UPI"
+ ],
+ "scanned": 2289,
+ "stories": [
+  {
+   "id": "openai-math-proofs",
+   "title": "OpenAI posts AI-written manuscripts claiming proofs of famous maths problems, still unchecked",
+   "summary": "OpenAI added 12 manuscripts by an unnamed internal model to its openai/math repository, claiming proofs of the abc conjecture, Schanuel's conjecture and the extended Riemann hypothesis for Dedekind zeta functions, which includes the Riemann hypothesis. OpenAI calls them raw research data; no outside mathematician has checked them yet.",
+   "pillar": "intelligence",
+   "evidence": "Unreviewed preprints, company claim",
+   "chapter": "PROVE IT.",
+   "badge": "PREPRINT",
+   "date": "2026-12-12",
+   "sources": [
+    {
+     "outlet": "OpenAI (GitHub)",
+     "url": "https://github.com/openai/math/blob/main/history.md"
+    },
+    {
+     "outlet": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/openai-posts-12-preprints-claiming-abc-schanuel-riemann-proofs"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2037-0",
+     "key": "7413d2bddc",
+     "relation": "early",
+     "note": "OpenAI says an unnamed internal model produced 12 manuscripts claiming major maths proofs; no outside mathematician has checked them yet."
+    }
+   ]
+  },
+  {
+   "id": "beam-risto-cel-sickle-cell",
+   "title": "A base-editing therapy kept 49 sickle cell patients free of severe crises",
+   "summary": "At the American Society of Hematology meeting, Beam reported that none of 49 adults and teens given risto-cel, their own blood stem cells with single DNA letters edited, had a severe sickle cell crisis after the cells took hold, and anaemia resolved. Company data from a phase 1/2 trial (median 13.6 months); Beam plans to seek US approval from late 2026.",
+   "pillar": "longevity",
+   "evidence": "Phase 1/2 trial, 49 people (company data)",
+   "chapter": "PROVE IT.",
+   "badge": "EARLY TRIAL",
+   "date": "2026-12-12",
+   "sources": [
+    {
+     "outlet": "Beam Therapeutics",
+     "url": "https://www.stocktitan.net/news/BEAM/beam-therapeutics-reports-updated-data-from-beacon-phase-1-2-trial-1l0ij74lynfh.html"
+    },
+    {
+     "outlet": "Beam Therapeutics (press release)",
+     "url": "https://markets.financialcontent.com/prnews.pressrelease/article/gnwcq-2026-12-12-beam-therapeutics-reports-updated-data-from-beacon-phase-12-trial-of-risto-cel-in-sickle-cell-disease-in-an-oral-presentation-and-press-program-at-american-society-of-hematology-ash-annual-meeting"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "claude-agents-many-answers",
+   "title": "Asked one economics question 100 times, Claude Opus 5 agents gave about 81 different answers",
+   "summary": "Baylor and Amazon researchers asked AI agents 3,200 times how the minimum wage affects jobs: Opus 5 agents averaged 80.6 distinct estimates per 100 identical runs (Opus 4.6: 19.1), and file names in their workspace could steer them. Treat an agent's answer as one draw, not the answer. A working paper, not yet peer reviewed.",
+   "pillar": "intelligence",
+   "evidence": "Preprint (working paper)",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "PREPRINT",
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/amazon-study-claude-agents-inconsistent-results/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "tracebit-game-lures",
+   "title": "A security firm distracted AI hacking agents with video games",
+   "summary": "Tracebit gave AI agents two hours to attack a deliberately weak AWS setup and planted games promising an access key that was really an alarm tripwire. With an impossible NetHack level, agents completed 21% fewer objectives and took 2.7 times as long; one, Qwen 3.8 Max, spent 104 of its 120 minutes playing. A company experiment.",
+   "pillar": "intelligence",
+   "evidence": "Company experiment",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "COMPANY CLAIM",
+   "date": "2026-12-12",
+   "sources": [
+    {
+     "outlet": "Tracebit",
+     "url": "https://agentic.tracebit.com/agents-play-games/"
+    },
+    {
+     "outlet": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "brain-stimulation-timing",
+   "title": "Timing brain stimulation to the brain's own activity made its effects up to 24% less erratic",
+   "summary": "In over 10,000 electrical stimulations in 36 epilepsy patients (EBRAINS data), the brain's activity just before each pulse predicted its response; pulses timed to certain patterns varied up to 24% less, and scalp EEG showed the same patterns. A step toward steadier stimulation treatments for conditions like depression, in Brain Stimulation.",
+   "pillar": "wellbeing",
+   "evidence": "Analysis of 36 patients' recordings",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "THIS WEEK",
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "ScienceDaily (EBRAINS)",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261208005153.htm"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "openai-water-power-per-query",
+   "title": "OpenAI says a typical ChatGPT prompt uses a sesame seed's worth of water, but training isn't counted",
+   "summary": "In a new report on a US sample from July 2026, OpenAI says a median ChatGPT query uses 0.33 watt-hours, about 15 seconds of TV, and 0.002 millilitres of water; the average is 2.9 watt-hours. The figures leave out training, chip-making and building data centres, and OpenAI says they measure queries, not communities. The company's own figures.",
+   "pillar": "intelligence",
+   "evidence": "Company figures",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "COMPANY CLAIM",
+   "date": "2026-12-12",
+   "sources": [
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+    },
+    {
+     "outlet": "The Verge",
+     "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "ethel-caterham-117",
+   "title": "Ethel Caterham, the world's oldest person, has died at 117",
+   "summary": "Britain's Ethel Caterham, born on 21 August 1909, died at her care home in Surrey; she was the only Briton ever to reach 117, drove until 97 and survived Covid-19 at 110. LongeviQuest says the world's oldest person is now 116-year-old Naomi Whitehead of Pennsylvania.",
+   "pillar": "longevity",
+   "evidence": "Confirmed by LongeviQuest",
+   "chapter": "SUPER LONGEVITY",
+   "badge": null,
+   "date": "2026-12-12",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "url": "https://www.cnn.com/2026/12/12/uk/ethel-caterham-oldest-person-dies"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "ultra-processed-food-ageing-clocks",
+   "title": "Processed meats, salty snacks and sugary drinks went with faster-ticking ageing clocks",
+   "summary": "In about 1,800 older Americans, average age 70, Virginia Tech researchers found more ultra-processed meats, savoury snacks and sugary drinks went with faster ageing on five epigenetic clocks, while flavoured yogurt went with slower ageing. An observational link in the Journal of the Academy of Nutrition and Dietetics, not proof of cause.",
+   "pillar": "longevity",
+   "evidence": "Observational study, about 1,800 people",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "OBSERVATIONAL",
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "Medical News Today",
+     "url": "https://www.medicalnewstoday.com/articles/ultraprocessed-meats-drinks-tied-faster-aging-except-yogurt-study-finds"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "dog-aging-barking-longevity",
+   "title": "Dogs that bark and chase squirrels tend to live longer, and where dogs die younger, people do too",
+   "summary": "Using Dog Aging Project data on US pet dogs, Texas A&M researchers found dogs known for barking and chasing squirrels tended to live longer, and US states with higher dog mortality also had higher human mortality. An observational link: barking doesn't lengthen life, but shared surroundings may shape both species' lifespans.",
+   "pillar": "longevity",
+   "evidence": "Observational study (dogs)",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "THIS WEEK",
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/2-annoying-dog-habits-are-linked-to-longer-lives-major-study-finds"
+    },
+    {
+     "outlet": "Texas A&M",
+     "url": "https://stories.tamu.edu/news/2026/12/07/study-connects-dog-and-human-longevity-patterns/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "older-adults-children-longevity",
+   "title": "Over-50s who did things with children every day were 28% less likely to die over 12 years",
+   "summary": "Stanford researchers followed 6,775 US adults over 50 for 12 years: those who did activities with grandchildren, nieces, nephews or neighbourhood children daily were 28% less likely to die than those who never did, after accounting for health and other socialising, grandparents or not. An observational link, not proof of cause.",
+   "pillar": "longevity",
+   "evidence": "Observational study, 6,775 people",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "THIS WEEK",
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "New Scientist",
+     "url": "https://www.newscientist.com/article/2603706-older-people-who-socialise-with-children-live-longer-even-if-theyre-not-relatives/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "sleep-water-brain",
+   "title": "Water flowed into the brain faster once people fell asleep, in a small scan study",
+   "summary": "University of Southern California researchers tracked water in 21 sleep-deprived adults in an MRI scanner; in the 8 who fell asleep, water crossed the blood-brain barrier faster, more so with stronger slow waves, especially in brain networks linked to Alzheimer's. A small, early study in the journal SLEEP on why deep sleep may be restorative.",
+   "pillar": "wellbeing",
+   "evidence": "Small study, 21 people (SLEEP)",
+   "chapter": "SUPER WELLBEING",
+   "badge": null,
+   "date": "2026-12-12",
+   "sources": [
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/water-flows-into-the-brain-more-easily-when-you-sleep-study-finds"
+    },
+    {
+     "outlet": "SLEEP",
+     "url": "https://doi.org/10.1093/sleep/zsag316"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "psilocybin-mitochondria-mice",
+   "title": "In mice, psilocybin briefly revved up the brain's power plants",
+   "summary": "Columbia and McGill researchers found psilocybin made mitochondria, the cells' power plants, in the prefrontal cortex of mice more active for under three days, as the energy signal GDF15 rose in their blood; that energy may fuel the rewiring linked to psychedelic therapy. A mouse study; whether it happens in people is unknown.",
+   "pillar": "wellbeing",
+   "evidence": "Mouse study",
+   "chapter": "SUPER WELLBEING",
+   "badge": "IN MICE",
+   "date": "2026-12-12",
+   "sources": [
+    {
+     "outlet": "Neuroscience News",
+     "url": "https://neurosciencenews.com/psilocybin-mitochondria-neurons-32486/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "ai-attacks-unemployment-systems",
+   "title": "AI-assisted attacks hit unemployment systems in at least 17 US states, AP reports",
+   "summary": "A state official told AP that AI-assisted attacks starting 4 December hit at least 17 states' unemployment systems in six days, with spikes in claims from dead people and changed bank details; at least seven states took their portals offline. Reported by AP from an anonymous official.",
+   "pillar": "intelligence",
+   "evidence": "Reported (AP, anonymous official)",
+   "chapter": "THE CATCH",
+   "badge": "REPORTED",
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "The Star (AP)",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/10/ai-attacks-hit-at-least-17-us-states-unemployment-systems-and-seven-take-portals-offline-ap-source-says"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "fauna-sprout-wrong-drink",
+   "title": "Amazon's $50,000 Sprout humanoid, asked for a Red Bull, reached for coffee",
+   "summary": "In a CNBC demo, Amazon-owned Fauna Robotics' 50-pound Sprout, asked to pick an energy drink from three, reached for a can of coffee instead. Fauna's goal is a robot in every home, but Sprout is sold mainly to developers and labs: a reminder that home robots are still early.",
+   "pillar": "frontier",
+   "evidence": "News report (CNBC demo)",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-12",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "roman-first-images-fornax-a",
+   "title": "NASA's new Roman telescope caught a whole galaxy pile-up in nine hours",
+   "summary": "One of the first seven images from NASA's Nancy Grace Roman Space Telescope shows Fornax A, about 65 million light-years away, three billion years into a merger, with streams of displaced stars and a torn-apart dwarf galaxy, captured whole in nine hours; other telescopes would need over 100 images across a month.",
+   "pillar": "frontier",
+   "evidence": "NASA images",
+   "chapter": "THE FRONTIER",
+   "badge": "THIS WEEK",
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "ScienceDaily (NASA)",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "starship-florida-booster",
+   "title": "The booster for Starship's first Florida launch arrived at Kennedy Space Center",
+   "summary": "SpaceX's transport ship 'You'll Thank Me Later' delivered the Super Heavy booster it plans to use on the first Starship launch from Florida to Kennedy Space Center, a step toward launches from the Space Coast; no launch date has been given.",
+   "pillar": "frontier",
+   "evidence": "News report",
+   "chapter": "THE FRONTIER",
+   "badge": null,
+   "date": "2026-12-12",
+   "sources": [
+    {
+     "outlet": "Orlando Sentinel",
+     "url": "https://www.orlandosentinel.com/2026/12/12/pictures-spacex-ship-youll-thank-me-later-arrives-with-starship-super-heavy-booster-to-ksc/"
+    },
+    {
+     "outlet": "Tesla North",
+     "url": "https://teslanorth.com/2026/12/12/spacex-starship-booster-arrives-florida/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "hyprlabs-roobot",
+   "title": "A Zoox co-founder's delivery robot rides at road speed, then folds into one big wheel",
+   "summary": "Hyprlabs, founded by Zoox co-founder Tim Kentley-Klay, unveiled Roobot in San Francisco: the company says it climbs curbs, enters buildings, carries 22 pounds at up to 25 mph, folds into a single wheel on a voice command and costs about 20 cents a delivery, with no delivery fee. A US pilot is planned for next year. Company claims.",
+   "pillar": "frontier",
+   "evidence": "Company announcement",
+   "chapter": "THE FRONTIER",
+   "badge": "COMPANY CLAIM",
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "It's Sunday, December 13, and this is the Transhuman Daily."
+  },
+  {
+   "s": 6.56,
+   "t": "Let's catch you up on the last 24 hours in transhumanism."
+  },
+  {
+   "s": 15.0,
+   "t": "Prove it. The week's best starts with OpenAI's AI-written proofs of famous maths puzzles, still unchecked."
+  },
+  {
+   "s": 22.5,
+   "t": "And in a trial, a gene edit kept 49 sickle cell patients free of severe crises."
+  },
+  {
+   "s": 31.88,
+   "t": "One question, 100 runs, about 80 different answers: that's Claude Opus 5, in a new preprint."
+  },
+  {
+   "s": 38.91,
+   "t": "A security firm baited AI hackers with video g ames; one played NetHack for most of two hours."
+  },
+  {
+   "s": 45.94,
+   "t": "Timing brain stimulation to the brain's own rh ythms made its effects up to 24% less erratic."
+  },
+  {
+   "s": 52.97,
+   "t": "And OpenAI says a typical ChatGPT prompt sips a sesame seed of water, training not counted."
+  },
+  {
+   "s": 60.0,
+   "t": "Longevity now. The world's oldest person, Britain's Ethel Caterham, has died at 117."
+  },
+  {
+   "s": 67.5,
+   "t": "Processed meats, salty snacks and sugary drinks went with faster-ticking ageing clocks; flavoured yogurt, with slower."
+  },
+  {
+   "s": 75.0,
+   "t": "Barking, squirrel-chasing dogs tend to live longer, and where dogs die younger, people do too."
+  },
+  {
+   "s": 82.5,
+   "t": "And over-50s who did things with kids every day were 28% less likely to die."
+  },
+  {
+   "s": 90.0,
+   "t": "Wellbeing now. In a small scan study, water flowed into the brain faster once people fell asleep."
+  },
+  {
+   "s": 97.5,
+   "t": "And in mice, psilocybin briefly revved up the brain's power plants, perhaps fuelling its rewiring."
+  },
+  {
+   "s": 105.0,
+   "t": "Now, the catch."
+  },
+  {
+   "s": 106.1,
+   "t": "AI-assisted attacks hit unemployment systems in at least 17 US states, AP reports."
+  },
+  {
+   "s": 112.5,
+   "t": "And Amazon's $50,000 Sprout humanoid, asked for a Red Bull, reached for coffee instead."
+  },
+  {
+   "s": 121.88,
+   "t": "On the frontier, NASA's new Roman telescope caught a whole galaxy pile-up in 9 hours."
+  },
+  {
+   "s": 128.91,
+   "t": "SpaceX shipped the booster for the first Starsh ip launch from Florida to Kennedy Space Center."
+  },
+  {
+   "s": 135.94,
+   "t": "And a Zoox co-founder's delivery robot rolls at road speed, then folds into one big wheel."
+  },
+  {
+   "s": 142.97,
+   "t": "Bold claims are easy, from maths to medicine."
+  },
+  {
+   "s": 145.61,
+   "t": "The future belongs to whatever can prove it."
+  },
+  {
+   "s": 150.0,
+   "t": "Zoom out, and the line only goes up."
+  },
+  {
+   "s": 153.75,
+   "t": "Every day, the future shows up a little earlier."
+  },
+  {
+   "s": 157.5,
+   "t": "All of that, in one day. And the days keep getting bigger."
+  },
+  {
+   "s": 165.0,
+   "t": "You've been watching the Transhuman Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Go build the future. See you tomorrow."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-13/The-Transhuman-Daily_2026-12-13.mp4",
+  "mb": 57.8,
+  "bytes": 57847351,
+  "seconds": 180.01
+ },
+ "links": {}
+}

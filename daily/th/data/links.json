@@ -1,8 +1,22 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-12T00:30:05+00:00",
- "episodes": 35,
+ "updated": "2026-12-12T23:54:13+00:00",
+ "episodes": 36,
  "links": [
+  {
+   "fid": "2037-0",
+   "key": "7413d2bddc",
+   "relation": "early",
+   "note": "OpenAI says an unnamed internal model produced 12 manuscripts claiming major maths proofs; no outside mathematician has checked them yet.",
+   "ep": 42,
+   "on": "2026-12-13",
+   "date": "2026-12-12",
+   "story": "openai-math-proofs",
+   "title": "OpenAI posts AI-written manuscripts claiming proofs of famous maths problems, still unchecked",
+   "pillar": "intelligence",
+   "outlet": "OpenAI (GitHub)",
+   "url": "https://github.com/openai/math/blob/main/history.md"
+  },
   {
    "fid": "2027-2",
    "key": "041b303e2d",

@@ -1,13 +1,48 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-12T00:30:05+00:00",
- "latest": "2026-12-12",
+ "updated": "2026-12-12T23:54:13+00:00",
+ "latest": "2026-12-13",
  "site": "https://peterxing.com/",
  "section": "https://peterxing.com/#/transhuman",
  "share": "https://peterxing.com/daily/transhuman",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2026-12-13",
+   "ep": 42,
+   "hook": "PROVE IT.",
+   "day": "Sunday 13 December 2026",
+   "tldr": "Prove it: OpenAI posted AI-written maths proofs nobody has checked, a gene edit kept 49 sickle cell patients free of severe crises, and the world's oldest person died at 117.",
+   "stories": 17,
+   "forecasts": 1,
+   "links": {
+    "supports": 0,
+    "early": 1,
+    "challenges": 0
+   },
+   "pillars": {
+    "longevity": 5,
+    "wellbeing": 3,
+    "intelligence": 5,
+    "frontier": 4
+   },
+   "titles": [
+    "OpenAI posts AI-written manuscripts claiming proofs of famous maths problems, still unchecked",
+    "A base-editing therapy kept 49 sickle cell patients free of severe crises",
+    "Asked one economics question 100 times, Claude Opus 5 agents gave about 81 different answers"
+   ],
+   "cover": "daily/th/media/2026-12-13/cover.webp",
+   "thumb": "daily/th/media/2026-12-13/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/th/media/2026-12-13/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-13/The-Transhuman-Daily_2026-12-13.mp4",
+    "mb": 57.8,
+    "bytes": 57847351,
+    "seconds": 180.01
+   }
+  },
   {
    "date": "2026-12-12",
    "ep": 41,
@@ -105,7 +140,7 @@
    "cover": "daily/th/media/2026-12-10/cover.webp",
    "thumb": "daily/th/media/2026-12-10/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/th/media/2026-12-10/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-10/The-Transhuman-Daily_2026-12-10.mp4",
     "mb": 55.4,
