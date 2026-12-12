@@ -7,7 +7,7 @@ serves release assets as application/octet-stream downloads, which Safari on iPh
 Older episodes stream from the release.
 
 It also writes daily/build.json, the commit the site was built from (with the workflow run), so a publisher can tell when its
-push is live: `publish.py sync` waits for it and redeploys a deploy that failed (since 12 Dec 2026).
+push is live: `publish.py sync` waits for it (since 12 Dec 2026).
 """
 import argparse
 import datetime as dt
@@ -53,8 +53,9 @@ def main():
             shutil.copy2(ROOT / f, out / f)
     shutil.copytree(ROOT / "daily", out / "daily")
     (out / ".nojekyll").write_text("", encoding="utf-8")
-    sha = os.environ.get("GITHUB_SHA") or subprocess.run(["git", "-C", str(ROOT), "rev-parse", "HEAD"], capture_output=True,
-                                                         text=True).stdout.strip()
+    # the commit checked out: a redeploy run (on the pages-redeploy branch) builds main's newest commit, not its own
+    sha = subprocess.run(["git", "-C", str(ROOT), "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip() \
+        or os.environ.get("GITHUB_SHA")
     build = {"sha": sha or None, "run": os.environ.get("GITHUB_RUN_ID"), "attempt": os.environ.get("GITHUB_RUN_ATTEMPT"),
              "built": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")}
     (out / "daily" / "build.json").write_text(json.dumps(build) + "\n", encoding="utf-8")

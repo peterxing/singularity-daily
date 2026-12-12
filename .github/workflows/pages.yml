@@ -5,10 +5,14 @@ on:
     branches: [main]
   workflow_dispatch:
     inputs:
-      fresh:
-        description: Deploy under a fresh build version (for a commit whose deploy GitHub Pages left stuck)
+      drill:
+        description: Rehearse a stalled deploy (skip it and redeploy from a fresh commit) to check the recovery works
         type: boolean
         default: false
+      redeploys:
+        description: How many times this deploy has been redeployed already (the workflow sets it when it redeploys)
+        type: number
+        default: 0
 
 permissions:
   contents: read
@@ -23,63 +27,65 @@ jobs:
   build:
     runs-on: ubuntu-latest
     outputs:
-      artifact_id: ${{ steps.upload.outputs.artifact_id }}
+      commit: ${{ steps.commit.outputs.sha }}
     steps:
       - uses: actions/checkout@v7
+        with:
+          # a redeploy (a run on the pages-redeploy branch) builds main's newest commit
+          ref: ${{ github.ref_name == 'pages-redeploy' && 'main' || '' }}
+      - id: commit
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
       - uses: actions/configure-pages@v6
       - name: Assemble the site (newest episodes' videos come from their releases)
         run: python3 tools/assemble_pages.py --out _site
-      - id: upload
-        uses: actions/upload-pages-artifact@v5
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
 
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    permissions:
+      contents: write # the redeploy's commit and branch
+      actions: write # starting the redeploy's run
+      pages: write
+      id-token: write
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url || steps.fresh.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
-        if: ${{ !inputs.fresh }}
+        if: ${{ !inputs.drill }}
         uses: actions/deploy-pages@v5
         continue-on-error: true
-      # GitHub Pages names each deployment after its build version (the commit) and now and then never starts one, so
-      # deploy-pages gives up after its 10-minute maximum, and another try for the same commit stalls the same way (12 Dec
-      # 2026: twice for one commit, while the next commit deployed in 24 seconds). So a failed deploy is made again here, under
-      # a build version of its own, through the same Pages API deploy-pages uses; a run started with "fresh" goes straight here.
-      - id: fresh
-        name: Deploy under a fresh build version
-        if: steps.deployment.outcome != 'success'
-        uses: actions/github-script@v9
+      # GitHub Pages names each deployment after its commit, and now and then never starts one: deploy-pages gives up after
+      # its 10-minute maximum, and another try for the same commit stalls the same way, while a new commit deploys (12 Dec
+      # 2026: twice for 9be0848, then the next commit in 24 seconds). So a stalled deploy is made again from a fresh commit,
+      # an empty one on the pages-redeploy branch (main is left alone), by a run of this workflow there that builds main's
+      # newest commit; up to twice. A newer push to main needs none: its own run deploys it.
+      - name: Redeploy from a fresh commit
+        if: steps.deployment.outcome == 'failure' || inputs.drill
         env:
-          ARTIFACT_ID: ${{ needs.build.outputs.artifact_id }}
-        with:
-          script: |
-            const version = `${context.sha}-${context.runId}-${process.env.GITHUB_RUN_ATTEMPT}`
-            const { data: d } = await github.request('POST /repos/{owner}/{repo}/pages/deployments', {
-              ...context.repo, artifact_id: Number(process.env.ARTIFACT_ID), pages_build_version: version,
-              oidc_token: await core.getIDToken() })
-            const id = d.id || String(d.status_url || '').split('/').pop() || version
-            core.info(`Created deployment ${id} (build version ${version})`)
-            const path = '/repos/{owner}/{repo}/pages/deployments/{pages_deployment_id}'
-            const failed = ['deployment_failed', 'deployment_content_failed', 'deployment_cancelled', 'deployment_lost']
-            const start = Date.now()
-            let errors = 0
-            while (Date.now() - start < 600000 && errors < 10) {
-              await new Promise(r => setTimeout(r, 10000))
-              try {
-                const { data: s } = await github.request(`GET ${path}`, { ...context.repo, pages_deployment_id: id })
-                errors = 0
-                core.info(`Current status: ${s.status}`)
-                if (s.status === 'succeed') { core.setOutput('page_url', d.page_url || ''); return }
-                if (failed.includes(s.status)) { core.setFailed(`Deployment ${s.status}`); return }
-              } catch (e) {
-                errors += 1
-                core.warning(`Reading the deployment's status failed: ${e.message}`)
-              }
-            }
-            await github.request(`POST ${path}/cancel`, { ...context.repo, pages_deployment_id: id })
-              .catch(e => core.warning(`Cancelling it failed: ${e.message}`))
-            core.setFailed('The deployment did not finish within 10 minutes')
+          GH_TOKEN: ${{ github.token }}
+          BUILT: ${{ needs.build.outputs.commit }}
+          REDEPLOYS: ${{ inputs.redeploys || 0 }}
+          DRILL: ${{ inputs.drill || false }}
+        run: |
+          say() { if [ "$DRILL" = "true" ]; then echo "::notice::(drill) $1"; else echo "::error::$1"; fi; }
+          head=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)
+          if [ "$head" != "$BUILT" ]; then
+            say "GitHub Pages didn't deploy $BUILT, but main has moved on to $head, whose own run deploys it"
+            exit 1
+          fi
+          if [ "$REDEPLOYS" -ge 2 ]; then
+            say "GitHub Pages didn't deploy $BUILT, even redeployed twice: check githubstatus.com"
+            exit 1
+          fi
+          tree=$(gh api "repos/$GITHUB_REPOSITORY/git/commits/$BUILT" --jq .tree.sha)
+          fresh=$(gh api "repos/$GITHUB_REPOSITORY/git/commits" -f message="Redeploy $BUILT (GitHub Pages didn't deploy it)" \
+            -f tree="$tree" -f "parents[]=$BUILT" --jq .sha)
+          gh api -X DELETE "repos/$GITHUB_REPOSITORY/git/refs/heads/pages-redeploy" > /dev/null 2>&1 || true
+          gh api "repos/$GITHUB_REPOSITORY/git/refs" -f ref=refs/heads/pages-redeploy -f sha="$fresh" > /dev/null
+          gh workflow run pages.yml --repo "$GITHUB_REPOSITORY" --ref pages-redeploy -f redeploys=$((REDEPLOYS + 1))
+          say "GitHub Pages didn't deploy $BUILT, so it's being redeployed from the fresh commit $fresh"
+          [ "$DRILL" = "true" ] # a drill's run succeeds; a real stall's run fails, so it shows
