@@ -1,8 +1,22 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-11T08:39:39+00:00",
- "episodes": 34,
+ "updated": "2026-12-12T00:30:05+00:00",
+ "episodes": 35,
  "links": [
+  {
+   "fid": "2027-2",
+   "key": "041b303e2d",
+   "relation": "early",
+   "note": "Anthropic now rates the risk from AI automating AI research 'uncertain', up from 'low', and says its models have started building some production-ready improvements on their own.",
+   "ep": 41,
+   "on": "2026-12-12",
+   "date": "2026-12-10",
+   "story": "anthropic-risk-updates",
+   "title": "Anthropic says the catastrophic risks from its AI have grown, and is pacing its next frontier model",
+   "pillar": "intelligence",
+   "outlet": "Anthropic",
+   "url": "https://www.anthropic.com/news/risk-report-updates"
+  },
   {
    "fid": "2027-2",
    "key": "041b303e2d",

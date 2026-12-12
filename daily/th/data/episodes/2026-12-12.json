@@ -1,0 +1,538 @@
+{
+ "show": "The Transhuman Daily",
+ "date": "2026-12-12",
+ "ep": 41,
+ "hook": "THE LONG GAME.",
+ "day": "Saturday 12 December 2026",
+ "note": "LONGEVITY · WELLBEING · INTELLIGENCE · SATURDAY 12 DECEMBER 2026",
+ "tldr": "The long game: OpenAI's Astra can work on one problem for over a day, a month of pills helped stroke patients recover and weekly home cooking went with lower dementia risk.",
+ "chapters": [
+  "THE LONG GAME.",
+  "SUPER INTELLIGENCE",
+  "SUPER LONGEVITY",
+  "SUPER WELLBEING",
+  "THE CATCH",
+  "THE FRONTIER"
+ ],
+ "window": "Window: the 24 hours to 10:43 AEDT, Sat 12 Dec 2026, plus two from earlier this week.",
+ "notes": [
+  "This week: Meta's Universal Brain Model (released 9-10 Dec) and Anthropic's risk updates (10 Dec); the rest are from the last 24 hours.",
+  "Evidence: OpenAI's and Meta's figures are their own; the STING and strawberry-leaf results are in mice; the sleep-rhythm, cooking and cannabis findings are observational links, not proof of cause; DeepMind's grid models were tested in simulations.",
+  "Screenshots are the publishers' public pages as captured on 12 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "THE LONG GAME. ⏳\n\nThe last 24h in transhumanism:\n- OpenAI's Astra can now work on one problem for hours, even over a day\n- A month of pills helped more stroke patients recover\n- Weekly home cooking linked to lower dementia risk\n- A therapy eased PTSD in a 124-person trial",
+  "alt": "A 3-minute video recap of the last 24 hours in transhumanism (12 Dec 2026): OpenAI's GPT-6.3 Astra and its day-long persistent mode, an oral stroke drug in a phase 3 trial, Meta's Universal Brain Model, dopamine and time perception, human-AI creativity, RMIT's Sans AI font, a STING blocker in Alzheimer's mice, strawberry leaves and Parkinson's in mice, sleep rhythms and home cooking linked to dementia risk, a PTSD therapy trial, falling youth mental health hospital visits in Illinois, Anthropic's raised risk assessments, cannabis and sleep, DeepMind's grid AI, a quantum guitar and the hunt for Dyson spheres, with captions, sources and screenshots of the articles."
+ },
+ "ticker": [
+  "GPT-6.3 ASTRA'S API PRICES ARE UNCHANGED: $8 IN AND $40 OUT PER MILLION TOKENS",
+  "OPENAI RATES GPT-6.3 ASTRA 'HIGH' FOR AI SELF-IMPROVEMENT AND 'CRITICAL' FOR CYBERSECURITY",
+  "EDARAVONE IS ALREADY APPROVED FOR ISCHAEMIC STROKE IN CHINA AND JAPAN, GIVEN BY DRIP",
+  "META'S UNIVERSAL BRAIN MODEL WAS PRETRAINED ON 113,000 HOURS OF BRAIN RECORDINGS",
+  "DOPAMINE, NOT SEROTONIN: ONLY DOPAMINE TRACKED THE SHIFTS IN HOW LONG MOMENTS FELT",
+  "IN THE CORNELL STUDY, AI REWRITES OFTEN SENT THE STORY OFF TO OUTER SPACE",
+  "RMIT: SANS AI TARGETS MASS SCRAPING BOTS, NOT SOMEONE FEEDING SCREENSHOTS TO AN AI",
+  "NYGC: IN HUMAN MICROGLIA, BLOCKING STING RESTORED AMYLOID UPTAKE ONLY WHEN MEF2C WAS PRESENT",
+  "STRAWBERRY LEAVES HOLD MORE ANTIOXIDANT POLYPHENOLS THAN THE FRUIT, OSAKA RESEARCHERS SAY",
+  "THE COOKING STUDY FOLLOWED 10,978 JAPANESE ADULTS AGED 65+ FOR SIX YEARS",
+  "THE PTSD TRIAL'S BRAIN SCANS USED A 7-TESLA MRI",
+  "ILLINOIS: GIRLS' RATE OF MENTAL HEALTH HOSPITAL VISITS WAS 43% HIGHER THAN BOYS' IN 2024",
+  "ANTHROPIC IS TRYING A 14-DAY WAIT BEFORE USING NEW FRONTIER MODELS FOR CAPABILITIES RESEARCH",
+  "IN THE CANNABIS STUDY, RECENT USERS WERE MORE LIKELY TO SLEEP OVER EIGHT HOURS, BUT LESS EFFICIENTLY",
+  "US GRID CONGESTION COSTS TOPPED $17 BILLION IN 2025, DEEPMIND SAYS",
+  "BOB COECKE'S BAND BLACK TISH IS FINISHING AN ALBUM, 'QUANTUM', RECORDED ON THE QUANTUM GUITAR",
+  "PROJECT HEPHAISTOS SIFTED ABOUT 5 MILLION STARS FOR THE HEAT GLOW OF A DYSON SPHERE",
+  "A WOMAN WITH PLS IS SPEAKING AGAIN THROUGH PARADROMICS' BRAIN IMPLANT, IN A CLONE OF HER OWN VOICE",
+  "ANTHROPIC CO-FOUNDER TOM BROWN PLEDGED A SHARE EACH FOR NEARLY 20 MILLION US CHILDREN, VIA 'TRUMP ACCOUNTS'",
+  "THE FCC'S CONDITIONAL OK FOR SPACEX'S STARMIND COVERS UP TO 1 MILLION DATA-CENTRE SATELLITES",
+  "STAT: THE NIH WILL STUDY OZEMPIC AS A LONG COVID TREATMENT",
+  "BBC: UK LIFE EXPECTANCY IS AT ITS HIGHEST-EVER LEVEL, BUT THE NORTH-SOUTH GAP HAS WIDENED"
+ ],
+ "sources": [
+  "OpenAI",
+  "The Verge",
+  "Science Bulletin",
+  "Science China Press",
+  "ScienceDaily",
+  "Meta FAIR",
+  "GitHub",
+  "AI Weekly",
+  "Brain",
+  "Wake Forest University School of Medicine",
+  "King's College London",
+  "Neuroscience News",
+  "PNAS",
+  "Cornell University",
+  "RMIT University",
+  "AFP",
+  "Malay Mail",
+  "The Straits Times",
+  "Nature",
+  "New York Genome Center",
+  "Lifespan.io",
+  "Frontiers in Nutrition",
+  "Osaka Metropolitan University",
+  "ScienceAlert",
+  "JAMA Network Open",
+  "Paris Cité University",
+  "Journal of Epidemiology & Community Health",
+  "BMJ Group",
+  "Nature Mental Health",
+  "Western University",
+  "Medical Xpress",
+  "Western Journal of Emergency Medicine",
+  "Northwestern University",
+  "Anthropic",
+  "Reuters",
+  "SiliconANGLE",
+  "Google DeepMind",
+  "The European Physical Journal Special Topics",
+  "Monthly Notices of the Royal Astronomical Society",
+  "Fox News",
+  "Business Insider",
+  "Observer",
+  "STAT",
+  "BBC"
+ ],
+ "scanned": 2075,
+ "stories": [
+  {
+   "id": "gpt-6-3-astra-persistent-mode",
+   "title": "OpenAI's GPT-6.3 Astra can work on one problem for hours, sometimes more than a day",
+   "summary": "OpenAI's new flagship hears sound and sees motion directly, and a new persistent mode lets it keep working on one request for hours, sometimes over a day; given up to 24 hours per problem, it scored 78.5% on hard maths research problems, up from 67.3%. OpenAI's own figures.",
+   "pillar": "intelligence",
+   "evidence": "Product launch, company benchmarks",
+   "chapter": "THE LONG GAME.",
+   "badge": "COMPANY CLAIM",
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+     "outlet": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "oral-edaravone-stroke-recovery",
+   "title": "A month of oral edaravone helped more stroke patients recover with little or no disability",
+   "summary": "In a phase 3 trial of 614 stroke patients in China who couldn't get clot-removal treatment, 28 days of oral edaravone, a drug that mops up harmful free radicals, left 65.4% with little or no disability at 90 days vs 47.1% on placebo, with no significant rise in serious side effects.",
+   "pillar": "longevity",
+   "evidence": "Phase 3 trial, 614 people",
+   "chapter": "THE LONG GAME.",
+   "badge": null,
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261209060232.htm"
+    },
+    {
+     "outlet": "International Business Times UK",
+     "url": "https://www.ibtimes.co.uk/oral-edaravone-stroke-recovery-phase-three-trial-1838239"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "meta-universal-brain-model",
+   "title": "Meta releases one AI model that learns from five kinds of brain recordings",
+   "summary": "Meta FAIR's Universal Brain Model, trained on 113,000 hours of EEG, MEG, iEEG, fMRI and fNIRS recordings, ranks first on Meta's own NeuralBench, the company says; its weights are for non-commercial research. A step toward general brain-decoding tools, not a mind reader or a medical device.",
+   "pillar": "intelligence",
+   "evidence": "Company research, not peer reviewed",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "THIS WEEK",
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "Meta FAIR (GitHub)",
+     "url": "https://github.com/facebookresearch/universal-brain"
+    },
+    {
+     "outlet": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/meta-opens-universal-brain-model-one-encoder-for-five-modalities"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "dopamine-time-perception",
+   "title": "Quick dopamine bursts made brief moments feel shorter, measured during awake brain surgery",
+   "summary": "Recording dopamine every 100 milliseconds in people with Parkinson's during awake deep brain stimulation surgery, Wake Forest and King's College London researchers found rapid spikes made brief intervals feel shorter, while sustained dopamine sharpened timing. A small surgical study in the journal Brain.",
+   "pillar": "intelligence",
+   "evidence": "Small surgical study (Brain)",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": null,
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "Neuroscience News",
+     "url": "https://neurosciencenews.com/dopamine-spikes-time-perception-32480/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "human-ai-creativity-pnas",
+   "title": "Writing stories in groups, AI was more creative, people kept ideas varied, and mixed teams did best",
+   "summary": "In a Cornell-led PNAS study with 879 people and GPT-4o agents passing short stories along for 25 rounds, AI's rewrites were rated more creative, but all-AI groups drifted toward similar stories; mixed human-AI groups balanced creativity and diversity best.",
+   "pillar": "intelligence",
+   "evidence": "Peer-reviewed experiment, 879 people",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": null,
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "rmit-sans-ai-font",
+   "title": "Melbourne's RMIT made a free font people can read but AI scrapers can't",
+   "summary": "RMIT University's Sans AI, a free Chrome extension for web text and PDFs, swaps each letter for a hidden code that only the document's own copy of the font can draw, so copied or scraped text comes out as nonsense; RMIT says it stops mass scraping bots, not screenshots.",
+   "pillar": "intelligence",
+   "evidence": "Launch (RMIT's own description)",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": null,
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "The Straits Times (AFP)",
+     "url": "https://www.straitstimes.com/asia/australianz/australian-researchers-create-font-to-frustrate-ai-bots"
+    },
+    {
+     "outlet": "Malay Mail",
+     "url": "https://www.malaymail.com/news/tech-gadgets/2026/12/11/readable-to-humans-gibberish-to-ai-australian-university-develops-font-to-stop-bots-scraping-online-content-video/246835"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "sting-blocker-alzheimers-mice",
+   "title": "Blocking the inflammation alarm STING shrank plaques and improved memory in old Alzheimer's mice",
+   "summary": "New York Genome Center researchers found ageing microglia, the brain's clean-up cells, switch on the STING inflammation pathway, which weakens their amyloid clearing; a STING blocker given late, from 13-14 months, improved memory and shrank plaques in Alzheimer's-model mice. A mouse study in Nature, with supporting human cell work.",
+   "pillar": "longevity",
+   "evidence": "Mouse study (Nature)",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "IN MICE",
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "Lifespan.io",
+     "url": "https://lifespan.io/blocking-inflammation-improves-amyloid-clearance-in-mice/"
+    },
+    {
+     "outlet": "Nature",
+     "url": "https://www.nature.com/articles/s41586-026-11362-1"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "strawberry-leaves-parkinsons-mice",
+   "title": "Strawberry leaves, usually thrown away, eased Parkinson's-like symptoms in mice",
+   "summary": "Osaka Metropolitan University researchers found an extract of strawberry leaves, rich in antioxidant polyphenols, protected nerve-like cells from Parkinson's-like damage in a dish, and mice given a Parkinson's-inducing toxin kept better balance and movement on it. Cells and mice only, in Frontiers in Nutrition.",
+   "pillar": "longevity",
+   "evidence": "Cell and mouse study",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "IN MICE",
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/a-part-of-strawberries-we-dont-eat-may-help-prevent-parkinsons-disease-study-suggests"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "daily-rhythm-dementia-risk",
+   "title": "Erratic routines, little activity and poor sleep went with nearly double the dementia risk",
+   "summary": "Among 3,973 adults over 60 who wore activity monitors for nine days and were followed for up to 12 years, those with erratic routines, little activity and poor sleep had nearly double the dementia risk of the benchmark group. An observational link in JAMA Network Open, not proof of cause.",
+   "pillar": "longevity",
+   "evidence": "Observational study, 3,973 people",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "OBSERVATIONAL",
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/scientists-identify-sleep-and-activity-patterns-linked-to-nearly-double-the-risk-of-dementia"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "home-cooking-dementia-risk",
+   "title": "Cooking from scratch weekly went with lower dementia risk in older Japanese adults",
+   "summary": "In 10,978 Japanese adults aged 65 and over followed for six years, cooking a meal from scratch at least once a week went with a 23% lower dementia risk in men and 27% in women, and 67% lower among novice cooks. An observational link in the Journal of Epidemiology & Community Health.",
+   "pillar": "longevity",
+   "evidence": "Observational study, 10,978 people",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "OBSERVATIONAL",
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261209060303.htm"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "deep-brain-reorienting-ptsd-trial",
+   "title": "Eight weekly sessions of a mind-body therapy eased PTSD in a randomised trial of 124 adults",
+   "summary": "In a Western University trial in Nature Mental Health, eight weekly sessions of deep brain reorienting eased PTSD symptoms more than a waitlist, with gains holding at three months; brain scans showed stronger links between lower and higher brain regions and less reliving of trauma. Compared with a waitlist, not another therapy.",
+   "pillar": "wellbeing",
+   "evidence": "Randomised trial, 124 people",
+   "chapter": "SUPER WELLBEING",
+   "badge": null,
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-brain-people-ptsd-trauma.html"
+    },
+    {
+     "outlet": "Nature Mental Health",
+     "url": "https://www.nature.com/articles/s44220-026-00756-9"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "illinois-youth-mental-health-visits",
+   "title": "Illinois kids' mental health hospital visits fell 13% in eight years",
+   "summary": "Northwestern researchers counted nearly 93,000 mental health emergency visits and admissions by Illinois children aged 5-17 and found a 13% drop from 2016 to 2024, though girls' rate was 43% higher than boys' in 2024; fewer visits may not mean less distress (Western Journal of Emergency Medicine).",
+   "pillar": "wellbeing",
+   "evidence": "Hospital records, ~93,000 visits",
+   "chapter": "SUPER WELLBEING",
+   "badge": null,
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-qa-illinois-kids-er-mental.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "anthropic-risk-updates",
+   "title": "Anthropic says the catastrophic risks from its AI have grown, and is pacing its next frontier model",
+   "summary": "Prompted by its internal Model 7, Anthropic now rates catastrophic risk from AI automating AI research 'uncertain' rather than 'low', and misalignment risk higher than in August; it delayed its next frontier pretraining to January and is trialling a 14-day wait before using new models for research. The company's own assessment.",
+   "pillar": "intelligence",
+   "evidence": "Company risk assessment",
+   "chapter": "THE CATCH",
+   "badge": "THIS WEEK",
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "Anthropic",
+     "url": "https://www.anthropic.com/news/risk-report-updates"
+    },
+    {
+     "outlet": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/11/anthropic-shares-ai-risk-update-based-on-data-from-internal-model-7/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-2",
+     "key": "041b303e2d",
+     "relation": "early",
+     "note": "Anthropic now rates the risk from AI automating AI research 'uncertain', up from 'low', and says its models have started building some production-ready improvements on their own."
+    }
+   ]
+  },
+  {
+   "id": "cannabis-sleep-wearables",
+   "title": "Cannabis users slept less soundly on wrist monitors but rated their sleep no worse",
+   "summary": "In Northwestern's CARDIA study of 1,266 people whose cannabis use was tracked for nearly 35 years, wrist monitors in midlife found less efficient, more interrupted sleep with more lifetime and recent use, yet users rated their sleep no worse. An observational link in JAMA Network Open, not proof cannabis causes it.",
+   "pillar": "wellbeing",
+   "evidence": "Observational study, 1,266 people",
+   "chapter": "THE CATCH",
+   "badge": "OBSERVATIONAL",
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "deepmind-canos-grid",
+   "title": "DeepMind's AI reroutes power around grid bottlenecks in milliseconds, in simulations",
+   "summary": "Google DeepMind's CANOS-PST and CANOS-Switch, graph neural networks with a built-in power-flow solver, cut line overloads by 31% and 21% on simulated US-style grids, matching slower optimisers 100 to 1,000 times faster; US grid congestion cost over $17 billion in 2025. Preprints, tested in simulations only.",
+   "pillar": "frontier",
+   "evidence": "Preprints, simulations only",
+   "chapter": "THE FRONTIER",
+   "badge": "PREPRINT",
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "Google DeepMind",
+     "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "quantum-guitar",
+   "title": "A physicist built a quantum guitar whose sound is shaped by a qubit he steers with his feet",
+   "summary": "Bob Coecke, a quantum physicist and guitarist with industrial band Black Tish, describes in The European Physical Journal Special Topics a guitar whose notes are shaped by a qubit, in a quantum computer or simulator, that his foot pedals rotate and measure; his band is finishing an album recorded on it.",
+   "pillar": "frontier",
+   "evidence": "Instrument paper (EPJ ST)",
+   "chapter": "THE FRONTIER",
+   "badge": null,
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/a-physicist-has-built-a-quantum-guitar-and-hes-using-it-to-play-metal"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "dyson-sphere-hunt-two-left",
+   "title": "The hunt for Dyson spheres is down to two unexplained stars out of ten candidates",
+   "summary": "Project Hephaistos flagged 10 red dwarfs glowing in infrared as a star-wrapping megastructure would; a new MNRAS study led by Jodrell Bank's Tongtian Ren, with a JWST study, points to likely natural explanations, such as background galaxies, for eight, leaving two unexplained. No evidence of alien technology yet.",
+   "pillar": "frontier",
+   "evidence": "Peer-reviewed astronomy (MNRAS)",
+   "chapter": "THE FRONTIER",
+   "badge": null,
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/the-hunt-for-dyson-spheres-has-narrowed-to-2-particularly-weird-stars"
+    },
+    {
+     "outlet": "Monthly Notices of the Royal Astronomical Society",
+     "url": "https://doi.org/10.1093/mnras/stag1558"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "Welcome to the Transhuman Daily, Saturday edition."
+  },
+  {
+   "s": 6.56,
+   "t": "Here are the last 24 hours in transhumanism, in 3 minutes."
+  },
+  {
+   "s": 15.0,
+   "t": "The long game. OpenAI's new Astra can work on one problem for hours, sometimes more than a day."
+  },
+  {
+   "s": 22.5,
+   "t": "And in China, a month of pills helped more stroke patients recover well."
+  },
+  {
+   "s": 31.88,
+   "t": "Meta released one AI model that learns fro m five different kinds of brain recordings."
+  },
+  {
+   "s": 38.91,
+   "t": "And in people having brain surgery, quick bursts of dopamine made brief moments feel even shorter."
+  },
+  {
+   "s": 45.94,
+   "t": "Writing stories in groups, AI was more creative, people kept ideas varied, and mixed teams did best."
+  },
+  {
+   "s": 52.97,
+   "t": "Closer to home, Melbourne's RMIT made a free font people can read, but AI scrapers can't."
+  },
+  {
+   "s": 60.0,
+   "t": "Longevity now. In old Alzheimer's mice, switching off an inflammation alarm shrank plaques and improved memory."
+  },
+  {
+   "s": 67.5,
+   "t": "Strawberry leaves, usually thrown away, protected nerve cells in a dish and eased Parkinson's-like symptoms in mice."
+  },
+  {
+   "s": 75.0,
+   "t": "In adults over 60, erratic routines, little activity and poor sleep went with nearly double the dementia risk."
+  },
+  {
+   "s": 82.5,
+   "t": "And cooking from scratch weekly went with low er dementia risk: 67% lower for novice cooks."
+  },
+  {
+   "s": 90.0,
+   "t": "Wellbeing now. Eight weekly sessions of a mind-body therapy eased PTSD, with gains still there three months on."
+  },
+  {
+   "s": 97.5,
+   "t": "And some good news: in Illinois, kids' mental health hospital visits fell 13% in eight years."
+  },
+  {
+   "s": 105.0,
+   "t": "Now, the catch. Anthropic says the risks from its AI have grown, so it's pacing its next model."
+  },
+  {
+   "s": 112.5,
+   "t": "And cannabis users slept less soundly on wrist monitors, but rated their sleep no worse."
+  },
+  {
+   "s": 121.88,
+   "t": "On the frontier, DeepMind's AI reroutes power around grid jams in milliseconds, in simulations."
+  },
+  {
+   "s": 128.91,
+   "t": "A physicist built a quantum guitar: his feet steer a qubit that shapes the sound."
+  },
+  {
+   "s": 135.94,
+   "t": "And the hunt for Dyson spheres, alien shells around stars, is down to two unexplained candidates."
+  },
+  {
+   "s": 142.97,
+   "t": "Day-long AI, a weekly home-cooked meal: the future favours whoever plays the long game."
+  },
+  {
+   "s": 150.0,
+   "t": "Every day, the curve gets a little steeper."
+  },
+  {
+   "s": 153.75,
+   "t": "Somehow, the future keeps landing early."
+  },
+  {
+   "s": 157.5,
+   "t": "That's one day of news. Imagine what a year looks like."
+  },
+  {
+   "s": 165.0,
+   "t": "That's the Transhuman Daily for today."
+  },
+  {
+   "s": 168.75,
+   "t": "Stay well. Same time tomorrow?"
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-12/The-Transhuman-Daily_2026-12-12.mp4",
+  "mb": 57.3,
+  "bytes": 57260426,
+  "seconds": 180.01
+ },
+ "links": {}
+}
