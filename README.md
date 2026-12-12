@@ -91,15 +91,22 @@ card; the page has no meta refresh, which Facebook's crawler would follow to the
 
 **The game** (since 12 December 2026, Peter's request: "embed this game into the website and use it for promoting
 peterxing.com") is at **peterxing.com/play** (`play.html`): *Singularity: Navigate the Future*, Peter's 3D game of the
-nine paths through a future Sydney (with a bonus harbour flight), which The Singularity Daily presents. The game itself
-runs from peterxing-singularity.peterxing.chatgpt.site and is framed here, filling the first screen (its own full-screen
-button works, since the frame allows it), so it updates whenever Peter updates it there. Under it, a strip and a section
-send players to the real forecasts behind the game (Which path are we on?, Predictions vs reality, the scorecard and today's
-episode), then buttons to share peterxing.com/play on X, LinkedIn and Facebook, or through the device's share sheet (or copy
-the link; `daily/play/play.js`). Its share card is `daily/play/og.jpg`, drawn from the game's own key art, which is also
-`daily/play/key.webp`, the background of the game's card in Start here. The home page links it from the tabs ("Play"),
-Start here, under the paths in Which path are we on? and the footer. If chatgpt.site ever refuses to be framed, the page's
-fine print links to the game directly.
+possible futures of AI, which The Singularity Daily presents. The game itself runs from
+peterxing-singularity.peterxing.chatgpt.site and is framed here, filling the first screen (its own full-screen button works,
+since the frame allows it), so it updates whenever Peter updates it there. Because he keeps changing it, the site's own words
+about it stay general ("the possible futures of AI"), and the page quotes the game's own words (its premise and tagline,
+"In the game's own words") from `daily/data/game.json`, which `publish.py` writes on every rebuild from the production
+project's daily game check (`engine/build/game.py check`; since 12 December 2026, Peter's request: "check the descriptions for
+the game daily to ensure it's up to date and include this in the daily automation for the promo video"). The show's morning
+automation runs that check: it also reports what changed in the game since the day before, any claim of the site's that the
+game now contradicts, and whether the game's own copies of the forecasts and the path map are behind the site's, and from 13
+December 2026 the show's end card promotes the game on alternate days (its name, tagline and key art, with a QR code to
+peterxing.com/play). Under the game, a strip and a section send players to the real forecasts behind it (Which path are we on?,
+Predictions vs reality, the scorecard and today's episode), then buttons to share peterxing.com/play on X, LinkedIn and
+Facebook, or through the device's share sheet (or copy the link; `daily/play/play.js`, which also fills in the game's words).
+Its share card is `daily/play/og.jpg`, drawn from the game's own key art, which is also `daily/play/key.webp`, the background
+of the game's card in Start here. The home page links it from the tabs ("Play"), Start here, under the paths in Which path are
+we on? and the footer. If chatgpt.site ever refuses to be framed, the page's fine print links to the game directly.
 
 It tracks the news, not the odds: the Guide's probabilities are Peter's own and change only when he revises them. A story
 that is "evidence for" a forecast shows part of its claim happening; only the test, once the forecast is due, says whether
@@ -225,6 +232,7 @@ Members' predictions are theirs, not the Guide's, and aren't judged.
 | `daily/data/paths.json` | "Which path are we on?": the four dimensions with each state's forecasters' odds and evidence-weighted odds, the voices on each state and today's reading with its sources; the eight paths with their shares, matched readings, holders and signposts; every voice's positions with their basis; the method; a daily history |
 | `daily/data/benchmarks.json` | the Benchmarks section: each benchmark (name, group, what it measures, source, its state of the art with model and date, the best a year ago and its history where long-running) and each frontier model on the board (lab, release date, open weights, context window, price, parameters with where they come from, system card, and its best score on each benchmark with the reasoning-effort setting), from the production project's `benchmarks.json` and what `engine/build/benchmarks.py refresh` pulled |
 | `daily/data/markets.json` | the prediction markets: each platform (what it is), and each question on the board (platform, its own words and outcome, link, topic, the Guide forecast or predictions it tests and how it differs, status and result, close date, the month it sits in, its odds now with 7- and 30-day moves and 120 days of history, bid and ask and volume or Metaculus forecasters, the Community Prediction where Metaculus's API shares it, its embed link, and an excerpt of its rules), from the production project's `markets.json` and what `engine/build/markets.py refresh` pulled |
+| `daily/data/game.json` | the game's own words (name, subtitle, premise, tagline and description), as the production project's daily `engine/build/game.py check` last read them from the game, with when they last changed; peterxing.com/play quotes them |
 | `daily/edu/data/index.json` | Microsoft for Education Daily: every episode (newest first), hook, counts, cover, video location |
 | `daily/edu/data/episodes/<date>.json` | one of its episodes: updates (title, summary, who it's for, status, education-specific or not, chapter, date, sources), TL;DR, transcript, ticker, notes, post links |
 | `daily/th/data/index.json` | The Transhuman Daily: every episode (newest first), hook, counts by pillar, forecasts touched, cover, video location |
