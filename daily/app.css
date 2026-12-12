@@ -65,6 +65,9 @@ a:hover { color: var(--orange); }
 .nav a { font: 600 13.5px/1 var(--sans); text-decoration: none; color: var(--dim); padding: 9px 8px; border-radius: 999px; white-space: nowrap; }
 .nav a:hover, .nav a[aria-current="true"] { color: var(--white); background: rgba(245, 243, 239, 0.07); }
 .nav .nav-guide { color: var(--white); border: 1px solid var(--line-2); }
+.nav .nav-play { color: var(--orange); border: 1px solid rgba(255, 90, 31, 0.5); }
+.nav .nav-play:hover { color: var(--ink); background: var(--orange); }
+.nav .nav-play span { font-size: 0.8em; }
 
 /* ---------- promo */
 .promo { border-bottom: 1px solid var(--line); background: linear-gradient(90deg, rgba(255, 90, 31, 0.16), rgba(255, 90, 31, 0.04)); }
@@ -115,6 +118,16 @@ a:hover { color: var(--orange); }
 .start-card.s-kindle .s { grid-area: s; color: var(--dim); font-size: 14px; line-height: 1.4; }
 .start-card.s-kindle .go { grid-area: go; font: 700 14px/1 var(--sans); color: var(--ink); background: var(--cool); padding: 12px 18px; border-radius: 999px; white-space: nowrap; }
 .start-card.s-kindle:hover .go { background: var(--white); }
+/* The game (since 12 Dec 2026): a full-width card on its key art, opening peterxing.com/play. */
+.start-card.s-game { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "k go" "t go" "s go"; gap: 6px 20px; align-items: center; min-height: 136px; background: linear-gradient(90deg, rgba(11, 11, 12, 0.97), rgba(11, 11, 12, 0.88) 40%, rgba(11, 11, 12, 0.3) 75%, rgba(11, 11, 12, 0.1)), url(play/key.webp) 70% 62% / cover no-repeat, var(--ink-2); border-color: rgba(255, 90, 31, 0.45); }
+.start-card.s-game:hover { border-color: var(--orange); }
+.start-card.s-game .k { grid-area: k; color: var(--orange); }
+.start-card.s-game .t { grid-area: t; white-space: normal; }
+.start-card.s-game .s { grid-area: s; color: var(--bone); font-size: 14px; line-height: 1.4; max-width: 62ch; }
+.start-card.s-game .go { grid-area: go; font: 700 14px/1 var(--sans); color: var(--ink); background: var(--orange); padding: 12px 18px; border-radius: 999px; white-space: nowrap; }
+.start-card.s-game:hover .go { background: var(--white); }
+.play-mark { display: inline-block; width: 14px; margin-right: 8px; color: var(--orange); font-size: 12px; text-align: center; }
+.start-also.paths-play { margin: 0 0 14px; }
 
 /* ---------- hero */
 .hero { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: clamp(20px, 3vw, 44px); padding-top: clamp(20px, 4vw, 44px); padding-bottom: 12px; align-items: start; }
@@ -636,6 +649,9 @@ html.reading { overflow: hidden; }
   .start-card.s-kindle { grid-template-columns: minmax(0, 1fr); grid-template-areas: "k" "t" "s" "go"; }
   .start-card.s-kindle .s { font-size: 13px; }
   .start-card.s-kindle .go { justify-self: start; margin-top: 4px; padding: 10px 14px; }
+  .start-card.s-game { grid-template-columns: minmax(0, 1fr); grid-template-areas: "k" "t" "s" "go"; background: linear-gradient(90deg, rgba(11, 11, 12, 0.95), rgba(11, 11, 12, 0.8) 60%, rgba(11, 11, 12, 0.45)), url(play/key.webp) 72% 60% / cover no-repeat, var(--ink-2); }
+  .start-card.s-game .s { font-size: 13px; }
+  .start-card.s-game .go { justify-self: start; margin-top: 4px; padding: 10px 14px; }
   .cards { grid-template-columns: 1fr; }
   .fc summary { grid-template-columns: 1fr; gap: 8px; }
   .fc .meta { display: flex; gap: 10px; align-items: baseline; }

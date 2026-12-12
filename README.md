@@ -17,8 +17,9 @@ forwarded to peterxing.com (add `?stay` to the URL to view the copy itself).
   ("superintelligence emerges" or "arrives") in `daily/data/predictions.json`, so it moves whenever Peter revises the
   forecast. During that month it says the month is here; once the month has passed it shows the forecast's verdict.
 - **Start here** — one line on what the site is, then three ways in side by side: watch today's episode, start the book, and
-  see whether the Guide is holding up; under them, a card for the book on Kindle, a line inviting readers to support the
-  show (`/support`) and one to book Peter to speak (`/speaking`), both also linked from the footer.
+  see whether the Guide is holding up; under them, a card for the book on Kindle, a card for the game (`/play`, below), a
+  line inviting readers to support the show (`/support`) and one to book Peter to speak (`/speaking`), all also linked from
+  the footer.
 - **Today** — the newest episode, its TL;DR, a clickable transcript, and the forecasts the day's news moved.
 - **The stories** — every story in the episode, grouped by the show's chapters, with its source and a plain-language note on
   each forecast it touches.
@@ -84,6 +85,18 @@ opens on its verdict; add `?stay` to see the page itself). The shows' posts link
 forecast the day's stories touched, so each link shows its forecast's card. Crawlers don't run scripts, so they stay on the
 card; the page has no meta refresh, which Facebook's crawler would follow to the home page's card instead.
 
+**The game** (since 12 December 2026, Peter's request: "embed this game into the website and use it for promoting
+peterxing.com") is at **peterxing.com/play** (`play.html`): *Singularity: Navigate the Future*, Peter's 3D game of the
+nine paths through a future Sydney (with a bonus harbour flight), which The Singularity Daily presents. The game itself
+runs from peterxing-singularity.peterxing.chatgpt.site and is framed here, filling the first screen (its own full-screen
+button works, since the frame allows it), so it updates whenever Peter updates it there. Under it, a strip and a section
+send players to the real forecasts behind the game (Which path are we on?, Predictions vs reality, the scorecard and today's
+episode), then buttons to share peterxing.com/play on X, LinkedIn and Facebook, or through the device's share sheet (or copy
+the link; `daily/play/play.js`). Its share card is `daily/play/og.jpg`, drawn from the game's own key art, which is also
+`daily/play/key.webp`, the background of the game's card in Start here. The home page links it from the tabs ("Play"),
+Start here, under the paths in Which path are we on? and the footer. If chatgpt.site ever refuses to be framed, the page's
+fine print links to the game directly.
+
 It tracks the news, not the odds: the Guide's probabilities are Peter's own and change only when he revises them. A story
 that is "evidence for" a forecast shows part of its claim happening; only the test, once the forecast is due, says whether
 it came true.
@@ -142,11 +155,12 @@ Older episodes stream from their release (or download).
 
 peterxing.com is served by the [`post-agi-planning`](https://github.com/peterxing/post-agi-planning) Vercel project. Its
 Routing Middleware (`middleware.ts`) serves this site at the bare domain, and `vercel.json` proxies `/daily` (an alias),
-`/daily/*`, `/support` and `/speaking` here. `/support` is `support.html`, the supporter page (US$5 a month or a tip,
+`/daily/*`, `/support`, `/speaking` and `/play` here. `/support` is `support.html`, the supporter page (US$5 a month or a tip,
 through Stripe Payment Links in Transhumanism Australia's account), written by `engine/build/support.js page` in the
 production project. `/speaking` is `speaking.html`, Peter's speaking page (keynotes, the AI futures briefing and
 workshops), written by hand here with its photos and share card in `daily/speaking/`; the briefing's deposit button is the
-Payment Link that `engine/build/support.js speaking` makes in the same Stripe account. Start here and the footer link to both;
+Payment Link that `engine/build/support.js speaking` makes in the same Stripe account. `/play` is `play.html`, the game
+(above). Start here and the footer link to all three;
 `assemble_pages.py` publishes only the root files it lists, so a new root page needs adding there too. Links made for the
 Guide's old homepage are handled by `daily/route.js`, which opens the same place on this page: `/#chapter-3` the chapter,
 `/#event-2027-1` the forecast (in What it got right or wrong once it's due), `/#year-2030` that year of Predictions vs

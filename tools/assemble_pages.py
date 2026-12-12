@@ -21,7 +21,7 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SITE_FILES = ["index.html", "404.html", "robots.txt", "support.html", "speaking.html"]
+SITE_FILES = ["index.html", "404.html", "robots.txt", "support.html", "speaking.html", "play.html"]
 
 
 def download(url, dest, tries=4):
