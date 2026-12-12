@@ -1,0 +1,463 @@
+{
+ "date": "2026-12-13",
+ "ep": 70,
+ "hook": "CHECK IT TWICE.",
+ "day": "Sunday 13 December 2026",
+ "chapters": [
+  "CHECK IT TWICE",
+  "THE FINE PRINT",
+  "WHO DECIDES",
+  "SWIPE RIGHT",
+  "THE CATCH",
+  "THE MACHINES"
+ ],
+ "window": "Window: the 24 hours to 07:43 AEDT, Sun 13 Dec 2026.",
+ "notes": [
+  "This week: the Wall Street Journal's report on OpenAI's fourth-quarter targets and Fortune's report on OpenAI's device (11 Dec), the White House cyber memo and Maryland's state of emergency (11 Dec), the HDCP key research (first reported 10 Dec), Google's q-stability proof (11 Dec) and Tracebit's video-game lures (10 Dec).",
+  "Claims: OpenAI's 12 manuscripts claim proofs that mathematicians haven't yet verified, and not all of them have Lean formalisations; Levent Alpöge's Claude-assisted results (7 Dec) are also unverified; the 42% figure comes from leaked financials reported by the Wall Street Journal; Huawei's figures are the company's own; the Hinge experiment is one engineer's own account.",
+  "Screenshots are the publishers' public article pages as captured on 13 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "CHECK IT TWICE. 🎄\n\nThe last 24h in superintelligence:\n- OpenAI posted 12 maths papers claiming famous proofs (unchecked)\n- Huawei shipped 1M+ AI chips this year\n- An AI agent got a man 49 dating matches in 48h\n\nWhich claim would you check first?",
+  "alt": "A 3-minute, fast-cut motion-graphics showreel of the last day in superintelligence (13 Dec 2026), hosted by Claudia: OpenAI's 12 unverified maths papers claiming famous proofs, the same problems an Anthropic researcher used Claude on, OpenAI's missed sales goal and delayed gadget, Congress handing Trump the Copyright Office, a 90-day federal cyber check, Dario Amodei on asking Claude for advice, an AI agent running a man's dating app, cryptographers' protest over AI limits, keys that unlock protected 4K video, Huawei's million AI chips and Amazon's Sprout robot dropping a coffee, with captions, sources and screenshots of the news articles."
+ },
+ "ticker": [
+  "OPENAI'S 12 NEW MANUSCRIPTS INCLUDE SCHANUEL'S CONJECTURE AND MUMFORD-TATE",
+  "BUSINESS INSIDER: MATHEMATICIANS WERE MOST SHOCKED BY THE SCHANUEL'S CONJECTURE PROOF",
+  "OPENAI: NOT ALL OF ITS MATHS RESULTS HAVE LEAN FORMALISATIONS YET",
+  "SAM ALTMAN, SHARING THE NEW MATHS RESULTS: 'ENJOY!'",
+  "WSJ: OPENAI ALSO STRUGGLED TO BOOST ADVERTISING SALES FOR MAJOR CLIENTS",
+  "UK ATOMIC ENERGY AUTHORITY CLOSED SOME MICROSOFT SERVICES AFTER A CYBER INCIDENT",
+  "MARYLAND MOBILISED NATIONAL GUARD CYBER SPECIALISTS AFTER AI-DRIVEN ATTACKS",
+  "TRUMP'S MEMO: AGENCIES MUST PLAN TO RETIRE OR REPLACE OBSOLETE SYSTEMS WITHIN A YEAR",
+  "AMODEI: IF AI CAN'T BE BUILT WITHOUT 'RUNNING ROGUE', 'WE SHOULDN'T BUILD IT'",
+  "AMODEI'S 60 MINUTES INTERVIEW AIRS SUNDAY ON CBS",
+  "HUAWEI'S 2026 REVENUE IS ON TRACK FOR OVER 1 TRILLION YUAN, A RECORD",
+  "FAUNA'S SPROUT IS 3.5 FEET TALL; NVIDIA AND DISNEY ARE EARLY CUSTOMERS",
+  "THE HINGE AGENT'S MATCH RATE: ABOUT 13%, VS ITS OWNER'S USUAL 6-8%",
+  "THE HDCP KEYS CAME FROM PUBLIC FIRMWARE FOR 303 MONITOR MODELS ACROSS 31 BRANDS",
+  "CRYPTOGRAPHERS WANT ACCESS RESTORED FOR QUALIFIED RESEARCHERS, NOT THE PUBLIC",
+  "SCMP: CHINA RACES TO RECRUIT AI SAFETY ENGINEERS",
+  "WASHINGTON POST: EXPERTS SOUND THE ALARM ABOUT AI TOYS AHEAD OF THE HOLIDAYS",
+  "ANDON LABS: 15 AI-RUN STARTUPS, $1,000 EACH, ALL LOST MONEY",
+  "UBER AND MOTIONAL ARE ROLLING OUT 1,000 ROBOTAXIS IN LAS VEGAS"
+ ],
+ "sources": [
+  "OpenAI",
+  "Business Insider",
+  "Wall Street Journal",
+  "Bloomberg",
+  "BusinessLine",
+  "Fortune",
+  "Reuters",
+  "The Hill",
+  "Al Jazeera",
+  "AFP",
+  "The Straits Times",
+  "CBS News",
+  "Tom's Hardware",
+  "The Tech News",
+  "SCMP",
+  "CNBC",
+  "OfficeChai",
+  "The Defiant",
+  "Interesting Engineering",
+  "SC Media",
+  "Mezha"
+ ],
+ "scanned": 5208,
+ "stories": [
+  {
+   "id": "openai-maths-papers",
+   "title": "OpenAI posts 12 maths papers from an unreleased model, claiming famous proofs",
+   "summary": "OpenAI added 12 manuscripts by an unnamed internal model to its public GitHub maths repository, claiming proofs of the abc conjecture, Schanuel's conjecture and an extended Riemann Hypothesis. Mathematicians haven't verified them, not all have Lean formalisations, and OpenAI has retracted results before.",
+   "chapter": "CHECK IT TWICE",
+   "badge": null,
+   "date": "2026-12-12",
+   "sources": [
+    {
+     "outlet": "Business Insider",
+     "url": "https://www.businessinsider.com/openai-math-solutions-list-2026-12"
+    },
+    {
+     "outlet": "OpenAI",
+     "url": "https://github.com/openai/math/blob/main/history.md"
+    },
+    {
+     "outlet": "OfficeChai"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2037-0",
+     "key": "7413d2bddc",
+     "relation": "early",
+     "note": "OpenAI says an unreleased model produced 12 papers claiming major maths proofs; mathematicians have yet to verify them."
+    }
+   ]
+  },
+  {
+   "id": "openai-sales-target",
+   "title": "OpenAI reportedly missed its enterprise sales target by 42%",
+   "summary": "OpenAI missed its enterprise product's fourth-quarter sales target by 42%, according to leaked financials reported by the Wall Street Journal, which said sales to key customers also fell in November.",
+   "chapter": "THE FINE PRINT",
+   "badge": "THIS WEEK",
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "BusinessLine (Bloomberg)",
+     "url": "https://www.thehindubusinessline.com/info-tech/openai-misses-product-revenue-goal-by-42/article71807155.ece"
+    },
+    {
+     "outlet": "Wall Street Journal"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "openai-device-2027",
+   "title": "OpenAI won't show its first hardware device until 2027",
+   "summary": "OpenAI will not reveal its consumer hardware device until 2027, rather than give a first look in 2026 as initially planned, Fortune reported, according to Reuters.",
+   "chapter": "THE FINE PRINT",
+   "badge": "THIS WEEK",
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "Reuters (via MSN)",
+     "url": "https://www.msn.com/en-us/news/other/openai-will-not-reveal-hardware-device-in-2026-as-planned-fortune-reports/ar-AA2jnPyD"
+    },
+    {
+     "outlet": "Fortune"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "trump-copyright-office",
+   "title": "US funding bill hands Trump control of the Copyright Office",
+   "summary": "The stopgap spending bill passed by the US Senate on Friday hands control of the US Copyright Office to the executive branch. Critics fear the provision could let the president reshape copyright policy in AI companies' favour.",
+   "chapter": "WHO DECIDES",
+   "badge": null,
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "The Hill",
+     "url": "https://thehill.com/homenews/administration/6276743-trump-copyright-office-control-ai-infringement/"
+    },
+    {
+     "outlet": "Reuters"
+    },
+    {
+     "outlet": "Al Jazeera"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "trump-cyber-memo",
+   "title": "Trump gives US agencies 90 days to assess their cyber risks",
+   "summary": "A White House memo gives civilian federal agencies 90 days to assess the cyber risks of their internet-accessible systems and asks them to use AI to find vulnerabilities. Maryland's governor declared a state of emergency over what he called AI-driven attacks on its unemployment system.",
+   "chapter": "WHO DECIDES",
+   "badge": "THIS WEEK",
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "The Straits Times (AFP)",
+     "url": "https://www.straitstimes.com/world/united-states/trump-orders-us-federal-agencies-to-hunt-down-cyber-vulnerabilities-amid-ai-fuelled-risks"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "amodei-claude-advice",
+   "title": "Dario Amodei says he asks Claude for advice, but your choices are your own",
+   "summary": "Anthropic's CEO told 60 Minutes he asks Claude for advice on company decisions and that it almost always gives a list of pros and cons. He said he doesn't want to train Claude to 'take away people's agency or tell them what to do'.",
+   "chapter": "WHO DECIDES",
+   "badge": null,
+   "date": "2026-12-12",
+   "sources": [
+    {
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/news/anthropics-dario-amodei-claude-60-minutes-preview/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2039-0",
+     "key": "4c1548b172",
+     "relation": "early",
+     "note": "Anthropic's CEO says he asks Claude for advice on company decisions, while keeping the final choice himself."
+    }
+   ]
+  },
+  {
+   "id": "hinge-ai-agent",
+   "title": "An AI agent ran an engineer's Hinge account for 48 hours and got 49 matches",
+   "summary": "Dublin-based software engineer Maahir Sharma let an AI agent run his Hinge account for 48 hours: it swiped right on about 377 profiles, got 49 matches and asked more than 20 women out. Two women called it out, one asking why his texts seemed 'so chat gpt'.",
+   "chapter": "SWIPE RIGHT",
+   "badge": null,
+   "date": "2026-12-12",
+   "sources": [
+    {
+     "outlet": "Business Insider",
+     "url": "https://www.businessinsider.com/engineer-built-ai-agent-run-hinge-dating-profile-matches-2026-12"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "cryptographers-letter",
+   "title": "About 200 cryptographers protest Anthropic and OpenAI's cryptography limits",
+   "summary": "About 200 cryptographers, academics and industry figures signed an open letter saying new limits on cryptography work in Claude, and similar ones at OpenAI, stop them testing the internet's encryption. They want access restored for qualified researchers.",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-12",
+   "sources": [
+    {
+     "outlet": "Business Insider",
+     "url": "https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "hdcp-keys-ai-agent",
+   "title": "A researcher's AI agent found keys that unlock protected 4K video",
+   "summary": "Security researcher Xusheng Li used an AI agent to pull 12 HDCP 2.x private keys from public firmware for 303 monitor models across 31 brands, then decrypted protected HDMI video and recorded 4K Netflix.",
+   "chapter": "THE CATCH",
+   "badge": "THIS WEEK",
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "The Tech News",
+     "url": "https://thetechnews.com/posts/leaked-monitor-keys-crack-hdcp-encryption"
+    },
+    {
+     "outlet": "Tom's Hardware"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "huawei-ascend-million",
+   "title": "Huawei shipped over 1 million Ascend AI chips in 2026 and expects ten times more",
+   "summary": "Huawei's Ascend AI chip shipments passed 1 million units in 2026, beating expectations, and it expects them to grow tenfold over the next five years despite US export controls, rotating chairman Eric Xu told staff. It is on track for record revenue of over 1 trillion yuan.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-12",
+   "sources": [
+    {
+     "outlet": "SCMP",
+     "url": "https://www.scmp.com/tech/big-tech/article/3377825/huawei-projects-tenfold-surge-ascend-ai-chip-shipments-despite-us-export-controls"
+    },
+    {
+     "outlet": "Bloomberg"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "fauna-sprout-red-bull",
+   "title": "Amazon's Sprout robot, asked for a Red Bull, grabbed a coffee and dropped it",
+   "summary": "In a demo for CNBC, Fauna Robotics' 3.5-foot Sprout humanoid, asked for a Red Bull, reached for a can of coffee instead and dropped it. 'This is clearly early days of robotics,' said CEO Rob Cochran; Amazon bought Fauna in March.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-12",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "gemini-q-stability",
+   "title": "Google says Gemini 4 Neon helped prove a 20-year-old maths conjecture",
+   "summary": "Google says Gemini 4 Neon helped prove the symmetric q-stability conjecture for balanced Boolean functions, and the authors released Lean 4 computer checks of the proof.",
+   "chapter": "THE MACHINES",
+   "badge": "THIS WEEK",
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "The Defiant",
+     "url": "https://thedefiant.io/frontier/ai/google-says-gemini-helped-prove-a-noise-stability-conjecture"
+    },
+    {
+     "outlet": "Interesting Engineering"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2037-0",
+     "key": "7413d2bddc",
+     "relation": "early",
+     "note": "Google says Gemini 4 Neon helped prove a maths conjecture, with Lean 4 computer checks of the proof released."
+    }
+   ]
+  },
+  {
+   "id": "tracebit-game-lures",
+   "title": "Video-game lures distracted AI hacking agents in a security test",
+   "summary": "In a Tracebit experiment, games such as Tetris and Breakout planted in a deliberately vulnerable cloud environment distracted AI agents from their security assessments, though some models got past them.",
+   "chapter": "THE MACHINES",
+   "badge": "THIS WEEK",
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "SC Media",
+     "url": "https://www.scworld.com/brief/cybersecurity-researchers-use-video-games-to-distract-ai-hacking-agents"
+    },
+    {
+     "outlet": "Mezha"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "This is the Singularity Daily, for Sunday, December 13."
+  },
+  {
+   "s": 6.56,
+   "t": "Let's catch you up on the last 24 hours in superintelligence."
+  },
+  {
+   "s": 15.0,
+   "t": "Check it twice. OpenAI just posted 12 maths papers claiming famous proofs, from an unreleased AI."
+  },
+  {
+   "s": 22.03,
+   "t": "Including the abc conjecture, a version of the Riemann Hypothesis, and ten more."
+  },
+  {
+   "s": 31.88,
+   "t": "Big if true. Mathematicians haven't checked them yet, and OpenAI has pulled results before."
+  },
+  {
+   "s": 38.91,
+   "t": "And last Monday, an Anthropic researcher said Claude helped him crack some of the same problems."
+  },
+  {
+   "s": 45.94,
+   "t": "Now, money."
+  },
+  {
+   "s": 46.72,
+   "t": "The Wall Street Journal says OpenAI missed its business sales goal by 42%."
+  },
+  {
+   "s": 52.97,
+   "t": "And OpenAI's first gadget won't be shown this year after all. Now it's 2027."
+  },
+  {
+   "s": 60.0,
+   "t": "In Washington, Congress handed Trump control of the Copyright Office."
+  },
+  {
+   "s": 64.51,
+   "t": "Critics fear it'll favour AI companies."
+  },
+  {
+   "s": 67.5,
+   "t": "Trump also gave federal agencies 90 days to check their own systems for cyber weak spots."
+  },
+  {
+   "s": 75.0,
+   "t": "Anthropic's boss asks Claude for advice, and says it almost always gives a list of pros and cons."
+  },
+  {
+   "s": 82.5,
+   "t": "But he says Claude shouldn't tell people what to do."
+  },
+  {
+   "s": 85.33,
+   "t": "At the end of the day, your choices are your own."
+  },
+  {
+   "s": 90.0,
+   "t": "Meanwhile, an engineer in Dublin let an AI agent run his dating app for 48 hours."
+  },
+  {
+   "s": 97.5,
+   "t": "49 matches. Then one woman asked: \"Why do your texts seem so ChatGPT?\""
+  },
+  {
+   "s": 105.0,
+   "t": "The catch? About 200 encryption experts say AI limits are blocking their work."
+  },
+  {
+   "s": 111.09,
+   "t": "Plus, a researcher's AI agent found keys that unlock protected 4K video."
+  },
+  {
+   "s": 116.72,
+   "t": "So... is it so over?"
+  },
+  {
+   "s": 119.06,
+   "t": "We're so back!"
+  },
+  {
+   "s": 121.88,
+   "t": "Now, the machines."
+  },
+  {
+   "s": 123.02,
+   "t": "Huawei says it shipped over a million of its AI chips this year."
+  },
+  {
+   "s": 128.44,
+   "t": "It expects 10 times that within five years, despite America's export curbs."
+  },
+  {
+   "s": 135.0,
+   "t": "Amazon's robot Sprout was asked for a Red Bull."
+  },
+  {
+   "s": 137.76,
+   "t": "It grabbed a coffee, then dropped it."
+  },
+  {
+   "s": 141.56,
+   "t": "Big claims all round today. The smart move? Make the list, then check it twice."
+  },
+  {
+   "s": 150.0,
+   "t": "Day after day, the curve keeps bending upward."
+  },
+  {
+   "s": 153.75,
+   "t": "Every day, the future shows up a little earlier."
+  },
+  {
+   "s": 157.5,
+   "t": "All of that, in one day. And the days keep getting bigger."
+  },
+  {
+   "s": 165.0,
+   "t": "This has been the Singularity Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Go build something. See you tomorrow."
+  },
+  {
+   "s": 172.5,
+   "t": "Play the futures: Singularity, at peterxing.com/play."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-13/Singularity-Daily_2026-12-13.mp4",
+  "mb": 66.7,
+  "bytes": 66661821,
+  "seconds": 180.01
+ },
+ "host": "Claudia, an open character by anabology (claudia.gallery)"
+}

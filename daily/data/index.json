@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T09:01:52+00:00",
- "latest": "2026-12-12",
+ "updated": "2026-12-12T21:37:15+00:00",
+ "latest": "2026-12-13",
  "site": "https://peterxing.com/",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "repo": "https://github.com/peterxing/singularity-daily",
@@ -18,8 +18,36 @@
   "price": "Free",
   "url": "https://www.eventbrite.com.au/e/ai-singularity-syndicate-monthly-meetup-tickets-2004177233055"
  },
- "data": "680a5684425f",
+ "data": "dda07ea02871",
  "episodes": [
+  {
+   "date": "2026-12-13",
+   "ep": 70,
+   "hook": "CHECK IT TWICE.",
+   "day": "Sunday 13 December 2026",
+   "stories": 13,
+   "forecasts": 2,
+   "links": {
+    "supports": 0,
+    "early": 3,
+    "challenges": 0
+   },
+   "titles": [
+    "OpenAI posts 12 maths papers from an unreleased model, claiming famous proofs",
+    "OpenAI reportedly missed its enterprise sales target by 42%",
+    "OpenAI won't show its first hardware device until 2027"
+   ],
+   "cover": "daily/media/2026-12-13/cover.webp",
+   "thumb": "daily/media/2026-12-13/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/media/2026-12-13/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-13/Singularity-Daily_2026-12-13.mp4",
+    "mb": 66.7,
+    "bytes": 66661821,
+    "seconds": 180.01
+   }
+  },
   {
    "date": "2026-12-12",
    "ep": 69,
@@ -208,7 +236,7 @@
    "cover": "daily/media/2026-12-06/cover.webp",
    "thumb": "daily/media/2026-12-06/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/media/2026-12-06/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-06/Singularity-Daily_2026-12-06.mp4",
     "mb": 72.5,
