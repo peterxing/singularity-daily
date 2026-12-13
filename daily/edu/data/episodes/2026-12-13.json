@@ -1,0 +1,476 @@
+{
+ "show": "Microsoft for Education Daily",
+ "name": "Microsoft for Education Daily",
+ "date": "2026-12-13",
+ "ep": 48,
+ "hook": "YOU DO THE THINKING.",
+ "day": "Sunday 13 December 2026",
+ "note": "FOR EDUCATION · SUNDAY 13 DECEMBER 2026",
+ "tldr": "The week's best: free AI-safety lessons from Microsoft and Cyberlite, a setting that locks students' Copilot Chat to Study and Learn, and a Copilot sign-in deadline.",
+ "chapters": [
+  "THE BIG LESSON",
+  "THE CLASSROOM",
+  "CAMPUS BUILDERS",
+  "SOMETHING LIGHTER",
+  "THE FINE PRINT",
+  "AFTER HOURS"
+ ],
+ "window": "Window: the week's best from the 80 hours to 11:17 AEDT, Sun 13 Dec 2026 (Saturday 12 Dec in the US), plus What's New in Microsoft EDU (8 Dec) and Microsoft and Cyberlite's AI-safety resources as The Manila Times covered them on 13 Dec.",
+ "notes": [
+  "A US-weekend 'week's best' edition. This week: Microsoft and Cyberlite's free AI-safety resources (released in November; The Manila Times covered them on 13 Dec), Study and Learn's lock and assign features from What's New in Microsoft EDU (8 Dec), and the Copilot app's 31 December sign-in deadline (reported 7 Dec).",
+  "Status: the Study and Learn lock is rolling out (available mid-December); Edge's Skills Recorder is due in preview this month, Cloud Update's changes in preview from February and Teams' movable video tiles in March; GitHub's decision models are a public preview. Our examples are marked as examples.",
+  "Screenshots are the publishers' public pages as captured on 13 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "YOU DO THE THINKING. 🎓\n\nThe week's best at Microsoft for education:\n- Free AI safety lessons from Microsoft and Cyberlite\n- Lock students' Copilot Chat to Study and Learn (rolling out)\n- Teachers can assign Study and Learn\n- GitHub Copilot decision models (preview)",
+  "alt": "A 3-minute motion-graphics showreel of the week's best Microsoft updates for education (13 Dec 2026): Microsoft and Cyberlite's free AI-safety lessons and Behind the Chat stories, locking students' Copilot Chat to Study and Learn and assigning it, GitHub Copilot's decision models, a Windows setup policy for skipping updates, Cloud Update for Microsoft 365 Apps, Edge's Skills Recorder, the What's Your AI Type? quiz, movable video tiles in Teams, the Copilot app's 31 December sign-in deadline, a Bluetooth calling fix, Halo's Firefight update, The Fall of Sil Myrrha and Forza Horizon 6's Racers Paradise, with captions, sources and article screenshots."
+ },
+ "ticker": [
+  "MICROSOFT AND CYBERLITE'S CLASSROOM TOOLKIT ON USING AI SAFELY IS A FREE DOWNLOAD, WITH THE ORIGINAL IN 12 LANGUAGES",
+  "THE TOOLKIT'S NEW LESSONS: THE CLIMATE CAMPAIGN (AI IMAGES THAT MISLEAD) AND THE HELPFUL BOT (A CHATBOT THAT MAKES THINGS UP)",
+  "A CLASSROOM AGREEMENT IN THE TOOLKIT SETS OUT 11 GUIDELINES FOR RESPONSIBLE AI USE, FROM SCHOOL-APPROVED TOOLS TO LABELLING AI-ASSISTED WORK",
+  "PHILIPPINES: MICROSOFT AND DEPED PLAN TO TRAIN AND CREDENTIAL 2,000 PUBLIC SCHOOL TEACHERS IN AI LITERACY THROUGH ELEVATE FOR EDUCATORS",
+  "STUDY AND LEARN COMES WITH MICROSOFT 365 A1, A3 AND A5 FOR USERS AGED 13 AND OLDER, IN 48 LANGUAGES",
+  "STUDY AND LEARN IS PRE-SELECTED BY DEFAULT FOR K-12 TENANTS; HIGHER EDUCATION CAN SWITCH IT ON",
+  "WITH THE LOCK ON, STUDENTS SEARCHING WITH BING IN EDGE DON'T GET AN AI OVERVIEW BY DEFAULT",
+  "MICROSOFT EDU'S 'DO MORE IN LESS TIME' COPILOT WEBINARS FOR SCHOOL STAFF RUN TWICE A WEEK FROM 5 JANUARY",
+  "GITHUB COPILOT'S DECISION MODELS INCLUDE GPT-6-LUNA-DECISIONS AND MICROSOFT-DECISION-1-1",
+  "WINDOWS SETUP: THE NEW POLICY SHOWS 'SKIP UPDATES' IMMEDIATELY OR AFTER 15 TO 60 MINUTES; IT CAN'T REMOVE THE OPTION",
+  "CLOUD UPDATE FOR MICROSOFT 365 APPS WILL MAKE THROTTLING LIMITS OPTIONAL AND ADJUSTABLE (PREVIEW FROM FEBRUARY)",
+  "COPILOT IN SHAREPOINT WILL GIVE HTML REPORTS A POLISHED DESIGN BY DEFAULT FROM JANUARY, NO ADMIN ACTION NEEDED",
+  "ASD'S ACSC WARNS SCAMMERS POSING AS IT HELP DESKS ON TEAMS CAN STEAL DATA IN UNDER 10 MINUTES, ITWIRE REPORTS",
+  "IN THE NEW COPILOT APP, PROJECTS ARE NOW CALLED NOTEBOOKS",
+  "BLUETOOTH SPEAKERS AND HEADPHONES WEREN'T AFFECTED BY DECEMBER'S WINDOWS CALLING BUG, MICROSOFT SAYS",
+  "HALO FIREFIGHT: MATCHMAKING AND DEDICATED SERVERS ACROSS XBOX SERIES X|S, PS5 AND PC",
+  "FORZA HORIZON 6: RACERS PARADISE: ACTOR SUNG KANG PLAYS THE ISLAND BOSS",
+  "THE FALL OF SIL MYRRHA IS SET IN THE WORLD OF CHANTS OF SENNAAR"
+ ],
+ "sources": [
+  "The Manila Times",
+  "Microsoft Learn",
+  "Cyberlite",
+  "Microsoft Education Blog",
+  "GitHub Changelog",
+  "Windows IT Pro Blog",
+  "Microsoft 365 Roadmap",
+  "Microsoft Support",
+  "Notebookcheck",
+  "Windows Latest",
+  "Windows Report",
+  "Halo Waypoint",
+  "Xbox Wire",
+  "iTWire"
+ ],
+ "scanned": 2827,
+ "stories": [
+  {
+   "id": "cyberlite-ai-safety-toolkit",
+   "title": "Microsoft and Cyberlite's free toolkit teaches students to use AI safely",
+   "summary": "The Classroom Toolkit, 'Unlocking generative AI safely and responsibly', is a teacher-led resource for students aged 13-15: check AI's answers, protect personal data and spot bias. New lessons cover misleading AI images and a chatbot that makes things up, and students don't need to use an AI tool.",
+   "for": "Teachers, parents and school leaders",
+   "status": "Free to download",
+   "edu": true,
+   "chapter": "THE BIG LESSON",
+   "badge": "THIS WEEK",
+   "date": "2026-12-13",
+   "sources": [
+    {
+     "outlet": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/training/educator-center/instructor-materials/classroom-toolkit-unlock-generative-ai-safely-responsibly"
+    },
+    {
+     "outlet": "The Manila Times",
+     "url": "https://www.manilatimes.net/2026/12/13/business/sunday-business-it/cyberlite-microsoft-offer-free-ai-safety-lessons-for-schools/2488882"
+    },
+    {
+     "outlet": "Cyberlite",
+     "url": "https://www.cyberlite.org/ai-safety-resources-microsoft"
+    }
+   ]
+  },
+  {
+   "id": "behind-the-chat",
+   "title": "Behind the Chat: three short stories on safe AI conversations for learners 13 and up",
+   "summary": "Three interactive stories explore oversharing with AI, letting a chatbot make decisions and getting attached to AI companions. Each takes 10-15 minutes, as a class, alone or in small groups, with guides for educators and for parents and caregivers.",
+   "for": "Teachers and families of teens",
+   "status": "Free to use",
+   "edu": true,
+   "chapter": "THE CLASSROOM",
+   "badge": "THIS WEEK",
+   "date": "2026-12-13",
+   "sources": [
+    {
+     "outlet": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/training/educator-center/instructor-materials/behind-chat-human-guide-safe-ai-conversations"
+    },
+    {
+     "outlet": "The Manila Times",
+     "url": "https://www.manilatimes.net/2026/12/13/business/sunday-business-it/cyberlite-microsoft-offer-free-ai-safety-lessons-for-schools/2488882"
+    }
+   ]
+  },
+  {
+   "id": "lock-copilot-chat-study-and-learn",
+   "title": "School IT can lock students' Copilot Chat to Study and Learn",
+   "summary": "A new Microsoft 365 admin center setting makes Study and Learn the only Copilot Chat students get, in the Copilot app, Edge, Teams and Outlook; teachers and staff keep the Copilot they use today. Copilot Chat must be on for students 13 and older, and the setting covers the whole tenant.",
+   "for": "School IT and students",
+   "status": "Rolling out, available mid-December",
+   "edu": true,
+   "chapter": "THE CLASSROOM",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Microsoft Education Blog",
+     "url": "https://techcommunity.microsoft.com/blog/educationblog/lock-copilot-chat-to-study-and-learn-for-students/4576011"
+    },
+    {
+     "outlet": "What's New in Microsoft EDU",
+     "url": "https://techcommunity.microsoft.com/t5/education-blog/what-s-new-in-microsoft-edu-december-2026/ba-p/4576019"
+    }
+   ]
+  },
+  {
+   "id": "assign-study-and-learn",
+   "title": "Teachers can now assign Study and Learn, with the task and files already loaded",
+   "summary": "Assigned Study and Learn already has the assignment's title, instructions and files, so students can start working through it step by step without re-explaining it, and practise with flashcards, quizzes, matching and fill-in-the-blanks.",
+   "for": "Teachers and students",
+   "status": "Available now",
+   "edu": true,
+   "chapter": "THE CLASSROOM",
+   "badge": "THIS WEEK",
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "What's New in Microsoft EDU",
+     "url": "https://techcommunity.microsoft.com/t5/education-blog/what-s-new-in-microsoft-edu-december-2026/ba-p/4576019"
+    }
+   ]
+  },
+  {
+   "id": "github-copilot-decision-models",
+   "title": "GitHub Copilot's decision models answer yes-or-no questions with probabilities",
+   "summary": "Decision models answer structured yes-no, multiple-choice and scoring questions with a probability for each answer in one pass, through the Copilot SDK (up to 32 questions per request) or the CLI's --decision option. Useful for routing and classifying in student projects (our example).",
+   "for": "Student coders and university developers",
+   "status": "Public preview",
+   "edu": false,
+   "chapter": "CAMPUS BUILDERS",
+   "badge": null,
+   "date": "2026-12-12",
+   "sources": [
+    {
+     "outlet": "GitHub Changelog",
+     "url": "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/"
+    }
+   ]
+  },
+  {
+   "id": "windows-oobe-skip-updates-timer",
+   "title": "A new Windows policy sets when 'skip updates' appears during device setup",
+   "summary": "With November's Windows 11 non-security update, the ConfigureOOBEUpdatesSkipTimer policy shows the option to skip quality updates during setup immediately or after 15 to 60 minutes; unset, it appears after 10. It can't remove the option. Handy when setting up student laptops (our example).",
+   "for": "School IT",
+   "status": "Available",
+   "edu": false,
+   "chapter": "CAMPUS BUILDERS",
+   "badge": null,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "Windows IT Pro Blog",
+     "url": "https://techcommunity.microsoft.com/blog/windows-itpro-blog/configure-windows-quality-update-experience-during-oobe/4580795"
+    }
+   ]
+  },
+  {
+   "id": "cloud-update-microsoft-365-apps",
+   "title": "Cloud Update will schedule Microsoft 365 app updates in each device's local time",
+   "summary": "Rollout schedules and exclusion windows will follow each device's local time, pausing will stop an update even mid-download, and throttling limits become adjustable. Handy for keeping updates out of exam week (our example). In development: preview from February 2027, generally available from March.",
+   "for": "School IT",
+   "status": "Preview from February 2027",
+   "edu": false,
+   "chapter": "CAMPUS BUILDERS",
+   "badge": null,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582983"
+    }
+   ]
+  },
+  {
+   "id": "edge-skills-recorder",
+   "title": "Edge's Skills Recorder will let you show Copilot Cowork a task once and rerun it",
+   "summary": "Demonstrate a repeatable browser workflow in Microsoft Edge and Skills Recorder turns it into a personal skill you can review, save and ask Copilot Cowork to run later, like a routine school-office booking (our example). In development: preview due December 2026, generally available from March 2027.",
+   "for": "School staff who use Copilot Cowork",
+   "status": "Preview due December 2026",
+   "edu": false,
+   "chapter": "CAMPUS BUILDERS",
+   "badge": null,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582978"
+    }
+   ]
+  },
+  {
+   "id": "whats-your-ai-type-quiz",
+   "title": "What's Your AI Type? A 10-minute quiz on how students use AI",
+   "summary": "Part of the Microsoft and Cyberlite resources, this short, light-hearted quiz helps students notice how they use AI and pick one habit to improve. Microsoft Learn suggests it as a 10-minute icebreaker for the toolkit's lessons.",
+   "for": "Students and teachers",
+   "status": "Free to take",
+   "edu": true,
+   "chapter": "SOMETHING LIGHTER",
+   "badge": "THIS WEEK",
+   "date": "2026-12-13",
+   "sources": [
+    {
+     "outlet": "Cyberlite",
+     "url": "https://www.cyberlite.org/ai-safety-resources-microsoft"
+    },
+    {
+     "outlet": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/training/educator-center/instructor-materials/classroom-toolkit-unlock-generative-ai-safely-responsibly"
+    }
+   ]
+  },
+  {
+   "id": "teams-drag-video-tiles",
+   "title": "Teams will let you drag video tiles to keep the people you need in view",
+   "summary": "In a meeting, drag and drop video tiles on the main stage to change the order people appear in; only your own view changes. Handy for teaching online (our example). In development for Teams on desktop and Mac, due March 2027.",
+   "for": "Teachers who teach online",
+   "status": "Due March 2027",
+   "edu": false,
+   "chapter": "SOMETHING LIGHTER",
+   "badge": null,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582831"
+    }
+   ]
+  },
+  {
+   "id": "copilot-app-sign-in-deadline",
+   "title": "Using Copilot with a personal account? Sign in by 31 December to keep your chats",
+   "summary": "Sign in to the updated Copilot app by 31 December 2026 to keep eligible chats and content; anything not moved by then can't be migrated. It applies to personal accounts, not work or school accounts, and Projects are now called Notebooks.",
+   "for": "Students and staff with personal accounts",
+   "status": "Sign in by 31 Dec 2026",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": "THIS WEEK",
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "Microsoft Support",
+     "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/troubleshoot-content-copilot-app"
+    },
+    {
+     "outlet": "Notebookcheck",
+     "url": "https://www.notebookcheck.net/Microsoft-Copilot-Sign-in-by-December-31-to-keep-your-old-chats.1470600.0.html"
+    }
+   ]
+  },
+  {
+   "id": "windows-bluetooth-calling-fix",
+   "title": "An emergency Windows 11 update fixes Bluetooth calling broken by December's update",
+   "summary": "Microsoft confirmed December's KB5135566 stopped some PCs making hands-free calls over Bluetooth with a paired phone; speakers and headphones weren't affected. Out-of-band update KB5143899 fixes it and installs automatically, Windows Latest and Windows Report say.",
+   "for": "Staff and students on Windows 11",
+   "status": "Fix out now",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": null,
+   "date": "2026-12-12",
+   "sources": [
+    {
+     "outlet": "Windows Latest",
+     "url": "https://www.windowslatest.com/2026/12/12/windows-11-kb5143899-is-the-third-forced-update-in-four-days-after-decembers-patch-tuesday-broke-bluetooth-calls-and-task-manager-and-microsoft-is-still-cleaning-up-the-mess/"
+    }
+   ]
+  },
+  {
+   "id": "halo-firefight-winter-update",
+   "title": "Halo: Campaign Evolved gets Firefight back in a free winter update",
+   "summary": "Teams of four Spartans hold out against wave after wave in nine Firefight modes across 10 arenas, with a shared lifepool and matchmaking across Xbox Series X|S, PlayStation 5 and PC. The update also adds Theater playback and Campaign Scoring.",
+   "for": "Students and staff, after hours",
+   "status": "Free update",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-12",
+   "sources": [
+    {
+     "outlet": "Halo Waypoint",
+     "url": "https://www.halowaypoint.com/news/firefight-winter-update-firefight-theater-and-more"
+    },
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/12/firefight-returns-in-a-free-update-to-halo-campaign-evolved-official-xbox-podcast/"
+    }
+   ]
+  },
+  {
+   "id": "fall-of-sil-myrrha",
+   "title": "The Fall of Sil Myrrha, a puzzle adventure with languages to decipher, is coming to Xbox",
+   "summary": "From the makers of Chants of Sennaar, it has you play several characters over one fateful day, solving cases, unravelling mysteries and deciphering languages to try to save a city. It's coming to Xbox Series X|S, with no release date yet.",
+   "for": "Students, after hours",
+   "status": "Coming to Xbox Series X|S",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/10/the-fall-of-sil-myrrha-revealed/"
+    }
+   ]
+  },
+  {
+   "id": "forza-horizon-6-racers-paradise",
+   "title": "Forza Horizon 6: Racers Paradise heads to Okinawa on 21 January",
+   "summary": "The expansion brings the largest map yet for a Forza Horizon expansion, 10 new cars and actor Sung Kang as the Island Boss. It comes to Xbox Series X|S, Xbox on PC, Steam and PlayStation 5, included with the Premium Edition or sold separately.",
+   "for": "Students and staff, after hours",
+   "status": "Out 21 January 2027",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise/"
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "It's Sunday, and this is the Microsoft for Education Daily."
+  },
+  {
+   "s": 6.56,
+   "t": "Here's what shipped at Microsoft in the last 24 hours."
+  },
+  {
+   "s": 15.0,
+   "t": "You do the thinking."
+  },
+  {
+   "s": 16.2,
+   "t": "This week's best starts with free AI safety lessons from Microsoft and Cyberlite."
+  },
+  {
+   "s": 21.56,
+   "t": "Students learn to check AI's answers, protect their data and spot bias. No AI tool needed."
+  },
+  {
+   "s": 31.88,
+   "t": "Behind the Chat tells three short stories, on oversharing with AI, letting a chatbot decide, and getting attached."
+  },
+  {
+   "s": 38.91,
+   "t": "For school IT, a new setting, rolling out now, locks students' Copilot Chat to Study and Learn."
+  },
+  {
+   "s": 45.94,
+   "t": "That covers the Copilot app, Edge, Teams and Outlook."
+  },
+  {
+   "s": 49.68,
+   "t": "Teachers and staff keep the Copilot they have."
+  },
+  {
+   "s": 52.97,
+   "t": "And teachers can now assign Study and Learn, so it already knows the task and its files."
+  },
+  {
+   "s": 60.0,
+   "t": "For student coders, GitHub Copilot's decision models, in preview, answer yes or no questions with probabilities."
+  },
+  {
+   "s": 67.5,
+   "t": "Setting up new student laptops?"
+  },
+  {
+   "s": 69.45,
+   "t": "A new Windows policy sets when the skip updates option appears."
+  },
+  {
+   "s": 75.0,
+   "t": "And in preview from February, Microsoft 365 app updates follow local time and pause mid-download."
+  },
+  {
+   "s": 82.5,
+   "t": "Staff with Copilot? Soon in Edge, show Cowork a task once, and Skills Recorder saves it to rerun."
+  },
+  {
+   "s": 90.0,
+   "t": "Something lighter. A 10-minute quiz, What's Your AI Type?, helps students notice how they use AI."
+  },
+  {
+   "s": 97.5,
+   "t": "Teaching online? From March, Teams lets you drag video tiles to keep the people you need in view."
+  },
+  {
+   "s": 105.0,
+   "t": "The fine print? On a personal Copilot account?"
+  },
+  {
+   "s": 108.28,
+   "t": "Sign in by December 31 to keep your chats."
+  },
+  {
+   "s": 112.5,
+   "t": "And if December's Windows update stopped your PC taking calls over Bluetooth, an emergency fix is out."
+  },
+  {
+   "s": 121.88,
+   "t": "After hours, Halo: Campaign Evolved gets Firefight back for free: four Spartans, wave after wave."
+  },
+  {
+   "s": 128.91,
+   "t": "Love codes? The Fall of Sil Myrrha, coming to Xbox, has cases to solve and languages to decipher."
+  },
+  {
+   "s": 135.94,
+   "t": "And on January 21, Forza Horizon 6 heads to Okinawa, its biggest expansion map yet."
+  },
+  {
+   "s": 142.97,
+   "t": "Check the facts, guard your data, and ask for hints, not answers. You do the thinking."
+  },
+  {
+   "s": 150.0,
+   "t": "Zoom out, and it never stops shipping."
+  },
+  {
+   "s": 153.75,
+   "t": "On the release board: shipped, and still shipping."
+  },
+  {
+   "s": 157.5,
+   "t": "That was 24 hours at Microsoft. Tomorrow, there's more."
+  },
+  {
+   "s": 165.0,
+   "t": "You've been watching the Microsoft for Education Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Stay curious. See you tomorrow."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-13/Microsoft-for-Education-Daily_2026-12-13.mp4",
+  "mb": 57.5,
+  "bytes": 57478538,
+  "seconds": 180.01
+ },
+ "links": {}
+}
