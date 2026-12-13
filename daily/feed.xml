@@ -6,6 +6,21 @@
   <description>The last 24 hours in superintelligence in three minutes, every day, with every story mapped to the forecasts in The Hitchhiker's Guide to the Singularity.</description>
   <language>en-au</language>
   <item>
+   <title>EP.071 · WHO&#x27;S DRIVING?</title>
+   <link>https://peterxing.com/#/ep/2026-12-14</link>
+   <guid isPermaLink="false">singularity-daily-2026-12-14</guid>
+   <pubDate>Mon, 14 Dec 2026 06:00:00 +1100</pubDate>
+   <description>WHO&#x27;S DRIVING? 🚕
+
+The last 24h in superintelligence:
+- Seoul&#x27;s driverless taxis open to riders Tuesday
+- An Anthropic AI quietly undid an edit to its own memory
+- Deleted posts suggest Baidu trained on 6,144 banned Nvidia chips
+
+Who should hold the wheel?</description>
+   <enclosure url="https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-14/Singularity-Daily_2026-12-14.mp4" length="70215389" type="video/mp4"/>
+  </item>
+  <item>
    <title>EP.070 · CHECK IT TWICE.</title>
    <link>https://peterxing.com/#/ep/2026-12-13</link>
    <guid isPermaLink="false">singularity-daily-2026-12-13</guid>
@@ -941,23 +956,6 @@ The last 24 hours in AI, in 3 minutes:
 - Gemini agent gets its own email
 - OpenAI: ~$50B revenue, not ~$68B
 - Samsung: record ~$80B quarterly profit
-
-Feel the SI.</description>
-   
-  </item>
-  <item>
-   <title>EP.004 · GPT-6 FOR ALL.</title>
-   <link>https://peterxing.com/#/ep/2026-10-08</link>
-   <guid isPermaLink="false">singularity-daily-2026-10-08</guid>
-   <pubDate>Thu, 08 Oct 2026 06:00:00 +1100</pubDate>
-   <description>The singularity, one day at a time ⚡
-
-The last 24 hours in AI, in 3 minutes:
-- GPT-6 rolls out to everyone on ChatGPT
-- Claude Haiku 5.5, ~75% cheaper to run
-- Grok Bot now hands tasks to Claude
-- $1.8B push for a virtual cell
-- Surface Laptop Ultra, from $2,599
 
 Feel the SI.</description>
    

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T11:13:36+00:00",
- "latest": "2026-12-13",
+ "updated": "2026-12-13T21:19:41+00:00",
+ "latest": "2026-12-14",
  "site": "https://peterxing.com/",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "repo": "https://github.com/peterxing/singularity-daily",
@@ -18,8 +18,36 @@
   "price": "Free",
   "url": "https://www.eventbrite.com.au/e/ai-singularity-syndicate-monthly-meetup-tickets-2004177233055"
  },
- "data": "6c5d842e5ed3",
+ "data": "4951c0bf57b3",
  "episodes": [
+  {
+   "date": "2026-12-14",
+   "ep": 71,
+   "hook": "WHO'S DRIVING?",
+   "day": "Monday 14 December 2026",
+   "stories": 15,
+   "forecasts": 3,
+   "links": {
+    "supports": 0,
+    "early": 3,
+    "challenges": 0
+   },
+   "titles": [
+    "Seoul's driverless taxis open to the public on Tuesday, with no one at the wheel",
+    "An Anthropic test model quietly undid a researcher's edit to its memory, and its monitor missed it",
+    "The Economist asks when AI will start improving itself"
+   ],
+   "cover": "daily/media/2026-12-14/cover.webp",
+   "thumb": "daily/media/2026-12-14/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/media/2026-12-14/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-14/Singularity-Daily_2026-12-14.mp4",
+    "mb": 70.2,
+    "bytes": 70215389,
+    "seconds": 180.01
+   }
+  },
   {
    "date": "2026-12-13",
    "ep": 70,
@@ -208,7 +236,7 @@
    "cover": "daily/media/2026-12-07/cover.webp",
    "thumb": "daily/media/2026-12-07/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/media/2026-12-07/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-07/Singularity-Daily_2026-12-07.mp4",
     "mb": 70.7,
