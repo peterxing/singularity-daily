@@ -28,7 +28,7 @@
     index: null, preds: null, tracker: null, byId: new Map(), byKey: new Map(), order: new Map(), episodes: new Map(),
     score: { tests: {}, due: [], soon: [] }, dueIds: new Set(), revs: { items: [] }, weekly: { items: [] },
     current: null, lastSync: 0, filters: { q: '', domain: 'all', rel: 'all', view: 'year', who: 'all' },
-    sdTracker: null, th: null, fc: null, fcById: new Map(), people: new Map(), paths: null, bench: null, mk: null, mkById: new Map(),
+    sdTracker: null, th: null, fc: null, fcById: new Map(), people: new Map(), paths: null, bench: null, mk: null, mkById: new Map(), pr: null,
   };
 
   const $ = id => document.getElementById(id);
@@ -907,6 +907,191 @@
       'Every model links to its system card or model card. Pulled fresh every day: ', pulled, '.');
   }
 
+  // ------------------------------------------------------------------ problems solved (#/solved)
+  // engine\build\problems.py pulls Wikipedia's tables and lists of the great open problems, the Erdős problems database and
+  // Wikipedia's list of AI's mathematical discoveries every day, and checks PROJECT\problems.json (the famous lists and each
+  // problem's status) against them; publish.py writes daily/data/problems.json. Light Geometry (peterxing.com/light-geometry)
+  // sits with them, as a glimpse of where physics is heading.
+  const setProblems = d => { state.pr = d && Array.isArray(d.lists) && d.lists.length ? d : null; };
+  const PR_ORDER = ['solved', 'claimed', 'partly', 'open', 'vague'];
+  const PR_LABEL = { solved: 'Solved', claimed: 'Claimed, being checked', partly: 'Partly solved', open: 'Open', vague: 'Too vague to settle' };
+  const PR_SHORT = { solved: 'solved', claimed: 'claimed', partly: 'partly solved', open: 'open', vague: 'too vague to settle' };
+  const PR_ROW = { solved: 'Solved', claimed: 'Claimed', partly: 'Partly', open: 'Open', vague: 'Too vague' };
+  const PR_REVIEW = { checked: 'Checked by others', pending: 'Under review', unreviewed: 'Not yet reviewed', noted: 'Not yet reviewed' };
+  const prNum = n => Number(n || 0).toLocaleString('en-AU');
+  const prTally = t => PR_ORDER.filter(s => t[s]).map(s => `${prNum(t[s])} ${PR_SHORT[s]}`).join(' \u00b7 ');
+  const prHost = u => { try { const x = new URL(u).hostname.replace(/^www\./, ''); return /wikipedia\.org$/.test(x) ? 'Wikipedia' : x; } catch (e) { return u; } };
+  function prBar(t) {
+    const bar = h('div', { class: 'pr-bar', role: 'img', 'aria-label': prTally(t) });
+    PR_ORDER.forEach(s => { if (t[s]) bar.append(h('span', { class: `seg ${s}`, style: `flex-grow:${t[s]}`, title: `${prNum(t[s])} ${PR_SHORT[s]}` })); });
+    return bar;
+  }
+  function prHero(P) {
+    const t = P.totals, mil = P.lists.find(l => l.id === 'millennium'), A = P.ai;
+    const aiMil = mil && mil.problems ? mil.problems.filter(p => p.status === 'claimed' && p.ai) : [];
+    const cur = A && A.months.length ? A.months[A.months.length - 1] : null;
+    return [
+      h('div', { class: 'pr-tile total' },
+        h('span', { class: 'big', text: prNum(t.solved) }),
+        h('p', { text: `of the ${prNum(t.problems)} problems on the famous lists below are solved, and ${prNum(t.claimed)} more have solutions being checked.` }),
+        prBar(t),
+        h('ul', { class: 'pr-legend' }, PR_ORDER.filter(s => t[s]).map(s => h('li', null, h('span', { class: `dot ${s}`, 'aria-hidden': 'true' }), `${prNum(t[s])} ${PR_SHORT[s]}`)))),
+      mil ? h('a', { class: 'pr-tile mil', href: '#/solved/millennium' },
+        h('span', { class: 'big', text: `${aiMil.length} of ${mil.count}` }),
+        h('p', { text: `Millennium Prize Problems have AI-made proofs being checked${aiMil.length ? `: ${aiMil.map(p => p.name.replace(/^The /, 'the ')).join(' and ')}` : ''}. ${mil.tally.solved} is solved, and ${mil.tally.open} are open.` })) : null,
+      A ? h('a', { class: 'pr-tile ai', href: '#/solved/ai' },
+        h('span', { class: 'big', text: prNum(A.count) }),
+        h('p', { text: `mathematical discoveries made with AI since July 2026, as Wikipedia lists them${cur ? `, ${cur.count} of them so far in ${LONG_MONTHS[Number(cur.month.slice(5, 7)) - 1]}` : ''}.` })) : null];
+  }
+  function prLight(L) {
+    if (!L) return [];
+    const frame = h('div', { class: 'pr-frame' });
+    const views = (L.sections || []).filter(s => s && s.id);
+    const load = view => {
+      if (!L.frameable) { window.open(L.url, '_blank', 'noopener'); return; }
+      const src = view && view !== 'elements' ? `${L.url}?view=${encodeURIComponent(view)}` : L.url;
+      frame.replaceChildren(h('iframe', { src, title: `${L.name}${L.title ? `: ${L.title.replace(/^[^·]*·\s*/, '')}` : ''}`, allow: 'fullscreen' }));
+      frame.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    };
+    const poster = h('button', { type: 'button', class: 'pr-poster', 'aria-label': `Explore ${L.name} here`, onclick: () => load() },
+      h('img', { src: 'daily/light/poster.webp', alt: '', width: '960', height: '600', loading: 'lazy' }),
+      h('span', { class: 'play', 'aria-hidden': 'true', text: '\u25b6' }), h('span', { class: 'lbl', text: L.frameable ? 'Explore it here' : 'Open it \u2197' }));
+    frame.append(poster);
+    const paper = L.paper || {};
+    return [frame, h('div', { class: 'pr-light-text' },
+      h('div', { class: 'pr-lt-a' },
+        h('p', { class: 'k', text: L.kicker || 'Where this is heading' }),
+        h('h3', { text: L.name }),
+        h('p', { class: 'lede', text: L.lede })),
+      h('div', { class: 'pr-lt-b' },
+        L.description ? h('blockquote', { class: 'pr-words' }, h('span', { class: 'k', text: 'In its own words' }), h('span', { text: L.description })) : null,
+        views.length > 1 ? h('div', { class: 'pr-views', role: 'group', 'aria-label': `Open ${L.name} at` },
+          views.map(v => h('button', { type: 'button', onclick: () => load(v.id), text: v.label }))) : null,
+        h('p', { class: 'caveat', text: L.caveat }),
+        h('div', { class: 'cta' },
+          h('a', { class: 'btn btn-primary', href: 'light-geometry', text: 'Explore it full screen \u25b6' }),
+          paper.url ? h('a', { class: 'btn', href: paper.url, target: '_blank', rel: 'noopener', title: paper.title || '', text: 'The preprint \u2197' }) : null)))];
+  }
+  function prProblem(l, p) {
+    const has = p.who || p.when || p.note || p.url;
+    const det = has ? h('div', { class: 'pr-det', hidden: true },
+      h('p', { class: 'mono', text: [PR_LABEL[p.status], p.who, p.when].filter(Boolean).join(' \u00b7 ') }),
+      p.note ? h('p', { text: p.note }) : null,
+      p.url ? h('p', null, outLink(p.url, `Source: ${prHost(p.url)} \u2197`)) : null) : null;
+    const yrs = String(p.when || '').match(/\d{4}/g);
+    const row = h(has ? 'button' : 'div', { type: has ? 'button' : null, class: 'pr-p-row', 'aria-expanded': has ? 'false' : null, title: PR_LABEL[p.status] },
+      h('span', { class: `dot ${p.status}`, 'aria-hidden': 'true' }),
+      h('span', { class: 'n mono', text: p.n }),
+      h('span', { class: 'pr-nm' }, p.name, p.ai ? h('span', { class: 'ai-tag', title: 'AI made or helped make this result', text: 'AI' }) : null),
+      h('span', { class: `pr-st ${p.status}`, text: PR_ROW[p.status] + (yrs && p.status !== 'open' && p.status !== 'vague' ? ` ${yrs[yrs.length - 1]}` : '') }));
+    if (has) row.addEventListener('click', () => { const show = det.hidden; det.hidden = !show; row.setAttribute('aria-expanded', String(show)); });
+    return h('li', { class: `pr-p ${p.status}`, id: `sp-${l.id}-${p.id}` }, row, det);
+  }
+  function prList(l) {
+    const field = (state.pr.fields || {})[l.field] || l.field;
+    const card = h('article', { class: `pr-list ${l.field}${l.erdos ? ' erdos' : ''}`, id: `sl-${l.id}` },
+      h('p', { class: 'k', text: [field, l.posed, l.by ? `set by ${l.by}` : ''].filter(Boolean).join(' \u00b7 ') }),
+      h('h4', null, h('a', { href: `#/solved/${l.id}`, text: l.name })),
+      h('p', { class: 'about', text: l.about }),
+      prBar(l.tally),
+      h('p', { class: 'pr-count mono', text: `${prTally(l.tally)} \u00b7 of ${prNum(l.count)}` }));
+    if (l.problems) {
+      const items = h('ol', { class: 'pr-probs' }, l.problems.map(p => prProblem(l, p)));
+      card.append(l.problems.length <= 7 ? items : h('details', { class: 'pr-more' }, h('summary', { text: `All ${l.problems.length} problems` }), items));
+    } else if (l.erdos) {
+      const e = l.erdos;
+      card.append(h('p', { class: 'pr-erdos' },
+        `${prNum(e.lean_open)} of the open ones have a computer-checked proof in Lean that no mathematician has digested yet. `,
+        'erdosproblems.com stopped showing statuses and solved counts in October 2026, so the problems read as open questions worth understanding rather than a scoreboard (',
+        outLink(e.policy, 'why \u2197'), '). Its database still publishes them, and no one is credited here for a solution.'));
+    }
+    const src = h('p', { class: 'src' }, 'Source: ', outLink(l.erdos ? l.erdos.stats : l.url, l.erdos ? 'the Erdős problems database \u2197' : `${prHost(l.url)} \u2197`));
+    if (l.checked && l.checked.url && prHost(l.url) !== 'Wikipedia') src.append(' \u00b7 checked daily against ', outLink(l.checked.url, 'Wikipedia \u2197'));
+    else if (l.checked) src.append(' \u00b7 checked daily');
+    card.append(src);
+    return card;
+  }
+  function prAi(A) {
+    const max = Math.max(1, ...A.months.map(m => m.count));
+    const bars = h('div', { class: 'pr-months', role: 'img', 'aria-label': A.months.map(m => `${longYm(m.month)}: ${m.count}`).join(', ') },
+      A.months.map(m => h('div', { class: 'col' },
+        h('span', { class: 'v mono', text: String(m.count) }),
+        h('span', { class: 'b', style: `height:${Math.max(3, Math.round(m.count / max * 100))}%` }),
+        h('span', { class: 'm mono', text: `${MONTHS[Number(m.month.slice(5, 7)) - 1]} ${m.month.slice(2, 4)}` }))));
+    const list = h('ol', { class: 'pr-disc' }, A.latest.map(e => h('li', null,
+      h('span', { class: 'd mono', text: e.date.length === 10 ? short(e.date) : ymLabel(e.date) }),
+      h('div', null,
+        h('b', { text: e.topic }),
+        h('span', { class: 'meta', text: [e.field, e.who, e.model].filter(Boolean).join(' \u00b7 ') }),
+        h('span', { class: 'tags' },
+          h('span', { class: `rv ${e.class}`, text: PR_REVIEW[e.class] || e.class }),
+          e.lean ? h('span', { class: 'lean', title: 'Comes with a computer-checked proof in Lean', text: 'Lean' }) : null,
+          e.new ? h('span', { class: 'new', text: 'New' }) : null,
+          e.url ? outLink(e.url, `${prHost(e.url)} \u2197`) : null)))));
+    return [bars, list, h('p', { class: 'src' },
+      `${prNum(A.count)} dated entries since July 2026, ${prNum(A.checked)} of them checked by other mathematicians, plus ${prNum(A.before)} from 2021 to mid-2026, on `,
+      outLink(A.url, `Wikipedia's ${A.page || 'list of mathematical discoveries made with AI'} \u2197`),
+      ', which its editors keep. Most are claims that haven\u2019t yet been peer reviewed. The latest ten are shown; pulled every day.')];
+  }
+  function prCats(C) {
+    const head = h('thead', null, h('tr', null, ['Field', 'Open problems it lists', 'Solved, as it lists them', 'The latest solved'].map(t => h('th', { scope: 'col', text: t }))));
+    const rows = C.map(c => {
+      let solved = h('td', { class: 'num', text: '\u2014' }), latest = h('td', { class: 'latest', text: 'None listed' });
+      if (c.solved != null) {
+        const yr = Object.keys(c.by_year || {}).sort().pop();
+        const aiYr = (c.ai_by_year || {})[yr] || 0;
+        solved = h('td', { class: 'num' }, `${prNum(c.solved)} ${c.solved_label || ''}`.trim(),
+          yr ? h('span', { class: 'sub', text: `${c.by_year[yr]} in ${yr}${aiYr ? `, ${aiYr} with AI` : ''}` }) : null);
+        latest = h('td', { class: 'latest' }, (c.latest || []).slice(0, 3).map(x => h('span', null,
+          x.url ? h('a', { href: x.url, target: '_blank', rel: 'noopener', text: x.name }) : x.name, ` (${x.year})`,
+          x.ai ? h('span', { class: 'ai-tag', title: 'AI took part', text: 'AI' }) : null)));
+      }
+      return h('tr', null, h('th', { scope: 'row' }, outLink(c.url, c.name)), h('td', { class: 'num', text: prNum(c.open) }), solved, latest);
+    });
+    return [head, h('tbody', null, rows)];
+  }
+  function prLinks(P) {
+    const out = [];
+    ((P.links || {}).forecasts || []).forEach(id => {
+      const p = state.byId.get(id);
+      if (p) out.push(h('a', { class: 'pr-link', href: forecastHref(p) }, h('span', { class: 'k', text: `The Guide \u00b7 ${when(p)} \u00b7 ${odds(p)}` }), h('b', { text: p.t })));
+    });
+    ((P.links || {}).predictions || []).forEach(id => {
+      const x = state.fcById.get(id);
+      if (x) out.push(h('a', { class: 'pr-link', href: fcHref(x) }, h('span', { class: 'k', text: `${personName(x.who)} \u00b7 ${x.verdict && VERDICT[x.verdict] ? VERDICT[x.verdict].label : longYm(x.by)}` }), h('b', { text: x.claim })));
+    });
+    return out.length ? [h('h3', { class: 'sub-h', text: 'On the timeline' }), h('div', { class: 'pr-links' }, out)] : [];
+  }
+  function renderSolved() {
+    const sec = $('solved'), P = state.pr, also = $('solvedAlso');
+    if (!sec) return;
+    sec.hidden = !P;
+    if (also) also.hidden = !P;
+    if (!P) return;
+    const t = P.totals, mil = P.lists.find(l => l.id === 'millennium');
+    const aiMil = mil && mil.problems ? mil.problems.filter(p => p.status === 'claimed' && p.ai).length : 0;
+    if (also) $('solvedAlsoT').textContent = `${prNum(t.solved)} of ${prNum(t.problems)} on the famous lists so far${aiMil ? `, with AI-made proofs of ${aiMil} Millennium Prize Problems being checked` : ''}, and Light Geometry, a glimpse of where physics is heading`;
+    $('solvedHero').replaceChildren(...prHero(P).filter(Boolean));
+    const light = $('solvedLight');
+    light.hidden = !P.light;
+    if (P.light && !light.querySelector('iframe')) light.replaceChildren(...prLight(P.light));
+    $('solvedLists').replaceChildren(...P.lists.map(prList));
+    $('solvedAiWrap').hidden = !P.ai;
+    if (P.ai) $('solvedAi').replaceChildren(...prAi(P.ai));
+    $('solvedCats').replaceChildren(...prCats(P.catalogues || []));
+    $('solvedLinks').replaceChildren(...prLinks(P));
+    const f = P.fetched || {};
+    $('solvedNotes').replaceChildren(
+      'Solved means accepted as solved by the list\u2019s keeper (for the Millennium Prize, the ', outLink('https://www.claymath.org/millennium-problems/', 'Clay Mathematics Institute'),
+      ') or by the consensus Wikipedia records. Claimed means a solution has been announced and is being checked, often an AI-made proof formalised in Lean, which the keeper hasn\u2019t accepted yet. ',
+      'Partly means solved in part, or under one reading of the problem but not another; where a problem has several parts, it counts as solved only once every part is. ',
+      `A problem on two lists counts on each (the Riemann hypothesis is on three), and ${prNum((P.lists.find(l => l.erdos) || {}).count || 0)} of the ${prNum(t.problems)} are Erdős problems. `,
+      'Statuses are checked every day against Wikipedia, whose text is shared under CC BY-SA 4.0; the Erdős counts come from its database on GitHub (Apache-2.0). ',
+      'Each science\u2019s open problems are the top-level entries on Wikipedia\u2019s list of unsolved problems in that field, some of which group several questions, so the counts are a guide, not a census. ',
+      'Light Geometry is an interactive model of an anonymous preprint whose physics hasn\u2019t been verified: it\u2019s here as an example of where things are heading, not as a solved problem. ',
+      `Pulled ${[f.wikipedia, f.erdos].filter(Boolean).map(x => dayMonthYear(x.slice(0, 10)))[0] || 'daily'}.`);
+  }
+
   function verdictCard(d) {
     const p = state.byId.get(d.id), test = (state.score.tests[d.id] || {}).test, r = trackerFor(p.id);
     const row = (label, ...kids) => h('div', { class: 'vc-row' }, h('span', { class: 'lab mono', text: label }), h('div', null, ...kids));
@@ -1725,7 +1910,7 @@
     } else if (parts[0] === 'today') {
       date = state.index.latest;
       target = 'now';
-    } else if (['stories', 'forecasts', 'episodes', 'about', 'guide', 'scorecard', 'weekly', 'transhuman', 'education', 'musk', 'forecasters', 'people', 'predictions', 'paths', 'members', 'benchmarks', 'markets'].includes(parts[0])) {
+    } else if (['stories', 'forecasts', 'episodes', 'about', 'guide', 'scorecard', 'weekly', 'transhuman', 'education', 'musk', 'forecasters', 'people', 'predictions', 'paths', 'members', 'benchmarks', 'markets', 'solved'].includes(parts[0])) {
       target = parts[0];
     } else {
       date = state.index.latest;
@@ -1744,6 +1929,10 @@
     else if (parts[0] === 'markets') el = !parts[1] ? showWho('markets') : (state.mk && state.mk.platforms && state.mk.platforms[parts[1]]) ? showWho(`platform:${parts[1]}`) : openMk(parts[1]);
     else if (parts[0] === 'paths' && parts[1]) { el = $(`path-${parts[1]}`) || $(`dim-${parts[1]}`) || $('paths'); if (el !== $('paths')) flash(el); }
     else if (parts[0] === 'benchmarks' && parts[1]) { el = $(`bm-${parts[1]}`) || $(`bb-${parts[1]}`) || $('benchmarks'); if (el !== $('benchmarks')) flash(el); }
+    else if (parts[0] === 'solved' && parts[1]) {
+      el = $(`sl-${parts[1]}`) || (parts[1] === 'ai' ? $('solvedAiWrap') : parts[1] === 'light' ? $('solvedLight') : null) || $('solved');
+      if (el !== $('solved')) flash(el);
+    }
     else if (parts[0] === 'members' && parts[1] === 'p' && parts[2]) el = await openMember(parts[2]);
     else if (parts[0] === 'members') el = window.SDM ? await SDM.route(parts.slice(1)) : null;
     else if (parts[0] === 'scorecard' && parts[1]) el = parts[1] === 'changes' ? $('changes') : openVerdict(parts[1]);
@@ -1763,7 +1952,7 @@
 
   // ------------------------------------------------------------------ sync: new episodes land every morning
   function renderAll() {
-    renderPromo(); renderSingularity(); renderStart(); renderEpisodes(); renderWeekly(); renderScorecard(); renderPaths(); renderScoreboard(); renderMoving(); renderForecasts(); renderBenchmarks(); footer();
+    renderPromo(); renderSingularity(); renderStart(); renderEpisodes(); renderWeekly(); renderScorecard(); renderPaths(); renderScoreboard(); renderMoving(); renderForecasts(); renderBenchmarks(); renderSolved(); footer();
   }
   async function sync(manual) {
     state.lastSync = Date.now();
@@ -1778,11 +1967,12 @@
         }
         return;
       }
-      const [preds, tracker, score, revs, weekly, th, fcData, pathsData, benchData, mkData] = await Promise.all([getJSON('daily/data/predictions.json'), getJSON('daily/data/tracker.json'),
+      const [preds, tracker, score, revs, weekly, th, fcData, pathsData, benchData, mkData, prData] = await Promise.all([getJSON('daily/data/predictions.json'), getJSON('daily/data/tracker.json'),
         getOptional('daily/data/scorecard.json'), getOptional('daily/data/revisions.json'), getOptional('daily/data/weekly.json'), getOptional('daily/th/data/links.json'),
-        getOptional('daily/data/forecasters.json'), getOptional('daily/data/paths.json'), getOptional('daily/data/benchmarks.json'), getOptional('daily/data/markets.json')]);
+        getOptional('daily/data/forecasters.json'), getOptional('daily/data/paths.json'), getOptional('daily/data/benchmarks.json'), getOptional('daily/data/markets.json'),
+        getOptional('daily/data/problems.json')]);
       const fresh = index.latest !== state.index.latest;
-      state.index = index; setPreds(preds); setTracker(tracker, th); setExtras(score, revs, weekly); setForecasters(fcData, pathsData); setBench(benchData); setMarkets(mkData);
+      state.index = index; setPreds(preds); setTracker(tracker, th); setExtras(score, revs, weekly); setForecasters(fcData, pathsData); setBench(benchData); setMarkets(mkData); setProblems(prData);
       if (window.SDM) SDM.setDomains(state.preds.domains);
       fillWho();
       state.episodes.clear();
@@ -1876,12 +2066,12 @@
     // members' predictions arrive from the members API on their own time (members.js): fold them into the timeline
     document.addEventListener('sdm:data', () => { if (state.preds) { fillWho(); renderForecasts(); } });
     try {
-      const [index, preds, tracker, score, revs, weekly, th, fcData, pathsData, benchData, mkData] = await Promise.all([getJSON('daily/data/index.json'), getJSON('daily/data/predictions.json'),
+      const [index, preds, tracker, score, revs, weekly, th, fcData, pathsData, benchData, mkData, prData] = await Promise.all([getJSON('daily/data/index.json'), getJSON('daily/data/predictions.json'),
         getJSON('daily/data/tracker.json'), getOptional('daily/data/scorecard.json'), getOptional('daily/data/revisions.json'), getOptional('daily/data/weekly.json'),
         getOptional('daily/th/data/links.json'), getOptional('daily/data/forecasters.json'), getOptional('daily/data/paths.json'), getOptional('daily/data/benchmarks.json'),
-        getOptional('daily/data/markets.json')]);
+        getOptional('daily/data/markets.json'), getOptional('daily/data/problems.json')]);
       if (!index.episodes || !index.episodes.length) throw new Error('no episodes yet');
-      state.index = index; setPreds(preds); setTracker(tracker, th); setExtras(score, revs, weekly); setForecasters(fcData, pathsData); setBench(benchData); setMarkets(mkData);
+      state.index = index; setPreds(preds); setTracker(tracker, th); setExtras(score, revs, weekly); setForecasters(fcData, pathsData); setBench(benchData); setMarkets(mkData); setProblems(prData);
       if (window.SDM) SDM.setDomains(state.preds.domains);
     } catch (e) {
       showLoadError(e);

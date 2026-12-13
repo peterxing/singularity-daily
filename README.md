@@ -18,8 +18,8 @@ forwarded to peterxing.com (add `?stay` to the URL to view the copy itself).
   forecast. During that month it says the month is here; once the month has passed it shows the forecast's verdict.
 - **Start here** — one line on what the site is, then three ways in side by side: watch today's episode, start the book, and
   see whether the Guide is holding up; under them, a card for the book on Kindle, a card for the game (`/play`, below), a
-  line inviting readers to support the show (`/support`) and one to book Peter to speak (`/speaking`), all also linked from
-  the footer.
+  line on Problems solved (`#/solved`, below, with its live tally), a line inviting readers to support the show (`/support`)
+  and one to book Peter to speak (`/speaking`), all also linked from the footer.
 - **Today** — the newest episode, its TL;DR, a clickable transcript, and the forecasts the day's news moved.
 - **The stories** — every story in the episode, grouped by the show's chapters, with its source and a plain-language note on
   each forecast it touches.
@@ -54,6 +54,25 @@ forwarded to peterxing.com (add `?stay` to the URL to view the copy itself).
   Artificial Analysis takes deprecated models off its leaderboard (GPT-6.2 Astra on 11 December 2026), so the board shows
   the last score it published, marked "as of" that date, and a model it no longer lists keeps the context window and price
   it last listed (`benchmarks.py` keeps them in a ledger in `benchmarks.sources.json`).
+- **Problems solved** (`#/solved`, one list at `#/solved/<millennium|hilbert|smale|landau|erdos|strings2000>`, AI's
+  discoveries at `#/solved/ai`, Light Geometry at `#/solved/light`; since 13 December 2026, Peter's request: "embed this Light
+  Geometry solution ... as an example of the direction we're heading towards solving all maths and physics. also include all
+  the maths, physics and other science problems solved to date out of all problems, and include this in the daily automation")
+  — after Benchmarks: the great open problems of mathematics and physics and how many are solved. First the tally across six
+  famous lists (the Millennium Prize Problems, Hilbert's 23, Smale's 18, Landau's 4, the Erdős problems and the ten problems
+  physics set itself at Strings 2000), how many Millennium problems have AI-made proofs being checked, and how many
+  mathematical discoveries AI has made since July 2026; then Light Geometry (below), loaded in place only when a reader asks
+  for it; then each list with every problem's status (solved, claimed and being checked, partly solved, open or too vague to
+  settle, as its keeper or the consensus Wikipedia records), who solved it, when, and the source; AI's discoveries month by
+  month with the latest ten and whether others have checked them; how many open problems Wikipedia's lists name in each
+  science, with the latest solved; and the Guide's forecast and the tracked prediction they bear on. The production
+  project's `problems.json` is the board (the lists and each problem's status, with a note and source for every claim);
+  `engine/build/problems.py refresh` pulls the rest each day (no count is typed in) from Wikipedia (the Millennium Prize page,
+  Hilbert's and Smale's tables, the lists of unsolved problems and of AI's mathematical discoveries) and the
+  [Erdős problems database](https://github.com/teorth/erdosproblems), and flags any problem whose status Wikipedia changes
+  for the site sync to check. erdosproblems.com stopped showing statuses and solved counts in October 2026 so its problems
+  read as questions rather than a scoreboard; the section reports the database's counts with that context and credits no one
+  with a solution.
 - **The Guide** — *The Hitchhiker's Guide to the Singularity* on the same page (`#/guide`): its chapters, read in place
   (`#/guide/chapter-N`), and the author. The chapters and author notes are read live from the Guide's published page and
   data on the same origin (`/guide` and `/author.json`), so they never go stale. The site no longer links to the legacy
@@ -107,6 +126,17 @@ Facebook, or through the device's share sheet (or copy the link; `daily/play/pla
 Its share card is `daily/play/og.jpg`, drawn from the game's own key art, which is also `daily/play/key.webp`, the background
 of the game's card in Start here. The home page links it from the tabs ("Play"), Start here, under the paths in Which path are
 we on? and the footer. If chatgpt.site ever refuses to be framed, the page's fine print links to the game directly.
+
+**Light Geometry** (since 13 December 2026, the same request as Problems solved) is at **peterxing.com/light-geometry**
+(`light-geometry.html`): an interactive periodic table of Hopf fields, with the Standard Model and experiments on quantum
+gravity, dark matter and dark energy, from light-geometry.peterxing.chatgpt.site, framed full screen like the game
+(`?view=particles|gravity|matter|energy` opens one of its sections). It models an anonymous November 2026 preprint on Zenodo
+("The Intrinsic Geometry of Electromagnetism is the Poincaré Homology Sphere") whose physics is unverified, and the site says
+so wherever it appears: it's shown as an example of where maths and physics are heading, not as a solved problem. The page
+quotes the app's own description, names the preprint (title, date, licence, and any newer version) and shows the Solved
+section's numbers, all from `daily/data/problems.json` (`daily/light/light.js`), with buttons to share it. Its share card is
+`daily/light/og.jpg` and the section's poster `daily/light/poster.webp`, both from screenshots of the app. The daily refresh
+also checks the app still allows framing; if it ever stops, the page and the section link to it directly.
 
 It tracks the news, not the odds: the Guide's probabilities are Peter's own and change only when he revises them. A story
 that is "evidence for" a forecast shows part of its claim happening; only the test, once the forecast is due, says whether
@@ -166,12 +196,12 @@ Older episodes stream from their release (or download).
 
 peterxing.com is served by the [`post-agi-planning`](https://github.com/peterxing/post-agi-planning) Vercel project. Its
 Routing Middleware (`middleware.ts`) serves this site at the bare domain, and `vercel.json` proxies `/daily` (an alias),
-`/daily/*`, `/support`, `/speaking` and `/play` here. `/support` is `support.html`, the supporter page (US$5 a month or a tip,
+`/daily/*`, `/support`, `/speaking`, `/play` and `/light-geometry` here. `/support` is `support.html`, the supporter page (US$5 a month or a tip,
 through Stripe Payment Links in Transhumanism Australia's account), written by `engine/build/support.js page` in the
 production project. `/speaking` is `speaking.html`, Peter's speaking page (keynotes, the AI futures briefing and
 workshops), written by hand here with its photos and share card in `daily/speaking/`; the briefing's deposit button is the
 Payment Link that `engine/build/support.js speaking` makes in the same Stripe account. `/play` is `play.html`, the game
-(above). Start here and the footer link to all three;
+(above), and `/light-geometry` is `light-geometry.html` (above). Start here and the footer link to them;
 `assemble_pages.py` publishes only the root files it lists, so a new root page needs adding there too. Links made for the
 Guide's old homepage are handled by `daily/route.js`, which opens the same place on this page: `/#chapter-3` the chapter,
 `/#event-2027-1` the forecast (in What it got right or wrong once it's due), `/#year-2030` that year of Predictions vs
@@ -233,6 +263,7 @@ Members' predictions are theirs, not the Guide's, and aren't judged.
 | `daily/data/benchmarks.json` | the Benchmarks section: each benchmark (name, group, what it measures, source, its state of the art with model and date, the best a year ago and its history where long-running) and each frontier model on the board (lab, release date, open weights, context window, price, parameters with where they come from, system card, and its best score on each benchmark with the reasoning-effort setting), from the production project's `benchmarks.json` and what `engine/build/benchmarks.py refresh` pulled |
 | `daily/data/markets.json` | the prediction markets: each platform (what it is), and each question on the board (platform, its own words and outcome, link, topic, the Guide forecast or predictions it tests and how it differs, status and result, close date, the month it sits in, its odds now with 7- and 30-day moves and 120 days of history, bid and ask and volume or Metaculus forecasters, the Community Prediction where Metaculus's API shares it, its embed link, and an excerpt of its rules), from the production project's `markets.json` and what `engine/build/markets.py refresh` pulled |
 | `daily/data/game.json` | the game's own words (name, subtitle, premise, tagline and description), as the production project's daily `engine/build/game.py check` last read them from the game, with when they last changed; peterxing.com/play quotes them |
+| `daily/data/problems.json` | Problems solved: the totals; each famous list (what it is, who set it and when, its keeper, its tally, and each problem's status, who and when, whether AI took part, a note and its source; for the Erdős problems the database's counts); each science's open and solved problems as Wikipedia's lists name them, with the latest solved; AI's mathematical discoveries month by month and the latest ten (date, topic, field, people, model, review status, Lean, source); Light Geometry (the site's words about it, the app's own words, its sections, whether it can be framed, and its preprint); and the Guide forecast and prediction the section links, from the production project's `problems.json` and what `engine/build/problems.py refresh` pulled |
 | `daily/edu/data/index.json` | Microsoft for Education Daily: every episode (newest first), hook, counts, cover, video location |
 | `daily/edu/data/episodes/<date>.json` | one of its episodes: updates (title, summary, who it's for, status, education-specific or not, chapter, date, sources), TL;DR, transcript, ticker, notes, post links |
 | `daily/th/data/index.json` | The Transhuman Daily: every episode (newest first), hook, counts by pillar, forecasts touched, cover, video location |
