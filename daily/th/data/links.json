@@ -1,8 +1,50 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-12T23:54:13+00:00",
- "episodes": 36,
+ "updated": "2026-12-14T01:21:38+00:00",
+ "episodes": 37,
  "links": [
+  {
+   "fid": "2035-7",
+   "key": "ca504892b2",
+   "relation": "early",
+   "note": "A Neuralink trial participant with ALS runs his bed through an app an AI built for his implant: a step toward human-AI symbiosis, short of high-bandwidth, two-way interfaces.",
+   "ep": 43,
+   "on": "2026-12-14",
+   "date": "2026-12-13",
+   "story": "neuralink-bed",
+   "title": "A Neuralink volunteer with ALS moves his bed by thought, through an app Grok built",
+   "pillar": "intelligence",
+   "outlet": "Tesla North",
+   "url": "https://teslanorth.com/2026/12/13/neuralink-jake-schneider-smart-home/"
+  },
+  {
+   "fid": "2037-0",
+   "key": "7413d2bddc",
+   "relation": "early",
+   "note": "An MIT mathematician's computer checks passed OpenAI's AI-written Lean proof of the extended Riemann hypothesis; human review of the manuscript is still to come.",
+   "ep": 43,
+   "on": "2026-12-14",
+   "date": "2026-12-13",
+   "story": "openai-riemann-checks",
+   "title": "OpenAI's AI-written Riemann proof passed an MIT mathematician's computer checks",
+   "pillar": "intelligence",
+   "outlet": "The Decoder",
+   "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
+  },
+  {
+   "fid": "2037-0",
+   "key": "7413d2bddc",
+   "relation": "challenges",
+   "note": "Nine AI models that succeeded 87% of the time in simulated experiments managed 7% on comparable real lab tasks, in a preprint: real experiments remain a hurdle for AI-run science.",
+   "ep": 43,
+   "on": "2026-12-14",
+   "date": "2026-12-06",
+   "story": "aisle-real-labs",
+   "title": "AI models that aced simulated experiments mostly failed on real lab hardware",
+   "pillar": "intelligence",
+   "outlet": "arXiv",
+   "url": "https://arxiv.org/abs/2612.09490"
+  },
   {
    "fid": "2037-0",
    "key": "7413d2bddc",

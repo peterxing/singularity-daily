@@ -1,0 +1,568 @@
+{
+ "show": "The Transhuman Daily",
+ "date": "2026-12-14",
+ "ep": 43,
+ "hook": "TOUCH GRASS.",
+ "day": "Monday 14 December 2026",
+ "note": "LONGEVITY · WELLBEING · INTELLIGENCE · MONDAY 14 DECEMBER 2026",
+ "tldr": "Touch grass: half a million Claude users asked for safer AI, five minutes on the grass eased blood pressure in a small study, and a Neuralink volunteer moved his bed by thought.",
+ "chapters": [
+  "TOUCH GRASS.",
+  "SUPER INTELLIGENCE",
+  "SUPER LONGEVITY",
+  "SUPER WELLBEING",
+  "THE CATCH",
+  "THE FRONTIER"
+ ],
+ "window": "Window: the week's best, mostly from the 72 hours to 09:47 AEDT, Mon 14 Dec 2026; items from 6-10 Dec are marked THIS WEEK.",
+ "notes": [
+  "This week: the AISLE preprint (6 Dec), Tensor's production start (7 Dec), UCL's memory study (9 Dec), Stanford's nickelate result (9 Dec) and Anthropic's survey (10 Dec); the rest are from the last 72 hours.",
+  "Evidence: the grass, memory, creatine, ECT and weight-loss diet studies are small; the Mounjaro, loneliness and brain-twin findings are observational links; the fasting result is in mice; AISLE and OpenAI's proof are unreviewed; Neiry's pigeons, Tensor's car and Anthropic's survey are company accounts.",
+  "Screenshots are the publishers' public pages as captured on 14 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "TOUCH GRASS. 🌱\n\nThe week's best in transhumanism:\n- Half a million Claude users' top ask: safer AI\n- 5 minutes touching grass lowered blood pressure (small study)\n- Creatine built strength in middle-aged adults, even without workouts\n- A Neuralink user moves his bed by thought",
+  "alt": "A 3-minute video recap of the week's best in transhumanism (14 Dec 2026): Anthropic's interviews with half a million Claude users, touching grass and blood pressure, a Neuralink user moving his bed by thought, memory and digital reminders, AI models in real robot labs, reactions to OpenAI's Riemann proof, creatine in middle age, Mounjaro and infection deaths, intermittent fasting in diabetic mice, digital twins of nearly 7,000 brains, rising school loneliness, how ECT may rewire the brain, the diets of people on weight-loss drugs, a claimed pigeon drone, a mealworm-based electronic skin, a nickelate superconductor under pressure and Tensor's Robocar, with captions, sources and screenshots of the articles."
+ },
+ "ticker": [
+  "ANTHROPIC: 187,098 OF THE 490,074 INTERVIEWS ARE PUBLIC, WITH PARTICIPANTS' PERMISSION",
+  "ABOUT 6% OF ANTHROPIC'S INTERVIEWEES IN HIGH-INCOME COUNTRIES CALLED FOR AI TO SLOW DOWN OR PAUSE",
+  "IN LOWER-INCOME COUNTRIES, CLAUDE USERS MOST OFTEN ASKED FOR CHEAPER, MORE ACCESSIBLE AI",
+  "IN THE GRASS STUDY, BRAINWAVE READINGS DIDN'T DIFFER CLEARLY BETWEEN GRASS AND WOOD",
+  "JAKE SCHNEIDER'S NEXT NEURALINK DEMO: TVS, A DOORBELL, A SMART LOCK, A THERMOSTAT AND 11 LIGHTS AND FANS",
+  "UCL'S SAM GILBERT: OFFLOADING TO REMINDERS MAY FREE UP MEMORY FOR NEW THINGS RATHER THAN HARM IT",
+  "AISLE: WHEN LAB GEAR WAS QUIETLY BROKEN, NO AI MODEL DIAGNOSED THE FAULT",
+  "MIT'S ANDREW SUTHERLAND: SEVERAL VERSIONS OF OPENAI'S ABC CONJECTURE PROOF ALSO PASSED HIS LEAN CHECKS",
+  "THE CREATINE TRIAL GAVE 10 GRAMS OF CREATINE MONOHYDRATE OR A PLACEBO DAILY FOR 12 WEEKS",
+  "TIRZEPATIDE USERS ALSO HAD A 36% LOWER RISK OF HOSPITAL STAYS FOR INFECTIONS THAN THOSE ON SITAGLIPTIN",
+  "BRAIN TWINS: PERSONAL MODELS MATCHED REAL BRAIN ACTIVITY 12% BETTER THAN GROUP AVERAGES",
+  "PISA DATA: SCHOOL LONELINESS SCORES ROSE FROM 10.8 IN 2000 TO 12.1 IN 2022, ON A 6-24 SCALE",
+  "IN THE WEIGHT-LOSS DRUG STUDY, PROTEIN WAS THE EXCEPTION: 153% OF THE RECOMMENDED INTAKE",
+  "NEIRY SAYS ITS 'BIODRONE PIGEONS' CARRY CAMERAS ON THEIR CHESTS",
+  "STANFORD'S NICKELATE FILM IS ONLY A FEW NANOMETRES THICK",
+  "TENSOR'S ROBOCAR IS BUILT AT VINFAST'S PLANT IN HAI PHONG, VIETNAM",
+  "ALBANESE TOLD AI BOSSES TO BE A SOLUTION TO CYBER-ATTACKS, 'NOT AN ACCELERANT', AND MET ANTHROPIC'S DARIO AMODEI",
+  "ANTHROPIC'S DARIO AMODEI TOLD 60 MINUTES THAT AI IS 'UNPREDICTABLE', IN A PREVIEW OF HIS INTERVIEW",
+  "A BRONX VA TRIAL IS TESTING PSILOCYBIN FOR DEPRESSION IN VETERANS WITH SPINAL CORD INJURIES",
+  "CSIRO HAS MAPPED AUSTRALIA'S TICK-BITE MEAT ALLERGY HOTSPOTS FOR THE FIRST TIME",
+  "US TEENS ARE STILL AVOIDING DRUGS AT HISTORICALLY HIGH LEVELS, AN ANNUAL SURVEY FINDS",
+  "NORTHWESTERN'S 'SUPERAGERS' ARE OVER 80 WITH MEMORIES LIKE PEOPLE IN THEIR 50S AND 60S"
+ ],
+ "sources": [
+  "Anthropic",
+  "TechCrunch",
+  "Journal of Behavior Therapy and Experimental Psychiatry",
+  "PsyPost",
+  "Tesla North",
+  "X",
+  "Scientific Reports",
+  "UCL",
+  "The Conversation",
+  "Medical Xpress",
+  "arXiv",
+  "Crypto Briefing",
+  "The Decoder",
+  "MIT",
+  "Journal of the International Society of Sports Nutrition",
+  "Texas A&M University",
+  "ScienceDaily",
+  "The BMJ",
+  "Technical University of Munich",
+  "Molecular Metabolism",
+  "University of Michigan",
+  "Nature Biomedical Engineering",
+  "Psychological Medicine",
+  "Molecular Psychiatry",
+  "University of Bergen",
+  "BMJ Nutrition Prevention & Health",
+  "The New York Times",
+  "Deccan Herald",
+  "ScienceAlert",
+  "Nature",
+  "Stanford University",
+  "Phys.org",
+  "Tensor",
+  "PR Newswire",
+  "The Guardian",
+  "news.com.au",
+  "CNBC",
+  "CSIRO",
+  "ABC News",
+  "Hoodline"
+ ],
+ "scanned": 1996,
+ "stories": [
+  {
+   "id": "claude-users-survey",
+   "title": "Anthropic interviewed 490,074 Claude users, and their top ask was safer AI",
+   "summary": "The Anthropic Institute had Claude run 15-minute interviews with 490,074 Claude users in 180 countries. The most common ask of Anthropic was to develop AI more safely (32%), then better access (27%), and many wanted AI to leave jobs, friendships and the arts alone. Opt-in users, not a sample of the public.",
+   "pillar": "intelligence",
+   "evidence": "Company survey of opt-in users",
+   "chapter": "TOUCH GRASS.",
+   "badge": "THIS WEEK",
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "Anthropic Institute",
+     "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
+    },
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "touching-grass",
+   "title": "Five minutes touching grass lowered blood pressure and anxiety in a small study",
+   "summary": "In 44 female university students in China, resting a palm on living grass for five minutes lowered diastolic blood pressure and anxiety, while touching a block of wood didn't do the same; brainwaves showed no clear difference. A small study in young women only, and grass is also softer and cooler than wood.",
+   "pillar": "wellbeing",
+   "evidence": "Small study, 44 people",
+   "chapter": "TOUCH GRASS.",
+   "badge": null,
+   "date": "2026-12-13",
+   "sources": [
+    {
+     "outlet": "PsyPost",
+     "url": "https://www.psypost.org/touching-grass-may-lower-blood-pressure-and-reduce-anxiety-in-young-adults/"
+    },
+    {
+     "outlet": "Journal of Behavior Therapy and Experimental Psychiatry",
+     "url": "https://doi.org/10.1016/j.jbtep.2026.102123"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "neuralink-bed",
+   "title": "A Neuralink volunteer with ALS moves his bed by thought, through an app Grok built",
+   "summary": "Jake Schneider, who has ALS and is in Neuralink's early trial, posted a video on 11 Dec of his adjustable bed moving through his brain implant, using an app he asked Grok to build. He has previewed a smart-home setup for TVs, a doorbell, a smart lock, a thermostat and 11 lights and fans, still to be shown working.",
+   "pillar": "intelligence",
+   "evidence": "Early trial, a participant's own posts",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "EARLY TRIAL",
+   "date": "2026-12-13",
+   "sources": [
+    {
+     "outlet": "Tesla North",
+     "url": "https://teslanorth.com/2026/12/13/neuralink-jake-schneider-smart-home/"
+    },
+    {
+     "outlet": "Jake Schneider on X",
+     "url": "https://x.com/PairedWith_P7/status/2131429575012102425"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2035-7",
+     "key": "ca504892b2",
+     "relation": "early",
+     "note": "A Neuralink trial participant with ALS runs his bed through an app an AI built for his implant: a step toward human-AI symbiosis, short of high-bandwidth, two-way interfaces."
+    }
+   ]
+  },
+  {
+   "id": "memory-offloading",
+   "title": "Leaning on a digital reminder made a memory's trace in the brain fade, in a scan study",
+   "summary": "UCL's Sam Gilbert and colleagues scanned 36 people doing a memory task: when they relied on a digital reminder, the memory's trace faded until it couldn't be detected. That doesn't prove the memory was erased, and Gilbert argues offloading may free up room for new things. A small study in Scientific Reports.",
+   "pillar": "intelligence",
+   "evidence": "Small study, 36 people",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "THIS WEEK",
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-offloading-memories-technology-delete-brain.html"
+    },
+    {
+     "outlet": "UCL",
+     "url": "https://www.ucl.ac.uk/news/2026/dec/analysis-offloading-memories-technology-can-delete-them-your-brain"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "aisle-real-labs",
+   "title": "AI models that aced simulated experiments mostly failed on real lab hardware",
+   "summary": "AISLE, an open network of automated labs, put 9 AI models through 4,303 real experiments: on comparable tasks they succeeded 87% of the time in simulation but 7% on physical hardware, and when lab gear was quietly broken, none diagnosed the fault. A reality check for AI-run science; a preprint, not yet peer reviewed.",
+   "pillar": "intelligence",
+   "evidence": "Preprint",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "PREPRINT",
+   "date": "2026-12-06",
+   "sources": [
+    {
+     "outlet": "arXiv",
+     "url": "https://arxiv.org/abs/2612.09490"
+    },
+    {
+     "outlet": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/aisle-ai-models-fail-real-lab-experiments/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2037-0",
+     "key": "7413d2bddc",
+     "relation": "challenges",
+     "note": "Nine AI models that succeeded 87% of the time in simulated experiments managed 7% on comparable real lab tasks, in a preprint: real experiments remain a hurdle for AI-run science."
+    }
+   ]
+  },
+  {
+   "id": "openai-riemann-checks",
+   "title": "OpenAI's AI-written Riemann proof passed an MIT mathematician's computer checks",
+   "summary": "MIT's Andrew Sutherland ran the Lean code of OpenAI's roughly 150-page extended Riemann hypothesis proof through his checks, and all passed; maths professor Abhishek Saha called it 'a psychedelic dream conjured up by a superhuman AI'. The checks test the statements as written in Lean; human review is still to come.",
+   "pillar": "intelligence",
+   "evidence": "Unreviewed preprint, computer-checked",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "PREPRINT",
+   "date": "2026-12-13",
+   "sources": [
+    {
+     "outlet": "The Decoder",
+     "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
+    },
+    {
+     "outlet": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/openai-proposed-proof-extended-riemann-hypothesis/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2037-0",
+     "key": "7413d2bddc",
+     "relation": "early",
+     "note": "An MIT mathematician's computer checks passed OpenAI's AI-written Lean proof of the extended Riemann hypothesis; human review of the manuscript is still to come."
+    }
+   ]
+  },
+  {
+   "id": "creatine-middle-age",
+   "title": "Creatine helped middle-aged adults get stronger, even without workouts, in a small trial",
+   "summary": "In a Texas A&M trial, 64 healthy adults aged 45 to 65 took 10 g of creatine monohydrate or a placebo daily for 12 weeks; non-exercisers on creatine gained about 1.1 kg (2.4 lb) of lean tissue, partly water, and got stronger at leg and bench presses. A small trial; it may help counter muscle loss with age.",
+   "pillar": "longevity",
+   "evidence": "Randomised trial, 64 people",
+   "chapter": "SUPER LONGEVITY",
+   "badge": null,
+   "date": "2026-12-13",
+   "sources": [
+    {
+     "outlet": "ScienceDaily (Texas A&M)",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "tirzepatide-infections",
+   "title": "Mounjaro came with a 60% lower risk of dying from infections, in US health records",
+   "summary": "In US insurance records of people with type 2 diabetes and obesity, those on tirzepatide (Mounjaro) had a 60% lower risk of dying from infections and a 36% lower risk of infection hospital stays than those on sitagliptin, an older pill. An observational link in The BMJ, not proof of cause.",
+   "pillar": "longevity",
+   "evidence": "Observational study (health records)",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "OBSERVATIONAL",
+   "date": "2026-12-12",
+   "sources": [
+    {
+     "outlet": "ScienceDaily (TUM)",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm"
+    },
+    {
+     "outlet": "Technical University of Munich",
+     "url": "https://www.tum.de/en/news-and-events/all-news/press-releases/details/obesity-drug-significantly-reduces-the-risk-of-serious-cardiovascular-events-and-infections"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "fasting-diabetic-mice",
+   "title": "Intermittent fasting brought diabetic mice's blood sugar back to normal, on a high-fat diet",
+   "summary": "University of Michigan researchers found several weeks of intermittent fasting restored normal blood sugar in diabetic mice still eating a high-fat diet, without extra weight loss: breaks between meals let stressed insulin-making cells recover. A mouse study in Molecular Metabolism; whether it works in people isn't known.",
+   "pillar": "longevity",
+   "evidence": "Mouse study",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "IN MICE",
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "ScienceDaily (Michigan Medicine)",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261209060235.htm"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "brain-digital-twins",
+   "title": "Digital twins of 6,986 brains picked up signs of ageing, dementia and even pollution",
+   "summary": "Researchers turned brain scans from 6,986 people aged 18 to 100 in 16 countries into personal computer models that matched real brain activity 12% better than group averages; age, sex and dementia left distinct signatures, and country-level air pollution showed links. Links, not causes, in Nature Biomedical Engineering.",
+   "pillar": "longevity",
+   "evidence": "Modelling study, observational links",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "OBSERVATIONAL",
+   "date": "2026-12-13",
+   "sources": [
+    {
+     "outlet": "PsyPost",
+     "url": "https://www.psypost.org/virtual-brain-twins-built-from-6986-scans-capture-how-pollution-politics-and-aging-appear-in-brain-dynamics/"
+    },
+    {
+     "outlet": "Nature Biomedical Engineering",
+     "url": "https://doi.org/10.1038/s41551-026-01823-3"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "school-loneliness",
+   "title": "School loneliness rose across 87 countries over two decades, and girls now feel it most",
+   "summary": "OECD PISA surveys of 2,155,046 15-year-olds in 87 countries show school loneliness rising from 2000 to 2022. Boys were lonelier at first, but girls overtook them around 2012 in rich countries and around 2018 in upper-middle-income ones; poorer teens were lonelier throughout. Observational data in Psychological Medicine.",
+   "pillar": "wellbeing",
+   "evidence": "Observational, 2.2 million teens",
+   "chapter": "SUPER WELLBEING",
+   "badge": "OBSERVATIONAL",
+   "date": "2026-12-13",
+   "sources": [
+    {
+     "outlet": "PsyPost",
+     "url": "https://www.psypost.org/feeling-left-out-at-school-used-to-hit-teenage-boys-harder-but-a-new-study-finds-the-pattern-flipped/"
+    },
+    {
+     "outlet": "Psychological Medicine",
+     "url": "https://doi.org/10.1017/s0033291726105510"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "ect-rewire",
+   "title": "ECT for severe depression may disrupt the brain first, then rewire it, a small study suggests",
+   "summary": "Bergen researchers scanned 22 people having electroconvulsive therapy for depression, and 15 volunteers, four times over six months: the hippocampus grew in a way that looked like remodelling, not swelling. A small study in Molecular Psychiatry; it doesn't show that's what lifts depression.",
+   "pillar": "wellbeing",
+   "evidence": "Small study, 22 patients",
+   "chapter": "SUPER WELLBEING",
+   "badge": null,
+   "date": "2026-12-13",
+   "sources": [
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-disrupt-rewire-electroconvulsive-therapy-brain.html"
+    },
+    {
+     "outlet": "Molecular Psychiatry",
+     "url": "https://www.nature.com/articles/s41380-026-03975-9"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "weight-loss-jab-diets",
+   "title": "Some people on weight-loss jabs ate about 1,200 calories a day, short on key nutrients",
+   "summary": "At one English GP practice, 14 people prescribed appetite-suppressing drugs such as Wegovy and Mounjaro averaged 1,231 calories a day, 58.5% of their estimated needs, and three ate under 800; most were well short on fibre and vitamin D, though protein ran high. A small exploratory study; it can't show the drugs caused it.",
+   "pillar": "longevity",
+   "evidence": "Small observational study, 14 people",
+   "chapter": "THE CATCH",
+   "badge": "OBSERVATIONAL",
+   "date": "2026-12-13",
+   "sources": [
+    {
+     "outlet": "ScienceDaily (BMJ Group)",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261213004700.htm"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "pigeon-drones",
+   "title": "A Russian firm says brain implants let it steer pigeons as camera drones; scientists doubt it",
+   "summary": "Neiry, a Moscow neurotechnology firm with Russian government ties, has begun taking orders for aerial photography by 'biodrone pigeons' that it says are steered through electrodes in their brains, with cameras on their chests. Scientists are sceptical the birds can really be steered: a company claim, reported by The New York Times.",
+   "pillar": "frontier",
+   "evidence": "Company claim, disputed",
+   "chapter": "THE CATCH",
+   "badge": "COMPANY CLAIM",
+   "date": "2026-12-12",
+   "sources": [
+    {
+     "outlet": "Deccan Herald (The New York Times)",
+     "url": "https://www.deccanherald.com/opinion/the-birds-are-wired-but-can-they-be-steered-4252989"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "mealworm-eskin",
+   "title": "An electronic skin made from mealworm shells let its wearer steer a robot dog",
+   "summary": "Researchers made a stretchy, degradable film from chitosan out of mealworm exoskeletons, a by-product of edible-insect farming, and a wearer used it to steer a four-legged robot in real time. A proof of concept in Scientific Reports; skin irritation and long-term stability haven't been tested yet.",
+   "pillar": "frontier",
+   "evidence": "Lab proof of concept",
+   "chapter": "THE FRONTIER",
+   "badge": null,
+   "date": "2026-12-13",
+   "sources": [
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/scientists-made-electronic-skin-from-mealworms-then-they-used-it-to-control-a-robot"
+    },
+    {
+     "outlet": "Scientific Reports",
+     "url": "https://doi.org/10.1038/s41598-026-59969-8"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "nickelate-superconductor",
+   "title": "Squeezed to 90 GPa, a nickel oxide superconducted near liquid nitrogen's temperature",
+   "summary": "Stanford and SLAC researchers squeezed a nickel-oxide film a few nanometres thick to 90 gigapascals in a diamond anvil cell, like about 1,000 elephants on a postage stamp, and it superconducted close to liquid nitrogen's -196°C, until the diamonds cracked. A lab result in Nature; uses are 'a very long way off'.",
+   "pillar": "frontier",
+   "evidence": "Peer-reviewed lab result (Nature)",
+   "chapter": "THE FRONTIER",
+   "badge": "THIS WEEK",
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "Stanford University",
+     "url": "https://humsci.stanford.edu/feature/pressure-enables-higher-temperature-superconductivity-nickelate-material"
+    },
+    {
+     "outlet": "Phys.org",
+     "url": "https://phys.org/news/2026-12-pressure-nickelate-superconductivity-liquid-nitrogen.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "tensor-robocar",
+   "title": "Tensor's self-driving Robocar is in production in Vietnam, for owners and robotaxi fleets",
+   "summary": "Tensor says its Level 4 Robocar, built on Nvidia's Hyperion platform for both private owners and robotaxi fleets, began series production on 28 Nov at VinFast's plant in Hai Phong, Vietnam, just over 15 months after its debut. A company announcement.",
+   "pillar": "frontier",
+   "evidence": "Company announcement",
+   "chapter": "THE FRONTIER",
+   "badge": "COMPANY CLAIM",
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "outlet": "Tensor (PR Newswire)",
+     "url": "https://www.prnewswire.co.uk/news-releases/tensor-robocar-reaches-start-of-production-sop-at-vinfast-factory-302958660.html"
+    },
+    {
+     "outlet": "Vietnam News",
+     "url": "https://vietnamnews.vn/economy/1806114/vinfast-begins-production-of-us-developed-level-4-autonomous-vehicle-in-hai-phong.html"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "This is the Transhuman Daily, for Monday, December 14."
+  },
+  {
+   "s": 6.56,
+   "t": "Here's your day in transhumanism, in 3 minutes flat."
+  },
+  {
+   "s": 15.0,
+   "t": "Touch grass. The week's best: Anthropic interviewed half a million Claude users, and their top ask was safer AI."
+  },
+  {
+   "s": 22.5,
+   "t": "And in a small study, five minutes of touching grass lowered blood pressure and anxiety."
+  },
+  {
+   "s": 31.88,
+   "t": "A Neuralink volunteer with ALS now moves his bed by thought, using an app Grok built him."
+  },
+  {
+   "s": 38.91,
+   "t": "And when people leaned on a digital reminder, scans showed that memory's trace in the brain fading."
+  },
+  {
+   "s": 45.94,
+   "t": "Meanwhile, AI models scored 87% in simulated labs, and 7% in real ones."
+  },
+  {
+   "s": 52.97,
+   "t": "OpenAI's Riemann proof passed an MIT mathematician's checks; one professor calls it 'a psychedelic dream'."
+  },
+  {
+   "s": 60.0,
+   "t": "Longevity now. In a small 12-week trial, middle-aged adults on creatine got stronger, even without workouts."
+  },
+  {
+   "s": 67.5,
+   "t": "In US health records, Mounjaro came with a 60% lower risk of dying from infections."
+  },
+  {
+   "s": 75.0,
+   "t": "And in diabetic mice still eating a high-fat diet, intermittent fasting brought blood sugar back to normal."
+  },
+  {
+   "s": 82.5,
+   "t": "Plus, digital twins of almost 7,000 brains caught signs of ageing, dementia, even pollution."
+  },
+  {
+   "s": 90.0,
+   "t": "Wellbeing now. School loneliness has risen across 87 countries, and rich-world girls feel it most."
+  },
+  {
+   "s": 97.5,
+   "t": "And in a small study, ECT for severe depression seemed to disrupt the brain first, then rewire it."
+  },
+  {
+   "s": 105.0,
+   "t": "Now, the catch. Fourteen people on weight-loss jabs averaged about 1,200 calories a day, short on nutrients."
+  },
+  {
+   "s": 112.5,
+   "t": "And a Russian firm says brain implants let it ste er pigeons as camera drones; scientists doubt it."
+  },
+  {
+   "s": 121.88,
+   "t": "On the frontier, an electronic skin made from mealworm shells let a wearer steer a robot dog."
+  },
+  {
+   "s": 128.91,
+   "t": "Squeezed by diamonds, a nickel oxide superconducted near liquid nitrogen's temperature, till the diamonds cracked."
+  },
+  {
+   "s": 136.41,
+   "t": "And Tensor's self-driving Robocar, for private owners and robotaxi fleets, is now in production in Vietnam."
+  },
+  {
+   "s": 142.97,
+   "t": "Brain chips, robot labs, AI everywhere: the future's racing, so now and then, touch grass."
+  },
+  {
+   "s": 150.0,
+   "t": "Day after day, the curve keeps bending upward."
+  },
+  {
+   "s": 153.75,
+   "t": "And the future keeps arriving ahead of schedule."
+  },
+  {
+   "s": 157.5,
+   "t": "One day, all of this. Tomorrow, probably more."
+  },
+  {
+   "s": 165.0,
+   "t": "This has been the Transhuman Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Live long. See you tomorrow."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-14/The-Transhuman-Daily_2026-12-14.mp4",
+  "mb": 55.6,
+  "bytes": 55550268,
+  "seconds": 180.01
+ },
+ "links": {}
+}
