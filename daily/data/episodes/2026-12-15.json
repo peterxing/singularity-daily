@@ -112,7 +112,7 @@
   {
    "id": "gemini-agent",
    "title": "Google's redesigned Gemini agent makes calls and shops for you, free in four countries",
-   "summary": "Google's new Gemini agent can phone businesses, shop online, monitor prices and sign into websites. It is rolling out free in the US, Canada, Australia and South Korea, Google's third consumer-agent overhaul in seven months.",
+   "summary": "Google's new Gemini agent can phone businesses, shop online, monitor prices and sign into websites, free in the US, Canada, Australia and South Korea. Gemini Live, its voice mode, gets agent abilities in more than 70 languages.",
    "chapter": "IN THE LABS",
    "badge": null,
    "date": "2026-12-14",
@@ -243,7 +243,7 @@
      "id": "2027-5",
      "key": "1e2c8f439a",
      "relation": "early",
-     "note": "Investors are funding small reactors partly because data centres are struggling to find power: one funding round, not yet a political constraint."
+     "note": "Investors are funding small reactors partly because data centres are struggling to find power."
     }
    ]
   },
@@ -378,21 +378,6 @@
     {
      "outlet": "Unite.AI",
      "url": "https://www.unite.ai/seres-launches-airob-to-extend-vehicle-engineering-into-physical-ai/"
-    }
-   ],
-   "predictions": []
-  },
-  {
-   "id": "gemini-live-70-languages",
-   "title": "Google brings new agent abilities to Gemini Live in more than 70 languages",
-   "summary": "Alongside its new Gemini agent, Google is bringing new agent capabilities to Gemini Live, its conversational voice product, across more than 70 languages, CNBC reports.",
-   "chapter": "THE MACHINES",
-   "badge": null,
-   "date": "2026-12-14",
-   "sources": [
-    {
-     "outlet": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html"
     }
    ],
    "predictions": []
