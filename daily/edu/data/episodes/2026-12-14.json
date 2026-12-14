@@ -1,0 +1,466 @@
+{
+ "show": "Microsoft for Education Daily",
+ "name": "Microsoft for Education Daily",
+ "date": "2026-12-14",
+ "ep": 49,
+ "hook": "NEXT TERM, SORTED.",
+ "day": "Monday 14 December 2026",
+ "note": "FOR EDUCATION · MONDAY 14 DECEMBER 2026",
+ "tldr": "The week's best for schools and universities: Unit Plans in Teach, Teach inside OneNote Class Notebook, study guides and solo speech practice, plus the fine print for school IT.",
+ "chapters": [
+  "NEXT TERM",
+  "THE CLASSROOM",
+  "CAMPUS BUILDERS",
+  "SOMETHING CALMER",
+  "THE FINE PRINT",
+  "AFTER HOURS"
+ ],
+ "window": "Window: the week's best from the 80 hours to 10:48 AEDT, Mon 14 Dec 2026 (Sunday 13 Dec in the US), plus What's New in Microsoft EDU (8 Dec).",
+ "notes": [
+  "A US-weekend 'week's best' edition. This week: Unit Plans, Teach in OneNote Class Notebook, study guides, Speaker Coach in Learning Activities and Learning Activities' sample activities, all from What's New in Microsoft EDU (8 Dec).",
+  "Status: study guides are rolling out (available mid-December) and Speaker Coach in Learning Activities rolls out this month; Teach in Class Notebook is in OneNote for Windows now, with web, Mac and iOS coming; programmatic tool calling, Sentinel's managed parsers and Fabric's ontology sharing are previews; Champions is in beta. Our examples are marked as examples.",
+  "Screenshots are the publishers' public pages as captured on 14 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "NEXT TERM, SORTED. 🎓\n\nThe week's best at Microsoft for education:\n- Unit Plans in Teach, now worldwide\n- Teach inside OneNote Class Notebook\n- Study guides in Study and Learn (rolling out)\n- Speaker Coach practice in Learning Activities (rolling out)",
+  "alt": "A 3-minute motion-graphics showreel of the week's best Microsoft updates for education (14 Dec 2026): Unit Plans in Teach, Teach in OneNote Class Notebook, study guides in Study and Learn, Speaker Coach in Learning Activities, Azure Document Intelligence and Content Understanding as one product, GitHub issue artifacts, programmatic tool calling in GitHub Copilot, ingest-time normalization in Microsoft Sentinel, ontology sharing in Fabric, Learning Activities' sample activities, the end of support for Windows Server 2016 and Windows 10 Enterprise LTSC 2021, a Task Manager CPU-speed bug, Super Animal Royale's Champions mode, the Turtles in Asphalt Legends and Rock, Paper, Rumble, with captions, sources and article screenshots."
+ },
+ "ticker": [
+  "TEACH'S UNIT PLANS MAP STANDARDS TO INDIVIDUAL LESSONS AND PLACE ASSESSMENTS ACROSS THE WHOLE UNIT",
+  "KEEP GOING IN TEACH: CARRY ON IN COPILOT CHAT WITH YOUR LESSON MATERIALS ALREADY IN CONTEXT",
+  "TEACH IN ONENOTE CLASS NOTEBOOK: ON WINDOWS NOW, WITH WEB, MAC AND IOS COMING SOON",
+  "STUDY GUIDES IN STUDY AND LEARN KEEP THE ORIGINAL DIAGRAMS FROM STUDENTS' OWN MATERIALS",
+  "SPEAKER COACH REHEARSAL REPORTS COVER PACE, PITCH, FILLER WORDS AND BODY LANGUAGE",
+  "LEARNING ACTIVITIES IN ONENOTE'S INSERT RIBBON (FLASHCARDS, FILL-IN-THE-BLANKS, MATCHING) ROLLS OUT IN JANUARY",
+  "DOCUMENT INTELLIGENCE AND CONTENT UNDERSTANDING: EXISTING APIS, ENDPOINTS, SDKS AND BILLING STAY THE SAME",
+  "CONTENT UNDERSTANDING'S NEW CLI, AZD AI CU, ANALYZES FILES AND DRAFTS SCHEMAS (PREVIEW)",
+  "GITHUB ISSUE ARTIFACTS: TURN A SLACK THREAD INTO AN ISSUE; TEAMS APP SUPPORT IS COMING SOON",
+  "PROGRAMMATIC TOOL CALLING RUNS IN A RESTRICTED JAVASCRIPT SANDBOX AND KEEPS YOUR PERMISSION PROMPTS",
+  "SENTINEL: QUERY-TIME ASIM NORMALIZATION AND CUSTOM DCR TRANSFORMATIONS REMAIN AVAILABLE",
+  "FABRIC IQ SHARING: SHARED DATA STAYS IN THE PRODUCER'S TENANT, AND EVERY SHARE HAS AN EXPIRY DATE",
+  "WINDOWS SERVER 2016 AND WINDOWS 10 ENTERPRISE LTSC 2021: PAID EXTENDED SECURITY UPDATES RUN UP TO THREE YEARS",
+  "MICROSOFT: THE TASK MANAGER CPU-SPEED BUG DOESN'T AFFECT ACTUAL PERFORMANCE",
+  "SUPER ANIMAL CHAMPIONS: 16 TO 40 SOLO PLAYERS, NO BOTS, THREE-HOUR SATURDAY SESSIONS FOR LEVEL 30 AND UP",
+  "ASPHALT LEGENDS X TMNT: A FORD GT MARK IV TMNT EDITION, AND THE SHREDDER IN THE FINAL STAGES",
+  "NEXT WEEK ON XBOX: PBA PRO BOWLING 2027 ARRIVES 17 DECEMBER"
+ ],
+ "sources": [
+  "Microsoft Tech Community",
+  "Microsoft Foundry Blog",
+  "GitHub Changelog",
+  "Microsoft Sentinel Blog",
+  "Microsoft Fabric Blog",
+  "Microsoft Learn",
+  "Neowin",
+  "Windows Latest",
+  "Xbox Wire"
+ ],
+ "scanned": 2540,
+ "stories": [
+  {
+   "id": "teach-unit-plans",
+   "title": "Unit Plans in Teach are now available worldwide",
+   "summary": "Unit Plans, the most-requested tool in Teach in Microsoft Copilot, is now available globally. Set the unit length and weekly teaching schedule, and it builds a week-by-week plan that maps your standards to lessons and places assessments across the unit.",
+   "for": "Teachers",
+   "status": "Available now",
+   "edu": true,
+   "chapter": "NEXT TERM",
+   "badge": "THIS WEEK",
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Microsoft Education Blog",
+     "url": "https://techcommunity.microsoft.com/t5/education-blog/what-s-new-in-microsoft-edu-december-2026/ba-p/4576019"
+    }
+   ]
+  },
+  {
+   "id": "teach-class-notebook",
+   "title": "Teach comes to OneNote Class Notebook, starting with OneNote on Windows",
+   "summary": "A new Copilot Teaching Tools button opens Teach in a sidebar inside Class Notebook, so teachers can plan lessons, build Learning Activities or adapt their materials without leaving the notebook. It's in OneNote on Windows now, with web, Mac and iOS coming soon.",
+   "for": "Teachers",
+   "status": "On Windows now",
+   "edu": true,
+   "chapter": "THE CLASSROOM",
+   "badge": "THIS WEEK",
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Microsoft Education Blog",
+     "url": "https://techcommunity.microsoft.com/t5/education-blog/what-s-new-in-microsoft-edu-december-2026/ba-p/4576019"
+    }
+   ]
+  },
+  {
+   "id": "study-and-learn-study-guides",
+   "title": "Study and Learn builds study guides from students' own notes and slides",
+   "summary": "Students choose Study guide, describe a topic and attach their handouts, lecture slides or notes from OneDrive; Copilot builds a guide with key topics, a glossary and common misconceptions, plus flashcards and a quiz that explains each answer. Rolling out now, available mid-December.",
+   "for": "Students",
+   "status": "Rolling out",
+   "edu": true,
+   "chapter": "THE CLASSROOM",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Microsoft Education Blog",
+     "url": "https://techcommunity.microsoft.com/t5/education-blog/what-s-new-in-microsoft-edu-december-2026/ba-p/4576019"
+    }
+   ]
+  },
+  {
+   "id": "learning-activities-speaker-coach",
+   "title": "Speaker Coach comes to Learning Activities for solo speech practice",
+   "summary": "Students can rehearse presentations on their own, at their own pace, with Speaker Coach reports on pace, pitch, filler words and body language and AI feedback on what they say. Teachers can set up the practice. Rolling out in December.",
+   "for": "Students and teachers",
+   "status": "Rolling out in December",
+   "edu": true,
+   "chapter": "THE CLASSROOM",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Microsoft Education Blog",
+     "url": "https://techcommunity.microsoft.com/t5/education-blog/what-s-new-in-microsoft-edu-december-2026/ba-p/4576019"
+    }
+   ]
+  },
+  {
+   "id": "document-intelligence-content-understanding",
+   "title": "Azure Document Intelligence and Content Understanding become one product in Foundry",
+   "summary": "The two document AI services now come as one product in Microsoft Foundry and a new Studio, with existing APIs, endpoints, SDKs and billing unchanged; the single catalogue of 80+ prebuilt analyzers is in preview. Handy, for example, for digitising enrolment forms.",
+   "for": "University developers",
+   "status": "Available now",
+   "edu": false,
+   "chapter": "CAMPUS BUILDERS",
+   "badge": null,
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "Microsoft Foundry Blog",
+     "url": "https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding/"
+    }
+   ]
+  },
+  {
+   "id": "github-issue-artifacts",
+   "title": "GitHub issue artifacts are generally available",
+   "summary": "Attach plans, research, links and visualizations, including agent-made outputs, directly to a GitHub issue, on GitHub Free, Team and Enterprise Cloud. A tidy home, for example, for a student team project's plan.",
+   "for": "Student coders",
+   "status": "Generally available",
+   "edu": false,
+   "chapter": "CAMPUS BUILDERS",
+   "badge": null,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "GitHub Changelog",
+     "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/"
+    }
+   ]
+  },
+  {
+   "id": "copilot-programmatic-tool-calling",
+   "title": "GitHub Copilot can chain its tool calls with a short program",
+   "summary": "With programmatic tool calling, Copilot writes a short JavaScript program to chain dependent tool calls and return only the result: fewer model round trips, faster multi-step tasks and lower token spend. It runs in a restricted sandbox with your usual permission prompts.",
+   "for": "Student coders and university dev teams",
+   "status": "Public preview",
+   "edu": false,
+   "chapter": "CAMPUS BUILDERS",
+   "badge": null,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "GitHub Changelog",
+     "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/"
+    }
+   ]
+  },
+  {
+   "id": "sentinel-ingest-time-normalization",
+   "title": "Microsoft Sentinel can normalize security data as it arrives",
+   "summary": "Ingest-time normalization applies Microsoft-managed parsers to supported security data and stores the records in ASIM tables, ready for detections, hunting and investigations, with a new Parser Management experience.",
+   "for": "Campus security teams",
+   "status": "Public preview",
+   "edu": false,
+   "chapter": "CAMPUS BUILDERS",
+   "badge": null,
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "Microsoft Sentinel Blog",
+     "url": "https://techcommunity.microsoft.com/blog/microsoftsentinelblog/introducing-ingest-time-normalization-in-microsoft-sentinel-with-managed-parsers/4581163"
+    }
+   ]
+  },
+  {
+   "id": "fabric-iq-sharing-ontologies",
+   "title": "Fabric's IQ Sharing can now share ontologies across organizations",
+   "summary": "Data producers can share an ontology, the meaning and relationships behind their data, with other organizations; the data itself stays in the producer's tenant and every share has an expiry date. Useful, for example, for a university sharing data with research partners.",
+   "for": "University data teams",
+   "status": "Preview",
+   "edu": false,
+   "chapter": "SOMETHING CALMER",
+   "badge": null,
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "Microsoft Fabric Blog",
+     "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Share-ontologies-across-organizations-with-IQ-Sharing-Preview/ba-p/5464304"
+    }
+   ]
+  },
+  {
+   "id": "learning-activities-samples",
+   "title": "Learning Activities adds sample activities and first-run guides",
+   "summary": "New to Learning Activities? New first-run experiences walk teachers through getting started, and sample activities show what's possible. Available now, along with faster performance shaped by feedback from educators and students.",
+   "for": "Teachers",
+   "status": "Available now",
+   "edu": true,
+   "chapter": "SOMETHING CALMER",
+   "badge": "THIS WEEK",
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Microsoft Education Blog",
+     "url": "https://techcommunity.microsoft.com/t5/education-blog/what-s-new-in-microsoft-edu-december-2026/ba-p/4576019"
+    }
+   ]
+  },
+  {
+   "id": "server-2016-ltsc-2021-end-of-support",
+   "title": "Windows Server 2016 and Windows 10 Enterprise LTSC 2021 lose support next month",
+   "summary": "Microsoft's lifecycle pages list 13 January 2027 (Pacific time) as the end of support for both, with paid Extended Security Updates for up to three years. Worth checking, for example, lab PCs, kiosks and older campus servers.",
+   "for": "School and university IT",
+   "status": "Support ends January 2027",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": null,
+   "date": "2026-12-13",
+   "sources": [
+    {
+     "outlet": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/lifecycle/products/windows-10-enterprise-ltsc-2021"
+    },
+    {
+     "outlet": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2016"
+    },
+    {
+     "outlet": "Neowin",
+     "url": "https://www.neowin.net/news/windows-10-enterprise-ltsc-2021-and-server-2016-are-losing-support-next-month/"
+    }
+   ]
+  },
+  {
+   "id": "task-manager-cpu-speed-bug",
+   "title": "Task Manager may show the wrong CPU speed after recent Windows 11 updates",
+   "summary": "Since November's preview update KB5132057, some PCs show the CPU stuck at its base or a low speed in Task Manager. Microsoft says it doesn't affect actual performance; the issue is confirmed, with no fix yet.",
+   "for": "School IT and Windows 11 users",
+   "status": "Known issue, no fix yet",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": null,
+   "date": "2026-12-13",
+   "sources": [
+    {
+     "outlet": "Windows release health",
+     "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-25h2"
+    },
+    {
+     "outlet": "Windows Latest",
+     "url": "https://www.windowslatest.com/2026/12/14/microsoft-confirms-recent-windows-11-updates-can-make-your-cpu-look-slower-than-it-really-is-and-theres-no-fix-yet/"
+    }
+   ]
+  },
+  {
+   "id": "super-animal-royale-champions",
+   "title": "Super Animal Royale's free update adds a weekly competitive mode in beta",
+   "summary": "The free Overclocked Update on Xbox One and Xbox Series X|S brings Super Animal Champions in beta: three-hour Saturday sessions for players level 30 and up, with 16-40 solo players and no bots. A fit, for example, for a school esports club.",
+   "for": "Students, after hours",
+   "status": "Out now; Champions in beta",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/11/how-community-tournaments-inspired-super-animal-royale/"
+    }
+   ]
+  },
+  {
+   "id": "asphalt-legends-tmnt",
+   "title": "The Teenage Mutant Ninja Turtles race into Asphalt Legends next season",
+   "summary": "A TMNT Spotlight event styled after the original animated series, with Cam Clarke, the original voice of Leonardo, doing the starting countdown, a Ford GT Mark IV TMNT Edition and the Shredder waiting in the final stages.",
+   "for": "Students, after hours",
+   "status": "Next season",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/11/tmnt-shine-under-asphalts-spotlight/"
+    }
+   ]
+  },
+  {
+   "id": "rock-paper-rumble",
+   "title": "Rock, Paper, Rumble turns rock, paper, scissors into a strategy card game",
+   "summary": "Pick one of six fighters and build a deck around the classic rules in a campaign of rival showdowns. Out 15 December on Xbox and PC with Xbox Play Anywhere, listed at $7.99.",
+   "for": "Students, after hours",
+   "status": "Out 15 December",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/11/next-week-on-xbox-new-games-for-december-14-to-18/"
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "This is the Microsoft for Education Daily, for Monday."
+  },
+  {
+   "s": 6.56,
+   "t": "Here are the last 24 hours at Microsoft, in 3 minutes."
+  },
+  {
+   "s": 15.0,
+   "t": "Next term, sorted."
+  },
+  {
+   "s": 16.19,
+   "t": "This week's best starts with Unit Plans in Teach, now out worldwide."
+  },
+  {
+   "s": 21.56,
+   "t": "Set the length and weekly schedule."
+  },
+  {
+   "s": 23.76,
+   "t": "It maps your standards to lessons and places the assessments."
+  },
+  {
+   "s": 31.88,
+   "t": "Teach is now in OneNote Class Notebook on Windows: plan lessons, build activities, adapt materials."
+  },
+  {
+   "s": 38.91,
+   "t": "Revising for exams?"
+  },
+  {
+   "s": 40.11,
+   "t": "Study and Learn's new study guides turn students' own notes and slides into a guide."
+  },
+  {
+   "s": 45.94,
+   "t": "Each one has key topics, a glossary, common misconceptions, and a quiz that explains every answer."
+  },
+  {
+   "s": 52.97,
+   "t": "And for presentations, Learning Activities is getting Speaker Coach this month: rehearse alone, with AI feedback."
+  },
+  {
+   "s": 60.0,
+   "t": "Digitising forms?"
+  },
+  {
+   "s": 61.12,
+   "t": "Azure Document Intelligence and Content Understanding are now one product in Foundry."
+  },
+  {
+   "s": 67.5,
+   "t": "Student team project? GitHub issues can now hold plans, research and mock-ups as artifacts, free accounts too."
+  },
+  {
+   "s": 75.0,
+   "t": "In preview, GitHub Copilot can write a tiny program to chain its own steps, with fewer round trips."
+  },
+  {
+   "s": 82.5,
+   "t": "Campus security teams? In preview, Sentinel can tidy logs into one standard format as they arrive."
+  },
+  {
+   "s": 90.0,
+   "t": "Something calmer. Fabric, Microsoft's data platform, can now share what data means, in preview."
+  },
+  {
+   "s": 97.5,
+   "t": "New to Learning Activities?"
+  },
+  {
+   "s": 99.19,
+   "t": "Sample activities and step-by-step guides now show teachers what's possible."
+  },
+  {
+   "s": 105.0,
+   "t": "The fine print?"
+  },
+  {
+   "s": 106.23,
+   "t": "Windows Server 2016 and Windows 10 Enterprise LTSC 2021 lose support next month."
+  },
+  {
+   "s": 112.97,
+   "t": "And if Task Manager shows your CPU stuck slow, it's only the reading. A fix isn't out yet."
+  },
+  {
+   "s": 121.88,
+   "t": "After hours, Super Animal Royale's free update adds Champions, a weekly Saturday competitive mode, in beta."
+  },
+  {
+   "s": 128.91,
+   "t": "Next season, the Teenage Mutant Ninja Turtles hit Asphalt Legends, with the original Leonardo counting you in."
+  },
+  {
+   "s": 135.94,
+   "t": "And from December 15, Rock, Paper, Rumble turns the playground classic into a strategy card game."
+  },
+  {
+   "s": 142.97,
+   "t": "A unit planned, a guide ready, the fine print checked."
+  },
+  {
+   "s": 147.12,
+   "t": "Enjoy the break. Next term, sorted."
+  },
+  {
+   "s": 150.0,
+   "t": "Day after day, the updates keep stacking up."
+  },
+  {
+   "s": 153.75,
+   "t": "Today's board: shipped. Tomorrow's: already building."
+  },
+  {
+   "s": 157.5,
+   "t": "That's one day of updates. Imagine a whole year."
+  },
+  {
+   "s": 165.0,
+   "t": "This has been the Microsoft for Education Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Same time tomorrow?"
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-14/Microsoft-for-Education-Daily_2026-12-14.mp4",
+  "mb": 58.5,
+  "bytes": 58487905,
+  "seconds": 180.01
+ },
+ "links": {}
+}
