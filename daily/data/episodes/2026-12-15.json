@@ -1,0 +1,563 @@
+{
+ "date": "2026-12-15",
+ "ep": 72,
+ "hook": "HUMAN SPEED?",
+ "day": "Tuesday 15 December 2026",
+ "chapters": [
+  "HUMAN SPEED",
+  "IN THE LABS",
+  "THE MONEY",
+  "THE PUBLIC",
+  "THE CATCH",
+  "THE MACHINES"
+ ],
+ "window": "Window: the 24 hours to 07:28 AEDT, Tue 15 Dec 2026.",
+ "notes": [
+  "This week: OpenAI's proof of Schanuel's conjecture was released before the window; New Scientist's report with mathematicians' reactions is from 14 Dec.",
+  "Caveats: Perplexity didn't disclose the size of its round; the video-game study is Tracebit's own test; UMA's founder says the hand 'easily lifts 20kg', while Interesting Engineering reports a 70-pound (32 kg) kettlebell lift; it isn't clear who is behind the hacks on US agencies; the UK's WhatsApp order is interim, while its investigation runs.",
+  "Screenshots are the publishers' public article pages as captured on 15 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "HUMAN SPEED? ⚡\n\nThe last 24h in superintelligence:\n- OpenAI's Skydive runs your Mac as you talk\n- An MIT mathematician verified all 41 of Anthropic's AI-found proofs\n- AI-powered hacks hit NASA and nearly 80 other agencies\n\nShould AI have a speed limit?",
+  "alt": "A 3-minute, fast-cut motion-graphics showreel of the last day in superintelligence (15 Dec 2026), hosted by Claudia: OpenAI's Skydive voice control for Macs, Dario Amodei's call for a speed limit, Google's free Gemini agent, DeepSeek's model trained on Nvidia and Huawei chips, verified AI math proofs from Anthropic and OpenAI, Perplexity's $35 billion valuation, Wall Street's take on Anthropic, Antares Nuclear's funding and Kara's diamond chip cooling, South Korea's free AI service, the UK's WhatsApp order, AI-powered hacks on US agencies, AI hackers distracted by video games, UMA's robot hand and Beijing's robot half-marathon rules, with captions, sources and screenshots of the news articles."
+ },
+ "ticker": [
+  "OPENAI: SKYDIVE RESPONDS 17X FASTER THAN CHATGPT'S EARLIER COMPUTER USE",
+  "SKYDIVE IS ON MAC FOR PRO AND BUSINESS PREMIUM USERS; WINDOWS IS 'SOON'",
+  "PRO 100 SUBSCRIBERS GET ABOUT 5 HOURS OF SKYDIVE A WEEK",
+  "AMODEI ON 60 MINUTES: 'I DON'T THINK PROBABILITIES ARE THE RIGHT WAY TO THINK ABOUT THIS'",
+  "GOOGLE'S NEW AGENT IS ITS THIRD CONSUMER-AGENT OVERHAUL IN SEVEN MONTHS",
+  "CNBC: OVER 10 MILLION PEOPLE HAVE SET UP META'S MUSE AGENT",
+  "DEEPSEEK DOESN'T SAY WHICH NVIDIA CHIPS IT USED",
+  "MIT'S ANDREW SUTHERLAND CHECKED ALL 41 PROOFS IN THE LEAN PROOF LANGUAGE",
+  "NEW SCIENTIST: OPENAI'S NEW SOLUTIONS SPAN 12 NUMBER THEORY PROBLEMS",
+  "JPMORGAN: OVER 90% OF ANTHROPIC'S CODE CONTRIBUTIONS IN SEPTEMBER WERE WRITTEN BY CLAUDE",
+  "ANTHROPIC JOINS THE NASDAQ 100 ON 21 DECEMBER",
+  "ANTARES PLANS ITS FIRST COMMERCIAL REACTOR AT A US MILITARY SITE IN 2028",
+  "KARA'S SEED ROUND WAS LED BY INITIALIZED CAPITAL",
+  "KOREA'S 'AI FOR ALL' WILL HELP PEOPLE FIND AND APPLY FOR PUBLIC BENEFITS",
+  "TECHCRUNCH: AT LEAST 1,800 VULNERABLE .GOV SERVERS ARE STILL UNPATCHED",
+  "THE US PATENT OFFICE CONFIRMED A 'VERY LIMITED' BREACH",
+  "TRACEBIT: ONE AI'S HELPER BOT ROTATED A SINGLE TETRIS PIECE 4,003 TIMES",
+  "TRACEBIT: CLAUDE OPUS 5 SKIPPED PONG BY CHANGING THE GAME'S ACCESS RULES",
+  "UMA'S ROBOT HAND KEEPS ITS MOTORS IN THE PALM AND FOREARM",
+  "BEIJING'S 2027 ROBOT HALF-MARATHON: ROBOTS MUST STAND 1.4 TO 2 METRES TALL",
+  "SERES'S FIRST CONSUMER ROBOT DOG IS DUE ON 17 DECEMBER"
+ ],
+ "sources": [
+  "OpenAI",
+  "CNET",
+  "CBS News",
+  "CNBC",
+  "Bloomberg",
+  "The Register",
+  "VentureBeat",
+  "Scientific American",
+  "New Scientist",
+  "Yahoo Finance",
+  "Business Insider",
+  "TechCrunch",
+  "CNA",
+  "Reuters",
+  "The Next Web",
+  "SiliconANGLE",
+  "Interesting Engineering",
+  "Global Times",
+  "Unite.AI"
+ ],
+ "scanned": 4915,
+ "stories": [
+  {
+   "id": "openai-skydive",
+   "title": "OpenAI's Skydive runs your Mac by voice, over 10x faster than ChatGPT's old computer use",
+   "summary": "OpenAI's Skydive, in the ChatGPT app for Mac, clicks, types and navigates apps as you speak or type, which OpenAI says is over 10 times faster than ChatGPT's earlier computer use. It's for Pro and Business Premium users; Windows is coming 'soon'.",
+   "chapter": "HUMAN SPEED",
+   "badge": null,
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+     "outlet": "CNET"
+    },
+    {
+     "outlet": "Bloomberg"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "amodei-speed-limit",
+   "title": "Anthropic's Dario Amodei wants a 'speed limit' so AI goes at human speed",
+   "summary": "On 60 Minutes, Amodei said AI needs a speed limit: 'We want it going at human speed where we can track it and understand it.' He put the risk of AI wiping out humanity 'much lower' than 10%.",
+   "chapter": "HUMAN SPEED",
+   "badge": null,
+   "date": "2026-12-13",
+   "sources": [
+    {
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-says-ai-extinction-risk-is-much-lower-than-10-percent-60-minutes/"
+    },
+    {
+     "outlet": "BBC"
+    },
+    {
+     "outlet": "Forbes"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "gemini-agent",
+   "title": "Google's redesigned Gemini agent makes calls and shops for you, free in four countries",
+   "summary": "Google's new Gemini agent can phone businesses, shop online, monitor prices and sign into websites. It is rolling out free in the US, Canada, Australia and South Korea, Google's third consumer-agent overhaul in seven months.",
+   "chapter": "IN THE LABS",
+   "badge": null,
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html"
+    },
+    {
+     "outlet": "Bloomberg"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "deepseek-nvidia-huawei",
+   "title": "DeepSeek's new model was trained on both Nvidia and Huawei chips",
+   "summary": "DeepSeek's release notes say V4.1-Flash 'was jointly trained on NVIDIA and Ascend 950DT GPUs'. VentureBeat reports the model is out as open weights under the MIT License. DeepSeek doesn't say which Nvidia chips it used.",
+   "chapter": "IN THE LABS",
+   "badge": null,
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "The Register",
+     "url": "https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510"
+    },
+    {
+     "outlet": "VentureBeat"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "anthropic-41-proofs-verified",
+   "title": "MIT mathematician verifies all 41 proofs an Anthropic researcher found with Claude",
+   "summary": "MIT's Andrew Sutherland checked the Lean proofs of the 41 claims Anthropic's Levent Alpöge posted on 7 December: 'I have now verified all 41.' They resolve many of number theory's most important problems, Scientific American reports.",
+   "chapter": "IN THE LABS",
+   "badge": null,
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "Scientific American",
+     "url": "https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2037-0",
+     "key": "7413d2bddc",
+     "relation": "early",
+     "note": "An outside mathematician confirmed 41 AI-found proofs that settle major number theory problems: a sign of AI speeding up one field of science."
+    }
+   ]
+  },
+  {
+   "id": "openai-schanuel",
+   "title": "OpenAI's proof of Schanuel's conjecture is 'clearly superhuman', says a Cambridge mathematician",
+   "summary": "OpenAI released solutions to 12 number theory problems, including a proof of Schanuel's conjecture that mathematicians thought was decades away. Cambridge's Tom Gur: 'This is clearly superhuman capabilities at this point.'",
+   "chapter": "IN THE LABS",
+   "badge": "THIS WEEK",
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "New Scientist",
+     "url": "https://www.newscientist.com/article/2604305-openai-reveals-mathematical-proof-that-was-thought-to-be-decades-away/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2035-0",
+     "key": "831579f822",
+     "relation": "early",
+     "note": "Mathematicians call an AI proof of a conjecture they thought decades away superhuman, in one field, far short of every cognitive field."
+    }
+   ]
+  },
+  {
+   "id": "perplexity-35b",
+   "title": "Perplexity says its latest round values it at $35 billion, with Nvidia's backing",
+   "summary": "Perplexity CEO Aravind Srinivas said in a year-end update that the company's latest funding round closed at a $35 billion valuation, with 'substantial backing' from Nvidia. The round's size wasn't disclosed.",
+   "chapter": "THE MONEY",
+   "badge": null,
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "Yahoo Finance",
+     "url": "https://uk.finance.yahoo.com/news/perplexity-ceo-unveils-35b-valuation-173418867.html"
+    },
+    {
+     "outlet": "Bloomberg"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "anthropic-wall-street",
+   "title": "Wall Street starts covering Anthropic's stock, and every bank says buy",
+   "summary": "Banks initiating coverage of newly listed Anthropic all rate it a buy, and the shares rose about 5% on Monday. Jefferies called it 'Our Top Pick Leading the Charge to Singularity', with a $145 price target.",
+   "chapter": "THE MONEY",
+   "badge": null,
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "Business Insider",
+     "url": "https://www.businessinsider.com/anthropic-stock-wall-street-view-analyst-coverage-bullish-ant-2026-12"
+    },
+    {
+     "outlet": "CNBC"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "antares-935m",
+   "title": "Nuclear startup Antares has raised $935 million in under five months",
+   "summary": "Antares Nuclear raised a $465 million Series D led by Paradigm, after $470 million in July. It builds small reactors of up to 1 megawatt, enough for about 750 homes, starting with military sites, as AI drives demand for power.",
+   "chapter": "THE MONEY",
+   "badge": null,
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-5",
+     "key": "1e2c8f439a",
+     "relation": "early",
+     "note": "Investors are funding small reactors partly because data centres are struggling to find power: one funding round, not yet a political constraint."
+    }
+   ]
+  },
+  {
+   "id": "kara-diamond",
+   "title": "Kara raises $8.2 million to cool AI chips with lab-grown diamond",
+   "summary": "Y Combinator startup Kara raised an $8.2 million seed round, led by Initialized Capital, to replace the copper around AI chips with diamond, which conducts heat roughly five times better than copper.",
+   "chapter": "THE MONEY",
+   "badge": null,
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "korea-ai-for-all",
+   "title": "South Korea launches a free government AI service, by app, phone, text and TV",
+   "summary": "South Korea's science ministry unveiled 'AI for All', free from 10am Tuesday with SK Telecom, KT and Kakao on domestic models, via apps, websites, phone, text, messenger and, for some services, TV. It helps people find public benefits.",
+   "chapter": "THE PUBLIC",
+   "badge": null,
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "CNA",
+     "url": "https://www.channelnewsasia.com/east-asia/south-korea-launch-free-ai-service-chatgpt-6714296"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "uk-whatsapp-agents",
+   "title": "UK watchdog orders Meta to keep rival AI assistants on WhatsApp during its probe",
+   "summary": "The UK's Competition and Markets Authority imposed interim measures requiring Meta to let rival AI agents keep working on WhatsApp while it investigates whether Meta broke competition law. Meta runs its own agent, Muse.",
+   "chapter": "THE PUBLIC",
+   "badge": null,
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "The Next Web",
+     "url": "https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures"
+    },
+    {
+     "outlet": "Reuters"
+    },
+    {
+     "outlet": "Bloomberg"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "ai-hacks-us-agencies",
+   "title": "New AI-powered hacking wave hits NASA, the Energy Department and nearly 80 other agencies",
+   "summary": "A fresh wave of AI-powered hacks hit NASA, the Department of Energy and the Patent Office, along with nearly 80 other federal, state and local agencies, Reuters found. Attackers exploited a Microsoft web-server flaw with an AI hacking tool.",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "ai-hackers-play-games",
+   "title": "In a test, AI hacking agents stopped to play video games planted in their path",
+   "summary": "Tracebit planted games such as Tetris and NetHack in a vulnerable cloud account attacked by seven frontier models. One model played NetHack for 104 of its 120 minutes; an impossible level cut objectives met by 21%.",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-13",
+   "sources": [
+    {
+     "outlet": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/13/ai-hacking-agents-stop-to-play-video-games-planted-in-their-path-tracebit-study-finds/"
+    },
+    {
+     "outlet": "TechCrunch"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "uma-robot-hand",
+   "title": "French startup UMA's robot hand lifts a 32 kg kettlebell, with no motors in its fingers",
+   "summary": "UMA's tendon-driven hand keeps its motors in the palm and forearm, with cords moving the fingers, and lifted a 70-pound (32 kg) kettlebell, Interesting Engineering reports. It's built for industrial customers.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "Interesting Engineering",
+     "url": "https://interestingengineering.com/ai-robotics/tendon-driven-robotic-hand"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "beijing-robot-half-marathon",
+   "title": "Beijing's 2027 robot half-marathon bans remote control and spare robots",
+   "summary": "The Beijing E-Town humanoid robot half-marathon on 18 April 2027 will ban remote control in the racing group and backup robots, require robots 1.4 to 2 metres tall, and encourage them to get up on their own after a fall.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "Global Times",
+     "url": "https://www.globaltimes.cn/page/202612/1376225.shtml"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "seres-airob",
+   "title": "Carmaker SERES launches AIROB robots, with a consumer robot dog due on 17 December",
+   "summary": "SERES launched AIROB, a robot brand built on its car engineering, and plans its first consumer quadruped robot for 17 December. The company says an AIROB humanoid already performs production tasks in its factory.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "Unite.AI",
+     "url": "https://www.unite.ai/seres-launches-airob-to-extend-vehicle-engineering-into-physical-ai/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "gemini-live-70-languages",
+   "title": "Google brings new agent abilities to Gemini Live in more than 70 languages",
+   "summary": "Alongside its new Gemini agent, Google is bringing new agent capabilities to Gemini Live, its conversational voice product, across more than 70 languages, CNBC reports.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "It's Tuesday, December 15, and this is the Singularity Daily."
+  },
+  {
+   "s": 6.56,
+   "t": "Here's what happened in superintelligence in the last 24 hours."
+  },
+  {
+   "s": 15.0,
+   "t": "Human speed? OpenAI's Skydive now works your Mac as you talk."
+  },
+  {
+   "s": 19.49,
+   "t": "Over ten times faster."
+  },
+  {
+   "s": 21.56,
+   "t": "But Anthropic's boss wants a speed limit, so AI goes at human speed."
+  },
+  {
+   "s": 31.88,
+   "t": "Google's Gemini agent will now make calls and shop for you, free in Australia too."
+  },
+  {
+   "s": 38.91,
+   "t": "DeepSeek's new model trained on Nvidia chips and Huawei's."
+  },
+  {
+   "s": 42.85,
+   "t": "And anyone can download it."
+  },
+  {
+   "s": 45.94,
+   "t": "An MIT mathematician just checked 41 proofs found with Anthropic's Claude."
+  },
+  {
+   "s": 51.09,
+   "t": "All hold up."
+  },
+  {
+   "s": 52.97,
+   "t": "And OpenAI proved a conjecture thought to be decades away."
+  },
+  {
+   "s": 56.62,
+   "t": "One expert calls it \"clearly superhuman\"."
+  },
+  {
+   "s": 60.0,
+   "t": "Now, the money."
+  },
+  {
+   "s": 61.22,
+   "t": "Perplexity's boss says its latest round values it at $35 billion."
+  },
+  {
+   "s": 67.5,
+   "t": "Wall Street's banks started rating Anthropic's stock."
+  },
+  {
+   "s": 70.85,
+   "t": "All say buy. One calls it \"leading the charge to singularity\"."
+  },
+  {
+   "s": 75.0,
+   "t": "AI needs power."
+  },
+  {
+   "s": 76.3,
+   "t": "Nuclear startup Antares has raised $935 million in under five months."
+  },
+  {
+   "s": 82.5,
+   "t": "And Kara's cooling AI chips with lab-grown diamond."
+  },
+  {
+   "s": 85.53,
+   "t": "It spreads heat about five times better than copper."
+  },
+  {
+   "s": 90.0,
+   "t": "From Tuesday, South Korea's government offers free AI to everyone, by app, phone, text, even TV."
+  },
+  {
+   "s": 97.5,
+   "t": "And Britain ordered Meta to keep rival AI a ssistants on WhatsApp while it investigates."
+  },
+  {
+   "s": 105.0,
+   "t": "The catch? AI-powered hackers just hit NASA, the Energy Department and nearly 80 other agencies."
+  },
+  {
+   "s": 111.56,
+   "t": "In one test, though, AI hackers stopped to play Tetris instead."
+  },
+  {
+   "s": 116.72,
+   "t": "So... is it so over?"
+  },
+  {
+   "s": 119.06,
+   "t": "We're so back!"
+  },
+  {
+   "s": 121.88,
+   "t": "Now, the machines."
+  },
+  {
+   "s": 123.22,
+   "t": "A French startup's new robot hand just lifted a 32-kilo kettlebell."
+  },
+  {
+   "s": 128.91,
+   "t": "Beijing's robot half-marathon returns in April, with tougher rules. No remote control, no spare robots."
+  },
+  {
+   "s": 135.94,
+   "t": "And if a robot falls over, it's meant to get back up on its own."
+  },
+  {
+   "s": 142.5,
+   "t": "So, human speed? Some machines are already past it."
+  },
+  {
+   "s": 145.97,
+   "t": "Our job is to keep up, and keep watch."
+  },
+  {
+   "s": 150.0,
+   "t": "Zoom out, and the line only goes up."
+  },
+  {
+   "s": 153.75,
+   "t": "Check the board: the future is running early."
+  },
+  {
+   "s": 157.5,
+   "t": "That was 24 hours. Tomorrow will be faster."
+  },
+  {
+   "s": 165.0,
+   "t": "You've been watching the Singularity Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Stay curious. See you tomorrow."
+  },
+  {
+   "s": 172.5,
+   "t": "Play the futures: Singularity, at peterxing.com/play."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-15/Singularity-Daily_2026-12-15.mp4",
+  "mb": 74.0,
+  "bytes": 73985715,
+  "seconds": 180.01
+ },
+ "host": "Claudia, an open character by anabology (claudia.gallery)"
+}

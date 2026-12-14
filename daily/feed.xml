@@ -6,6 +6,21 @@
   <description>The last 24 hours in superintelligence in three minutes, every day, with every story mapped to the forecasts in The Hitchhiker's Guide to the Singularity.</description>
   <language>en-au</language>
   <item>
+   <title>EP.072 · HUMAN SPEED?</title>
+   <link>https://peterxing.com/#/ep/2026-12-15</link>
+   <guid isPermaLink="false">singularity-daily-2026-12-15</guid>
+   <pubDate>Tue, 15 Dec 2026 06:00:00 +1100</pubDate>
+   <description>HUMAN SPEED? ⚡
+
+The last 24h in superintelligence:
+- OpenAI&#x27;s Skydive runs your Mac as you talk
+- An MIT mathematician verified all 41 of Anthropic&#x27;s AI-found proofs
+- AI-powered hacks hit NASA and nearly 80 other agencies
+
+Should AI have a speed limit?</description>
+   <enclosure url="https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-15/Singularity-Daily_2026-12-15.mp4" length="73985715" type="video/mp4"/>
+  </item>
+  <item>
    <title>EP.071 · WHO&#x27;S DRIVING?</title>
    <link>https://peterxing.com/#/ep/2026-12-14</link>
    <guid isPermaLink="false">singularity-daily-2026-12-14</guid>
@@ -939,23 +954,6 @@ The last 24 hours in AI, in 3 minutes:
 - Decision models are here
 - OpenAI eyes $70B in revenue
 - A humanoid directs traffic in rain
-
-Feel the SI.</description>
-   
-  </item>
-  <item>
-   <title>EP.005 · GENESIS DAY.</title>
-   <link>https://peterxing.com/#/ep/2026-10-09</link>
-   <guid isPermaLink="false">singularity-daily-2026-10-09</guid>
-   <pubDate>Fri, 09 Oct 2026 06:00:00 +1100</pubDate>
-   <description>The singularity, one day at a time ⚡
-
-The last 24 hours in AI, in 3 minutes:
-- Trump renames AI &#x27;super intelligence&#x27;
-- $2.4B Genesis Mission AI pledges
-- Gemini agent gets its own email
-- OpenAI: ~$50B revenue, not ~$68B
-- Samsung: record ~$80B quarterly profit
 
 Feel the SI.</description>
    
