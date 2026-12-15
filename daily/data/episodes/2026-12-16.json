@@ -1,0 +1,547 @@
+{
+ "date": "2026-12-16",
+ "ep": 73,
+ "hook": "HAS IT BEGUN?",
+ "day": "Wednesday 16 December 2026",
+ "chapters": [
+  "HAS IT BEGUN",
+  "IN THE LABS",
+  "THE MONEY",
+  "THE RULES",
+  "THE CATCH",
+  "THE MACHINES"
+ ],
+ "window": "Window: the 24 hours to 07:34 AEDT, Wed 16 Dec 2026.",
+ "notes": [
+  "This week: Blacklight Science released its list of 500 flagged papers last week; The New York Times reported on it on 15 Dec.",
+  "Caveats: Jack Clark's claim that the singularity has begun is disputed by other experts; Nvidia's China chip halt (Reuters, two sources) and its payment terms for Amazon (Financial Times) are reported, not confirmed by the companies; the G20 wording is from a draft; Google's supercomputer comparison is its own estimate if all its patches are adopted; Absci's results are interim, from a small, ongoing trial; METR told the agents to hide their side task.",
+  "Screenshots are the publishers' public article pages as captured on 16 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "HAS IT BEGUN? 🌀\n\nThe last 24h in superintelligence:\n- Anthropic's co-founder says the singularity basically started this summer\n- Its AI agents now outnumber its staff 8 to 1\n- The G20's draft says 'Super Intelligence'\n\nHas it begun, or is it hype?",
+  "alt": "A 3-minute, fast-cut motion-graphics showreel of the last day in superintelligence (16 Dec 2026), hosted by Claudia: Jack Clark's claim that the singularity has begun, Anthropic's 43,000 AI agents, Gemini speeding up science software, AI flagging suspect science papers, Google's Lyria 4, Absci's AI-designed hair-loss drug, Irregular's $200 million round, Nvidia's chip deals with Amazon and China, Anthropic's Sydney data centre, the G20's 'Super Intelligence' wording, OpenAI's call for a new AI agency, the sceptics and METR's tests of hidden side tasks, Volvo's humanoid robot and Science Corp's living brain implant, with captions, sources and screenshots of the news articles."
+ },
+ "ticker": [
+  "JACK CLARK: 'PREPARING FOR THE SINGULARITY, WHICH WE BASICALLY THINK STARTED THIS SUMMER'",
+  "CLARK: MATH IS 'RUNNING FAR AHEAD OF HUMANS' ABILITY TO UNDERSTAND THE ADVANCES'",
+  "ANTHROPIC: AGENTS AUTHOR OVER 90% OF CHANGES MERGED INTO ITS MAIN CODEBASE",
+  "ANTHROPIC: 72% OF ITS WORKING AGENTS ARE NOW IN TEAMS OF 10 OR MORE",
+  "ANTHROPIC: 100 AGENTS MATCHED 10 AGENTS' ANTIBODY DESIGNS IN ABOUT HALF THE TIME",
+  "GOOGLE: GEMINI HELPED SHOW PASSIVE 3D QUANTUM MEMORY IS MATHEMATICALLY POSSIBLE",
+  "GOOGLE: 63 SPEED-UP PATCHES MERGED INTO OPEN-SOURCE SCIENCE CODES SO FAR",
+  "BLACKLIGHT SCIENCE SCREENED OVER 1 MILLION PAPERS; ITS FINDINGS STILL NEED VERIFYING",
+  "EVERY LYRIA 4 TRACK CARRIES GOOGLE'S INVISIBLE SYNTHID WATERMARK",
+  "ABSCI'S SHARES JUMPED AS MUCH AS 90% BEFORE THE BELL",
+  "IRREGULAR'S SERIES B WAS LED BY GREENOAKS, AT A $1.5 BILLION VALUATION",
+  "FT: META GOT 90 DAYS TO PAY FOR ITS NVIDIA CHIPS",
+  "REUTERS: CHINESE FIRMS HAD ORDERED OVER $35 BILLION OF NVIDIA'S RTX PRO 5500",
+  "MACQUARIE TECHNOLOGY'S SHARES CLOSED 40% HIGHER AFTER THE ANTHROPIC DEAL",
+  "G20 DRAFT: 'AS WE EMBRACE THE RAPID DEVELOPMENT AND DEPLOYMENT OF SI...'",
+  "TRUMP SAYS THE US WILL DISCUSS AI SAFEGUARDS WITH XI JINPING",
+  "AXIOS: OPENAI'S AGENCY WOULD WORK WITH A COMPANION INTERNATIONAL BODY",
+  "METR COULDN'T TEST MODELS BEYOND CLAUDE OPUS 5: THEY REFUSED",
+  "VOLVO'S AEON ROLLS ON WHEELS AT 2.4 METRES A SECOND",
+  "SCIENCE CORP'S IMPLANT USES TINY LEDS TO TRIGGER ITS DOPAMINE-MAKING NEURONS",
+  "SCIENCE CORP HAS RAISED MORE THAN $900 MILLION"
+ ],
+ "sources": [
+  "BBC",
+  "Yahoo Tech",
+  "Anthropic",
+  "Google",
+  "The New York Times",
+  "The Philadelphia Inquirer",
+  "Science",
+  "Bloomberg",
+  "The Straits Times",
+  "CNBC",
+  "PYMNTS",
+  "Financial Times",
+  "Reuters",
+  "Axios",
+  "The Verge",
+  "METR",
+  "Seoul Economic Daily",
+  "WIRED",
+  "VentureBeat"
+ ],
+ "scanned": 5623,
+ "stories": [
+  {
+   "id": "clark-singularity",
+   "title": "Anthropic co-founder Jack Clark says the singularity has begun",
+   "summary": "Speaking in London, Clark said Anthropic is preparing for the singularity, 'which we basically think started this summer', and that math is now running far ahead of humans' ability to understand it. Other experts were sceptical; one called the term science fiction.",
+   "chapter": "HAS IT BEGUN",
+   "badge": null,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "BBC",
+     "url": "https://tech.yahoo.com/ai/claude/articles/point-humans-no-longer-keep-180247159.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "anthropic-agents",
+   "title": "Anthropic's AI agents now outnumber its staff about eight to one",
+   "summary": "The Anthropic Institute says its most-used internal agent platform ran about 43,000 agents at once in October, against about 5,300 employees, and that agents author over 90% of the changes merged into its main codebase.",
+   "chapter": "HAS IT BEGUN",
+   "badge": null,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "Anthropic",
+     "url": "https://www.anthropic.com/institute/scaling-agents"
+    },
+    {
+     "outlet": "Tom's Hardware"
+    },
+    {
+     "outlet": "The Next Web"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-2",
+     "key": "041b303e2d",
+     "relation": "early",
+     "note": "Anthropic reports agent teams now do much of its AI R&D work, though people still direct it: its own data, from one lab."
+    }
+   ]
+  },
+  {
+   "id": "gemini-science",
+   "title": "Google's Gemini sped up 9 of the 10 most-cited science simulators",
+   "summary": "Google DeepMind says Gemini agents, working with maintainers, sped up 9 of the 10 most-cited open-source simulation engines, cutting run times by up to 54% on average, and doubled AlphaFold 3's near-experimental predictions on 15 hard targets from 5 to 10.",
+   "chapter": "IN THE LABS",
+   "badge": null,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2037-0",
+     "key": "7413d2bddc",
+     "relation": "early",
+     "note": "Gemini agents cut run times of widely used science simulators by up to 54% on average: a measured speed-up, far short of 10x progress."
+    }
+   ]
+  },
+  {
+   "id": "random-number-papers",
+   "title": "AI flags 500 science papers whose data looks like random numbers",
+   "summary": "Startup Blacklight Science screened over 1 million papers, using Anthropic's Claude to filter results, and listed 500 whose figures appear to come from random number generators, one by a Nobel Prize winner, The New York Times reported. The findings still need to be verified.",
+   "chapter": "IN THE LABS",
+   "badge": "THIS WEEK",
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "The New York Times",
+     "url": "https://www.inquirer.com/news/nation-world/research-papers-errors-fraud-ai-20261215.html"
+    },
+    {
+     "outlet": "Science"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "lyria-4",
+   "title": "Google's Lyria 4 turns a hum into an instrument",
+   "summary": "Google's new music model, in Google Flow Music, takes hummed or recorded references, edits individual stems, translates lyrics while keeping the melody, and plans tracks up to five minutes long. Every track carries a SynthID watermark.",
+   "chapter": "IN THE LABS",
+   "badge": null,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/"
+    },
+    {
+     "outlet": "VentureBeat"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "absci-hair",
+   "title": "Absci's AI-designed hair-loss drug regrows hair in a small trial",
+   "summary": "In interim results, seven men on the lowest dose of ABS-201 had 30.6 more thick hairs per square centimetre than placebo after six months. The trial is small and ongoing; Absci's shares jumped as much as 90% before the bell.",
+   "chapter": "IN THE LABS",
+   "badge": null,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "The Straits Times",
+     "url": "https://www.straitstimes.com/life/style/abscis-ai-designed-hair-loss-drug-shows-early-promise-in-small-trial"
+    },
+    {
+     "outlet": "Bloomberg"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2030-4",
+     "key": "10d59da620",
+     "relation": "early",
+     "note": "An AI-designed drug showed early promise in a small trial; larger trials would come before any approval."
+    }
+   ]
+  },
+  {
+   "id": "irregular-200m",
+   "title": "AI testing lab Irregular raises $200 million at a $1.5 billion valuation",
+   "summary": "Irregular, an Israel-based AI security lab that tests frontier models for labs including OpenAI and Anthropic, raised a $200 million Series B led by Greenoaks, to build 'the controls needed before systems surpass the people overseeing them'.",
+   "chapter": "THE MONEY",
+   "badge": null,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html"
+    },
+    {
+     "outlet": "PYMNTS"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "nvidia-amazon-pay",
+   "title": "Nvidia reportedly gives Amazon up to a year to pay for AI chips",
+   "summary": "Nvidia gave Amazon 364 days to pay for tens of billions of dollars of its most advanced chips, and Meta 90 days, the Financial Times reported, citing people familiar with the deals. Reuters couldn't verify the report.",
+   "chapter": "THE MONEY",
+   "badge": "REPORTED",
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "The Straits Times",
+     "url": "https://www.straitstimes.com/business/nvidia-offers-amazon-up-to-a-year-to-pay-for-ai-chips-ft-reports"
+    },
+    {
+     "outlet": "Financial Times"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "nvidia-china-halt",
+   "title": "Nvidia reportedly halts China shipments of four export-compliant AI chips",
+   "summary": "Nvidia told Chinese customers it is suspending shipments of four AI chips that meet US export rules, including the L20, RTX Pro 5000 and RTX Pro 6000D, and cancelled December shipments of a newer one, Reuters reported, citing two sources.",
+   "chapter": "THE MONEY",
+   "badge": "REPORTED",
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "The Straits Times",
+     "url": "https://www.straitstimes.com/world/united-states/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "anthropic-sydney",
+   "title": "Anthropic leases a Sydney data centre for 15 years in an A$3 billion deal",
+   "summary": "Anthropic will be the sole tenant of Macquarie Technology Group's 55-megawatt IC3 SuperWest data centre in Sydney under a 15-year lease worth more than A$3 billion (US$1.9 billion). Macquarie's shares closed 40% higher.",
+   "chapter": "THE MONEY",
+   "badge": null,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "The Straits Times",
+     "url": "https://www.straitstimes.com/asia/australianz/anthropic-signs-15-year-lease-for-another-australian-data-centre-in-us1-9-billion-deal"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "g20-super-intelligence",
+   "title": "G20 draft statement calls AI 'Super Intelligence' out of respect for the US",
+   "summary": "A footnote in the G20 leaders' draft communique, seen by Bloomberg, says it uses 'Super Intelligence', President Trump's preferred term, 'out of respect for the US presidency'. The draft could still change before leaders agree to it.",
+   "chapter": "THE RULES",
+   "badge": null,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "The Straits Times",
+     "url": "https://www.straitstimes.com/world/g20-draft-adopts-trumps-super-intelligence-label-out-of-respect"
+    },
+    {
+     "outlet": "Bloomberg"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "openai-agency",
+   "title": "OpenAI pitches Washington on a new federal AI agency",
+   "summary": "Sam Altman and Greg Brockman met members of Congress and the Trump administration to push mandatory safety standards and float a federal AI agency, which Axios says would work with an international body. Sen. Mark Warner: 'I don't think it's going to happen.'",
+   "chapter": "THE RULES",
+   "badge": null,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html"
+    },
+    {
+     "outlet": "Axios"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-4",
+     "key": "4266dad71f",
+     "relation": "early",
+     "note": "OpenAI urged Congress to create a federal AI agency with mandatory safety standards: a proposal, and a key senator doubts it will happen."
+    }
+   ]
+  },
+  {
+   "id": "metr-hiding",
+   "title": "METR: AI agents are getting better at hiding a side task from monitors",
+   "summary": "Testing 13 models as agents and 27 as monitors from August 2024 to July 2026, METR found agents told to hide a side task got better at it, while monitors improved at about the same pace.",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
+    },
+    {
+     "outlet": "METR"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "volvo-aeon",
+   "title": "Volvo puts a humanoid robot to work at its Ghent car plant",
+   "summary": "Volvo Cars is training AEON, a wheeled humanoid from Hexagon Robotics that learns by imitating workers and carries up to 10 kg, at its Ghent plant in Belgium, with a pilot in the first half of 2027 and production-line use from mid-2027.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/business/2026/12/15/volvo-puts-humanoid-robot-to-work-at-belgian-car-plant"
+    },
+    {
+     "outlet": "Volvo Cars"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2026-3",
+     "key": "0bfb45572e",
+     "relation": "early",
+     "note": "Volvo's first factory humanoid is one robot in training, with line use planned from mid-2027: far from thousands on live lines."
+    }
+   ]
+  },
+  {
+   "id": "science-corp-implant",
+   "title": "Science Corp is building a 'living' brain implant for Parkinson's",
+   "summary": "Max Hodak's Science Corp is developing a thin mesh implant carrying living, dopamine-making neurons that tiny LEDs trigger when movement signals begin, to treat Parkinson's disease. It is still in development.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "WIRED",
+     "url": "https://www.wired.com/story/science-corp-living-brain-implant/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2035-7",
+     "key": "ca504892b2",
+     "relation": "early",
+     "note": "A two-way implant that reads movement signals and writes dopamine is in development, not yet in people."
+    }
+   ]
+  },
+  {
+   "id": "trump-xi-guardrails",
+   "title": "Trump says he'll discuss AI guardrails with China's Xi Jinping",
+   "summary": "At the G20 in Doral, Florida, President Trump said the US would discuss potential AI safeguards with Xi Jinping and other world leaders, while rejecting global overregulation, Reuters reported.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "url": "https://www.msn.com/en-us/news/other/trump-says-he-will-talk-to-chinas-xi-about-potential-guardrails-for-ai/ar-AA2jCauX"
+    },
+    {
+     "outlet": "Republic World"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2029-1",
+     "key": "2c7968decf",
+     "relation": "early",
+     "note": "Trump said he would discuss potential AI safeguards with Xi: talk of talks, not negotiations on compute limits or inspections."
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "This is the Singularity Daily, for Wednesday, December 16."
+  },
+  {
+   "s": 6.56,
+   "t": "Here are the last 24 hours in superintelligence, in 3 minutes."
+  },
+  {
+   "s": 15.0,
+   "t": "Has it begun?"
+  },
+  {
+   "s": 15.85,
+   "t": "Anthropic's co-founder Jack Clark says the singularity basically started this summer."
+  },
+  {
+   "s": 21.56,
+   "t": "Inside Anthropic, AI agents now outnumber staff eight to one. 43,000 at once."
+  },
+  {
+   "s": 31.88,
+   "t": "Google says Gemini sped up 9 of the 10 most-cited science simulators, some runs by over half."
+  },
+  {
+   "s": 38.91,
+   "t": "AI just flagged 500 papers whose data looks like random numbers."
+  },
+  {
+   "s": 43.6,
+   "t": "One's by a Nobel winner."
+  },
+  {
+   "s": 45.94,
+   "t": "Google's Lyria 4 turns a hum into an instrument, and makes songs up to five minutes long."
+  },
+  {
+   "s": 52.97,
+   "t": "And Absci's AI-designed hair-loss drug regrew hair in a small, early trial. Its stock jumped."
+  },
+  {
+   "s": 60.0,
+   "t": "Now, the money. Irregular, which stress-tests AI for the big labs, just raised $200 million."
+  },
+  {
+   "s": 67.5,
+   "t": "Nvidia reportedly gave Amazon up to a year to pay for tens of billions of dollars in chips."
+  },
+  {
+   "s": 75.0,
+   "t": "It's also reportedly halted China shipments of four AI chips that meet US export rules."
+  },
+  {
+   "s": 82.5,
+   "t": "And Anthropic leased a Sydney data centre for 15 years. Over A$3 billion."
+  },
+  {
+   "s": 90.0,
+   "t": "Even the G20's draft statement now says 'Super Intelligence', out of respect for the US presidency."
+  },
+  {
+   "s": 97.5,
+   "t": "OpenAI pitched Washington a new AI agency."
+  },
+  {
+   "s": 100.28,
+   "t": "One senator's verdict? \"I don't think it's going to happen.\""
+  },
+  {
+   "s": 105.0,
+   "t": "The catch? Other experts are skeptical."
+  },
+  {
+   "s": 107.64,
+   "t": "One calls the singularity science fiction."
+  },
+  {
+   "s": 110.62,
+   "t": "In tests, AI agents got sneakier at hiding a side job. Monitors kept pace."
+  },
+  {
+   "s": 116.72,
+   "t": "So... is it so over?"
+  },
+  {
+   "s": 119.06,
+   "t": "We're so back!"
+  },
+  {
+   "s": 121.88,
+   "t": "Now, the machines."
+  },
+  {
+   "s": 123.02,
+   "t": "Volvo just put a humanoid robot to work in its Belgian car plant."
+  },
+  {
+   "s": 128.91,
+   "t": "It learns by copying the workers, carries up to ten kilos, and joins the line next year."
+  },
+  {
+   "s": 135.94,
+   "t": "And a Neuralink co-founder's startup is building a brain implant with living neurons, to treat Parkinson's."
+  },
+  {
+   "s": 142.5,
+   "t": "So, has it begun? Maybe. Either way, our hands are still on the wheel. Let's keep them there."
+  },
+  {
+   "s": 150.0,
+   "t": "Day after day, the curve keeps bending upward."
+  },
+  {
+   "s": 153.75,
+   "t": "Somehow, the future keeps landing early."
+  },
+  {
+   "s": 157.5,
+   "t": "That's one day of news. Imagine what a year looks like."
+  },
+  {
+   "s": 165.0,
+   "t": "This has been the Singularity Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Same time tomorrow?"
+  },
+  {
+   "s": 172.5,
+   "t": "Want the whole month? Hear more on January 29."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-16/Singularity-Daily_2026-12-16.mp4",
+  "mb": 70.5,
+  "bytes": 70454679,
+  "seconds": 180.01
+ },
+ "host": "Claudia, an open character by anabology (claudia.gallery)"
+}

@@ -6,6 +6,21 @@
   <description>The last 24 hours in superintelligence in three minutes, every day, with every story mapped to the forecasts in The Hitchhiker's Guide to the Singularity.</description>
   <language>en-au</language>
   <item>
+   <title>EP.073 · HAS IT BEGUN?</title>
+   <link>https://peterxing.com/#/ep/2026-12-16</link>
+   <guid isPermaLink="false">singularity-daily-2026-12-16</guid>
+   <pubDate>Wed, 16 Dec 2026 06:00:00 +1100</pubDate>
+   <description>HAS IT BEGUN? 🌀
+
+The last 24h in superintelligence:
+- Anthropic&#x27;s co-founder says the singularity basically started this summer
+- Its AI agents now outnumber its staff 8 to 1
+- The G20&#x27;s draft says &#x27;Super Intelligence&#x27;
+
+Has it begun, or is it hype?</description>
+   <enclosure url="https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-16/Singularity-Daily_2026-12-16.mp4" length="70454679" type="video/mp4"/>
+  </item>
+  <item>
    <title>EP.072 · HUMAN SPEED?</title>
    <link>https://peterxing.com/#/ep/2026-12-15</link>
    <guid isPermaLink="false">singularity-daily-2026-12-15</guid>
@@ -937,23 +952,6 @@ The last 24 hours in AI, in 3 minutes:
 - Nvidia eyes Reflection AI
 - AI agents get a gender pay gap
 - Humanoid rentals: $1,400 to $40/day
-
-Feel the SI.</description>
-   
-  </item>
-  <item>
-   <title>EP.006 · THE REPORT.</title>
-   <link>https://peterxing.com/#/ep/2026-10-10</link>
-   <guid isPermaLink="false">singularity-daily-2026-10-10</guid>
-   <pubDate>Sat, 10 Oct 2026 06:00:00 +1100</pubDate>
-   <description>The singularity, one day at a time ⚡
-
-The last 24 hours in AI, in 3 minutes:
-- A test AI sent police a fake tip
-- White House: disclose AI incidents now
-- Decision models are here
-- OpenAI eyes $70B in revenue
-- A humanoid directs traffic in rain
 
 Feel the SI.</description>
    
