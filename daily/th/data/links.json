@@ -1,8 +1,36 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-14T01:21:38+00:00",
- "episodes": 37,
+ "updated": "2026-12-15T00:16:53+00:00",
+ "episodes": 38,
  "links": [
+  {
+   "fid": "2037-0",
+   "key": "7413d2bddc",
+   "relation": "early",
+   "note": "An outside mathematician verified 41 proofs found with Claude that resolve major number-theory problems: a sign of AI speeding up one field, with journal review still to come.",
+   "ep": 44,
+   "on": "2026-12-15",
+   "date": "2026-12-14",
+   "story": "claude-41-proofs-verified",
+   "title": "An MIT mathematician verified all 41 proofs an Anthropic researcher found with Claude",
+   "pillar": "intelligence",
+   "outlet": "Scientific American",
+   "url": "https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/"
+  },
+  {
+   "fid": "2027-5",
+   "key": "1e2c8f439a",
+   "relation": "early",
+   "note": "The gas turbines powering the biggest AI data centre averaged about 19 times the nitrogen oxides its permit expected, in satellite data: one site's power with a pollution cost.",
+   "ep": 44,
+   "on": "2026-12-15",
+   "date": "2026-12-08",
+   "story": "colossus-pollution-space",
+   "title": "Pollution from the turbines powering the biggest AI data centre is visible from space",
+   "pillar": "intelligence",
+   "outlet": "ScienceAlert",
+   "url": "https://www.sciencealert.com/worlds-largest-ai-data-center-is-spewing-pollution-that-can-be-detected-from-space"
+  },
   {
    "fid": "2035-7",
    "key": "ca504892b2",

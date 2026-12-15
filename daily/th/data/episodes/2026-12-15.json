@@ -1,0 +1,542 @@
+{
+ "show": "The Transhuman Daily",
+ "date": "2026-12-15",
+ "ep": 44,
+ "hook": "HUMAN SPEED.",
+ "day": "Tuesday 15 December 2026",
+ "note": "LONGEVITY · WELLBEING · INTELLIGENCE · TUESDAY 15 DECEMBER 2026",
+ "tldr": "Human speed: Anthropic's boss called for an AI speed limit, an MIT mathematician verified 41 proofs found with Claude, and keto quieted inflammation genes in 20 adults and mice.",
+ "chapters": [
+  "HUMAN SPEED.",
+  "SUPER INTELLIGENCE",
+  "SUPER LONGEVITY",
+  "SUPER WELLBEING",
+  "THE CATCH",
+  "THE FRONTIER"
+ ],
+ "window": "Window: the 24 hours to 09:44 AEDT, Tue 15 Dec 2026; the HH70 plasma record (13 Dec) and MIT's data-centre study (8 Dec) are marked THIS WEEK.",
+ "notes": [
+  "This week: Energy Singularity's plasma record (set 11 Dec, announced 13 Dec) and MIT's data-centre pollution study (8 Dec); the rest are from the last 24 hours.",
+  "Evidence: the keto study had 20 people plus mice; the gut and cartilage results are in mice; the carb, daylight and psychedelic findings are observational links; Skydive's speed, Brox's 87% and HH70's record are company claims; the skull implant has one patient so far.",
+  "Screenshots are the publishers' public pages as captured on 15 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "HUMAN SPEED. ⏱️\n\nThe last 24h in transhumanism:\n- Anthropic's CEO wants an AI 'speed limit'\n- Keto quieted ageing-linked inflammation genes in 20 adults\n- Brighter, steadier daylight went with deeper sleep\n- A 1-gram helicopter lifts 4x its own weight",
+  "alt": "A 3-minute video recap of the last 24 hours in transhumanism (15 Dec 2026): Dario Amodei's call for an AI speed limit, OpenAI's Skydive, 41 AI-assisted proofs checked at MIT, Google's Gemini agent, AI clones of doctors, South Korea's free AI service, keto and inflammation genes, carbs and an Alzheimer's risk gene, gut molecules and brain genes in mice, a cartilage-protecting pill in mice, daylight and sleep, psychedelics and mental flexibility, a paused CAR-T program, AI data-centre pollution seen from space, a one-gram helicopter, a five-and-a-half-hour fusion plasma and a flexible skull implant, with captions, sources and screenshots of the articles."
+ },
+ "ticker": [
+  "AMODEI: THE CHANCE AI WIPES OUT HUMANITY IS 'MUCH LOWER' THAN THE 10% AN ANTHROPIC RESEARCHER CITED",
+  "SKYDIVE IS IN CHATGPT'S MAC APP FOR PRO USERS OUTSIDE THE EEA, UK AND SWITZERLAND; WINDOWS IS 'SOON'",
+  "OPENAI: SKYDIVE RESPONDS 17X FASTER THAN CHATGPT'S OLD COMPUTER USE, 26X ON ITS FASTEST TIER",
+  "MIT'S ANDREW SUTHERLAND CHECKED LEVENT ALPOGE'S 41 PROOFS IN LEAN, A LANGUAGE BUILT TO VERIFY PROOFS",
+  "THE NEW GEMINI AGENT IS GOOGLE'S THIRD CONSUMER AGENT OVERHAUL IN SEVEN MONTHS",
+  "BROX HAS SIGNED UP MORE THAN 1,000 DOCTORS; ONCOLOGISTS CAN EARN ABOUT $3,000 TO TRAIN A CLONE",
+  "SOUTH KOREA'S 'AI FOR ALL' RUNS ON HOMEGROWN MODELS, WITH SK TELECOM, KT AND KAKAO",
+  "UC DAVIS: KETO ALSO LOWERED TWO GENES TIED TO ALZHEIMER'S AND PARKINSON'S IN THE BLOOD",
+  "IN MICE, KETO'S BRAIN BENEFITS APPEAR ONLY AFTER 7-10 MONTHS ON THE DIET",
+  "ABOUT A QUARTER OF PEOPLE CARRY THE APOE4 VARIANT, WHICH RAISES ALZHEIMER'S RISK",
+  "KAROLINSKA HAS LAUNCHED A RANDOMISED TRIAL OF DIET IN PEOPLE WITH COGNITIVE IMPAIRMENT",
+  "STANFORD: A GUT-MICROBE BILE ACID MADE MALE MICE MOVE LESS",
+  "OSTEOARTHRITIS AFFECTS MORE THAN 500 MILLION PEOPLE; NO DRUG YET STOPS CARTILAGE LOSS",
+  "THE MANCHESTER SLEEP STUDY LOGGED MORE THAN 500 DAYS OF LIGHT AND SLEEP DATA",
+  "CABALETTA'S SHARES LOST MORE THAN TWO-THIRDS OF THEIR VALUE ON MONDAY",
+  "COLOSSUS 2'S NITROGEN OXIDES PEAKED AT ABOUT 1,250 KG AN HOUR IN AUGUST, MIT'S TEAM ESTIMATES",
+  "HH70'S RUNS THIS YEAR PASSED 120, 335, 1,337 AND 11,339 SECONDS BEFORE 19,835",
+  "FRENCH START-UP UMA'S TENDON-DRIVEN ROBOT HAND LIFTED A 32 KG KETTLEBELL",
+  "OXFORD: SIX MONTHS OF MOTION TRAINING STRENGTHENED VISUAL-ATTENTION LINKS IN 16 STROKE SURVIVORS",
+  "CURTIN: 37 AUSTRALIANS WITH MS DESCRIBED A TWO-WAY CYCLE BETWEEN LOW MOOD AND EATING WELL"
+ ],
+ "sources": [
+  "CBS News",
+  "60 Minutes",
+  "OpenAI",
+  "TechCrunch",
+  "Scientific American",
+  "CNBC",
+  "MIT Technology Review",
+  "CNA",
+  "Reuters",
+  "Medical Xpress",
+  "UC Davis",
+  "Journal of Neuroinflammation",
+  "Neuroscience News",
+  "Karolinska Institutet",
+  "The American Journal of Clinical Nutrition",
+  "Stanford Medicine",
+  "News-Medical",
+  "Nature Microbiology",
+  "ScienceAlert",
+  "Nature Aging",
+  "ScienceDaily",
+  "University of Manchester",
+  "PsyPost",
+  "University of British Columbia",
+  "Progress in Neuro-Psychopharmacology & Biological Psychiatry",
+  "BioPharma Dive",
+  "MIT News",
+  "PNAS",
+  "Tech Xplore",
+  "University of Washington",
+  "Science Advances",
+  "Global Times",
+  "Xinhua",
+  "BetaKit",
+  "Interesting Engineering"
+ ],
+ "scanned": 1725,
+ "stories": [
+  {
+   "id": "amodei-speed-limit",
+   "title": "Anthropic's Dario Amodei says AI needs a 'speed limit' so people can keep track",
+   "summary": "On 60 Minutes, Anthropic's CEO told Ross Douthat that AI needs regulation and a speed limit: 'We want it going at human speed where we can track it and understand it.' He put the risk of AI wiping out humanity 'much lower' than 10%. One AI company boss's view.",
+   "pillar": "intelligence",
+   "evidence": "TV interview (60 Minutes)",
+   "chapter": "HUMAN SPEED.",
+   "badge": null,
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "CBS News (60 Minutes)",
+     "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-says-ai-extinction-risk-is-much-lower-than-10-percent-60-minutes/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "openai-skydive",
+   "title": "OpenAI's Skydive runs your Mac by voice, over 10 times faster than its old computer use",
+   "summary": "OpenAI's Skydive, in ChatGPT's desktop app for macOS, sees your screen and clicks, types and navigates apps as you speak or type; OpenAI says it's over 10 times faster than ChatGPT's existing computer use. Paid plans only, with Windows 'soon'; the speed figures are OpenAI's own tests.",
+   "pillar": "intelligence",
+   "evidence": "Product launch, speed is OpenAI's claim",
+   "chapter": "HUMAN SPEED.",
+   "badge": "COMPANY CLAIM",
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "claude-41-proofs-verified",
+   "title": "An MIT mathematician verified all 41 proofs an Anthropic researcher found with Claude",
+   "summary": "Anthropic mathematician Levent Alpöge posted 41 new proofs on 7 Dec, found with an internal version of Claude; MIT's Andrew Sutherland checked them in Lean, a proof-checking language: 'I have now verified all 41.' Many resolve major number-theory problems, Scientific American reports; journal review is still to come.",
+   "pillar": "intelligence",
+   "evidence": "Computer-checked in Lean, not peer reviewed",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": null,
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "Scientific American",
+     "url": "https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2037-0",
+     "key": "7413d2bddc",
+     "relation": "early",
+     "note": "An outside mathematician verified 41 proofs found with Claude that resolve major number-theory problems: a sign of AI speeding up one field, with journal review still to come."
+    }
+   ]
+  },
+  {
+   "id": "gemini-agent-free",
+   "title": "Google's redesigned Gemini agent can phone businesses and shop for you, free in Australia",
+   "summary": "Google's new Gemini agent can make phone calls, shop online, watch prices, sign into websites and surface what matters from your email and calendar, in one ongoing chat. It's rolling out free in the US, Canada, Australia and South Korea, with more countries early next year.",
+   "pillar": "intelligence",
+   "evidence": "Product launch",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": null,
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html"
+    },
+    {
+     "outlet": "The Verge",
+     "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "doctor-ai-clones",
+   "title": "Doctors are being paid to train AI clones of themselves for drug companies to quiz",
+   "summary": "Start-up Brox has signed up more than 1,000 physicians to train AI clones that drug firms such as Pfizer pay to poll; oncologists can earn about $3,000 each. Brox says its clones match their doctors' answers 87% of the time, vs 48% for generic AI, but a Columbia researcher's 2,000 digital twins barely beat a generic model.",
+   "pillar": "intelligence",
+   "evidence": "Report; the 87% is Brox's own figure",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "COMPANY CLAIM",
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "MIT Technology Review",
+     "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "korea-ai-for-all",
+   "title": "South Korea opens a free, state-backed AI service, by app, phone, text and even TV",
+   "summary": "South Korea's science ministry launched 'AI for All' from 10am Tuesday with SK Telecom, KT and Kakao on homegrown models, via apps, websites, phone, text, messenger and, for some services, TV. It gives live information and tells people which public benefits they qualify for, and helps them apply.",
+   "pillar": "intelligence",
+   "evidence": "Government launch",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": null,
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "CNA (Reuters)",
+     "url": "https://www.channelnewsasia.com/east-asia/south-korea-launch-free-ai-service-chatgpt-6714296"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "keto-blood-genes",
+   "title": "A keto diet quieted inflammation-linked genes in the blood of 20 adults, and in mice",
+   "summary": "In a UC Davis-led study, up to eight weeks of a ketogenic diet lowered gene activity in blood myeloid cells, which rise with age and drive inflammation, in 20 healthy adults and in mice, and lowered two genes tied to Alzheimer's and Parkinson's. It measured gene activity, not ageing or disease risk; not dietary advice.",
+   "pillar": "longevity",
+   "evidence": "Small study, 20 adults plus mice",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "EARLY TRIAL",
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "Medical Xpress (UC Davis)",
+     "url": "https://medicalxpress.com/news/2026-12-keto-diet-quiets-immune-cells.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "apoe4-fewer-carbs",
+   "title": "In carriers of an Alzheimer's risk gene, fewer carbs went with slower mental decline",
+   "summary": "Karolinska Institutet followed 1,680 Stockholm adults over 60 for up to 15 years: among APOE4 carriers, about a quarter of people, eating fewer carbs relative to fat went with slower cognitive decline, in women and within people over time; non-carriers showed no such link. Observational; a randomised trial is now testing it.",
+   "pillar": "longevity",
+   "evidence": "Observational, 1,680 older adults",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "OBSERVATIONAL",
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "Neuroscience News (Karolinska)",
+     "url": "https://neurosciencenews.com/diet-apoe-genetics-alzhimers-32489/"
+    },
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-diet-brain-health-genes.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "gut-molecules-brain",
+   "title": "Two gut-microbe molecules that rise with age disrupted brain-cell gene activity in mice",
+   "summary": "Stanford Medicine found that TMAO, from digesting meat, and a bile acid, both reported to rise in the blood with age and to run higher in Alzheimer's and Parkinson's, upset brain cells' gene activity in mice. A mouse study in Nature Microbiology; it doesn't show they cause brain ageing in people.",
+   "pillar": "longevity",
+   "evidence": "Mouse study",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "IN MICE",
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "Medical Xpress (Stanford Medicine)",
+     "url": "https://medicalxpress.com/news/2026-12-gut-aging-brain-links-microbiome.html"
+    },
+    {
+     "outlet": "News-Medical",
+     "url": "https://www.news-medical.net/news/20261214/Stanford-researchers-identify-two-gut-molecules-linked-to-brain-aging.aspx"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "cartilage-pill-mice",
+   "title": "A pill that revs up cells' recycling system protected knee cartilage in ageing mice",
+   "summary": "A cell clean-up process, chaperone-mediated autophagy, slows with age, and a protein it needs falls in ageing and arthritic human knee cartilage. In a Nature Aging study, an oral drug that boosts it preserved knee cartilage in ageing and injured mice. Osteoarthritis affects over 500 million people; no human trial yet.",
+   "pillar": "longevity",
+   "evidence": "Mouse study",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "IN MICE",
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/an-experimental-new-pill-protects-aging-joints-from-osteoarthritis-in-mice"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "daylight-sleep",
+   "title": "Brighter, steadier daylight went with earlier, deeper sleep in 89 adults",
+   "summary": "In a University of Manchester-led study, 89 adults wore light sensors and sleep trackers, over 500 days of data in all: brighter days went with sleeping and waking earlier, and fewer abrupt bright-dim switches with deeper early-night sleep. Associations, not proof that more light improves sleep.",
+   "pillar": "wellbeing",
+   "evidence": "Observational, 89 adults",
+   "chapter": "SUPER WELLBEING",
+   "badge": "OBSERVATIONAL",
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "ScienceDaily (U. of Manchester)",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261211205623.htm"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "psychedelics-flexibility",
+   "title": "Students who'd used psychedelics did better on a test of mental flexibility",
+   "summary": "University of British Columbia researchers gave 1,342 psychology students an online card-sorting test of switching rules: those who'd used psychedelics did better than those who never had, but how often they'd used them didn't matter. Self-reported and observational: people who try them may differ to begin with.",
+   "pillar": "wellbeing",
+   "evidence": "Observational, 1,342 students",
+   "chapter": "SUPER WELLBEING",
+   "badge": "OBSERVATIONAL",
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "PsyPost",
+     "url": "https://www.psypost.org/psychedelic-users-tend-to-have-better-executive-functioning-compared-to-non-users-study-finds/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "cabaletta-car-t-pause",
+   "title": "Cabaletta Bio paused all its autoimmune CAR-T trials after a patient died",
+   "summary": "A patient in a late-stage myositis trial of rese-cel, Cabaletta's CAR-T therapy meant to reset the immune system, developed cytokine release syndrome and then neurotoxicity nine days after the infusion, and died despite intensive care. The company paused dosing across all its studies while it investigates.",
+   "pillar": "longevity",
+   "evidence": "Company announcement",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "BioPharma Dive (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/healthcare/articles/cabaletta-halts-testing-autoimmune-cell-171300348.html"
+    },
+    {
+     "outlet": "Endpoints News",
+     "url": "https://endpoints.news/cabaletta-halts-its-autoimmune-car-t-program-following-patient-death/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "colossus-pollution-space",
+   "title": "Pollution from the turbines powering the biggest AI data centre is visible from space",
+   "summary": "An MIT-led study in PNAS used NASA's TEMPO satellite to track nitrogen oxides from the gas turbines powering SpaceX's Colossus 2 in Memphis, about 770,000 GPUs: after February they averaged about 870 kg an hour, 19 times what its permit expected. Satellite estimates for one site.",
+   "pillar": "intelligence",
+   "evidence": "Peer-reviewed study (PNAS), satellite data",
+   "chapter": "THE CATCH",
+   "badge": "THIS WEEK",
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/worlds-largest-ai-data-center-is-spewing-pollution-that-can-be-detected-from-space"
+    },
+    {
+     "outlet": "MIT News",
+     "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-5",
+     "key": "1e2c8f439a",
+     "relation": "early",
+     "note": "The gas turbines powering the biggest AI data centre averaged about 19 times the nitrogen oxides its permit expected, in satellite data: one site's power with a pollution cost."
+    }
+   ]
+  },
+  {
+   "id": "coin-copter",
+   "title": "A one-gram, coin-sized helicopter can lift over four times its own weight",
+   "summary": "University of Washington engineers built Coin-Copter, about 1 gram and a little wider than a US quarter, with a light 'flybar' that keeps it stable; it makes over four times its weight in lift, enough to carry a battery and sensors to watch farms or factory leaks. Onboard power and untethered flight are next.",
+   "pillar": "frontier",
+   "evidence": "Lab prototype (Science Advances)",
+   "chapter": "THE FRONTIER",
+   "badge": null,
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "Tech Xplore (U. of Washington)",
+     "url": "https://techxplore.com/news/2026-12-coin-sized-helicopter-weight-tiny.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "hh70-plasma-record",
+   "title": "A Shanghai start-up says its fusion reactor held plasma for about 5.5 hours, a record",
+   "summary": "Energy Singularity says its HH70 tokamak, built with all high-temperature superconducting magnets, ran stable plasma for 19,835 seconds on 11 Dec, beating the 18,974 seconds Japan's TRIAM-1M set in 2003. A company claim, not independently verified, and a record for holding plasma, not for fusion energy gain.",
+   "pillar": "frontier",
+   "evidence": "Company claim, not independently verified",
+   "chapter": "THE FRONTIER",
+   "badge": "COMPANY CLAIM",
+   "date": "2026-12-13",
+   "sources": [
+    {
+     "outlet": "Global Times (Xinhua)",
+     "url": "https://www.globaltimes.cn/page/202612/1376134.shtml"
+    },
+    {
+     "outlet": "The Daily Observer",
+     "url": "https://www.observerbd.com/news/613354"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "encephalx-skull-implant",
+   "title": "A first patient in Quebec got a skull implant that flexes as the brain swells",
+   "summary": "Sherbrooke start-up EncephalX says a patient at CHUS Hôpital Fleurimont received its Dynamic CranioPlasty System, flexible metal plates that adapt as the brain swells after severe head injury or stroke, so the skull can be closed in one operation instead of two. One patient in a feasibility study; no results yet.",
+   "pillar": "frontier",
+   "evidence": "Feasibility study, 1 patient",
+   "chapter": "THE FRONTIER",
+   "badge": "EARLY TRIAL",
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "BetaKit",
+     "url": "https://betakit.com/quebecs-encephalx-tests-adaptive-cranial-implant-in-first-human-patient/"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "Welcome to the Transhuman Daily, Tuesday edition."
+  },
+  {
+   "s": 6.56,
+   "t": "Here's what happened in transhumanism in the last 24 hours."
+  },
+  {
+   "s": 15.0,
+   "t": "Human speed. Anthropic's boss told 60 Minutes AI needs a speed limit, so people can keep track."
+  },
+  {
+   "s": 21.56,
+   "t": "The next day, OpenAI's Skydive started running Macs by voice, 10 times faster than before."
+  },
+  {
+   "s": 31.88,
+   "t": "An MIT mathematician checked all 41 proofs an Anthro pic researcher found with Claude: every one held up."
+  },
+  {
+   "s": 38.91,
+   "t": "Google's new Gemini agent can phone businesses and shop for you, and it's rolling out free in Australia."
+  },
+  {
+   "s": 45.94,
+   "t": "Doctors are being paid to train AI clones of themselves, so drug companies can quiz the clones instead."
+  },
+  {
+   "s": 52.97,
+   "t": "And from today, South Korea offers free, state-backed AI by app, phone, text, even TV."
+  },
+  {
+   "s": 60.0,
+   "t": "Longevity now."
+  },
+  {
+   "s": 60.97,
+   "t": "A keto diet quieted ageing-linked inflammation genes in the blood of 20 adults, and mice."
+  },
+  {
+   "s": 67.5,
+   "t": "In Sweden, people carrying an Alzheimer's risk gene who ate fewer carbs tended to decline more slowly."
+  },
+  {
+   "s": 75.0,
+   "t": "Stanford found two gut molecules that rise with age, and in mice they disrupted gene activity in brain cells."
+  },
+  {
+   "s": 82.5,
+   "t": "And in old and injured mice, a pill that boosts the cells' recycling system protected knee cartilage."
+  },
+  {
+   "s": 90.0,
+   "t": "Wellbeing now. In 89 adults, brighter, steadier daylight went with earlier nights and deeper sleep."
+  },
+  {
+   "s": 97.5,
+   "t": "And students who'd tried psychedelics did better on a mental flexibility test, though that's a link, not proof."
+  },
+  {
+   "s": 105.0,
+   "t": "Now, the catch."
+  },
+  {
+   "s": 105.99,
+   "t": "Cabaletta paused all its CAR-T trials for autoimmune disease after a patient died."
+  },
+  {
+   "s": 112.5,
+   "t": "And from space, MIT researchers spotted pollution from the turbines powering the biggest AI data centre."
+  },
+  {
+   "s": 121.88,
+   "t": "On the frontier, a coin-sized, 1-gram helicopter can lift over four times its own weight."
+  },
+  {
+   "s": 128.91,
+   "t": "A Shanghai start-up says its fusion reactor held plasma five and a half hours, beating Japan's old record."
+  },
+  {
+   "s": 135.94,
+   "t": "And in Quebec, a first patient got a skull implant that flexes as the brain swells."
+  },
+  {
+   "s": 142.97,
+   "t": "Proofs, agents, coin-sized copters: the future's speeding up, so take it in at human speed."
+  },
+  {
+   "s": 150.0,
+   "t": "Every day, the curve gets a little steeper."
+  },
+  {
+   "s": 153.75,
+   "t": "Check the board: the future is running early."
+  },
+  {
+   "s": 157.5,
+   "t": "That was 24 hours. Tomorrow will be faster."
+  },
+  {
+   "s": 165.0,
+   "t": "That's the Transhuman Daily for today."
+  },
+  {
+   "s": 168.75,
+   "t": "Stay curious. See you tomorrow."
+  },
+  {
+   "s": 172.5,
+   "t": "Want more? Meet us in North Sydney on January 29."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-15/The-Transhuman-Daily_2026-12-15.mp4",
+  "mb": 53.7,
+  "bytes": 53677221,
+  "seconds": 180.01
+ },
+ "links": {}
+}
