@@ -1,0 +1,424 @@
+{
+ "show": "Microsoft for Education Daily",
+ "name": "Microsoft for Education Daily",
+ "date": "2026-12-15",
+ "ep": 50,
+ "hook": "WITHIN REACH.",
+ "day": "Tuesday 15 December 2026",
+ "note": "FOR EDUCATION · TUESDAY 15 DECEMBER 2026",
+ "tldr": "A quantum computing centre for the University of New Mexico's researchers and students, live captions on Braille displays and sharper video on slow connections, plus the fine print for school IT.",
+ "chapters": [
+  "WITHIN REACH",
+  "THE CLASSROOM",
+  "CAMPUS BUILDERS",
+  "FROM THE LAB",
+  "THE FINE PRINT",
+  "AFTER HOURS"
+ ],
+ "window": "Window: the 24 hours to 10:48 AEDT, Tue 15 Dec 2026 (Monday 14 Dec in the US).",
+ "notes": [
+  "A thin day for education-specific news: this month's education posts (What's New in EDU, the Study and Learn lock, Minecraft Education at ten) were covered 9-14 Dec. Today's education lens: UNM's new quantum center, Braille captions for deafblind students and sharper video on slow connections.",
+  "Status: Braille captions and Assisted Setup are in Windows Insider Beta builds; the text, gaming and stabilisation video models are in an experimental Windows App SDK release; package firewall for Python is a public preview; Microsoft is still investigating the December update failures; the quantum center opens by May 2027 and its 100+ logical-qubit machine is a 2028 goal. Our examples are marked as examples.",
+  "Screenshots are the publishers' public pages as captured on 15 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "WITHIN REACH. 🎓\n\nThe last 24h at Microsoft for education:\n- Microsoft software for UNM's new quantum center\n- Live captions on Braille displays (Insiders)\n- Sharper video calls on slow connections\n- GitHub screens Python packages (preview)",
+  "alt": "A 3-minute motion-graphics showreel of Microsoft updates for education (15 Dec 2026): Microsoft software for the University of New Mexico's new quantum center, live captions on Braille displays in Windows Insider builds, streaming super resolution for video calls and whiteboards, GitHub package firewall for Python packages, npm's bypass-2FA token retirement, storage autogrow for Azure Database for PostgreSQL, Edge's new focus controls for embedded content, Microsoft research on AI refusal and the Fool's Gold defence, a December Windows update install issue, UEFI-only Insider builds, the Xbox PC app rewritten in Rust, Jennifer Hale's return in the Knights of the Old Republic remake and Windows' Assisted Setup, with captions, sources and article screenshots."
+ },
+ "ticker": [
+  "MICROSOFT IS THE SOFTWARE PROVIDER FOR THE NEW MEXICO QUANTUM APPLICATIONS CENTER, OPENING IN ALBUQUERQUE BY MAY 2027",
+  "THE QUANTUM NEW MEXICO INSTITUTE (UNM, SANDIA AND LOS ALAMOS) WILL CONNECT THE CENTER WITH UNIVERSITY RESEARCHERS AND STUDENTS",
+  "THE CENTER'S HARDWARE PARTNER WILL BE CHOSEN THROUGH AN OPEN REQUEST FOR PROPOSALS FROM UNM'S LOBO CATALYST",
+  "LIVE CAPTIONS ON BRAILLE: SWITCH YOUR BRAILLE DISPLAY BETWEEN NARRATOR AND CAPTIONS WITH NARRATOR KEY + CTRL + B",
+  "STREAMING SUPER RESOLUTION: THE FACE MODEL IS ABOUT 200 KB AND RUNS ON THE PC, WITH NO CLOUD",
+  "WINDOWS APP SDK 2.6.6 EXPERIMENTAL ADDS FACE, TEXT, GAMING AND STABILISATION VIDEO MODELS",
+  "GITHUB PACKAGE FIREWALL CAN SET A MINIMUM PACKAGE AGE BEFORE A PYTHON PACKAGE INSTALLS",
+  "NPM: DIRECT PUBLISHING WITH 2FA STAYS; STAGED PUBLISHING LETS A MAINTAINER APPROVE EACH RELEASE",
+  "EDGE CAN NOW PAUSE AUDIO IN A HIDDEN IFRAME WITHOUT LOSING ITS STATE",
+  "MICROSOFT RESEARCH PACKAGED THE WEIGHT-EDIT RECIPE AS A TOOLKIT, SPARBLITERATE, FOR DEFENSIVE RESEARCH",
+  "WINDOWS UPDATE ERROR CODE 0X800F081F: MICROSOFT IS INVESTIGATING, NO FIX YET",
+  "NO OPTIONAL WINDOWS PREVIEW UPDATE THIS DECEMBER; NORMAL MONTHLY SERVICING RESUMES IN JANUARY 2027",
+  "CHECK BIOS MODE IN SYSTEM INFORMATION (MSINFO32): 'LEGACY' MEANS NO NEW INSIDER BUILDS FROM JANUARY",
+  "MICROSOFT HAS RESTORED AZURE STORAGE AFTER AN OUTAGE THAT DISRUPTED FLIGHTS, SCHOOL SOFTWARE AND BUSINESS APPS",
+  "XBOX PC APP IN RUST: UP TO 60% FASTER TO LOAD AND UP TO 70% LESS MEMORY, XBOX SAYS",
+  "JUDAS, FROM BIOSHOCK CREATOR KEN LEVINE, COMES TO XBOX SERIES X|S IN 2027",
+  "HALO: CAMPAIGN EVOLVED'S FREE FIREFIGHT MODE ARRIVES 15 DECEMBER",
+  "ASSISTED SETUP IS OPTIONAL: SKIP IT TO GO STRAIGHT TO THE DESKTOP"
+ ],
+ "sources": [
+  "Office of the Governor of New Mexico",
+  "Quantum Computing Report",
+  "Windows Insider Blog",
+  "Microsoft Command Line",
+  "GitHub Changelog",
+  "Azure Updates",
+  "Microsoft Edge Blog",
+  "Microsoft Research Blog",
+  "Microsoft Support",
+  "BleepingComputer",
+  "The Verge",
+  "Xbox Wire"
+ ],
+ "scanned": 2097,
+ "stories": [
+  {
+   "id": "unm-quantum-center",
+   "title": "Microsoft will provide the software for the University of New Mexico's new quantum centre",
+   "summary": "Microsoft is the foundational software provider for the New Mexico Quantum Applications Center, a new UNM facility in Albuquerque due to open by May 2027 with a flagship user project and training workshops. The goal is a 50-logical-qubit system, then one that scales beyond 100 logical qubits by 2028; the hardware partner is still to be chosen.",
+   "for": "University researchers and students",
+   "status": "Opens by May 2027",
+   "edu": true,
+   "chapter": "WITHIN REACH",
+   "badge": null,
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "Office of the Governor of New Mexico",
+     "url": "https://www.governor.state.nm.us/newsroom/governor-microsoft-unm-announce-strategic-quantum-collaboration-2284/"
+    },
+    {
+     "outlet": "Quantum Computing Report",
+     "url": "https://quantumcomputingreport.com/microsoft-selected-as-quantum-software-provider-for-new-mexico-logical-qubit-initiative/"
+    }
+   ]
+  },
+  {
+   "id": "live-captions-braille",
+   "title": "Live Captions can now be read on Braille displays, in a Windows Insider build",
+   "summary": "In Windows 11 Insider Beta build 26320.10269, Live Captions can be read on a refreshable Braille display through Narrator, so people who are deafblind can follow meetings, classes and conversations more independently: read at their own pace, review earlier lines and jump back to the latest caption.",
+   "for": "Deafblind students and staff",
+   "status": "Windows Insiders (Beta Channel)",
+   "edu": false,
+   "chapter": "THE CLASSROOM",
+   "badge": null,
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "Windows Insider Blog",
+     "url": "https://blogs.windows.com/windows-insider/2026/12/14/announcing-new-builds-for-11-december-2026/"
+    }
+   ]
+  },
+  {
+   "id": "streaming-super-resolution",
+   "title": "Tiny on-device models sharpen video calls on slow connections",
+   "summary": "Microsoft's super-resolution models restore a low-resolution stream on the PC itself: the face model is in Teams on Qualcomm Copilot+ PCs, and in Teams' tests sending 540p and restoring it saved about 53% against 1080p. A text model that makes whiteboards on camera easier to read is in an experimental Windows App SDK release for developers.",
+   "for": "Students and teachers on slow home internet; app developers",
+   "status": "In Teams on Qualcomm Copilot+ PCs",
+   "edu": false,
+   "chapter": "THE CLASSROOM",
+   "badge": null,
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "Microsoft Command Line",
+     "url": "https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs/"
+    }
+   ]
+  },
+  {
+   "id": "github-package-firewall-python",
+   "title": "GitHub package firewall now checks Python packages",
+   "summary": "Package firewall now checks packages pulled from PyPI against your enterprise's policy before they install: block known malware and vulnerabilities above a severity you choose, or set a minimum package age. A public preview for GitHub Enterprise Cloud, free during the preview; useful, for example, for university research software teams.",
+   "for": "University dev and research software teams",
+   "status": "Public preview",
+   "edu": false,
+   "chapter": "CAMPUS BUILDERS",
+   "badge": null,
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "GitHub Changelog",
+     "url": "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/"
+    }
+   ]
+  },
+  {
+   "id": "npm-bypass-2fa-tokens",
+   "title": "npm plans to end direct publishing with tokens that bypass two-factor",
+   "summary": "npm is targeting 28 February 2027 to end direct publishing with granular access tokens that bypass 2FA, which will expire automatically. Switch to trusted publishing to keep publishing from CI, or use staged publishing, where a maintainer approves each release with 2FA.",
+   "for": "Student and university open-source maintainers",
+   "status": "Targeted for 28 February 2027",
+   "edu": false,
+   "chapter": "CAMPUS BUILDERS",
+   "badge": null,
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "GitHub Changelog",
+     "url": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/"
+    }
+   ]
+  },
+  {
+   "id": "postgresql-storage-autogrow",
+   "title": "Azure Database for PostgreSQL storage can now grow by itself on Premium SSD v2",
+   "summary": "Storage autogrow for Premium SSD v2 is generally available, so a database's storage grows with its data without manual resizing or interrupting the workload. Handy, for example, for campus apps and research databases.",
+   "for": "Campus database teams",
+   "status": "Generally available",
+   "edu": false,
+   "chapter": "CAMPUS BUILDERS",
+   "badge": null,
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "Azure Updates",
+     "url": "https://azure.microsoft.com/updates?id=580100"
+    }
+   ]
+  },
+  {
+   "id": "edge-focus-media-policies",
+   "title": "Edge lets web developers stop embedded widgets stealing keyboard focus",
+   "summary": "A new permission policy stops an embedded iframe taking keyboard focus unless the user is interacting with it, which helps people using a keyboard or screen reader; another pauses audio in hidden iframes without reloading them. Both work in Edge now, not yet in other browsers. Useful, for example, for course sites and learning portals.",
+   "for": "Campus web developers",
+   "status": "In Edge now",
+   "edu": false,
+   "chapter": "CAMPUS BUILDERS",
+   "badge": null,
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "Microsoft Edge Blog",
+     "url": "https://blogs.windows.com/msedgedev/2026/12/14/more-control-for-developers-over-focus-media-and-performance-in-complex-web-apps/"
+    }
+   ]
+  },
+  {
+   "id": "msr-refusal-fools-gold",
+   "title": "Microsoft research: tiny weight edits can strip an open model's refusals, but a deeper defence held",
+   "summary": "Microsoft researchers had an AI agent edit just 0.04-0.39% of an open model's weights, which removed its refusals. With the Fool's Gold training-based defence, 53-96% of useful-looking answers to harmful requests still carried a critical flaw, against 0-32% without it. The authors say it adds no new risk, since such tools are already public.",
+   "for": "University AI researchers",
+   "status": "Research",
+   "edu": false,
+   "chapter": "FROM THE LAB",
+   "badge": null,
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "Microsoft Research Blog",
+     "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/"
+    }
+   ]
+  },
+  {
+   "id": "december-update-install-failures",
+   "title": "December's Windows 11 update fails to install on some PCs",
+   "summary": "Microsoft is investigating reports that the December 2026 security update (KB5135566) and later updates fail to install on some Windows 11 24H2 and later PCs with error 0x800f081f, sometimes after reaching 99%, on devices that installed an update released on or after 28 October. No fix yet.",
+   "for": "School and university IT",
+   "status": "Known issue, under investigation",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": null,
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "Microsoft Support",
+     "url": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5135566-windows-11-24h2-25h2-26h2-security-update"
+    },
+    {
+     "outlet": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/"
+    }
+   ]
+  },
+  {
+   "id": "insider-builds-uefi-only",
+   "title": "Windows Insider builds will need UEFI firmware from January",
+   "summary": "From early January 2027, Windows Insider Preview builds support only UEFI firmware: devices on Legacy BIOS, including Hyper-V Generation 1 virtual machines, stop getting new builds. Released versions of Windows aren't affected; check BIOS Mode in System Information.",
+   "for": "IT teams testing Insider builds",
+   "status": "From early January 2027",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": null,
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "Windows Insider Blog",
+     "url": "https://blogs.windows.com/windows-insider/2026/12/14/announcing-new-builds-for-11-december-2026/"
+    }
+   ]
+  },
+  {
+   "id": "xbox-pc-app-rust",
+   "title": "Xbox is testing a PC app rewritten in Rust",
+   "summary": "A small team rewrote the Xbox PC app in Rust: it boots in under two seconds and uses up to 70% less memory, Xbox says. It's still being tested, and Xbox Insiders can try it from XBOX Labs.",
+   "for": "Students, after hours",
+   "status": "In testing for Xbox Insiders",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "The Verge",
+     "url": "https://www.theverge.com/games/1056093/xbox-is-testing-a-new-pc-app-that-boots-in-under-two-seconds"
+    }
+   ]
+  },
+  {
+   "id": "kotor-remake-jennifer-hale",
+   "title": "Jennifer Hale returns as Bastila Shan in the Knights of the Old Republic remake",
+   "summary": "Revealed at The Game Awards: Jennifer Hale reprises Bastila Shan in the upcoming Star Wars: Knights of the Old Republic remake, with members of the original cast returning as the Ebon Hawk's crew.",
+   "for": "Students, after hours",
+   "status": "Upcoming remake",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/14/star-wars-knights-of-the-old-republic-jennifer-hale-returns/"
+    }
+   ]
+  },
+  {
+   "id": "windows-assisted-setup",
+   "title": "Windows Insiders can try Assisted Setup for new PCs",
+   "summary": "An optional new finish to Windows setup guides you through installing apps, personalising the PC and getting up to date, or you can skip straight to the desktop. In the Windows Insider Beta Channel; handy, for example, for a PC unwrapped over the holidays.",
+   "for": "Students and families with a new PC",
+   "status": "Windows Insiders (Beta Channel)",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "Windows Insider Blog",
+     "url": "https://blogs.windows.com/windows-insider/2026/12/14/announcing-new-builds-for-11-december-2026/"
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "Welcome to the Microsoft for Education Daily, Tuesday edition."
+  },
+  {
+   "s": 6.56,
+   "t": "Let's catch you up on everything new from Microsoft."
+  },
+  {
+   "s": 15.0,
+   "t": "Within reach."
+  },
+  {
+   "s": 15.79,
+   "t": "The University of New Mexico's new quantum centre will run on Microsoft's software."
+  },
+  {
+   "s": 21.56,
+   "t": "It opens by next May, with training workshops, and aims for over 100 logical qubits."
+  },
+  {
+   "s": 31.88,
+   "t": "In class, a new Windows Insider build sends live captions to a Braille display, for deafblind students."
+  },
+  {
+   "s": 38.91,
+   "t": "Students read at their own pace, review earlier lines, and jump back to the latest caption."
+  },
+  {
+   "s": 45.94,
+   "t": "Slow home internet?"
+  },
+  {
+   "s": 47.34,
+   "t": "Teams on Qualcomm Copilot+ PCs sharpens faces on the device itself."
+  },
+  {
+   "s": 52.97,
+   "t": "And in an experimental release for developers, another model makes whiteboards on camera easier to read."
+  },
+  {
+   "s": 60.0,
+   "t": "University dev teams on GitHub Enterprise Cloud can now screen Python packages before they install, in preview."
+  },
+  {
+   "s": 67.5,
+   "t": "Publishing to npm?"
+  },
+  {
+   "s": 68.72,
+   "t": "Tokens that skip two-factor are set to lose direct publishing on February 28."
+  },
+  {
+   "s": 75.0,
+   "t": "Campus databases on Azure Postgres can now grow their own storage, without interrupting your apps."
+  },
+  {
+   "s": 82.5,
+   "t": "Building a course site?"
+  },
+  {
+   "s": 83.89,
+   "t": "Edge can now stop embedded widgets stealing focus from keyboard users."
+  },
+  {
+   "s": 90.0,
+   "t": "From the lab, Microsoft researchers showed tiny weight edits can strip an open AI model's refusals."
+  },
+  {
+   "s": 97.5,
+   "t": "But a defence called Fool's Gold held: most answe rs to harmful requests still hid a critical flaw."
+  },
+  {
+   "s": 105.0,
+   "t": "The fine print? December's Windows 11 update fails to install on some PCs, sometimes at 99%."
+  },
+  {
+   "s": 112.97,
+   "t": "And from January, Windows Insider builds won't start on legacy BIOS PCs."
+  },
+  {
+   "s": 117.34,
+   "t": "Released Windows isn't affected."
+  },
+  {
+   "s": 121.88,
+   "t": "After hours, Xbox's PC app, rewritten in Rust, boots in under two seconds in testing."
+  },
+  {
+   "s": 128.91,
+   "t": "Star Wars fans, Jennifer Hale is back as Bastila Shan in the Knights of the Old Republic remake."
+  },
+  {
+   "s": 135.94,
+   "t": "Got a new PC? Insiders can try Assisted Setup, which walks you through apps, personalising and updates."
+  },
+  {
+   "s": 142.97,
+   "t": "Quantum for students, captions in Braille, clearer calls on slow Wi-Fi. It's all within reach."
+  },
+  {
+   "s": 150.0,
+   "t": "Every day, the changelog gets a little longer."
+  },
+  {
+   "s": 153.75,
+   "t": "Check the board: shipped today, and more on the way."
+  },
+  {
+   "s": 157.5,
+   "t": "All of that, in one day. And it keeps on shipping."
+  },
+  {
+   "s": 165.0,
+   "t": "That's the Microsoft for Education Daily for today."
+  },
+  {
+   "s": 168.75,
+   "t": "Go build something. See you tomorrow."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-15/Microsoft-for-Education-Daily_2026-12-15.mp4",
+  "mb": 57.6,
+  "bytes": 57633623,
+  "seconds": 180.01
+ },
+ "links": {}
+}
