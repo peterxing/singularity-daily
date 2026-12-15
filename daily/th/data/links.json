@@ -1,8 +1,50 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-15T00:16:53+00:00",
- "episodes": 38,
+ "updated": "2026-12-15T23:40:04+00:00",
+ "episodes": 39,
  "links": [
+  {
+   "fid": "2027-2",
+   "key": "041b303e2d",
+   "relation": "early",
+   "note": "Anthropic reports teams of AI agents now do much of its work, with people still directing them: its own data, from one lab.",
+   "ep": 45,
+   "on": "2026-12-16",
+   "date": "2026-12-15",
+   "story": "anthropic-agents",
+   "title": "Anthropic's AI agents now outnumber its staff about eight to one",
+   "pillar": "intelligence",
+   "outlet": "Anthropic",
+   "url": "https://www.anthropic.com/institute/scaling-agents"
+  },
+  {
+   "fid": "2037-0",
+   "key": "7413d2bddc",
+   "relation": "early",
+   "note": "Gemini agents doubled AlphaFold 3's near-exact predictions on 15 hard protein targets, from 5 to 10: a company-measured gain, far short of 10x progress.",
+   "ep": 45,
+   "on": "2026-12-16",
+   "date": "2026-12-15",
+   "story": "gemini-alphafold",
+   "title": "Google says Gemini agents doubled AlphaFold's near-exact predictions on hard proteins",
+   "pillar": "intelligence",
+   "outlet": "Google DeepMind",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+  },
+  {
+   "fid": "2035-7",
+   "key": "ca504892b2",
+   "relation": "early",
+   "note": "Science Corp's implant would read movement signals and release dopamine on cue; so far it's in mice, with human tests of the cells planned for 2028.",
+   "ep": 45,
+   "on": "2026-12-16",
+   "date": "2026-12-15",
+   "story": "science-corp-implant",
+   "title": "Science Corp is building a 'living' brain implant for Parkinson's",
+   "pillar": "intelligence",
+   "outlet": "WIRED",
+   "url": "https://www.wired.com/story/science-corp-living-brain-implant/"
+  },
   {
    "fid": "2037-0",
    "key": "7413d2bddc",

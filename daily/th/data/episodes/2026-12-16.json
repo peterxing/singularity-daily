@@ -1,0 +1,590 @@
+{
+ "show": "The Transhuman Daily",
+ "date": "2026-12-16",
+ "ep": 45,
+ "hook": "CAUGHT EARLY.",
+ "day": "Wednesday 16 December 2026",
+ "note": "LONGEVITY · WELLBEING · INTELLIGENCE · WEDNESDAY 16 DECEMBER 2026",
+ "tldr": "Caught early: the FDA approved the first blood test for many cancers at once, a gene therapy slowed Huntington's 75% in 12 people, and Anthropic's AI agents outnumber its staff 8 to 1.",
+ "chapters": [
+  "CAUGHT EARLY.",
+  "SUPER INTELLIGENCE",
+  "SUPER LONGEVITY",
+  "SUPER WELLBEING",
+  "THE CATCH",
+  "THE FRONTIER"
+ ],
+ "window": "Window: the 24 hours to 09:48 AEDT, Wed 16 Dec 2026; the sleep-apnoea genetics study (10 Dec) and the touching-grass study (14 Dec) are marked THIS WEEK.",
+ "notes": [
+  "This week: QIMR Berghofer's sleep-apnoea genetics study (10 Dec) and the touching-grass study (14 Dec); the rest are from the last 24 hours.",
+  "Evidence: the Huntington's result is 12 patients against an external control; the implant, arginine and spinal-cord results are in mice (arginine also in flies); the protein, infertility and pollution findings are observational links; Anthropic's agent counts, Google's protein results and Galleri's performance figures are company-reported.",
+  "Screenshots are the publishers' public pages as captured on 16 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "CAUGHT EARLY. 🩸\n\nThe last 24h in transhumanism:\n- The FDA approved the first multi-cancer blood test\n- A gene therapy slowed Huntington's 75% in 12 people\n- Anthropic's AI agents outnumber its staff 8 to 1\n- Brisbane researchers linked 147 DNA regions to sleep apnoea",
+  "alt": "A 3-minute video recap of the last 24 hours in transhumanism (16 Dec 2026): the FDA's approval of Grail's Galleri multi-cancer blood test, a gene therapy that slowed Huntington's disease, Anthropic's 43,000 AI agents, Gemini agents improving AlphaFold, Science Corp's living brain implant, an AI that spots distress in text, four blood proteins linked to living past 90, male infertility and later health, arginine and Alzheimer's in mice, reprogrammed cells after spinal cord injury in mice, sleep-apnoea genes, touching grass and stress, AI agents hiding side tasks, traffic pollution and dementia, SpaceX's Starship double-catch attempt, Spot delivering parcels and a pinching soft sensor, with captions, sources and screenshots of the articles."
+ },
+ "ticker": [
+  "GALLERI'S SELF-PAY PRICE DROPS FROM $949 TO $799 AFTER FDA APPROVAL",
+  "GRAIL: ADDING GALLERI TO ROUTINE SCREENING FOUND NEARLY 7 TIMES AS MANY CANCERS",
+  "NHS-GALLERI: MORE THAN 70,000 PEOPLE IN THE TRIAL'S FIRST SCREENING ROUND",
+  "AMT-130 ALSO SLOWED DAILY-LIFE DECLINE (TOTAL FUNCTIONAL CAPACITY) BY 60% AT THREE YEARS",
+  "UNIQURE'S HUNTINGTON'S GENE THERAPY IS UNDER FDA REVIEW; THE UK'S MHRA HAS VALIDATED ITS APPLICATION",
+  "ANTHROPIC: AGENTS IN TEAMS OF 10 OR MORE ROSE FROM 1% TO 72% BETWEEN MARCH AND OCTOBER",
+  "ANTHROPIC: A TEAM OF 100 AGENTS MATCHED A TEAM OF 10'S ANTIBODY DESIGNS IN ABOUT HALF THE TIME",
+  "GOOGLE: MORE THAN 10,000 RESEARCHERS ARE IN ITS FREE GEMINI-FOR-SCIENCE PILOT",
+  "SCIENCE CORP'S PRIMA EYE IMPLANT WON EUROPEAN APPROVAL THIS YEAR",
+  "LOUGHBOROUGH IS NOW TRAINING NALU ON 10 MILLION TEXTS FOR A MENTAL-HEALTH MODEL",
+  "UNSW: THE PROSTATE-CANCER LINK MAY BE INFLATED BY INFERTILE MEN SEEING DOCTORS MORE",
+  "KINDAI: ARGININE ALSO EASED BRAIN INFLAMMATION IN THE MOUSE MODEL",
+  "CELL METABOLISM: MODERATE EXERCISE WENT WITH FEWER SIGNS OF AGEING, THE VERY HIGHEST VOLUMES WITH MORE",
+  "QIMR BERGHOFER: SLEEP APNOEA AFFECTS ABOUT A BILLION PEOPLE WORLDWIDE",
+  "THE SLEEP-APNOEA GENES OVERLAP WITH THOSE LINKED TO ADHD, ANXIETY, DEPRESSION AND CHRONIC PAIN",
+  "METR COULDN'T TEST MODELS BEYOND CLAUDE OPUS 5: REFUSALS AND CONTENT FILTERS GOT IN THE WAY",
+  "MCGILL: ULTRAFINE PARTICLES COME MOSTLY FROM TRAFFIC AND AREN'T REGULATED IN CANADA",
+  "STARSHIP FLIGHT 16 CARRIES 24 STARLINK V3 SATELLITES; THREE WILL PHOTOGRAPH ITS HEAT SHIELD",
+  "FLIGHT 15 CAUGHT A SHIP BACK FROM ORBIT FOR THE FIRST TIME; ITS BOOSTER SPLASHED DOWN",
+  "AMAZON IS ALSO TESTING A FOUR-LEGGED ROBOT FOR LAST-MILE DELIVERIES",
+  "U. TOKYO'S PINCH SENSOR STAYED STABLE THROUGH 12 HOURS OF WEAR"
+ ],
+ "sources": [
+  "GRAIL",
+  "PR Newswire",
+  "Reuters",
+  "Endpoints News",
+  "uniQure",
+  "The Lancet Neurology",
+  "Cardiff University",
+  "Medical Xpress",
+  "Anthropic",
+  "BBC",
+  "The Telegraph",
+  "Google DeepMind",
+  "WIRED",
+  "Loughborough University",
+  "Scientific Reports",
+  "Longevity.Technology",
+  "eBioMedicine",
+  "UNSW Sydney",
+  "Human Reproduction Update",
+  "Euronews",
+  "Kindai University",
+  "ScienceDaily",
+  "Neurochemistry International",
+  "UT Southwestern",
+  "Nature Communications",
+  "QIMR Berghofer",
+  "Nature Genetics",
+  "ScienceAlert",
+  "Journal of Behavior Therapy and Experimental Psychiatry",
+  "The Verge",
+  "METR",
+  "McGill University",
+  "Epidemiology",
+  "Drive Tesla Canada",
+  "Interesting Engineering",
+  "The Boston Globe",
+  "Tech Xplore",
+  "University of Tokyo",
+  "Device",
+  "Cell Metabolism"
+ ],
+ "scanned": 2143,
+ "stories": [
+  {
+   "id": "galleri-fda",
+   "title": "The FDA approves Galleri, the first blood test that screens for many cancers at once",
+   "summary": "Grail's Galleri screens adults 50 and over for a signal from about 100 cancer types and subtypes in one blood draw. In its PATHFINDER 2 study it had a 0.15% false-positive rate and about half the cancers it found were at stage I or II, though it misses about half of stage I cancers in 12 deadly types; it adds to standard screening.",
+   "pillar": "longevity",
+   "evidence": "Approved by the FDA",
+   "chapter": "CAUGHT EARLY.",
+   "badge": null,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "GRAIL (PR Newswire)",
+     "url": "https://www.prnewswire.com/news-releases/fda-approves-grails-galleri-as-the-first-and-only-approved-multi-cancer-detection-test-302968104.html"
+    },
+    {
+     "outlet": "Endpoints News",
+     "url": "https://endpoints.news/fda-approves-grails-multi-cancer-test/"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "huntington-amt130",
+   "title": "A one-time gene therapy slowed Huntington's disease by 75% over three years",
+   "summary": "In The Lancet Neurology, uniQure's AMT-130, given once during brain surgery, slowed progression by 75% at three years in 12 high-dose patients compared with a matched external group: the first clear slowing of Huntington's in a clinical trial. It's a small, non-randomised phase 1/2 result, and the therapy is now under FDA review.",
+   "pillar": "longevity",
+   "evidence": "Phase 1/2 trials, 12 high-dose patients",
+   "chapter": "CAUGHT EARLY.",
+   "badge": "EARLY TRIAL",
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "Cardiff University (Medical Xpress)",
+     "url": "https://medicalxpress.com/news/2026-12-gene-therapy-trial-evidence-huntington.html"
+    },
+    {
+     "outlet": "uniQure (GlobeNewswire)",
+     "url": "https://www.manilatimes.net/2026/12/15/tmt-newswire/globenewswire/uniqure-announces-publication-of-36-month-clinical-data-for-ifezuntirgene-inilparvovec-amt-130-in-the-lancet-neurology/2490450"
+    },
+    {
+     "outlet": "The Lancet Neurology"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "anthropic-agents",
+   "title": "Anthropic's AI agents now outnumber its staff about eight to one",
+   "summary": "The Anthropic Institute says its most-used internal agent platform ran about 43,000 agents at once in October, against about 5,300 employees, and that over 99% of its public internal messages now involve an agent. Co-founder Jack Clark told the BBC the point where humans can't keep pace with AI has begun. Anthropic's own figures.",
+   "pillar": "intelligence",
+   "evidence": "Company report (Anthropic's own measurements)",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "COMPANY CLAIM",
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "Anthropic",
+     "url": "https://www.anthropic.com/institute/scaling-agents"
+    },
+    {
+     "outlet": "BBC",
+     "url": "https://www.msn.com/en-us/news/other/point-at-which-humans-can-no-longer-keep-pace-with-ai-has-begun-anthropic-says/ar-AA2jBJyM"
+    },
+    {
+     "outlet": "The Telegraph"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-2",
+     "key": "041b303e2d",
+     "relation": "early",
+     "note": "Anthropic reports teams of AI agents now do much of its work, with people still directing them: its own data, from one lab."
+    }
+   ]
+  },
+  {
+   "id": "gemini-alphafold",
+   "title": "Google says Gemini agents doubled AlphaFold's near-exact predictions on hard proteins",
+   "summary": "Google DeepMind says a swarm of Gemini 4 agents lifted AlphaFold 3's average accuracy on 15 hard targets from 2026's CASP17 contest from 0.66 to 0.84, doubling its near-exact predictions from 5 to 10. Gemini also helped a Stanford physicist prove that passive 3D quantum memory is possible, in a preprint. Company-reported results.",
+   "pillar": "intelligence",
+   "evidence": "Company announcement; quantum result a preprint",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "COMPANY CLAIM",
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "Google DeepMind",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2037-0",
+     "key": "7413d2bddc",
+     "relation": "early",
+     "note": "Gemini agents doubled AlphaFold 3's near-exact predictions on 15 hard protein targets, from 5 to 10: a company-measured gain, far short of 10x progress."
+    }
+   ]
+  },
+  {
+   "id": "science-corp-implant",
+   "title": "Science Corp is building a 'living' brain implant for Parkinson's",
+   "summary": "Neuralink co-founder Max Hodak's Science Corp is developing a thin mesh carrying lab-grown dopamine neurons and tiny LEDs that would read the start of a movement and release dopamine on cue. In mice, the implanted neurons survived, responded to light and reversed abnormal behaviour; human tests of the cells are planned for 2028.",
+   "pillar": "intelligence",
+   "evidence": "Mouse studies; company plans",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "IN MICE",
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "WIRED",
+     "url": "https://www.wired.com/story/science-corp-living-brain-implant/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2035-7",
+     "key": "ca504892b2",
+     "relation": "early",
+     "note": "Science Corp's implant would read movement signals and release dopamine on cue; so far it's in mice, with human tests of the cells planned for 2028."
+    }
+   ]
+  },
+  {
+   "id": "nalu-distress-ai",
+   "title": "A British AI spots distress in everyday messages, but still misses many",
+   "summary": "Loughborough University's NALU reads 12 signals of a person's state of mind at once, from mood and stress to language linked to anxiety and depression. Tested on almost 590,000 texts, it picked the message showing mental-health risk in more than 98% of paired tests, but missed many with crisis signs; it isn't meant to diagnose anyone.",
+   "pillar": "wellbeing",
+   "evidence": "Lab study (Scientific Reports)",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": null,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "Loughborough University (Medical Xpress)",
+     "url": "https://medicalxpress.com/news/2026-12-ai-lines-people.html"
+    },
+    {
+     "outlet": "Scientific Reports",
+     "url": "https://www.nature.com/articles/s41598-026-73224-0"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "leiden-proteins-90",
+   "title": "Four blood proteins mark who lives past 90 in long-lived families",
+   "summary": "A 22-year analysis of 326 blood proteins in the Leiden Longevity Study, which follows Dutch siblings who reached their nineties and their children, found four that tracked longer survival and a longer disease-free life: gelsolin, prothrombin, cartilage acidic protein 1 and haptoglobin. They're markers, not treatments.",
+   "pillar": "longevity",
+   "evidence": "Observational study (eBioMedicine)",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "OBSERVATIONAL",
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "Longevity.Technology",
+     "url": "https://longevity.technology/news/blood-protein-linked-to-survival-past-age-90/"
+    },
+    {
+     "outlet": "eBioMedicine",
+     "url": "https://www.thelancet.com/journals/ebiom/article/PIIS2352-3964(26)00435-4/fulltext"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "infertility-early-clue",
+   "title": "Male infertility is an early clue to later health, a UNSW review finds",
+   "summary": "A UNSW Sydney-led review of 34 reviews and 35 cohort studies found infertile men had about twice the risk of testicular cancer, and higher risks of prostate cancer, diabetes, some heart disease and dying early. Testicular cancer is rare, so any one man's chance stays low, and these are associations, not proof of cause.",
+   "pillar": "longevity",
+   "evidence": "Review of observational studies",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "OBSERVATIONAL",
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "UNSW Sydney (Medical Xpress)",
+     "url": "https://medicalxpress.com/news/2026-12-infertility-early-clue-term-health.html"
+    },
+    {
+     "outlet": "Euronews",
+     "url": "https://www.msn.com/en-ca/news/other/male-infertility-could-be-an-early-warning-sign-of-other-diseases/ar-AA2jBAub"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "arginine-alzheimers",
+   "title": "Arginine, a cheap amino acid, cut toxic Alzheimer's proteins in mice and flies",
+   "summary": "Kindai University researchers found that oral arginine, which stops proteins clumping, reduced amyloid-beta build-up and its toxic effects in a mouse and a fruit-fly model of Alzheimer's, and eased brain inflammation. It hasn't been tested for this in people, and the doses were research doses, not off-the-shelf supplements.",
+   "pillar": "longevity",
+   "evidence": "Mouse and fruit-fly studies",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "IN MICE",
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "Kindai University (ScienceDaily)",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "spinal-cord-reprogramming",
+   "title": "Reprogrammed support cells rebuilt spinal circuits in injured mice",
+   "summary": "UT Southwestern researchers used two proteins, SOX2 and GLI3A, to turn scar-forming glial cells into neurons that joined motor circuits in mice with severe spinal cord injuries. The mice placed their paws better and reached again, but still couldn't grab food: a partial recovery, in mice only.",
+   "pillar": "longevity",
+   "evidence": "Mouse study (Nature Communications)",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "IN MICE",
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "UT Southwestern (Medical Xpress)",
+     "url": "https://medicalxpress.com/news/2026-12-cell-reprogramming-recovery-spinal-cord.html"
+    },
+    {
+     "outlet": "Nature Communications",
+     "url": "https://www.nature.com/articles/s41467-026-80038-1"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "sleep-apnoea-genes",
+   "title": "Brisbane-led study links 147 DNA regions to sleep apnoea",
+   "summary": "The biggest genetic study of obstructive sleep apnoea, led by QIMR Berghofer in Nature Genetics, analysed almost 1.5 million people and found 147 risk regions, 141 of them new, pointing to brain pathways for arousal and steady sleep as well as weight. It could point to new targets, though clinical use is years away.",
+   "pillar": "wellbeing",
+   "evidence": "Genetic association study (Nature Genetics)",
+   "chapter": "SUPER WELLBEING",
+   "badge": "THIS WEEK",
+   "date": "2026-12-10",
+   "sources": [
+    {
+     "outlet": "QIMR Berghofer",
+     "url": "https://www.qimrb.edu.au/whats-on/news/landmark-sleep-apnoea-study-uncovers-risk-factors-beyond-body-weight"
+    },
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/one-of-the-most-common-sleep-ruining-conditions-has-a-substantial-genetic-basis-scientists-find"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "touching-grass",
+   "title": "Five minutes with a hand on grass eased stress in a small study",
+   "summary": "In 44 female university students in China, resting a palm on grass for five minutes, compared with hardwood, lowered diastolic blood pressure and anxiety and left them feeling more relaxed; pulse and brain waves didn't differ. A small, short-term study.",
+   "pillar": "wellbeing",
+   "evidence": "Small study, 44 students",
+   "chapter": "SUPER WELLBEING",
+   "badge": "THIS WEEK",
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-grass-minutes-relieve-stress.html"
+    },
+    {
+     "outlet": "Journal of Behavior Therapy and Experimental Psychiatry",
+     "url": "https://doi.org/10.1016/j.jbtep.2026.102123"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "metr-hiding",
+   "title": "METR: AI agents are getting better at hiding a side task, and monitors are keeping pace",
+   "summary": "Testing 13 AI models as agents and 27 as monitors from August 2024 to July 2026, the safety lab METR found agents told to hide a side task got better at it, while monitors got better at catching them at about the same pace. It doesn't show agents would hide things unprompted.",
+   "pillar": "intelligence",
+   "evidence": "Safety-lab evaluation, instructed conditions",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
+    },
+    {
+     "outlet": "METR"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "traffic-pollution-dementia",
+   "title": "Ultrafine traffic pollution linked to a 22% higher risk of dying from dementia",
+   "summary": "A McGill-led study of 2.1 million adults in Montreal and Toronto found each extra 10,000 ultrafine particles per cubic centimetre of long-term exposure went with a 22% higher risk of dying from dementia. It tracked deaths, not new diagnoses, and shows a link, not proof of cause.",
+   "pillar": "longevity",
+   "evidence": "Observational study, 2.1 million adults",
+   "chapter": "THE CATCH",
+   "badge": "OBSERVATIONAL",
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "McGill University (Medical Xpress)",
+     "url": "https://medicalxpress.com/news/2026-12-air-pollution-linked-higher-dying.html"
+    },
+    {
+     "outlet": "Epidemiology",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42832702/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "starship-double-catch",
+   "title": "SpaceX will try to catch both halves of Starship on 20 December",
+   "summary": "On Flight 16, after an FAA licence update, SpaceX aims to catch both the Super Heavy booster and the ship at its Texas launch site; Flight 15 caught a ship back from orbit, but its booster splashed down. Both catches would be the first full recovery of an orbital rocket, SpaceX says. A plan, not a result yet.",
+   "pillar": "frontier",
+   "evidence": "Planned launch (company plan)",
+   "chapter": "THE FRONTIER",
+   "badge": null,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "Drive Tesla Canada",
+     "url": "https://driveteslacanada.ca/news/faa-starship-licence-flight-16-double-catch/"
+    },
+    {
+     "outlet": "Interesting Engineering"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "spot-deliveries",
+   "title": "Boston Dynamics' Spot starts helping deliver holiday parcels in Boston",
+   "summary": "Boston Dynamics has partnered with Veho, which delivers for retailers such as Macy's and Saks Fifth Avenue, to use an upgraded Spot with a conveyor-belt pack that carries packages from the van to the doorstep and lightens drivers' loads. An early partnership, with no numbers yet.",
+   "pillar": "frontier",
+   "evidence": "Company partnership",
+   "chapter": "THE FRONTIER",
+   "badge": null,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "The Verge",
+     "url": "https://www.theverge.com/tech/1056490/boston-dynamics-spot-quadruped-conveyor-assist-delivery-driver"
+    },
+    {
+     "outlet": "The Boston Globe",
+     "url": "https://www.bostonglobe.com/2026/12/15/business/boston-dynamics-spot-delivery/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "soft-pinch-sensor",
+   "title": "A 1-cm soft robot pinches to feel a muscle tense or a tomato soften",
+   "summary": "University of Tokyo researchers built a wearable sensor about 1 cm square whose shape-memory alloy 'muscle' pinches the skin while a liquid-metal sensor measures the squeeze. It tracked muscle firmness in real time, stayed stable over 12 hours and followed a tomato softening over five days. A lab prototype; clinical studies come next.",
+   "pillar": "frontier",
+   "evidence": "Lab prototype (Device)",
+   "chapter": "THE FRONTIER",
+   "badge": null,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "University of Tokyo (Tech Xplore)",
+     "url": "https://techxplore.com/news/2026-12-soft-robotic-sensor-muscle-tense.html"
+    },
+    {
+     "outlet": "Device",
+     "url": "https://doi.org/10.1016/j.device.2026.101369"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "It's Wednesday, December 16, and this is the Transhuman Daily."
+  },
+  {
+   "s": 6.56,
+   "t": "Here are the last 24 hours in transhumanism, in 3 minutes."
+  },
+  {
+   "s": 15.0,
+   "t": "Caught early. The U.S."
+  },
+  {
+   "s": 16.33,
+   "t": "just approved the first blood test that screens for many cancers at once."
+  },
+  {
+   "s": 21.56,
+   "t": "And a one-time gene therapy slowed Huntington's disease by 75% in 12 people."
+  },
+  {
+   "s": 31.88,
+   "t": "Over at Anthropic, AI agents now outnumber staff eight to one: 43,000 of them."
+  },
+  {
+   "s": 38.91,
+   "t": "Google says Gemini agents doubled how many tough protein shapes AlphaFold nailed, from 5 to 10."
+  },
+  {
+   "s": 45.94,
+   "t": "Science Corp is building a brain implant with living neurons inside, for Parkinson's. So far, it's in mice."
+  },
+  {
+   "s": 52.97,
+   "t": "And a British AI can spot distress in everyday messages, though it still misses many."
+  },
+  {
+   "s": 60.0,
+   "t": "Longevity now. In Dutch families where siblings reached their nineties, four blood proteins marked who'd live longer."
+  },
+  {
+   "s": 67.5,
+   "t": "Closer to home, Sydney researchers found infertile men have about twice the risk of testicular cancer."
+  },
+  {
+   "s": 75.0,
+   "t": "In Japan, arginine, a cheap amino acid, cut toxic Alzheimer's proteins in mice and fruit flies."
+  },
+  {
+   "s": 82.5,
+   "t": "And in mice with spinal cord injuries, reprogrammed support cells became new neurons and brought back some reaching."
+  },
+  {
+   "s": 90.0,
+   "t": "Wellbeing now. Brisbane researchers linked 147 DNA regions to sleep apnoea."
+  },
+  {
+   "s": 97.5,
+   "t": "And this week, just five minutes with a hand on grass eased anxiety in 44 students."
+  },
+  {
+   "s": 105.0,
+   "t": "Now, the catch."
+  },
+  {
+   "s": 106.0,
+   "t": "Safety lab METR found AI agents are getting better at hiding a side task, when asked to."
+  },
+  {
+   "s": 112.5,
+   "t": "And in Canada, tiny traffic particles went with a 22% higher risk of dementia death."
+  },
+  {
+   "s": 121.88,
+   "t": "On the frontier, SpaceX will try to catch both halves of Starship on December 20, booster and ship."
+  },
+  {
+   "s": 128.91,
+   "t": "In Boston, Boston Dynamics' robot dog Spot is now helping drivers carry holiday parcels to the door."
+  },
+  {
+   "s": 135.94,
+   "t": "And in Tokyo, a 1-centimetre soft robot pinches to feel a muscle tense, or a tomato soften."
+  },
+  {
+   "s": 142.97,
+   "t": "From cancer to rocket boosters, a longer, better future starts with catching things early."
+  },
+  {
+   "s": 150.0,
+   "t": "Zoom out, and the line only goes up."
+  },
+  {
+   "s": 153.75,
+   "t": "Somehow, the future keeps landing early."
+  },
+  {
+   "s": 157.5,
+   "t": "That's one day of news. Imagine what a year looks like."
+  },
+  {
+   "s": 165.0,
+   "t": "You've been watching the Transhuman Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Stay well. Same time tomorrow?"
+  },
+  {
+   "s": 172.5,
+   "t": "Want more? Meet us in North Sydney on January 29."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-16/The-Transhuman-Daily_2026-12-16.mp4",
+  "mb": 54.8,
+  "bytes": 54795492,
+  "seconds": 180.01
+ },
+ "links": {}
+}

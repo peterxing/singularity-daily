@@ -1,13 +1,48 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-15T00:16:53+00:00",
- "latest": "2026-12-15",
+ "updated": "2026-12-15T23:40:04+00:00",
+ "latest": "2026-12-16",
  "site": "https://peterxing.com/",
  "section": "https://peterxing.com/#/transhuman",
  "share": "https://peterxing.com/daily/transhuman",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2026-12-16",
+   "ep": 45,
+   "hook": "CAUGHT EARLY.",
+   "day": "Wednesday 16 December 2026",
+   "tldr": "Caught early: the FDA approved the first blood test for many cancers at once, a gene therapy slowed Huntington's 75% in 12 people, and Anthropic's AI agents outnumber its staff 8 to 1.",
+   "stories": 17,
+   "forecasts": 3,
+   "links": {
+    "supports": 0,
+    "early": 3,
+    "challenges": 0
+   },
+   "pillars": {
+    "longevity": 7,
+    "wellbeing": 3,
+    "intelligence": 4,
+    "frontier": 3
+   },
+   "titles": [
+    "The FDA approves Galleri, the first blood test that screens for many cancers at once",
+    "A one-time gene therapy slowed Huntington's disease by 75% over three years",
+    "Anthropic's AI agents now outnumber its staff about eight to one"
+   ],
+   "cover": "daily/th/media/2026-12-16/cover.webp",
+   "thumb": "daily/th/media/2026-12-16/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/th/media/2026-12-16/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-16/The-Transhuman-Daily_2026-12-16.mp4",
+    "mb": 54.8,
+    "bytes": 54795492,
+    "seconds": 180.01
+   }
+  },
   {
    "date": "2026-12-15",
    "ep": 44,
@@ -105,7 +140,7 @@
    "cover": "daily/th/media/2026-12-13/cover.webp",
    "thumb": "daily/th/media/2026-12-13/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/th/media/2026-12-13/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-13/The-Transhuman-Daily_2026-12-13.mp4",
     "mb": 57.8,
