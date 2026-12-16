@@ -1,0 +1,584 @@
+{
+ "show": "The Transhuman Daily",
+ "date": "2026-12-17",
+ "ep": 46,
+ "hook": "NEVER TOO LATE.",
+ "day": "Thursday 17 December 2026",
+ "note": "LONGEVITY · WELLBEING · INTELLIGENCE · THURSDAY 17 DECEMBER 2026",
+ "tldr": "Never too late: a drug made ageing bones act young again in old mice, switching an autism-linked gene back on helped adult mice, and an epilepsy pill beat placebo for depression in a big trial.",
+ "chapters": [
+  "NEVER TOO LATE.",
+  "SUPER INTELLIGENCE",
+  "SUPER LONGEVITY",
+  "SUPER WELLBEING",
+  "THE CATCH",
+  "THE FRONTIER"
+ ],
+ "window": "Window: the 24 hours to 09:57 AEDT, Thu 17 Dec 2026; OpenAI's Beal claim (posted 14 Dec) and the Sydney gallium study (14 Dec) are marked THIS WEEK.",
+ "notes": [
+  "This week: OpenAI's Beal's-conjecture claim (posted 14 Dec) and the University of Sydney gallium study (first reported 14 Dec); the osteoarthritis and Shank2 papers appeared online 9 and 13 Dec and were reported on 16 Dec.",
+  "Evidence: the bone, Shank2 and osteoarthritis results are in mice; the brain-network, brain-age, childhood, teen-AI and psychedelic-trial findings are observational or survey links; Xenon's and Alkermes' results are company-reported topline data; Google's and OpenAI's are company claims; the plane-to-atom result is a preprint.",
+  "Screenshots are the publishers' public pages as captured on 17 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "NEVER TOO LATE. 🦴\n\nThe last 24h in transhumanism:\n- A drug made old mice's bones act young again\n- Google's Gemini Live Duplex listens and talks at once\n- An epilepsy pill beat placebo for depression in Phase 3\n- A humanoid plays ping-pong outdoors with just its own cameras",
+  "alt": "A 3-minute video recap of the last 24 hours in transhumanism (17 Dec 2026): a drug that made ageing bones act young in old mice, an autism-linked gene switched back on in adult mice, Google's Gemini Live Duplex and Gemini Titanium, OpenAI's claimed proof of Beal's conjecture, a 25,000-neuron mouse brain map, an osteoarthritis pill in mice, brain networks and resilience to Alzheimer's, depression and brain age, childhood growth and ageing, Xenon's depression trial, Alkermes' daytime-sleepiness drug, teens and homework AI apps, who signs up for psychedelic trials, a ping-pong-playing humanoid, a plane-to-atom quantum link and Sydney's sunlight gold recovery, with captions, sources and screenshots of the articles."
+ },
+ "ticker": [
+  "UCSD: OLD MALE MICE ON NOCBI HAD TWICE AS MANY BONE-BUILDING CELLS AS UNTREATED MICE",
+  "IBS: SWITCHING SHANK2 BACK ON IN ADULT MICE REVERSED ABOUT 37% OF PROTEIN-SIGNALLING ABNORMALITIES",
+  "GOOGLE: GEMINI LIVE DUPLEX 1 DEBUTS AT NO. 1 ON THE ARTIFICIAL ANALYSIS SPEECH-TO-SPEECH INDEX",
+  "GEMINI LIVE 1 SPEAKS 70+ LANGUAGES IN 2,000+ VOICES",
+  "GOOGLE: GEMINI TITANIUM FOUND 140 PREVIOUSLY UNKNOWN BUGS IN CHROMIUM'S CODE",
+  "WIZ: TITANIUM FOUND A CLOUD-ACCESS BYPASS IN 15 MINUTES AFTER 370+ AGENT-HOURS FOUND NO CRITICAL FLAWS",
+  "OPENAI'S COMPUTER-CHECKED LEAN PROOF OF BEAL ALSO YIELDS FERMAT'S LAST THEOREM AS A COROLLARY",
+  "THE AMS BEAL PRIZE NEEDS PEER-REVIEWED PUBLICATION AND TWO YEARS OF ACCEPTANCE",
+  "CSHL'S OPEN DATA LETS RESEARCHERS REBUILD ABOUT 100,000 NEURONS WITHOUT NEW EXPERIMENTS",
+  "CA77.1 REACHED PEAK LEVELS IN MOUSE KNEES WITHIN AN HOUR OF AN ORAL DOSE",
+  "MORE THAN 500 MILLION PEOPLE WORLDWIDE LIVE WITH OSTEOARTHRITIS",
+  "UT DALLAS: SEPARATE BRAIN NETWORKS ALSO PREDICTED WHO WOULD DECLINE LATER",
+  "DEPRESSION'S BRAIN-AGE GAP WIDENED FROM THE MID-30S AND WAS BIGGEST IN OLDER ADULTS",
+  "ADD HEALTH: GIRLS WHO STARTED THEIR PERIODS EARLIER AGED FASTER AS ADULTS",
+  "XENON MEETS THE FDA IN EARLY 2027 ABOUT AZETUKALNER FOR DEPRESSION",
+  "ALKERMES PLANS A PHASE 3 TRIAL OF ALIXOREXTON IN 2027; ABOUT 95% FINISHED ITS 8-WEEK STUDY",
+  "PENNINGTON: LESS PROTEIN, NOT FEWER CALORIES, MAY DRIVE SOME LONGEVITY BENEFITS, VIA THE HORMONE FGF21",
+  "STANFORD: NEARLY 3 IN 4 CHRONIC PAIN PATIENTS SAID THEY'D JOIN A PSILOCYBIN TRIAL",
+  "SMASH'S CAMERAS COST UNDER $2,500, VS TENS OF THOUSANDS FOR A MOTION-CAPTURE ROOM",
+  "MORE THAN 99.999% OF THE PLANE'S LIGHT WAS LOST BEFORE IT REACHED THE ATOM",
+  "SYDNEY'S GALLIUM METHOD SKIPS CYANIDE, MERCURY AND HIGH-HEAT FURNACES"
+ ],
+ "sources": [
+  "ScienceAlert",
+  "Bone Research",
+  "UC San Diego",
+  "Institute for Basic Science",
+  "Nature Communications",
+  "Medical Xpress",
+  "Google",
+  "Google DeepMind",
+  "CNBC",
+  "OpenAI",
+  "AFP",
+  "CP24",
+  "AI Weekly",
+  "Cold Spring Harbor Laboratory",
+  "Nature",
+  "Neuroscience News",
+  "Nature Aging",
+  "UT Dallas",
+  "Biological Psychiatry",
+  "McMaster University",
+  "Psychological Science",
+  "Duke University",
+  "Xenon Pharmaceuticals",
+  "Mugglehead",
+  "Alkermes",
+  "Market Inference",
+  "MarketScreener",
+  "BMC Medicine",
+  "UCSF",
+  "PsyPost",
+  "Journal of Psychedelic Studies",
+  "Stanford Medicine",
+  "IEEE Spectrum",
+  "University of Hong Kong",
+  "FAU Erlangen-Nuremberg",
+  "DLR",
+  "arXiv",
+  "University of Sydney",
+  "Tom's Hardware",
+  "Advanced Functional Materials",
+  "Cell Metabolism",
+  "Pennington Biomedical Research Center"
+ ],
+ "scanned": 2147,
+ "stories": [
+  {
+   "id": "nocbi-old-bones",
+   "title": "An experimental drug made ageing bones act young again in old mice",
+   "summary": "UC San Diego researchers gave 22-month-old mice (about 70 in human years) NOCbi, a nitric oxide donor that switches on the bone-protecting enzyme PKG, for three months. Treated males had twice as many bone-building cells and over 50% more spongy thigh bone; a mouse study, not yet tested in human cells, that hints at a new approach to osteoporosis.",
+   "pillar": "longevity",
+   "evidence": "Mouse study",
+   "chapter": "NEVER TOO LATE.",
+   "badge": "IN MICE",
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/scientists-may-have-found-a-way-to-make-aging-bones-young-again"
+    },
+    {
+     "outlet": "Bone Research",
+     "url": "https://doi.org/10.1038/s41413-026-00586-6"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "shank2-adult-mice",
+   "title": "Switching an autism-linked gene back on in adult mice restored their sociability",
+   "summary": "Researchers at South Korea's Institute for Basic Science used a genetic switch to restore the Shank2 gene in adult male mice: their interest in other mice returned to normal and brain-wide connectivity largely recovered, though hyperactivity stayed. The switch is a lab tool, not a therapy, but it suggests the adult brain can recover more than thought.",
+   "pillar": "wellbeing",
+   "evidence": "Mouse study",
+   "chapter": "NEVER TOO LATE.",
+   "badge": "IN MICE",
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "Institute for Basic Science (Medical Xpress)",
+     "url": "https://medicalxpress.com/news/2026-12-autism-gene-adulthood-reverses-social.html"
+    },
+    {
+     "outlet": "Nature Communications",
+     "url": "https://doi.org/10.1038/s41467-026-79715-y"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "gemini-live-duplex",
+   "title": "Google's Gemini Live Duplex 1 can listen, watch and talk at the same time",
+   "summary": "Google's first full-duplex voice model drops in listening cues while you speak, chimes in and can interrupt to catch a mistake, instead of waiting its turn; Google says it debuts at #1 on the Artificial Analysis Speech-to-Speech Index. It's in Google AI Studio now, tuned mainly for English. Company claims.",
+   "pillar": "intelligence",
+   "evidence": "Company announcement",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "COMPANY CLAIM",
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "gemini-titanium",
+   "title": "Google's Gemini Titanium cyber model: testers found 100+ unknown security holes in two days",
+   "summary": "Google says five research teams given its frontier cyber-defence model for 48 hours found and reported more than 100 zero-day flaws in critical systems, and that it found 140 previously unknown bugs in Chromium's code. Because it's so capable, only vetted partners can use it, through a stricter Fairwind Beacon tier. Company claims.",
+   "pillar": "intelligence",
+   "evidence": "Company announcement",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "COMPANY CLAIM",
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+     "outlet": "CNBC"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "openai-beal-claim",
+   "title": "OpenAI says an internal model proved Beal's conjecture, a $1 million maths problem",
+   "summary": "On 14 Dec OpenAI posted a 45-page proof of Beal's conjecture, open since 1993, from an unnamed internal model, plus a computer-checked Lean version that uses a different argument. No independent mathematician has confirmed the paper, and the American Mathematical Society's prize needs peer-reviewed publication. A company claim, not yet peer reviewed.",
+   "pillar": "intelligence",
+   "evidence": "Company claim, not peer reviewed",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "THIS WEEK",
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "OpenAI (GitHub)",
+     "url": "https://github.com/openai/math"
+    },
+    {
+     "outlet": "AFP (CP24)",
+     "url": "https://www.cp24.com/news/world/2026/12/16/openai-says-it-has-solved-another-million-dollar-math-problem/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2037-0",
+     "key": "7413d2bddc",
+     "relation": "early",
+     "note": "OpenAI says an internal model wrote a 45-page proof of a maths problem open since 1993; a company claim no independent mathematician has confirmed yet."
+    }
+   ]
+  },
+  {
+   "id": "cshl-brain-map",
+   "title": "A map in Nature traces 25,000 single neurons across a whole mouse brain",
+   "summary": "Cold Spring Harbor Laboratory and dozens of US BRAIN Initiative groups used tracers, microscopy and machine learning to reconstruct more than 25,000 single neurons across a whole adult mouse brain, with open data that lets others rebuild about 100,000. A wiring blueprint for studying autism, Alzheimer's and brain-inspired AI; basic science in mice.",
+   "pillar": "intelligence",
+   "evidence": "Peer-reviewed mouse brain map (Nature)",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "IN MICE",
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "Cold Spring Harbor Laboratory (Neuroscience News)",
+     "url": "https://neurosciencenews.com/25000-neuron-brain-map-32491/"
+    },
+    {
+     "outlet": "Nature"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2028-7",
+     "key": "4d5a6e6dd2",
+     "relation": "early",
+     "note": "A peer-reviewed Nature study reconstructed over 25,000 single neurons across a whole adult mouse brain at mesoscale, short of a synapse-level connectome."
+    }
+   ]
+  },
+  {
+   "id": "ca771-osteoarthritis",
+   "title": "An oral drug restarted a cartilage clean-up system and eased osteoarthritis in mice",
+   "summary": "In Nature Aging, researchers found that chaperone-mediated autophagy, a cell waste-disposal process, fades in cartilage with age and osteoarthritis. An experimental oral drug, CA77.1, switched it back on and reduced inflammation, cartilage loss and osteoarthritis severity in ageing mice and mice with injured knees; it hasn't been tested in people.",
+   "pillar": "longevity",
+   "evidence": "Mouse study",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "IN MICE",
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-pill-osteoarthritis-mice-key-cellular.html"
+    },
+    {
+     "outlet": "Nature Aging",
+     "url": "https://www.nature.com/articles/s43587-026-01279-9"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "brain-networks-reserve",
+   "title": "People who stay sharp despite Alzheimer's proteins keep more distinct brain networks",
+   "summary": "UT Dallas researchers studied brain scans of more than 800 people in the Alzheimer's Disease Neuroimaging Initiative: cognitively healthy people with high amyloid or tau had more separate, specialised brain networks, and that separation predicted who declined later. An observational link that may help explain cognitive reserve.",
+   "pillar": "longevity",
+   "evidence": "Observational study, 800+ people",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "OBSERVATIONAL",
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "UT Dallas (Medical Xpress)",
+     "url": "https://medicalxpress.com/news/2026-12-distinct-brain-networks-people-stay.html"
+    },
+    {
+     "outlet": "Nature Communications",
+     "url": "https://www.nature.com/articles/s41467-026-79896-6"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "depression-brain-age",
+   "title": "Depression goes with brains that look about two years older on scans",
+   "summary": "In 1,290 people across 11 sites, MRI brain age estimated by machine learning was about two years further ahead of real age in people in an episode of major depression than in people never depressed; the gap widened from the mid-30s, and bigger gaps went with poorer antidepressant response. An observational link, published in Biological Psychiatry.",
+   "pillar": "longevity",
+   "evidence": "Observational study, 1,290 people",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "OBSERVATIONAL",
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "Biological Psychiatry (Medical Xpress)",
+     "url": "https://medicalxpress.com/news/2026-12-depression-linked-year-greater-brain.html"
+    },
+    {
+     "outlet": "Biological Psychiatry",
+     "url": "https://doi.org/10.1016/j.biopsych.2026.10.028"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "growing-up-ageing",
+   "title": "Children who grew up faster aged a bit faster by midlife; socially mature toddlers aged slower",
+   "summary": "In New Zealand's Dunedin Study of 1,037 people followed since birth in 1972-73, faster physical development in childhood went with slightly faster biological ageing by 45, while higher social maturity at age 3 went with slower ageing; in 1,537 US women, earlier first periods went with faster ageing. Modest, observational, group-level links.",
+   "pillar": "longevity",
+   "evidence": "Observational study, two cohorts",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "OBSERVATIONAL",
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "Association for Psychological Science (Medical Xpress)",
+     "url": "https://medicalxpress.com/news/2026-12-people-faster-childhood-age-midlife.html"
+    },
+    {
+     "outlet": "Psychological Science",
+     "url": "https://journals.sagepub.com/doi/10.1177/09567976261483545"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "xenon-azetukalner-depression",
+   "title": "An epilepsy drug candidate beat placebo for depression in a Phase 3 trial",
+   "summary": "In Xenon's X-NOVA2 trial of 357 adults with moderate to severe depression, six weeks of azetukalner cut Hamilton depression scores by 12.3 points versus 8.3 on placebo. One in five on the drug stopped because of side effects, mostly dizziness, against under 2% on placebo. Company-reported topline data, not yet peer reviewed.",
+   "pillar": "wellbeing",
+   "evidence": "Phase 3 trial, 357 people (company topline data)",
+   "chapter": "SUPER WELLBEING",
+   "badge": "COMPANY CLAIM",
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "Xenon Pharmaceuticals",
+     "url": "https://investor.xenon-pharma.com/news-releases/news-release-details/xenon-announces-positive-topline-data-phase-3-x-nova2-trial"
+    },
+    {
+     "outlet": "Mugglehead",
+     "url": "https://mugglehead.com/xenon-azetukalner-x-nova2-phase-3-depression/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "alkermes-alixorexton",
+   "title": "An orexin pill cut daytime sleepiness in a Phase 2 sleep-disorder trial",
+   "summary": "Alkermes' alixorexton, which targets orexin receptors (orexin is the brain's wake-up signal), met all its goals in 141 adults with idiopathic hypersomnia: on the split dose, people stayed awake 25.6 minutes on a stay-awake test versus 10.6 on placebo, with no serious side effects. Company-reported Phase 2 data; a Phase 3 is planned for 2027.",
+   "pillar": "wellbeing",
+   "evidence": "Phase 2 trial, 141 people (company topline data)",
+   "chapter": "SUPER WELLBEING",
+   "badge": "COMPANY CLAIM",
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "Market Inference",
+     "url": "https://marketinference.com/analysis/r/2026/12/16/ALKS/"
+    },
+    {
+     "outlet": "Alkermes (MarketScreener)",
+     "url": "https://www.marketscreener.com/news/alkermes-plc-announces-positive-topline-results-from-vibrance-3-phase-2-study-of-alixorexton-in-pati-ce7850dfd080f024"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "teens-homework-ai",
+   "title": "Teens who used homework AI apps scored about nine points lower on thinking tests",
+   "summary": "A UCSF-led study logged app use on 780 US teens' phones: those using educational chatbot apps averaged 100.3 on an overall thinking score against 109.1 for non-users, with the biggest gaps in vocabulary and memory, while general and companion chatbots showed no link. It's an observational link, not proof the apps caused it.",
+   "pillar": "intelligence",
+   "evidence": "Observational study, 780 teens",
+   "chapter": "THE CATCH",
+   "badge": "OBSERVATIONAL",
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "PsyPost",
+     "url": "https://www.psypost.org/teens-using-homework-ai-trail-peers-by-nearly-9-cognitive-points-and-two-specific-thinking-skills-stand-out-researchers-find/"
+    },
+    {
+     "outlet": "BMC Medicine",
+     "url": "https://doi.org/10.1186/s12916-026-05464-w"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "psychedelic-trial-bias",
+   "title": "People who fear harm shy away from psychedelic trials, which may flatter their results",
+   "summary": "Stanford researchers surveyed 988 chronic back pain patients about joining a psilocybin trial: 73% said yes, but people with more negative expectations were much less willing, so trials may enrol the most hopeful and make the therapies look better than they are for typical patients. A survey of willingness, not of outcomes.",
+   "pillar": "wellbeing",
+   "evidence": "Survey, 988 patients",
+   "chapter": "THE CATCH",
+   "badge": "OBSERVATIONAL",
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "PsyPost",
+     "url": "https://www.psypost.org/a-hidden-bias-could-be-making-psychedelic-therapies-look-more-effective-than-they-are-stanford-study-suggests/"
+    },
+    {
+     "outlet": "Journal of Psychedelic Studies",
+     "url": "https://doi.org/10.1556/2054.2026.00498"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "smash-pingpong-humanoid",
+   "title": "A humanoid robot plays ping-pong outdoors using only its own cameras",
+   "summary": "The University of Hong Kong and Kinetix's SMASH lets a Unitree G1 humanoid play table tennis anywhere, reacting in under 20 milliseconds with onboard cameras costing under $2,500, where earlier robots needed motion-capture rooms. It's ready for casual players, not elite ones; the paper is accepted in IEEE Transactions on Robotics.",
+   "pillar": "frontier",
+   "evidence": "Research demo (accepted in IEEE Trans. Robotics)",
+   "chapter": "THE FRONTIER",
+   "badge": null,
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "IEEE Spectrum",
+     "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "plane-to-atom-quantum",
+   "title": "Light from a flying plane reached a single trapped atom 10 km away",
+   "summary": "Physicists at FAU Erlangen-Nuremberg, flying DLR's Dornier 228 research plane, tuned light from a tiny on-board crystal to a single ytterbium ion in a basement lab about 10 km away, and the ion responded: the first time with an airborne source able to make single photons. Over 99.999% of the light was lost and no quantum data was sent yet. A preprint.",
+   "pillar": "frontier",
+   "evidence": "Preprint",
+   "chapter": "THE FRONTIER",
+   "badge": "PREPRINT",
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/physicists-link-a-flying-plane-to-a-single-atom-in-a-quantum-internet-first"
+    },
+    {
+     "outlet": "arXiv",
+     "url": "https://doi.org/10.48550/arXiv.2612.18912"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "sydney-gallium-gold",
+   "title": "Sydney engineers recover up to 95% of e-waste gold with gallium, water and sunlight",
+   "summary": "University of Sydney engineers dissolve gold, silver and platinum from e-waste into liquid gallium, then sunlight and water make the gallium let the metals go, recovering up to 95% without cyanide, mercury or furnaces; they tested it on gold-plated connectors from old electronics. A lab-scale demonstration.",
+   "pillar": "frontier",
+   "evidence": "Lab study",
+   "chapter": "THE FRONTIER",
+   "badge": "THIS WEEK",
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "Tom's Hardware",
+     "url": "https://tech.yahoo.com/science/articles/sunlight-based-method-extracts-95-113000141.html"
+    },
+    {
+     "outlet": "Advanced Functional Materials",
+     "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.80012"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "This is the Transhuman Daily, for Thursday, December 17."
+  },
+  {
+   "s": 6.56,
+   "t": "Let's catch you up on the last 24 hours in transhumanism."
+  },
+  {
+   "s": 15.0,
+   "t": "Never too late. In old mice, a new drug made ageing bones act young again."
+  },
+  {
+   "s": 21.56,
+   "t": "And in adult mice, switching an autism-linked gene back on restored their interest in others."
+  },
+  {
+   "s": 31.88,
+   "t": "Over at Google, the new Gemini Live Duplex can listen, watch and talk at once."
+  },
+  {
+   "s": 38.91,
+   "t": "And it says testers using its Titanium AI foun d over 100 unknown security holes in two days."
+  },
+  {
+   "s": 45.94,
+   "t": "This week, OpenAI said its model solved a million-dollar maths problem."
+  },
+  {
+   "s": 50.61,
+   "t": "Experts are still checking."
+  },
+  {
+   "s": 52.97,
+   "t": "And a new map in Nature traced 25,000 single neurons across a whole mouse brain."
+  },
+  {
+   "s": 60.0,
+   "t": "Longevity now. A new pill switched a joint's clean-up crew back on, and protected cartilage in ageing mice."
+  },
+  {
+   "s": 67.5,
+   "t": "Some brains stay sharp despite Alzheimer's proteins."
+  },
+  {
+   "s": 70.85,
+   "t": "In over 800 people, those brains kept their networks distinct."
+  },
+  {
+   "s": 75.0,
+   "t": "Meanwhile, depression went with brains that looked about two years older on scans, in nearly 1,300 people."
+  },
+  {
+   "s": 82.5,
+   "t": "And kids who grew faster aged a bit faster by midlife, but socially mature toddlers aged slower."
+  },
+  {
+   "s": 90.0,
+   "t": "Wellbeing now. In a big late-stage trial, a pill developed for epilepsy beat placebo for depression."
+  },
+  {
+   "s": 97.5,
+   "t": "And a pill that mimics orexin, the brain's wake-up signal, cut daytime sleepiness in a mid-stage trial."
+  },
+  {
+   "s": 105.0,
+   "t": "Now, the catch."
+  },
+  {
+   "s": 106.06,
+   "t": "Teens on homework AI apps scored about nine points lower on thinking tests: a link, not proof."
+  },
+  {
+   "s": 112.97,
+   "t": "And at Stanford, worried patients were less keen on a psychedelic trial, so results may look rosier."
+  },
+  {
+   "s": 121.88,
+   "t": "On the frontier, a Hong Kong humanoid now plays ping-pong outdoors, using only its own cameras."
+  },
+  {
+   "s": 128.91,
+   "t": "In Germany, light from a flying plane reached one atom 10 kilometres away: a quantum-internet first."
+  },
+  {
+   "s": 135.94,
+   "t": "Closer to home, Sydney engineers used gallium and sunlight to recover up to 95% of e-waste gold."
+  },
+  {
+   "s": 143.44,
+   "t": "From old bones to old gadgets, the day's lesson is a hopeful one: it's never too late."
+  },
+  {
+   "s": 150.0,
+   "t": "Day after day, the curve keeps bending upward."
+  },
+  {
+   "s": 153.75,
+   "t": "Every day, the future shows up a little earlier."
+  },
+  {
+   "s": 157.5,
+   "t": "All of that, in one day. And the days keep getting bigger."
+  },
+  {
+   "s": 165.0,
+   "t": "This has been the Transhuman Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Go build the future. See you tomorrow."
+  },
+  {
+   "s": 172.5,
+   "t": "Want more? Meet us in North Sydney on January 29."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-17/The-Transhuman-Daily_2026-12-17.mp4",
+  "mb": 58.6,
+  "bytes": 58629174,
+  "seconds": 180.01
+ },
+ "links": {}
+}

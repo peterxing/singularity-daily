@@ -1,8 +1,36 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-15T23:40:04+00:00",
- "episodes": 39,
+ "updated": "2026-12-16T23:42:25+00:00",
+ "episodes": 40,
  "links": [
+  {
+   "fid": "2028-7",
+   "key": "4d5a6e6dd2",
+   "relation": "early",
+   "note": "A peer-reviewed Nature study reconstructed over 25,000 single neurons across a whole adult mouse brain at mesoscale, short of a synapse-level connectome.",
+   "ep": 46,
+   "on": "2026-12-17",
+   "date": "2026-12-16",
+   "story": "cshl-brain-map",
+   "title": "A map in Nature traces 25,000 single neurons across a whole mouse brain",
+   "pillar": "intelligence",
+   "outlet": "Cold Spring Harbor Laboratory (Neuroscience News)",
+   "url": "https://neurosciencenews.com/25000-neuron-brain-map-32491/"
+  },
+  {
+   "fid": "2037-0",
+   "key": "7413d2bddc",
+   "relation": "early",
+   "note": "OpenAI says an internal model wrote a 45-page proof of a maths problem open since 1993; a company claim no independent mathematician has confirmed yet.",
+   "ep": 46,
+   "on": "2026-12-17",
+   "date": "2026-12-14",
+   "story": "openai-beal-claim",
+   "title": "OpenAI says an internal model proved Beal's conjecture, a $1 million maths problem",
+   "pillar": "intelligence",
+   "outlet": "OpenAI (GitHub)",
+   "url": "https://github.com/openai/math"
+  },
   {
    "fid": "2027-2",
    "key": "041b303e2d",
