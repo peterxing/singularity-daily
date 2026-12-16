@@ -1,13 +1,37 @@
 {
  "show": "Microsoft for Education Daily",
- "updated": "2026-12-15T01:24:33+00:00",
- "latest": "2026-12-15",
+ "updated": "2026-12-16T02:50:37+00:00",
+ "latest": "2026-12-16",
  "site": "https://peterxing.com/",
  "section": "https://peterxing.com/#/education",
  "share": "https://peterxing.com/daily/education",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2026-12-16",
+   "ep": 51,
+   "hook": "EVERYONE'S IN.",
+   "day": "Wednesday 16 December 2026",
+   "name": "Microsoft for Education Daily",
+   "stories": 15,
+   "edu": 3,
+   "titles": [
+    "Chalmers is giving about 12,000 students Microsoft 365 Copilot Premium and GitHub Copilot",
+    "George Mason gives most staff Copilot Premium, and students will run an AI-enabled security centre",
+    "North Dakota's Nebula pilot puts several AI models behind one university sign-in"
+   ],
+   "cover": "daily/edu/media/2026-12-16/cover.webp",
+   "thumb": "daily/edu/media/2026-12-16/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/edu/media/2026-12-16/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-16/Microsoft-for-Education-Daily_2026-12-16.mp4",
+    "mb": 57.7,
+    "bytes": 57738644,
+    "seconds": 180.01
+   }
+  },
   {
    "date": "2026-12-15",
    "ep": 50,
@@ -72,7 +96,7 @@
    "cover": "daily/edu/media/2026-12-13/cover.webp",
    "thumb": "daily/edu/media/2026-12-13/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/edu/media/2026-12-13/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-13/Microsoft-for-Education-Daily_2026-12-13.mp4",
     "mb": 57.5,

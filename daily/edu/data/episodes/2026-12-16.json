@@ -1,0 +1,470 @@
+{
+ "show": "Microsoft for Education Daily",
+ "name": "Microsoft for Education Daily",
+ "date": "2026-12-16",
+ "ep": 51,
+ "hook": "EVERYONE'S IN.",
+ "day": "Wednesday 16 December 2026",
+ "note": "FOR EDUCATION · WEDNESDAY 16 DECEMBER 2026",
+ "tldr": "Universities are opening AI up to everyone: Copilot for 12,000 Chalmers students, Copilot Premium for most of George Mason's staff, many models on one sign-in at UND, and fine print for school IT.",
+ "chapters": [
+  "EVERYONE'S IN",
+  "ON CAMPUS",
+  "CAMPUS BUILDERS",
+  "THE DATA DESK",
+  "THE FINE PRINT",
+  "AFTER HOURS"
+ ],
+ "window": "Window: the 24 hours to 12:05 AEDT, Wed 16 Dec 2026 (Tuesday 15 Dec in the US).",
+ "notes": [
+  "This week: George Mason's Microsoft partnership (14 Dec) and the Surface Laptop Ultra firmware (11 Dec). Teams' audio-capture detection joined the roadmap at 11:07 AEDT on 15 Dec, just after the previous edition.",
+  "Status: Clipchamp's voiceover recorder (January 2027) and Teams' audio-capture detection (March 2027) are in development; SharePoint organisation page templates are rolling out (worldwide from early January); Power BI Desktop for Apps is in preview; Copilot Fusion's energy figures are GitHub's estimates. A student helpdesk and faculty news pages are our examples.",
+  "Screenshots are the publishers' public pages as captured on 16 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "EVERYONE'S IN. 🎓\n\nThe last 24h at Microsoft for education:\n- Chalmers gives ~12,000 students Copilot\n- George Mason: Copilot Premium for 80%+ of faculty and staff\n- Teams to flag apps capturing meeting audio (Mar 2027)\n- Patch IIS: a worm hunts unpatched ASP.NET",
+  "alt": "A 3-minute motion-graphics showreel of Microsoft updates for education (16 Dec 2026): Chalmers University giving about 12,000 students Microsoft 365 Copilot Premium and GitHub Copilot, George Mason University's Copilot Premium rollout and student-run security operations centre, North Dakota's Nebula AI pilot on Microsoft Foundry, Clipchamp's coming voiceover recorder, Teams' coming detection of apps capturing meeting audio, SharePoint organisation-wide page templates, Copilot code review's new features and discount, Foundry voice agents on phone lines, Power BI Desktop for Apps, Copilot Fusion's energy savings, the NemesIIS worm, a Windows 11 virtual desktop freeze, Microsoft's Trivia For You, Xbox family settings and a Surface Laptop Ultra display fix, with captions, sources and article screenshots."
+ },
+ "ticker": [
+  "CHALMERS STUDENTS REQUEST COPILOT THROUGH MY ACCESS; THE LICENCE IS USUALLY ACTIVE WITHIN AN HOUR",
+  "CHALMERS WILL OFFER AI TRAINING AND GUIDANCE TO STUDENTS, WITH UPDATES ON CANVAS",
+  "GEORGE MASON'S PATRIOTAI PLATFORM HAS AGENTS FOR ACADEMIC SUPPORT, WELL-BEING AND COURSE DESIGN",
+  "GEORGE MASON AND MICROSOFT ENROLLED THE FIRST COHORT OF A YEAR-LONG AI STUDENT AMBASSADOR PROGRAM",
+  "NEBULA UND: 135 PEOPLE AND FOUR PROJECTS SO FAR, ONE MONTH INTO A TWO-YEAR PILOT",
+  "CLIPCHAMP'S NEW INLINE RECORDER CAPTURES SCREEN, CAMERA OR AUDIO WITHOUT LEAVING THE EDITOR",
+  "PLANNER IS ADDING MANUAL TASK DEPENDENCIES TO UNIFIED PLANS, DUE JANUARY 2027",
+  "SHAREPOINT PAGE TEMPLATES: UPDATING A TEMPLATE DOESN'T OVERWRITE PAGES ALREADY MADE FROM IT",
+  "COPILOT CODE REVIEW'S DEFAULT EFFORT SWITCHES FROM BALANCED TO ADAPTIVE ON 14 JANUARY 2027",
+  "GITHUB ENTERPRISE SERVER 3.23 IS NOW GENERALLY AVAILABLE",
+  "GITHUB ENTERPRISE CLOUD WITH DATA RESIDENCY IN INDIA AND BRAZIL IS GENERALLY AVAILABLE",
+  "GITHUB NOODLES, A SHARED WORKSPACE FOR DEVELOPERS AND THEIR CODING AGENTS, IS IN TECHNICAL PREVIEW",
+  "KIMI K3.1 PRO IS NOW AVAILABLE IN GITHUB COPILOT",
+  "CATALOG FEDERATION IN MICROSOFT ONELAKE IS GENERALLY AVAILABLE",
+  "AZURE SQL DATABASE: GEO-REPLICA SYNC LAG NOW SHOWS IN THE AZURE PORTAL",
+  "NEMESIIS IS CVE-2026-142748: APPLY THE .NET FRAMEWORK SECURITY UPDATE AND RESTART THE SERVER",
+  "VDI FREEZES WITHOUT A TPM: ENABLE TPM 2.0, OR USE THE KNOWN ISSUE ROLLBACK GROUP POLICY",
+  "TRIVIA FOR YOU: FIVE-QUESTION ROUNDS ON MOVIES, MUSIC, HISTORY, SCIENCE AND SPORTS",
+  "XBOX FAMILY SETTINGS APP: KIDS CAN ASK FOR EXTRA PLAYTIME, AND YOU APPROVE IT FROM YOUR PHONE",
+  "BLOOMBERG REPORTS MICROSOFT'S COPILOT HAS PASSED 80 MILLION WEEKLY ACTIVE USERS"
+ ],
+ "sources": [
+  "Chalmers University of Technology",
+  "George Mason University",
+  "UND Today",
+  "Microsoft 365 Roadmap",
+  "Neowin",
+  "Microsoft SharePoint Blog",
+  "GitHub Changelog",
+  "Microsoft Foundry Blog",
+  "Power BI Updates Blog",
+  "GitHub Blog",
+  "Microsoft Security Blog",
+  "BleepingComputer",
+  "Xbox Wire",
+  "Microsoft Support"
+ ],
+ "scanned": 2396,
+ "stories": [
+  {
+   "id": "chalmers-copilot-for-students",
+   "title": "Chalmers is giving about 12,000 students Microsoft 365 Copilot Premium and GitHub Copilot",
+   "summary": "Sweden's Chalmers University of Technology is giving about 12,000 degree students Microsoft 365 Copilot Premium and GitHub Copilot, with training and support, on the principle that a student's finances shouldn't decide who gets to use AI. The same rules for AI in teaching and exams still apply, course by course.",
+   "for": "University students and educators",
+   "status": "Available to students now",
+   "edu": true,
+   "chapter": "EVERYONE'S IN",
+   "badge": null,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "Chalmers University of Technology",
+     "url": "https://www.chalmers.se/en/current/news/12-000-chalmers-students-to-get-ai-tools-for-their-studies/"
+    }
+   ]
+  },
+  {
+   "id": "george-mason-microsoft-partnership",
+   "title": "George Mason gives most staff Copilot Premium, and students will run an AI-enabled security centre",
+   "summary": "With in-kind support from Microsoft, George Mason University has licensed Copilot Premium for more than 80% of faculty and staff, and Microsoft Foundry gives all its researchers API access to some 11,000 models. From January 2027, undergraduates will staff a new AI-enabled security operations centre using Microsoft Sentinel, Defender and Security Copilot.",
+   "for": "University leaders, researchers and students",
+   "status": "Live; the security centre opens Jan 2027",
+   "edu": true,
+   "chapter": "ON CAMPUS",
+   "badge": "THIS WEEK",
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "George Mason University",
+     "url": "https://www.gmu.edu/news/2026-12/george-mason-and-microsoft-partner-improve-access-technology-students-researchers-and"
+    },
+    {
+     "outlet": "George Mason ITS",
+     "url": "https://its.gmu.edu/2026/09/george-mason-and-microsoft-partner-to-build-student-powered-ai-enabled-security-operations-center/"
+    }
+   ]
+  },
+  {
+   "id": "und-nebula-pilot",
+   "title": "North Dakota's Nebula pilot puts several AI models behind one university sign-in",
+   "summary": "The University of North Dakota is one month into a two-year pilot of Nebula UND, a browser-based platform built on Microsoft Foundry that offers several leading AI models in one secure place with single sign-on, plus shared projects grounded in their own documents. 135 people are using it so far.",
+   "for": "University IT and leaders",
+   "status": "Two-year pilot",
+   "edu": true,
+   "chapter": "ON CAMPUS",
+   "badge": null,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "UND Today",
+     "url": "https://blogs.und.edu/und-today/2026/12/nebula-und-pilot-program-seeks-to-expand-ai-access/"
+    }
+   ]
+  },
+  {
+   "id": "clipchamp-voiceover-recording",
+   "title": "Clipchamp will let you record narration while your video plays",
+   "summary": "A new inline recorder is coming to Clipchamp's work version on the web: capture your screen, camera or audio without leaving the editor, and record a voiceover while the videos on your timeline play. Microsoft pitches it for tutorials, presentations and training videos. In development, due January 2027.",
+   "for": "Teachers and students making how-to videos",
+   "status": "Due January 2027",
+   "edu": false,
+   "chapter": "ON CAMPUS",
+   "badge": null,
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581722"
+    },
+    {
+     "outlet": "Neowin",
+     "url": "https://www.neowin.net/news/microsoft-is-making-clipchamp-better-for-recording-voiceovers/"
+    }
+   ]
+  },
+  {
+   "id": "teams-audio-capture-detection",
+   "title": "Teams will be able to detect other apps capturing meeting audio",
+   "summary": "Teams admins will be able to switch on detection of third-party apps capturing Teams meeting audio on participants' devices, helping people spot potential unauthorised recording, for example in online classes and staff meetings. On the Microsoft 365 roadmap: in development, due March 2027, for Teams on Windows and Mac.",
+   "for": "School IT, teachers running online classes",
+   "status": "Due March 2027",
+   "edu": false,
+   "chapter": "CAMPUS BUILDERS",
+   "badge": null,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582982"
+    }
+   ]
+  },
+  {
+   "id": "sharepoint-organization-page-templates",
+   "title": "SharePoint is rolling out organisation-wide page templates",
+   "summary": "With SharePoint Brand Center, a comms team can build a page template once and publish it, so authors across the organisation can reuse it on their own sites, for example for faculty news pages. Updating a template doesn't overwrite pages already made. Rolling out to Targeted Release now, worldwide from early January to early February 2027.",
+   "for": "School and university comms teams",
+   "status": "Rolling out (worldwide from Jan 2027)",
+   "edu": false,
+   "chapter": "CAMPUS BUILDERS",
+   "badge": null,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "Microsoft SharePoint Blog",
+     "url": "https://techcommunity.microsoft.com/blog/spblog/introducing-organization-wide-page-templates-in-sharepoint-create-once-reuse-acr/4580471"
+    }
+   ]
+  },
+  {
+   "id": "copilot-code-review-ga",
+   "title": "Copilot code review now flags leaked secrets, and automatic Adaptive reviews are 30% off",
+   "summary": "Secret Protection AI Scan, which flags exposed secrets in the lines a pull request adds, and the Adaptive and Max review efforts are generally available in Copilot code review. Automatic reviews at Adaptive effort cost 30% less until 31 December (Pacific time); from 14 January 2027, Adaptive becomes the default effort.",
+   "for": "Campus coders and university dev teams",
+   "status": "Generally available; 30% off to 31 Dec",
+   "edu": false,
+   "chapter": "CAMPUS BUILDERS",
+   "badge": null,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "GitHub Changelog",
+     "url": "https://github.blog/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/"
+    }
+   ]
+  },
+  {
+   "id": "foundry-voice-agents-telephony",
+   "title": "Microsoft Foundry voice agents can now answer real phone lines",
+   "summary": "Voice agents built in Microsoft Foundry now support telephony: connect a Twilio number, a Microsoft Teams Phone line or your own SIP trunk (Direct SIP, in preview), and Foundry handles the call audio. A student helpdesk line is our example of where a campus might use it.",
+   "for": "Campus IT and student services teams",
+   "status": "Available; Direct SIP in preview",
+   "edu": false,
+   "chapter": "CAMPUS BUILDERS",
+   "badge": null,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "Microsoft Foundry Blog",
+     "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/put-your-voice-agent-on-the-phone-in-minutes-with-microsoft-foundry/4577857"
+    }
+   ]
+  },
+  {
+   "id": "power-bi-desktop-for-apps",
+   "title": "Power BI Desktop for Apps builds an app from a description, in preview",
+   "summary": "Describe what you need and Power BI Desktop for Apps builds a Fabric app on an existing Power BI semantic model; refine it in chat or by hand, then publish it to a Pro workspace or Fabric capacity. Useful, for example, for university data teams that already have their models.",
+   "for": "University data teams",
+   "status": "Preview",
+   "edu": false,
+   "chapter": "THE DATA DESK",
+   "badge": null,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "Power BI Updates Blog",
+     "url": "https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/build-apps-from-your-semantic-models-with-power-bi-desktop-for-apps-preview/5464415"
+    },
+    {
+     "outlet": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-for-apps/overview"
+    }
+   ]
+  },
+  {
+   "id": "copilot-fusion-energy",
+   "title": "GitHub says Copilot Fusion used about 41% less energy than the runner-up",
+   "summary": "In an analysis with Microsoft's AI for Good Lab on the Terminal-Bench 4.1 coding benchmark, GitHub estimates that Copilot Fusion Max used about 41% less energy and cost 58% less per attempt than the runner-up, while solving more tasks. Copilot Fusion picks which models to call and when.",
+   "for": "Campus coders using AI agents",
+   "status": "GitHub analysis (estimates)",
+   "edu": false,
+   "chapter": "THE DATA DESK",
+   "badge": null,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "GitHub Blog",
+     "url": "https://github.blog/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/"
+    }
+   ]
+  },
+  {
+   "id": "nemesiis-worm-iis",
+   "title": "A self-spreading worm is hitting unpatched IIS servers: install December's .NET Framework fix",
+   "summary": "Microsoft has seen a self-propagating worm exploiting NemesIIS (CVE-2026-142748), a remote code execution flaw in ASP.NET on .NET Framework, to hit unpatched, internet-facing IIS servers and spread to others. The fix shipped in the 8 December security updates: apply the .NET Framework update and restart, or update third-party ASP.NET apps.",
+   "for": "School and university IT",
+   "status": "Patch available since 8 Dec",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": null,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "Microsoft Security Blog",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+    }
+   ]
+  },
+  {
+   "id": "vdi-without-tpm-freezes",
+   "title": "Windows 11 virtual desktops without a TPM may freeze after November's updates",
+   "summary": "Microsoft warns that Windows 11 virtual desktops without a TPM, or with some third-party virtual TPMs, can see high CPU from svchost.exe, slow sign-ins and apps that stop responding after the November 2026 updates. The workaround is to enable TPM 2.0, or use the Known Issue Rollback group policy while you do.",
+   "for": "School IT running virtual desktops",
+   "status": "Known issue; workaround available",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": null,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/"
+    }
+   ]
+  },
+  {
+   "id": "trivia-for-you",
+   "title": "Trivia For You is Microsoft's new daily trivia game for Windows",
+   "summary": "Trivia For You by Microsoft is out on Windows PC from the Microsoft Store, US only for now. Daily Trivia brings a new theme and seven fresh questions every day, with five-question rounds on topics from movies and music to history, science and sports, and you can compare scores with friends.",
+   "for": "Students, after hours",
+   "status": "Out now on Windows PC (US only)",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/15/trivia-for-you-daily-game-pc/"
+    }
+   ]
+  },
+  {
+   "id": "xbox-family-settings-guide",
+   "title": "Xbox's holiday guide to setting up a console for kids",
+   "summary": "Giving an Xbox? Answer yes when setup asks whether kids will use it and create a Child Account; the Xbox Family Settings app then sets screen time, now also game by game, filters content, approves purchases and sends weekly activity reports.",
+   "for": "Families of school students",
+   "status": "Available now",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/15/xbox-family-settings-holiday-2026/"
+    }
+   ]
+  },
+  {
+   "id": "surface-laptop-ultra-ghosting-fix",
+   "title": "Surface Laptop Ultra's December firmware fixes the display's ghosting",
+   "summary": "December's Surface Laptop Ultra firmware resolves the shadow trails that could appear when scrolling from dark to light areas, plus intermittent screen flashing and distorted images on some external monitors with certain docks. It arrives through Windows Update.",
+   "for": "Staff and students with a Surface Laptop Ultra",
+   "status": "Rolling out via Windows Update",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": "THIS WEEK",
+   "date": "2026-12-11",
+   "sources": [
+    {
+     "outlet": "Microsoft Support",
+     "url": "https://support.microsoft.com/en-us/surface/updates/surface-laptop-ultra-update-history"
+    },
+    {
+     "outlet": "9to5Windows",
+     "url": "https://9to5windows.com/microsoft-surface-laptop-ultra-firmware-fixes-ghosting/"
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "It's Wednesday, and this is the Microsoft for Education Daily."
+  },
+  {
+   "s": 6.56,
+   "t": "Here's your day in Microsoft updates, in 3 minutes flat."
+  },
+  {
+   "s": 15.0,
+   "t": "Everyone's in."
+  },
+  {
+   "s": 15.91,
+   "t": "Sweden's Chalmers University is rolling out Copilot to about 12,000 degree students."
+  },
+  {
+   "s": 21.56,
+   "t": "Chalmers says money shouldn't decide who gets AI, and exam rules stay the same."
+  },
+  {
+   "s": 31.88,
+   "t": "In Virginia, George Mason now gives Copilot Premium to more than 80% of faculty and staff."
+  },
+  {
+   "s": 38.91,
+   "t": "From January, its students will run a new AI-enabled security centre, chasing alerts and phishing."
+  },
+  {
+   "s": 45.94,
+   "t": "North Dakota's Nebula pilot puts several AI models behind one university sign-in, built on Foundry."
+  },
+  {
+   "s": 52.97,
+   "t": "Making a how-to video?"
+  },
+  {
+   "s": 54.24,
+   "t": "Clipchamp's work version will let you narrate while it plays, from January."
+  },
+  {
+   "s": 60.0,
+   "t": "Teaching online? From March, Teams admins can switch on detection of other apps capturing meeting audio."
+  },
+  {
+   "s": 67.5,
+   "t": "SharePoint's rolling out page templates you build once and reuse across every site, say for faculty news."
+  },
+  {
+   "s": 75.0,
+   "t": "Campus coders, Copilot code review now flags leaked secrets, and automatic Adaptive reviews are 30% off."
+  },
+  {
+   "s": 82.5,
+   "t": "Foundry voice agents can now answer real phone lines, even Teams Phone, say for a student helpdesk."
+  },
+  {
+   "s": 90.0,
+   "t": "University data teams can describe an app, and a new Power BI preview builds it on their model."
+  },
+  {
+   "s": 97.5,
+   "t": "Coding with AI agents?"
+  },
+  {
+   "s": 99.14,
+   "t": "GitHub says Copilot Fusion used about 41% less energy than the runner-up."
+  },
+  {
+   "s": 105.0,
+   "t": "The fine print? A self-spreading worm is hitting unpatched IIS web servers."
+  },
+  {
+   "s": 110.18,
+   "t": "Install December's .NET fix."
+  },
+  {
+   "s": 112.5,
+   "t": "And Windows 11 virtual desktops without a TPM may freeze after November's updates."
+  },
+  {
+   "s": 118.04,
+   "t": "There's a workaround."
+  },
+  {
+   "s": 121.88,
+   "t": "After hours, there's Trivia For You, Microsoft's new Windows game, with seven fresh questions every day."
+  },
+  {
+   "s": 128.91,
+   "t": "Gifting an Xbox? Say yes when it asks about kids, then set screen time, even game by game."
+  },
+  {
+   "s": 135.94,
+   "t": "And Surface Laptop Ultra owners, December's firmware fixes the ghosting, those shadow trails when you scroll."
+  },
+  {
+   "s": 142.97,
+   "t": "12,000 students, most of George Mason's staff, the whole family on Xbox. Everyone's in."
+  },
+  {
+   "s": 150.0,
+   "t": "Zoom out, and it never stops shipping."
+  },
+  {
+   "s": 153.75,
+   "t": "Some of it's shipped. The rest is on its way."
+  },
+  {
+   "s": 157.5,
+   "t": "One day, all of this. Tomorrow, probably more."
+  },
+  {
+   "s": 165.0,
+   "t": "You've been watching the Microsoft for Education Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "See you tomorrow."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-16/Microsoft-for-Education-Daily_2026-12-16.mp4",
+  "mb": 57.7,
+  "bytes": 57738644,
+  "seconds": 180.01
+ },
+ "links": {}
+}
