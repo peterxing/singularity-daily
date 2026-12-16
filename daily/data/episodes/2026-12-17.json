@@ -1,0 +1,518 @@
+{
+ "date": "2026-12-17",
+ "ep": 74,
+ "hook": "WHERE'S THE OFF SWITCH?",
+ "day": "Thursday 17 December 2026",
+ "chapters": [
+  "THE OFF SWITCH",
+  "OFF SWITCHES",
+  "THE MONEY",
+  "FOR PEOPLE",
+  "THE CATCH",
+  "THE MACHINES"
+ ],
+ "window": "Window: the 24 hours to 07:48 AEDT, Thu 17 Dec 2026.",
+ "notes": [
+  "This week: TSMC's choice of a Texas site for its $22.6 billion plant was announced on 15 Dec, shortly before the window.",
+  "Caveats: the states' claims are allegations in a lawsuit, which Anthropic disputes; Anthropic's $17 billion chip financing talks are reported (Bloomberg, and a Reuters source), not confirmed; Gemini Titanium's results are Google's and its testers' own; the GPT-6.3 Astra passcode test is a viral claim from a five-video test with no published method; Physical Intelligence's task lengths are its own tests, measured in a human operator's time; Tesla's driverless application is under review, not approved.",
+  "Screenshots are the publishers' public article pages as captured on 17 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "WHERE'S THE OFF SWITCH? 🔌\n\nThe last 24h in superintelligence:\n- 4 US states sue AI labs to halt their riskiest models\n- Google lets schools switch AI off in Search\n- Google locks away a cyber model that found 100+ security holes\n\nWho should hold the switch?",
+  "alt": "A 3-minute, fast-cut motion-graphics showreel of the last day in superintelligence (17 Dec 2026), hosted by Claudia: four US states suing the big AI labs, Google's $1 billion settlement letting schools switch off AI in Search, Adobe's generative AI off switch, Google's locked-away Gemini Titanium cyber model, Anthropic's reported $17 billion chip financing, TSMC's Texas plant, Cyera's $1 billion round, $200 million of stolen Nvidia chips, the OpenAI Foundation's $200 million for TB and newborns, British Sign Language's new AI signs, a viral passcode-guessing test, Physical Intelligence's new robot brain and Tesla's driverless testing bid, with captions, sources and screenshots of the news articles."
+ },
+ "ticker": [
+  "FOUR STATES: THE LABS 'PROJECT THE ODDS OF MASS CATASTROPHE ARE BETWEEN 10% AND 25%'",
+  "THE LAWSUIT ALSO NAMES DEEPSEEK, ALIBABA, MOONSHOT AI AND Z.AI",
+  "ANTHROPIC AGREES WITH THE STATES ON OVERSIGHT, BUT DISPUTES THE LAWSUIT'S CLAIMS",
+  "FTC: GOOGLE TURNED ON GEMINI FOR UNDER-13S WITHOUT PARENTAL CONSENT",
+  "GOOGLE'S $1 BILLION IS A RECORD FOR A US CHILDREN'S PRIVACY SETTLEMENT",
+  "ADOBE: THE GENERATIVE AI OFF SWITCH COMES TO ILLUSTRATOR AND INDESIGN IN JANUARY",
+  "GEMINI TITANIUM FOUND 140 PREVIOUSLY UNKNOWN BUGS IN CHROME",
+  "WIZ: TITANIUM WENT FROM FIRST CLUE TO FULL BYPASS IN 15 MINUTES",
+  "NVIDIA'S CHIP FINANCING PLATFORM IS WORTH $500 BILLION",
+  "TSMC'S TEXAS PLANT: 2,099 JOBS IN ITS FIRST PHASE",
+  "CYERA HAS RAISED $2.4 BILLION THIS YEAR",
+  "A CARGO-THEFT TASK FORCE STOPPED A THIRD TRUCKLOAD OF CHIPS BEING STOLEN",
+  "OPENAI FOUNDATION: $77.2 MILLION FOR TB VACCINES IN CAPE TOWN, SOME AI-DESIGNED",
+  "OPENAI FOUNDATION: $37.4 MILLION FOR AN AI EARLY-WARNING SYSTEM FOR NEWBORNS",
+  "BSL'S NEW SIGNS INCLUDE 'MACHINE LEARNING' AND 'AI PSYCHOSIS'",
+  "IN THE VIRAL TEST, CLAUDE OPUS 5.5 REFUSED TO GUESS THE PASSCODES",
+  "PHYSICAL INTELLIGENCE IS NOW VALUED AT $20.6 BILLION",
+  "PI1 COMPLETES 30.6 TASKS AN HOUR, UP FROM 9.9",
+  "TESLA'S CALIFORNIA PERMIT STILL REQUIRES A SAFETY DRIVER",
+  "ANTHROPIC AND ARM: A STANDARD FOR AI AGENTS TO SAFELY RUN ROBOTS AND SENSORS",
+  "META PLANNED TO SCAN AND DESTROY UP TO 20 MILLION BOOKS TO TRAIN AI, COURT DOCUMENTS SHOW"
+ ],
+ "sources": [
+  "The New York Times",
+  "The Verge",
+  "CBS News",
+  "BBC",
+  "Reuters",
+  "AP",
+  "Google",
+  "CNBC",
+  "Bloomberg",
+  "The Business Times",
+  "SecurityWeek",
+  "The Straits Times",
+  "The Guardian",
+  "Android Authority",
+  "Forbes",
+  "Physical Intelligence",
+  "Drive Tesla Canada",
+  "Anthropic",
+  "Arm"
+ ],
+ "scanned": 5678,
+ "stories": [
+  {
+   "id": "four-states-sue-ai-labs",
+   "title": "Four US states sue the big AI labs to halt their riskiest 'ultrahazardous' models",
+   "summary": "New Mexico, Rhode Island, Kentucky and New Hampshire sued OpenAI, Anthropic, Google, Meta, SpaceX and four Chinese AI firms in federal court, alleging they are 'playing Russian roulette' with residents' lives and seeking to halt their most dangerous models until independent safety standards exist.",
+   "chapter": "THE OFF SWITCH",
+   "badge": null,
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+    },
+    {
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/"
+    },
+    {
+     "outlet": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2031-4",
+     "key": "b354838c73",
+     "relation": "early",
+     "note": "Citing this year's rogue-agent incidents, four states asked a federal court to force independently enforceable safety standards on the labs."
+    },
+    {
+     "id": "2031-3",
+     "key": "e514b72403",
+     "relation": "early",
+     "note": "The states want the labs to meet independent, enforceable safety standards before testing or deploying their most dangerous models: a demand in a lawsuit, not yet a rule."
+    }
+   ]
+  },
+  {
+   "id": "google-ftc-schools-ai-off",
+   "title": "Google's record $1 billion FTC settlement lets schools switch off AI in Search",
+   "summary": "Google agreed a record $1 billion settlement with the FTC, which alleged it turned Gemini on for children under 13 without parental consent; K-12 schools get Search without AI Overviews, AI Mode or Lens, and parents can restrict Gemini.",
+   "chapter": "OFF SWITCHES",
+   "badge": null,
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/news/google-ftc-settlement-1-billion-kids-privacy-schools-ai-search/"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "adobe-genai-off-switch",
+   "title": "Photoshop and Lightroom get a switch that turns off all their generative AI",
+   "summary": "Adobe added an 'Enable generative AI features' toggle that disables tools such as Generative Fill and Generative Remove, starting with Photoshop and Lightroom; Illustrator and InDesign follow in January.",
+   "chapter": "OFF SWITCHES",
+   "badge": null,
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "The Verge",
+     "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "gemini-titanium",
+   "title": "Google's Gemini Titanium cyber model found 100+ unknown security holes in 48 hours, and is locked to vetted partners",
+   "summary": "Google DeepMind says five research teams given Gemini Titanium for 48 hours found and reported more than 100 zero-days on critical systems; it found 140 previously unknown bugs in Chrome, and only approved partners can use it, via a stricter Fairwind Beacon tier.",
+   "chapter": "OFF SWITCHES",
+   "badge": null,
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "anthropic-17b-chip-financing",
+   "title": "Anthropic is reportedly lining up about $17 billion in loans to buy Nvidia chips",
+   "summary": "Anthropic is in talks with lenders including Goldman Sachs and Apollo to raise about $17 billion to buy Nvidia chips through Nvidia's $500 billion financing platform, Bloomberg reported and a Reuters source said.",
+   "chapter": "THE MONEY",
+   "badge": "REPORTED",
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "Bloomberg"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "tsmc-texas-plant",
+   "title": "TSMC picks a Texas site for a $22.6 billion chipmaking plant",
+   "summary": "TSMC chose Brazos County, near College Station, Texas, for a $22.6 billion chip plant that will create 2,099 jobs in its first phase, Gov. Greg Abbott announced, with about $261 million in state grants.",
+   "chapter": "THE MONEY",
+   "badge": "THIS WEEK",
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "The Business Times",
+     "url": "https://www.businesstimes.com.sg/companies-markets/tsmc-picks-site-us22-6-billion-chipmaking-plant-texas"
+    },
+    {
+     "outlet": "Bloomberg"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "cyera-1b-round",
+   "title": "Cyera, which secures data and AI agents, raises $1 billion at a $20 billion valuation",
+   "summary": "Data security company Cyera raised a $1 billion Series H led by Cyberstarts at a $20 billion valuation, bringing this year's funding to $2.4 billion; its platform monitors how employees and AI agents handle sensitive data.",
+   "chapter": "THE MONEY",
+   "badge": null,
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "SecurityWeek",
+     "url": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/"
+    },
+    {
+     "outlet": "TechCrunch"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "stolen-nvidia-chips",
+   "title": "Police recover over $200 million of stolen Nvidia chips after a truck chase in California",
+   "summary": "Fontana police tracked down a stolen tractor-trailer of Nvidia chips as its driver fled on the freeway, then found a second load in Palmdale, together worth over $200 million at retail; two men were arrested and a third load was saved.",
+   "chapter": "THE MONEY",
+   "badge": null,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "The Verge",
+     "url": "https://www.theverge.com/tech/1057430/nvidia-chip-theft-california"
+    },
+    {
+     "outlet": "AP"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "openai-foundation-tb-newborns",
+   "title": "The OpenAI Foundation commits $200 million to fight tuberculosis and newborn deaths",
+   "summary": "OpenAI's nonprofit will give $200 million to researchers in the US, UK and South Africa, including $77.2 million to the University of Cape Town for TB vaccines, some AI-designed, and $37.4 million to Northwestern for an AI early-warning system for at-risk newborns.",
+   "chapter": "FOR PEOPLE",
+   "badge": null,
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "The Straits Times (Reuters)",
+     "url": "https://www.straitstimes.com/world/europe/openai-foundation-commits-200-million-in-grants-to-fight-tb-newborn-deaths"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2037-1",
+     "key": "53a8a671e5",
+     "relation": "early",
+     "note": "Funding, not a cure yet: $200 million for AI-enabled TB and newborn research, including AI-designed TB vaccine candidates."
+    }
+   ]
+  },
+  {
+   "id": "bsl-ai-signs",
+   "title": "British Sign Language gets 100 new AI signs, including 'deepfake' and 'AI slop'",
+   "summary": "Deaf teachers, sign linguists and computer experts, backed by the Royal Society and the University of Edinburgh, created 100 AI-related BSL signs, from 'deepfake' and 'AI slop' to 'guardrails', which users previously had to fingerspell.",
+   "chapter": "FOR PEOPLE",
+   "badge": null,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language"
+    },
+    {
+     "outlet": "BBC"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "astra-passcode-test",
+   "title": "A viral test claims GPT-6.3 Astra guessed phone passcodes from video with the screen hidden",
+   "summary": "AI startup Intelligence says GPT-6.3 Astra guessed the passcode within 10 tries in 4 of 5 webcam videos of someone typing with the screen hidden; the five-video test has no published method, and Claude Opus 5.5 refused to try.",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "Android Authority",
+     "url": "https://www.androidauthority.com/viral-gpt-6-3-astra-type-guess-phone-password-3747103/"
+    },
+    {
+     "outlet": "Tom's Hardware"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "physical-intelligence-pi1",
+   "title": "Physical Intelligence raises $1.5 billion and unveils π1, a robot brain for much longer tasks",
+   "summary": "Physical Intelligence raised over $1.5 billion at a $20.6 billion valuation and introduced π1, which on its own tests handles tasks that take a human operator 6 minutes 53 seconds, up from 39 seconds for π0.7.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "Physical Intelligence",
+     "url": "https://www.pi.website/blog/pi1"
+    },
+    {
+     "outlet": "Forbes",
+     "url": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2032-1",
+     "key": "c133f89242",
+     "relation": "early",
+     "note": "On its own tests, π1 handles tasks that take a human operator nearly seven minutes, up from 39 seconds: a step toward robots doing far more physical work."
+    }
+   ]
+  },
+  {
+   "id": "tesla-driverless-testing",
+   "title": "Tesla applies to test fully driverless cars in California",
+   "summary": "California's DMV said it is reviewing Tesla's application, filed last month, to test vehicles with nobody behind the wheel; Tesla's current California testing permit requires a safety driver.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "Drive Tesla Canada",
+     "url": "https://driveteslacanada.ca/news/tesla-california-driverless-testing-permit/"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "anthropic-arm-hardware-standard",
+   "title": "Anthropic and Arm advance a standard that lets AI agents safely run sensors and robots",
+   "summary": "Anthropic, Arm and HHMI Janelia are extending the Model Hardware Standard, in research preview, which lets AI agents operate physical devices from one interface with per-device safety limits; they plan to open-source it.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "Anthropic",
+     "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+    },
+    {
+     "outlet": "Arm"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "gemini-mac-computer-use-free",
+   "title": "Gemini's computer use is now free in its Mac app",
+   "summary": "Google made computer use in the Gemini app for macOS free for personal accounts of over-18s in the US, India, Japan and Korea, so Gemini can do desktop tasks without a subscription.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "Welcome to the Singularity Daily, Thursday edition."
+  },
+  {
+   "s": 6.56,
+   "t": "Let's catch you up on the last 24 hours in superintelligence."
+  },
+  {
+   "s": 15.0,
+   "t": "Where's the off switch?"
+  },
+  {
+   "s": 16.5,
+   "t": "Four US states just sued the big AI labs to halt their riskiest models."
+  },
+  {
+   "s": 22.5,
+   "t": "Their claim? The labs are playing Russian roulette with residents' lives."
+  },
+  {
+   "s": 31.88,
+   "t": "Off switches are everywhere."
+  },
+  {
+   "s": 33.56,
+   "t": "Google will let schools turn off AI in search, in a $1 billion settlement."
+  },
+  {
+   "s": 39.38,
+   "t": "And Photoshop and Lightroom now have one sw itch that turns off all their generative AI."
+  },
+  {
+   "s": 45.94,
+   "t": "In two days, testers using Google's new cyber model, Titanium, found over 100 unknown security holes."
+  },
+  {
+   "s": 53.44,
+   "t": "So Google's keeping it locked away."
+  },
+  {
+   "s": 55.83,
+   "t": "Only vetted partners get the keys. Fair enough."
+  },
+  {
+   "s": 60.0,
+   "t": "Now, the money. Anthropic's reportedly lining up $17 billion in loans, just to buy Nvidia chips."
+  },
+  {
+   "s": 67.5,
+   "t": "This week, TSMC picked Texas for a new chip plant."
+  },
+  {
+   "s": 72.02,
+   "t": "Price tag? Almost $23 billion."
+  },
+  {
+   "s": 75.0,
+   "t": "Cyera, which watches how AI agents handle company data, just raised $1 billion."
+  },
+  {
+   "s": 82.5,
+   "t": "Oh, and California police found $200 million of stolen Nvidia chips, after a truck chase."
+  },
+  {
+   "s": 90.0,
+   "t": "Meanwhile, OpenAI's nonprofit is giving $200 million to fight tuberculosis and newborn deaths."
+  },
+  {
+   "s": 97.5,
+   "t": "And British Sign Language just got 100 new AI signs."
+  },
+  {
+   "s": 101.62,
+   "t": "Deepfake. AI slop. Guardrails."
+  },
+  {
+   "s": 105.0,
+   "t": "The catch?"
+  },
+  {
+   "s": 105.66,
+   "t": "A viral test claims an OpenAI model guessed phone passcodes from video."
+  },
+  {
+   "s": 111.09,
+   "t": "Four times in five, screen hidden. It's a tiny test, but still."
+  },
+  {
+   "s": 116.72,
+   "t": "So... is it so over?"
+  },
+  {
+   "s": 119.06,
+   "t": "We're so back!"
+  },
+  {
+   "s": 121.88,
+   "t": "Now, the machines."
+  },
+  {
+   "s": 123.21,
+   "t": "Physical Intelligence just raised $1.5 billion for its robot brains."
+  },
+  {
+   "s": 128.91,
+   "t": "Its new brain handles jobs nearly seven minutes long. The last one? 39 seconds."
+  },
+  {
+   "s": 135.94,
+   "t": "And Tesla's asked California to let it test cars with nobody behind the wheel."
+  },
+  {
+   "s": 142.5,
+   "t": "So, where's the off switch? Turns out it's us, deciding what's worth switching on."
+  },
+  {
+   "s": 150.0,
+   "t": "Every day, the curve gets a little steeper."
+  },
+  {
+   "s": 153.75,
+   "t": "Every day, the future shows up a little earlier."
+  },
+  {
+   "s": 157.5,
+   "t": "All of that, in one day. And the days keep getting bigger."
+  },
+  {
+   "s": 165.0,
+   "t": "That's the Singularity Daily for today."
+  },
+  {
+   "s": 168.75,
+   "t": "Go build something. See you tomorrow."
+  },
+  {
+   "s": 172.5,
+   "t": "Play the futures: Singularity, at peterxing.com/play."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-17/Singularity-Daily_2026-12-17.mp4",
+  "mb": 73.0,
+  "bytes": 73009968,
+  "seconds": 180.01
+ },
+ "host": "Claudia, an open character by anabology (claudia.gallery)"
+}
