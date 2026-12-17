@@ -1,0 +1,454 @@
+{
+ "show": "Microsoft for Education Daily",
+ "name": "Microsoft for Education Daily",
+ "date": "2026-12-17",
+ "ep": 52,
+ "hook": "TIME BACK.",
+ "day": "Thursday 17 December 2026",
+ "note": "FOR EDUCATION · THURSDAY 17 DECEMBER 2026",
+ "tldr": "Time back: Colorado State students built Copilot tools for real campus jobs, the Microsoft Store Awards picked learning and inclusion winners, and classic Outlook is supported to 2035.",
+ "chapters": [
+  "TIME BACK",
+  "THE CLASSROOM",
+  "CAMPUS BUILDERS",
+  "THE CALM",
+  "THE FINE PRINT",
+  "AFTER HOURS"
+ ],
+ "window": "Window: the 24 hours to 11:16 AEDT, Thu 17 Dec 2026 (Wednesday 16 Dec in the US).",
+ "notes": [
+  "A thin day for education news. This week: Colorado State's Campus Copilot Champions (15 Dec) and the Windows Hello fix (Microsoft, 11 Dec; reported 16 Dec). The updated Study and Learn lock post and Minecraft Education's tenth birthday were covered on 13 and 11 Dec.",
+  "Status: Teams' recording announcement is rolling out; Windows Search's sums are for Insiders (Experimental channel); Intune's software compliance policy is in public preview; Learning Agent personalization is in development; GPT-6.3 Astra's audio and video perception are coming soon. Recorded lessons, homework, school laptops and staff training are our examples.",
+  "Screenshots are the publishers' public pages as captured on 17 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "TIME BACK. 🎓\n\nThe last 24h at Microsoft for education:\n- Colorado State students built Copilot tools for campus jobs\n- Store Awards: Typing 365 and Small Talk ASL\n- Teams to announce recordings (rolling out)\n- Classic Outlook supported to 2035",
+  "alt": "A 3-minute motion-graphics showreel of Microsoft updates for education (17 Dec 2026): Colorado State University's student Campus Copilot Champions, the Microsoft Store Awards' education and inclusivity winners, Teams' recording announcement, inline sums in Windows Search for Insiders, Intune's restricted-app compliance preview, 15,000-member GitHub enterprise teams, expiring GitHub CLI tokens, GPT-6.3 Astra in Microsoft Foundry, Learning Agent personalization, Edge's faster sleeping tabs, classic Outlook's support to 2035, the Windows Hello fix, Minecraft's Ice Hotel challenge, Sea of Thieves' Festival of Giving and Mixtape, with captions, sources and article screenshots."
+ },
+ "ticker": [
+  "CSU'S CAMPUS COPILOT CHAMPIONS SHOWED THEIR PROJECTS TO UNIVERSITY LEADERS AND MICROSOFT ON 3 DECEMBER",
+  "CSU: A STUDENT-BUILT ACCESSIBILITY TOOL SAVES ABOUT FIVE HOURS PER 400-700-PAGE BOARD PACK",
+  "CSU'S TICKET WHISPERER HELPS IT STAFF SIFT ABOUT 600 SERVICE TICKETS A WEEK",
+  "MINECRAFT EDUCATION AT 10: 40,000 SCHOOL SYSTEMS IN MORE THAN 186 COUNTRIES",
+  "HOUR OF AI: FIELD AGENT IS FREE TO TRY IN MINECRAFT EDUCATION, NO LICENCE NEEDED",
+  "STUDY AND LEARN LOCK: THE SETTING COVERS THE WHOLE TENANT FOR NOW; GROUP TARGETING ISN'T AVAILABLE YET",
+  "STORE AWARDS: ONWORDS IS A TELEPROMPTER THAT FOLLOWS YOUR VOICE, ON THE DEVICE",
+  "STORE AWARDS: WSL UI WINS DEVELOPER TOOL; LOSSLESSCUT WINS EVERYDAY UTILITY",
+  "TEAMS FACILITATOR ON MOBILE NOW ATTRIBUTES SPEAKERS IN NOTES FROM IN-PERSON CONVERSATIONS, ROLLING OUT",
+  "OUTLOOK FOR WINDOWS AND WEB IS GETTING A STATUS BAR WITH UNREAD AND REMINDER COUNTS, DUE JANUARY 2027",
+  "CLASSIC OUTLOOK: FROM JANUARY, ADMINS CAN ADD A BUTTON THAT OPENS NEW OUTLOOK SIDE BY SIDE",
+  "INTUNE: MAINTENANCE WINDOWS AND AUTOMATIC APP UPDATES FROM THE ENTERPRISE APP CATALOG ARE GENERALLY AVAILABLE",
+  "SHAREPOINT: A PROMPT GALLERY FOR COPILOT IS IN DEVELOPMENT",
+  "GITHUB CODE SCANNING: WEEKLY SCHEDULED AI SCANS FOR REPOSITORIES ARE IN PUBLIC PREVIEW",
+  "MCP APPS IN THE GITHUB COPILOT APP ARE IN PUBLIC PREVIEW",
+  "ON-DEMAND SECRET SCANNING NOW WORKS IN VS CODE CHAT",
+  "GITHUB CLI: NEED A NON-EXPIRING TOKEN? USE GH AUTH LOGIN --NO-EXPIRING",
+  "GPT-6.3 ASTRA: OPENAI REPORTS 67.3% ON TERMINAL-BENCH 4.1",
+  "EDGE: KEEP A SITE AWAKE UNDER 'ALWAYS KEEP THESE SITES ACTIVE'",
+  "WINDOWS INSIDER EXPERIMENTAL BUILD: MORE RELIABLE DRAG AND DROP IN FILE EXPLORER",
+  "MICROSOFT 365'S CALENDAR, PEOPLE AND FILES COMPANION APPS RETIRED ON 16 DECEMBER",
+  "WINDOWS HELLO FIX: DETAILS ARE IN WI1588583 ON THE WINDOWS RELEASE HEALTH PAGE",
+  "MINECRAFT ICE HOTEL: 100 MILLION ICE BALLS TOO; REWARDS ARE FIVE CHARACTER CREATOR ITEMS AND TWO JAVA SKINS",
+  "SEA OF THIEVES: GROGMANAY FOR NEW YEAR, AND SAILOR'S SCRAP RETURNS IN JANUARY",
+  "STORE AWARDS: 007 FIRST LIGHT WINS CORE GAME EXPERIENCE"
+ ],
+ "sources": [
+  "Colorado State University",
+  "Windows Developer Blog",
+  "Microsoft 365 Roadmap",
+  "Windows Insider Blog",
+  "Microsoft Intune Blog",
+  "GitHub Changelog",
+  "Microsoft Foundry Blog",
+  "Microsoft Edge Blog",
+  "Microsoft 365 Message Center",
+  "The Register",
+  "BleepingComputer",
+  "Minecraft.net",
+  "Xbox Wire"
+ ],
+ "scanned": 2276,
+ "stories": [
+  {
+   "id": "csu-copilot-champions",
+   "title": "Colorado State's student Copilot Champions built AI tools for real campus jobs",
+   "summary": "In Colorado State University's first Campus Copilot Champions cohort, 12 students took Microsoft-led training, then built tools with Microsoft Copilot and Microsoft 365 for university departments. In testing, one cut chemical waste processing from about 15 minutes to under two per container; another saves about five hours per accessibility review.",
+   "for": "University leaders, IT teams and students",
+   "status": "First cohort showcased 3 Dec",
+   "edu": true,
+   "chapter": "TIME BACK",
+   "badge": "THIS WEEK",
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "Colorado State University",
+     "url": "https://source.colostate.edu/csu-students-turn-ai-innovation-into-real-world-impact-through-microsoft-partnership/"
+    }
+   ]
+  },
+  {
+   "id": "store-awards-learning-inclusion",
+   "title": "Store Awards 2026: Typing 365 and Noteastic win for learning, Small Talk ASL and DotVista for inclusion",
+   "summary": "The Store's Education & Personal Growth winners are Typing 365, a free typing trainer with drills and multiplayer races, and Noteastic, for handwritten notes on imported PDFs and slides. Small Talk ASL, a free way to learn American Sign Language, and DotVista, which describes slides, charts and images with AI, won Inclusivity.",
+   "for": "Students and accessibility teams",
+   "status": "Award winners",
+   "edu": false,
+   "chapter": "THE CLASSROOM",
+   "badge": null,
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "Windows Developer Blog",
+     "url": "https://blogs.windows.com/windowsdeveloper/2026/12/16/announcing-the-microsoft-store-awards-2026-winners/"
+    }
+   ]
+  },
+  {
+   "id": "teams-recording-announcement",
+   "title": "Teams can announce out loud when recording or transcription starts",
+   "summary": "A Teams policy that's rolling out lets admins play an audio announcement when a meeting's recording or transcription starts, for the whole tenant or for chosen groups, so everyone in the meeting knows. Handy for recorded lessons (our example).",
+   "for": "School IT and teachers",
+   "status": "Rolling out",
+   "edu": false,
+   "chapter": "THE CLASSROOM",
+   "badge": null,
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=559609"
+    }
+   ]
+  },
+  {
+   "id": "windows-search-sums",
+   "title": "Windows Insiders can type sums and unit conversions straight into Windows Search",
+   "summary": "In the Experimental channel's Build 26340.10280, the new Windows Search does calculations and unit conversions inline, and adds actions to open Terminal as an administrator, connect to a VPN or move the taskbar. Our example: a quick check on maths homework.",
+   "for": "Students and staff on Insider builds",
+   "status": "Insiders",
+   "edu": false,
+   "chapter": "THE CLASSROOM",
+   "badge": null,
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "Windows Insider Blog",
+     "url": "https://blogs.windows.com/windows-insider/2026/12/16/announcing-experimental-build-for-16-december-2026/"
+    }
+   ]
+  },
+  {
+   "id": "intune-restricted-apps",
+   "title": "Intune can flag Windows PCs that run restricted apps, including local AI agent hosts",
+   "summary": "Intune's software compliance policy for Windows, now rolling out in public preview, lets admins list restricted apps, including supported host apps for local AI agents. With Conditional Access, a flagged PC loses access to protected resources until the app is removed.",
+   "for": "School IT",
+   "status": "Public preview",
+   "edu": false,
+   "chapter": "CAMPUS BUILDERS",
+   "badge": null,
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "Microsoft Intune Blog",
+     "url": "https://techcommunity.microsoft.com/t5/microsoft-intune-blog/what-s-new-in-microsoft-intune-december/ba-p/4537398"
+    }
+   ]
+  },
+  {
+   "id": "github-enterprise-teams-15000",
+   "title": "GitHub enterprise teams now hold up to 15,000 members, triple the old limit",
+   "summary": "On GitHub Enterprise Cloud, every enterprise team can now have up to 15,000 members, up from 5,000, with no special exception needed, so admins can manage access and assign Copilot seats to big groups without splitting them across teams.",
+   "for": "University IT and developer teams",
+   "status": "Available now",
+   "edu": false,
+   "chapter": "CAMPUS BUILDERS",
+   "badge": null,
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "GitHub Changelog",
+     "url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/"
+    }
+   ]
+  },
+  {
+   "id": "github-cli-expiring-tokens",
+   "title": "GitHub CLI now signs you in with short-lived tokens by default",
+   "summary": "From GitHub CLI 2.108, new sign-ins with gh auth login get short-lived OAuth tokens that the CLI refreshes automatically, which limits how long a leaked token can be used. Existing sign-ins don't change: sign out and back in to switch.",
+   "for": "Coding students and campus developers",
+   "status": "Generally available",
+   "edu": false,
+   "chapter": "CAMPUS BUILDERS",
+   "badge": null,
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "GitHub Changelog",
+     "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/"
+    }
+   ]
+  },
+  {
+   "id": "gpt-6-3-astra-foundry",
+   "title": "OpenAI's GPT-6.3 Astra is broadly available in Microsoft Foundry",
+   "summary": "University developers and researchers can now build with GPT-6.3 Astra in Microsoft Foundry: it's stronger at agentic coding and uses fewer reasoning tokens at High and Extra High effort than GPT-6.2 Astra. Audio and video perception are coming soon.",
+   "for": "University developers and researchers",
+   "status": "Broadly available",
+   "edu": false,
+   "chapter": "CAMPUS BUILDERS",
+   "badge": null,
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "Microsoft Foundry Blog",
+     "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/gpt-6-3-astra-is-broadly-available-in-microsoft-foundry/ba-p/4582566"
+    }
+   ]
+  },
+  {
+   "id": "learning-agent-personalization",
+   "title": "Copilot's Learning Agent is getting a personal homepage for each user",
+   "summary": "A Microsoft 365 roadmap item added on 16 December says Learning Agent in Microsoft 365 Copilot will personalise learning for each user, with a homepage based on memory across Teams, chats, emails and meeting transcripts. Handy for staff building Copilot skills (our example).",
+   "for": "Staff with Microsoft 365 Copilot",
+   "status": "Due December 2026",
+   "edu": false,
+   "chapter": "THE CALM",
+   "badge": null,
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579904"
+    }
+   ]
+  },
+  {
+   "id": "edge-sleeping-tabs-15-minutes",
+   "title": "Edge 152 puts idle tabs to sleep after 15 minutes instead of two hours",
+   "summary": "From Microsoft Edge 152, background tabs sleep after 15 minutes by default instead of two hours; in Microsoft's testing, Edge used about 138 MB less memory on the heaviest-use devices. You can change the timer, or keep sites awake, in Settings > System and performance.",
+   "for": "Students and staff using Edge",
+   "status": "From Edge 152",
+   "edu": false,
+   "chapter": "THE CALM",
+   "badge": null,
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "Microsoft Edge Blog",
+     "url": "https://blogs.windows.com/msedgedev/2026/12/16/edge-makes-the-most-of-your-memory-with-improved-sleeping-tabs/"
+    }
+   ]
+  },
+  {
+   "id": "classic-outlook-2035",
+   "title": "Classic Outlook for Windows is now supported until at least 2035",
+   "summary": "Microsoft has extended support for classic Outlook for Windows from 2029 to at least 2035, in line with Exchange Server, and no longer plans to switch customers to new Outlook automatically in March 2027. From January, admins can add a button that opens new Outlook alongside classic.",
+   "for": "School offices and IT",
+   "status": "Supported to at least 2035",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": null,
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "The Register",
+     "url": "https://www.theregister.com/saas/2026/12/16/microsoft-extends-classic-outlooks-life-support-to-at-least-2035/5317008"
+    },
+    {
+     "outlet": "Microsoft 365 Message Center (MC1594989)",
+     "url": "https://mc.merill.net/message/MC1594989"
+    }
+   ]
+  },
+  {
+   "id": "windows-hello-fix",
+   "title": "Microsoft's rollback fix for December's Windows Hello sign-in failures is out",
+   "summary": "After December's KB5135566 update, Windows Hello face, fingerprint or PIN sign-in failed on some Intune-managed Windows 11 PCs with the EnableESSwithSupportedPeripherals policy. Microsoft's fix is a Known Issue Rollback for IT to deploy; details are in WI1588583 on the Windows release health page.",
+   "for": "School IT",
+   "status": "Fix available",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": "THIS WEEK",
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/"
+    }
+   ]
+  },
+  {
+   "id": "minecraft-ice-hotel-challenge",
+   "title": "Minecraft's Ice Hotel challenge: 500 million ice and snow blocks by 23 December",
+   "summary": "Until 23 December, Minecraft players worldwide are working together to place 500 million ice and snow blocks and throw 100 million ice balls; reaching the goals unlocks five free Character Creator items and two Java skins.",
+   "for": "Students, after hours",
+   "status": "Live until 23 December",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "Minecraft.net",
+     "url": "https://www.minecraft.net/en-us/article/ice-hotel-community-challenge"
+    }
+   ]
+  },
+  {
+   "id": "sea-of-thieves-festival-of-giving",
+   "title": "Sea of Thieves' Festival of Giving starts 17 December",
+   "summary": "Sea of Thieves Season 22 brings the annual Festival of Giving from 17 December, with daily Voyages, ships flying Generous Gift Sails and a Sweet Treat Cutlass to collect, then Grogmanay for New Year and Sailor's Scrap again in January.",
+   "for": "Students and staff, after hours",
+   "status": "From 17 December",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/16/its-the-most-plunder-ful-time-in-sea-of-thieves-season-22/"
+    }
+   ]
+  },
+  {
+   "id": "mixtape-store-award",
+   "title": "Melbourne-made Mixtape wins the Microsoft Store's casual game award",
+   "summary": "Mixtape, from Beethoven & Dinosaur, the Melbourne studio behind The Artful Escape, won the Casual Experience award in the Microsoft Store Awards 2026: three friends' last night together, told as playable memories set to DEVO, The Smashing Pumpkins and The Cure.",
+   "for": "Students, after hours",
+   "status": "Award winner",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "Windows Developer Blog",
+     "url": "https://blogs.windows.com/windowsdeveloper/2026/12/16/announcing-the-microsoft-store-awards-2026-winners/"
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "This is the Microsoft for Education Daily, for Thursday."
+  },
+  {
+   "s": 6.56,
+   "t": "Here's what shipped at Microsoft in the last 24 hours."
+  },
+  {
+   "s": 15.0,
+   "t": "Time back."
+  },
+  {
+   "s": 15.71,
+   "t": "12 Colorado State students built Copilot tools for real jobs around campus."
+  },
+  {
+   "s": 21.56,
+   "t": "One cut chemical waste processing from 15 minutes a container to under two."
+  },
+  {
+   "s": 31.88,
+   "t": "The Store's education awards went to Typing 365, a free typing coach, and Noteastic."
+  },
+  {
+   "s": 38.91,
+   "t": "For inclusion, Small Talk ASL teaches sign language free, and DotVista describes slides and charts."
+  },
+  {
+   "s": 45.94,
+   "t": "Recording a lesson in Teams?"
+  },
+  {
+   "s": 47.58,
+   "t": "A setting rolling out now announces out loud when recording or transcription starts."
+  },
+  {
+   "s": 52.97,
+   "t": "Maths homework?"
+  },
+  {
+   "s": 53.92,
+   "t": "Windows Insiders can now type sums and unit conversions straight into search."
+  },
+  {
+   "s": 60.0,
+   "t": "For school IT, a new Intune preview flags PCs running restricted apps, even ones that host local AI agents."
+  },
+  {
+   "s": 67.5,
+   "t": "Big campus on GitHub? One enterprise team now holds 15,000 people, triple the limit, for Copilot seats."
+  },
+  {
+   "s": 75.0,
+   "t": "Coding students, GitHub's command line now signs you in with short-lived tokens that renew themselves."
+  },
+  {
+   "s": 82.5,
+   "t": "Uni developers can now build with OpenAI's GPT -6.3 Astra in Foundry; it's stronger at coding."
+  },
+  {
+   "s": 90.0,
+   "t": "Something calmer now. For staff with Copilot, Learning Agent will get a personal homepage shaped by their work."
+  },
+  {
+   "s": 97.5,
+   "t": "From Edge 152, idle tabs nap after 15 minutes instead of two hours, to free up memory."
+  },
+  {
+   "s": 105.0,
+   "t": "The fine print? Classic Outlook is now supported until at least 2035, six years longer than planned."
+  },
+  {
+   "s": 112.5,
+   "t": "And if December's update broke Windows Hello on Intune-managed PCs, Microsoft's rollback fix is out."
+  },
+  {
+   "s": 121.88,
+   "t": "After hours, Minecraft players worldwide have a week to place 500 million ice and snow blocks."
+  },
+  {
+   "s": 128.91,
+   "t": "Sea of Thieves' Festival of Giving starts on the seventeenth, with daily voyages and gift-giving pirates."
+  },
+  {
+   "s": 135.94,
+   "t": "And the Microsoft Store's top casual game this year is Mixtape, from Melbourne's Beethoven and Dinosaur."
+  },
+  {
+   "s": 142.97,
+   "t": "Minutes saved by students, memory saved by Edge, years added for Outlook. That's time back."
+  },
+  {
+   "s": 150.0,
+   "t": "Day after day, the updates keep stacking up."
+  },
+  {
+   "s": 153.75,
+   "t": "On the release board: shipped, and still shipping."
+  },
+  {
+   "s": 157.5,
+   "t": "That was 24 hours at Microsoft. Tomorrow, there's more."
+  },
+  {
+   "s": 165.0,
+   "t": "This has been the Microsoft for Education Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Stay curious. See you tomorrow."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-17/Microsoft-for-Education-Daily_2026-12-17.mp4",
+  "mb": 57.6,
+  "bytes": 57595037,
+  "seconds": 180.01
+ },
+ "links": {}
+}
