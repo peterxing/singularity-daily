@@ -1,0 +1,507 @@
+{
+ "date": "2026-12-18",
+ "ep": 75,
+ "hook": "MACHINES HAVE IDEAS.",
+ "day": "Friday 18 December 2026",
+ "chapters": [
+  "THE IDEAS",
+  "THE LABS",
+  "THE MONEY",
+  "FOR PEOPLE",
+  "THE CATCH",
+  "THE MACHINES"
+ ],
+ "window": "Window: the 24 hours to 07:31 AEDT, Fri 18 Dec 2026.",
+ "notes": [
+  "Caveats: Claude Conjectures are Anthropic's untested candidate discoveries (supported by evidence, not confirmed by experiment); Mistral's cost claims are its own; market moves are as reported on Thursday 17 Dec (CNBC, NBC News); Daniela Amodei's net worth is an estimate; Agility's orders are subject to contractual milestones; Jasmine Wang's claims are from her sworn declaration; Atlas's results come from a Hyundai factory trial, not production.",
+  "This week: Jack Clark's 'get some sleep over Christmas' remark was first reported on 16 Dec.",
+  "Screenshots are the publishers' public article pages as captured on 18 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "MACHINES HAVE IDEAS. 💡\n\nThe last 24h in superintelligence:\n- Claude agents propose tens of thousands of biology discoveries\n- Google funds 9 teams to test AI ideas\n- Tech stocks add $1.5T in a day\n- Atlas sorts car parts 98% right\n\nWhich would you test first?",
+  "alt": "A 3-minute, fast-cut motion-graphics showreel of the last day in superintelligence (18 Dec 2026), hosted by Claudia: Anthropic's Claude Conjectures and its $100 million in grants to test them, Google.org's fund for testing AI ideas, Mistral's cheap open models, a $1.5 trillion day for tech stocks, Daniela Amodei becoming America's richest self-made woman, Singapore's AI-driven exports, Agility's humanoid robot orders, Claude's dictation, Meta's Muse videos, a fired OpenAI researcher's call for a pause, Boston Dynamics' Atlas at Hyundai and Black Forest Labs buying a robot startup, with captions, sources and screenshots of the news articles."
+ },
+ "ticker": [
+  "ANTHROPIC: SEVERAL HUNDRED CONJECTURES ARE NOW IN AN OPEN CATALOG, AND FOUR HAVE EARLY LAB SUPPORT",
+  "CLAUDE'S CONJECTURES SPAN THE TREE OF LIFE, FROM NATURAL GENE EDITORS TO A DNA-CUTTING ENZYME IN CORALS",
+  "ANTHROPIC RAN TEAMS OF THOUSANDS OF CLAUDE AGENTS ACROSS PUBLIC GENOME AND PROTEIN DATA",
+  "GOOGLE.ORG'S NINE TEAMS INCLUDE BANANAS VS A DEADLY SOIL FUNGUS AND LONGER-LASTING MRNA AT MIT",
+  "GOOGLE: AI NOW GENERATES IDEAS SO FAST THAT LAB TIME IS THE NEW BOTTLENECK",
+  "OPENROUTER: OPEN-WEIGHT MODELS ARE NOW 78% OF AI USE, UP FROM 31% A YEAR AGO",
+  "MISTRAL 5 NANO AND MISTRAL 5 FLASH WERE TRAINED IN PARTNERSHIP WITH NVIDIA",
+  "NASDAQ UP ABOUT 4%, S&P 500 UP 3%, DOW UP 1,000 POINTS ON THURSDAY",
+  "NVIDIA JUMPED BY DOUBLE DIGITS AFTER COMMERCE SECRETARY LUTNICK'S SENATE TESTIMONY",
+  "ANTHROPIC'S STOCK ROSE FOR A FIFTH STRAIGHT DAY",
+  "DANIELA AMODEI, 39, HAS PLEDGED TO GIVE AWAY 80% OF HER WEALTH",
+  "SINGAPORE'S NON-OIL DOMESTIC EXPORTS ROSE 28.3% IN NOVEMBER",
+  "AGILITY'S DIGIT 5 ORDER BOOK COVERS ABOUT 1,000 HUMANOID ROBOTS",
+  "CLAUDE'S VOICE MODE NOW SPEAKS 50 LANGUAGES, UP FROM 15",
+  "CLAUDE ON PHONES CAN NOW TRANSLATE OUT LOUD, IN BETA",
+  "MUSE VIDEO 2 AND MUSE IMAGE 2 COME FROM META SUPERINTELLIGENCE LABS",
+  "JASMINE WANG: INSIDE OPENAI, SAFETY CHECKS WERE COMMONLY SEEN AS 'THEATER'",
+  "ATLAS NEEDED HUMAN HELP ABOUT EVERY 20 MINUTES IN THE GEORGIA TRIAL",
+  "HYUNDAI PLANS TO PUT ATLAS TO WORK IN ITS FACTORIES FROM 2028",
+  "MIMIC'S ROBOTS TOPPED 99% SUCCESS ON BMW FACTORY TASKS IN RESEARCH",
+  "AMAZON AND MICROSOFT SIGN THE WHITE HOUSE ACCORD ON SUPER INTELLIGENCE"
+ ],
+ "sources": [
+  "Anthropic",
+  "The New York Times",
+  "Reuters",
+  "Google",
+  "Unite.AI",
+  "WIRED",
+  "TechCrunch",
+  "CNBC",
+  "NBC News",
+  "CNN",
+  "The Times of India",
+  "CNA",
+  "BigGo Finance",
+  "The Verge",
+  "Business Insider",
+  "Interesting Engineering",
+  "ctol.digital",
+  "The AI Insider",
+  "The Indian Express",
+  "Fortune"
+ ],
+ "scanned": 5808,
+ "stories": [
+  {
+   "id": "claude-conjectures",
+   "title": "Anthropic's Claude agents propose tens of thousands of possible biology discoveries",
+   "summary": "Anthropic launched Claude Conjectures, an open catalog of several hundred candidate discoveries curated from tens of thousands found by teams of Claude agents in public genome data, with up to $100 million in grants for scientists to test them. They are untested; early lab evidence supports four.",
+   "chapter": "THE IDEAS",
+   "badge": null,
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "Anthropic",
+     "url": "https://www.anthropic.com/conjectures"
+    },
+    {
+     "outlet": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/17/science/anthropic-conjectures-biology-ai.html"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2037-0",
+     "key": "7413d2bddc",
+     "relation": "early",
+     "note": "Claude agents produced tens of thousands of candidate biology discoveries; Anthropic's scientists say they'd be lucky to find a handful that strong in a year."
+    }
+   ]
+  },
+  {
+   "id": "google-research-fund",
+   "title": "Google.org funds nine teams to test AI-generated scientific ideas in the lab",
+   "summary": "Google.org and Google DeepMind launched a research activation fund giving nine teams funding, compute and AI tools to test AI-generated hypotheses, from cancer risk to disease-resistant bananas. Google says AI now generates ideas so fast that lab experimentation is the new bottleneck.",
+   "chapter": "THE LABS",
+   "badge": null,
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "Google",
+     "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/"
+    },
+    {
+     "outlet": "Unite.AI",
+     "url": "https://www.unite.ai/google-org-funds-nine-teams-testing-ai-generated-hypotheses/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2030-5",
+     "key": "1c46836730",
+     "relation": "early",
+     "note": "Google says its AI agents now generate hypotheses so fast that limited lab experimentation, not ideas, has become the bottleneck."
+    }
+   ]
+  },
+  {
+   "id": "mistral-5-open-models",
+   "title": "Mistral releases cheap open-weight models it says beat Chinese rivals on cost",
+   "summary": "Mistral released Mistral 5 Nano and Mistral 5 Flash, open-weight models trained with Nvidia. They trail Moonshot's Kimi K3.1 Pro, but Mistral says they are far cheaper to run: 'There is no good reason to use the Chinese models anymore.'",
+   "chapter": "THE LABS",
+   "badge": null,
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "WIRED",
+     "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
+    },
+    {
+     "outlet": "TechCrunch"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "tech-stocks-rally",
+   "title": "Tech stocks add about $1.5 trillion in a day after Lutnick's Nvidia hearing",
+   "summary": "US tech stocks surged on Thursday, with the Nasdaq up about 4% and Nvidia up by double digits, after Commerce Secretary Howard Lutnick's Senate testimony on Nvidia chip exports. NBC News put tech's one-day gain at $1.5 trillion.",
+   "chapter": "THE MONEY",
+   "badge": null,
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
+    },
+    {
+     "outlet": "NBC News"
+    },
+    {
+     "outlet": "CNN"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "daniela-amodei-richest",
+   "title": "Anthropic's Daniela Amodei becomes America's richest self-made woman",
+   "summary": "Anthropic co-founder and president Daniela Amodei, 39, is now the richest self-made woman in the US, worth an estimated $32 billion after Anthropic's shares rose since its November IPO. She has pledged to give away 80% of her wealth.",
+   "chapter": "THE MONEY",
+   "badge": null,
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "The Times of India",
+     "url": "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-ipo-gives-america-its-new-richest-self-made-woman-the-39-year-old-who-has-pledged-to-donate-80-of-her-wealth/articleshow/136829709.cms"
+    },
+    {
+     "outlet": "CNBC"
+    },
+    {
+     "outlet": "Quartz"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "singapore-ai-exports",
+   "title": "AI demand lifts Singapore's electronics exports 149% in November",
+   "summary": "Singapore's non-oil domestic exports rose 28.3% year on year in November, as electronics exports surged 149.2% on sustained AI-related demand.",
+   "chapter": "THE MONEY",
+   "badge": null,
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "CNA",
+     "url": "https://www.channelnewsasia.com/singapore/nodx-november-rise-ai-demand-electronics-growth-6721676"
+    },
+    {
+     "outlet": "The Straits Times"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "agility-digit-orders",
+   "title": "Agility Robotics hits a record high on over $300 million of humanoid orders",
+   "summary": "Agility Robotics shares hit their highest since its November Nasdaq debut after it reported more than $300 million in committed orders for its Digit 5 humanoid, about 1,000 robots, with deployments in 2027 and negligible revenue this year.",
+   "chapter": "THE MONEY",
+   "badge": null,
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "BigGo Finance",
+     "url": "https://finance.biggo.com/news/54a25f45-5b43-4f0d-b951-364673d72dd0"
+    },
+    {
+     "outlet": "The Robot Report"
+    },
+    {
+     "outlet": "Barron's"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2026-3",
+     "key": "0bfb45572e",
+     "relation": "challenges",
+     "note": "Agility's Digit 5 orders cover about 1,000 robots, but its deployments start in 2027 and its 2026 revenue is negligible."
+    }
+   ]
+  },
+  {
+   "id": "claude-quick-write",
+   "title": "Claude can now type what you say into almost any app, in 60 languages",
+   "summary": "Anthropic's quick write beta lets Claude's desktop app type dictation into almost any other app or website, now in 60 languages, up from 23. Claude's phone apps also gain live translation in beta, and voice mode now covers 50 languages.",
+   "chapter": "FOR PEOPLE",
+   "badge": null,
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
+    },
+    {
+     "outlet": "CNBC"
+    },
+    {
+     "outlet": "Engadget"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "meta-muse-video",
+   "title": "Meta's Muse can now make images and videos up to 30 seconds long",
+   "summary": "Meta added image and video generation to its Muse agent with two new models from Meta Superintelligence Labs, Muse Video 2 and Muse Image 2. Videos run up to 30 seconds and can be edited by prompt.",
+   "chapter": "FOR PEOPLE",
+   "badge": null,
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+    },
+    {
+     "outlet": "The Verge"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "wang-pause-declaration",
+   "title": "Fired OpenAI safety researcher calls for a pause of years or decades",
+   "summary": "Jasmine Wang, fired from OpenAI's safety team in October, said in a sworn declaration for Kentucky's attorney general that frontier companies are not on track to align a superhuman AI researcher, and called for a pause of 'potentially years or decades'.",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "Business Insider",
+     "url": "https://www.businessinsider.com/fired-openai-researcher-decades-long-pause-ai-superintelligence-training-2026-12"
+    },
+    {
+     "outlet": "The Next Web"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "atlas-hyundai-trial",
+   "title": "Boston Dynamics' Atlas sorts car parts 98% right at Hyundai, at half the speed needed",
+   "summary": "In a second trial at Hyundai's Georgia Metaplant, Atlas fetched, scanned and placed car parts with 98% accuracy, but at about half the speed industrial use needs and with occasional human help. Boston Dynamics aims for 2027; Hyundai plans factory use from 2028.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "Interesting Engineering",
+     "url": "https://interestingengineering.com/ai-robotics/atlas-robot-completes-car-parts-sequencing"
+    },
+    {
+     "outlet": "ctol.digital",
+     "url": "https://ctol.digital/news/boston-dynamics-atlas-hyundai-parts-sequencing-humanoid-robot-economics/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2026-3",
+     "key": "0bfb45572e",
+     "relation": "challenges",
+     "note": "Atlas is still in trials at Hyundai, at about half the speed industry needs; Hyundai plans factory use from 2028."
+    }
+   ]
+  },
+  {
+   "id": "black-forest-labs-mimic",
+   "title": "Image-AI lab Black Forest Labs buys robot startup mimic in a nine-figure deal",
+   "summary": "Black Forest Labs acquired Zurich-based mimic robotics in a nine-figure deal, creating a robotics division for assembly, packaging and cable handling. mimic's robots have been tested at Audi and topped 99% success on BMW factory tasks in research.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "The AI Insider",
+     "url": "https://theaiinsider.tech/2026/12/17/black-forest-labs-acquires-mimic-robotics-in-nine-figure-deal-creates-industrial-robotics-division/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "accord-amazon-microsoft",
+   "title": "Amazon and Microsoft sign Trump's voluntary AI safety accord",
+   "summary": "Amazon and Microsoft joined the White House Accord on Super Intelligence, a voluntary, non-binding AI safety pact, after President Trump said he had given both the green light to sign.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "The Indian Express",
+     "url": "https://indianexpress.com/article/technology/tech-news-technology/amazon-microsoft-sign-trumps-ai-safety-accord-what-does-it-require-of-ai-companies-11009778/"
+    },
+    {
+     "outlet": "CNBC"
+    },
+    {
+     "outlet": "BBC"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "jack-clark-2027",
+   "title": "Anthropic's Jack Clark: get some sleep over Christmas, 2027 will be harder",
+   "summary": "Anthropic cofounder Jack Clark told people to get some sleep over Christmas, predicting a big 2027 for AI with advances in science and robotics; Fortune reports he says it will be 10 times harder.",
+   "chapter": "THE MACHINES",
+   "badge": "THIS WEEK",
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "International Business Times",
+     "url": "https://www.ibtimes.com.au/anthropic-jack-clark-ai-warning-2027-1880802"
+    },
+    {
+     "outlet": "Fortune"
+    },
+    {
+     "outlet": "Business Insider"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "It's Friday, December 18, and this is the Singularity Daily."
+  },
+  {
+   "s": 6.56,
+   "t": "Here's your day in superintelligence, in 3 minutes flat."
+  },
+  {
+   "s": 15.0,
+   "t": "Machines have ideas now."
+  },
+  {
+   "s": 16.65,
+   "t": "Anthropic's AI agents just found tens of thousands of possible biology discoveries."
+  },
+  {
+   "s": 22.5,
+   "t": "Its own scientists? They'd be lucky to find a handful that good in a year."
+  },
+  {
+   "s": 31.88,
+   "t": "Some are wild. Maybe why sharks smell so well."
+  },
+  {
+   "s": 35.2,
+   "t": "A genetic code read eight letters at a time."
+  },
+  {
+   "s": 39.38,
+   "t": "And it's offering up to $100 million in grants, so scientists can test them."
+  },
+  {
+   "s": 45.94,
+   "t": "Google's on it too. It's funding nine teams to test AI ideas, from cancer to bananas."
+  },
+  {
+   "s": 53.44,
+   "t": "Mistral launched two cheap open models. Its pitch?"
+  },
+  {
+   "s": 56.81,
+   "t": "No good reason to use Chinese ones anymore."
+  },
+  {
+   "s": 60.0,
+   "t": "Now, the money. Tech stocks added about $1.5 trillion in a single day."
+  },
+  {
+   "s": 67.5,
+   "t": "Anthropic's Daniela Amodei is now America's richest self-made woman, worth about $32 billion."
+  },
+  {
+   "s": 75.0,
+   "t": "Over in Singapore, AI demand pushed electronics exports up almost 150%."
+  },
+  {
+   "s": 82.5,
+   "t": "And robot maker Agility hit a record high, with over $300 million in orders."
+  },
+  {
+   "s": 90.0,
+   "t": "Claude can now type what you say into almost any app, in 60 languages."
+  },
+  {
+   "s": 97.5,
+   "t": "And Meta's Muse now makes videos up to 30 seconds long. Brace for holiday slop."
+  },
+  {
+   "s": 105.0,
+   "t": "The catch? A fired OpenAI researcher, under oath, wants a pause. Maybe for decades."
+  },
+  {
+   "s": 111.56,
+   "t": "She says labs aren't on track to keep superhuman AI on our side."
+  },
+  {
+   "s": 116.72,
+   "t": "So... is it so over?"
+  },
+  {
+   "s": 119.06,
+   "t": "We're so back!"
+  },
+  {
+   "s": 121.88,
+   "t": "Over at Hyundai, Boston Dynamics' Atlas robot sorted car parts. 98% right."
+  },
+  {
+   "s": 128.91,
+   "t": "Still, it's only half as fast as a factory needs. The target? Next year."
+  },
+  {
+   "s": 135.94,
+   "t": "And image-AI lab Black Forest Labs just bought a robot startup. Nine figures."
+  },
+  {
+   "s": 142.5,
+   "t": "So, the machines have ideas now. Our job? Finding out which ones are true."
+  },
+  {
+   "s": 150.0,
+   "t": "Zoom out, and the line only goes up."
+  },
+  {
+   "s": 153.75,
+   "t": "And the future keeps arriving ahead of schedule."
+  },
+  {
+   "s": 157.5,
+   "t": "One day, all of this. Tomorrow, probably more."
+  },
+  {
+   "s": 165.0,
+   "t": "You've been watching the Singularity Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "See you tomorrow."
+  },
+  {
+   "s": 172.5,
+   "t": "Want the whole month? Hear more on January 29."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-18/Singularity-Daily_2026-12-18.mp4",
+  "mb": 75.2,
+  "bytes": 75161066,
+  "seconds": 180.01
+ },
+ "host": "Claudia, an open character by anabology (claudia.gallery)"
+}
