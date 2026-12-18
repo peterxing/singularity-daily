@@ -1,0 +1,598 @@
+{
+ "show": "The Transhuman Daily",
+ "date": "2026-12-18",
+ "ep": 47,
+ "hook": "PUT IT TO THE TEST.",
+ "day": "Friday 18 December 2026",
+ "note": "LONGEVITY · WELLBEING · INTELLIGENCE · FRIDAY 18 DECEMBER 2026",
+ "tldr": "Put it to the test: Anthropic's AI offered 270 biology ideas for labs to check, a gene therapy's vision gains held for three years, and Atlas did 98% of a factory test.",
+ "chapters": [
+  "PUT IT TO THE TEST.",
+  "SUPER INTELLIGENCE",
+  "SUPER LONGEVITY",
+  "SUPER WELLBEING",
+  "THE CATCH",
+  "THE FRONTIER"
+ ],
+ "window": "Window: the 24 hours to 09:45 AEDT, Fri 18 Dec 2026; Science Corp.'s implant (15 Dec), Nature's retraction (15 Dec), Atlas's Hyundai test (16 Dec) and the Drude result (11 Dec) are marked THIS WEEK.",
+ "notes": [
+  "This week: Science Corp.'s 'living' implant (WIRED, 15 Dec), Nature's retraction (15 Dec), Boston Dynamics' Atlas test video (16 Dec) and UC Riverside's Drude-model result (11 Dec).",
+  "Evidence: the kidney, limb-map, myelin, implant and psilocybin results are in mice and the memory result in fruit flies; the gene therapy is a 15-person Phase 1/2 trial; the grass study had 44 students; the pets study is observational; Anthropic's, Google's, Paradromics' and Boston Dynamics' items are company announcements; the GPT-6.3 Astra feats are reported and only partly replicated.",
+  "Screenshots are the publishers' public pages as captured on 18 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "PUT IT TO THE TEST. 🧪\n\nThe last 24h in transhumanism:\n- Anthropic's AI found 270 biology ideas to test\n- Gene therapy: 100x better dim-light vision at 3 years\n- 5 min of touching grass calmed students in a small study\n- Atlas did 98% of a factory test, nudged every 20 min",
+  "alt": "A 3-minute video recap of the last 24 hours in transhumanism (18 Dec 2026): Anthropic's Claude Conjectures and Google's fund to test AI-generated ideas, Paradromics' widened brain-implant trial, Science Corp.'s living Parkinson's implant, practice remodelling nerve insulation in mice, viral claims about GPT-6.3 Astra, a gene therapy's lasting vision gains, a senolytic in old mouse kidneys, limb-regrowth gene maps in mice, a memory protein in old fruit flies, touching grass, psilocybin and fear in mice, pets and stress, Nature's gene-editing retraction, Atlas in a Hyundai factory test, the Moon turning inside out and a 125-year-old physics rule failing, with captions, sources and screenshots of the articles."
+ },
+ "ticker": [
+  "ANTHROPIC: ITS OWN LAB HAS EARLY EVIDENCE SUPPORTING 4 OF THE CLAUDE CONJECTURES",
+  "ONE CLAUDE CONJECTURE: SOME VIRUS GENES MAY BE READ 8 DNA LETTERS AT A TIME, NOT 3",
+  "ANTHROPIC GRANTS: $120,000 PLUS $100,000 IN CLAUDE CREDITS PER CONJECTURE, RESULTS PUBLIC WITHIN 6 MONTHS",
+  "GOOGLE.ORG: ONE FUNDED TEAM SEEKS NON-STIMULANT DRUGS TO BOOST FOCUS AND CUT THE SLEEP WE NEED",
+  "MIT, VIA GOOGLE'S FUND: LONGER-LASTING MRNA THERAPIES THAT NEED NO COLD STORAGE",
+  "PARADROMICS' CONNECT-ONE STUDY ALSO DROPS ITS TETRAPLEGIA DIAGNOSIS REQUIREMENT",
+  "SCIENCE CORP. PLANS FIRST HUMAN TESTS OF ITS ENGINEERED DOPAMINE CELLS IN 2028",
+  "NAGOYA: MICE THAT STOPPED PRACTISING FOR 2 WEEKS FELL FROM 58% TO 38% SUCCESS",
+  "ANTHROPIC'S CLAUDE ADDS LIVE TRANSLATE IN BETA AND DICTATION IN 60 LANGUAGES",
+  "ATSN-101 GENE THERAPY HEADS TO A 30-PERSON PHASE 3 TRIAL IN THE COMING MONTHS",
+  "LCA1, AN INHERITED BLINDNESS, AFFECTS ABOUT 20,000 PEOPLE WORLDWIDE",
+  "KIDNEY STUDY: BOOSTING REPAIR-TYPE MACROPHAGES WITH CSF-1 ALSO CUT SCARRING IN MICE",
+  "WHITEHEAD: NEARLY 300,000 CELLS MAPPED IN ADULT AXOLOTL AND MOUSE LIMBS",
+  "HKU: AGE-RELATED MEMORY DECLINE AFFECTS MORE THAN 40% OF PEOPLE OVER 60",
+  "OSAKA: A 10% DROP IN A PREFRONTAL BRAIN CHEMICAL WENT WITH FALLING ASLEEP FASTER, IN 20 ADULTS",
+  "UNSW: TWICE-WEEKLY RESISTANCE TRAINING BOOSTED STRENGTH AND LEAN MASS IN PERIMENOPAUSE",
+  "PETS STUDY: NEARLY 8,000 REAL-TIME CHECK-INS FROM CAT AND DOG OWNERS",
+  "MERCK AND MODERNA: THEIR MRNA CANCER VACCINE MET A PHASE 2 INTERIM BAR IN BLADDER CANCER",
+  "MISTRAL RELEASES TWO NEW OPEN-WEIGHT AI MODELS",
+  "ATLAS MUST ROUGHLY DOUBLE ITS SPEED; HYUNDAI PLANS PARTS-SEQUENCING USE IN 2028",
+  "JAPAN'S SLIM LANDED ON ITS NOSE IN JANUARY 2024 AND STILL SENT BACK KEY ROCK IMAGES",
+  "THE DRUDE MODEL MISSED THE REFLECTED FIELD BY 11% TO 28%"
+ ],
+ "sources": [
+  "Anthropic",
+  "SiliconANGLE",
+  "The New York Times",
+  "Nature",
+  "Mashable",
+  "Google",
+  "Google DeepMind",
+  "Unite.AI",
+  "Paradromics",
+  "Business Wire",
+  "Yahoo Finance",
+  "WIRED",
+  "MassDevice",
+  "Nagoya University",
+  "Science Advances",
+  "Neuroscience News",
+  "The Verge",
+  "The Register",
+  "Penn Medicine",
+  "JAMA Ophthalmology",
+  "Newswise",
+  "Cell Reports",
+  "Lifespan.io",
+  "Whitehead Institute",
+  "Nature Communications",
+  "GEN",
+  "Phys.org",
+  "University of Hong Kong",
+  "Cell",
+  "Medical Xpress",
+  "ScienceAlert",
+  "Journal of Behavior Therapy and Experimental Psychiatry",
+  "PsyPost",
+  "Journal of Psychopharmacology",
+  "Frontiers in Psychology",
+  "ScienceDaily",
+  "The Open University",
+  "Forschung und Wissen",
+  "Fierce Biotech",
+  "Boston Dynamics",
+  "Interesting Engineering",
+  "Superpower Daily",
+  "JAXA",
+  "UC Riverside",
+  "Physical Review A",
+  "TechCrunch",
+  "UNSW Sydney",
+  "RTTNews"
+ ],
+ "scanned": 2181,
+ "stories": [
+  {
+   "id": "claude-conjectures",
+   "title": "Anthropic's AI agents published 270 untested biology ideas, with up to $100M to test them",
+   "summary": "Over two months, thousands of Claude agents combed public genome and protein data and turned up tens of thousands of candidate discoveries; Anthropic published 270 as Claude Conjectures, such as genes read eight DNA letters at a time. None is confirmed by experiment yet, and labs can get grants to test them. A company claim.",
+   "pillar": "intelligence",
+   "evidence": "Company announcement",
+   "chapter": "PUT IT TO THE TEST.",
+   "badge": "COMPANY CLAIM",
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "Anthropic",
+     "url": "https://www.anthropic.com/conjectures"
+    },
+    {
+     "outlet": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2037-0",
+     "key": "7413d2bddc",
+     "relation": "early",
+     "note": "Anthropic says thousands of Claude agents produced tens of thousands of candidate biology discoveries in two months; none has been confirmed by experiment yet."
+    }
+   ]
+  },
+  {
+   "id": "google-research-fund",
+   "title": "Google.org and DeepMind fund nine teams to test AI-generated hypotheses in the lab",
+   "summary": "Google says its AI science agents now generate hypotheses so fast that lab time has become the bottleneck, so it is giving nine research organisations funding, compute and AI tools to test AI-made ideas, from cancer risk to non-stimulant drugs that might cut the sleep we need. No amount was given; a company announcement.",
+   "pillar": "intelligence",
+   "evidence": "Company announcement",
+   "chapter": "PUT IT TO THE TEST.",
+   "badge": "COMPANY CLAIM",
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "Google",
+     "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/"
+    },
+    {
+     "outlet": "Unite.AI",
+     "url": "https://www.unite.ai/google-org-funds-nine-teams-testing-ai-generated-hypotheses/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2030-5",
+     "key": "1c46836730",
+     "relation": "early",
+     "note": "Google says its AI agents now generate hypotheses so fast that limited lab experimentation has become the new bottleneck, and is funding nine teams to test them."
+    }
+   ]
+  },
+  {
+   "id": "paradromics-speech-trial",
+   "title": "The FDA let Paradromics open its speech brain-implant trial to people who can still walk",
+   "summary": "The FDA approved a change to Paradromics' Connect-One early feasibility study of its Connexus brain-computer interface: people who can walk but have severe speech and arm impairments, as after a stroke or ALS, may now be considered, where before they had to use a wheelchair. An eligibility change, not a result.",
+   "pillar": "intelligence",
+   "evidence": "FDA-approved protocol change (company news)",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": null,
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "Paradromics (Business Wire)",
+     "url": "https://finance.yahoo.com/healthcare/articles/paradromics-receives-fda-approval-remove-130200830.html"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2035-7",
+     "key": "ca504892b2",
+     "relation": "early",
+     "note": "The FDA let Paradromics open its early feasibility study of a high-data-rate speech implant to people who can still walk; an eligibility change, not a result."
+    }
+   ]
+  },
+  {
+   "id": "science-living-implant",
+   "title": "Science Corp. is building a 'living' brain implant for Parkinson's",
+   "summary": "Science Corp. is developing a thin mesh implant with engineered dopamine-producing neurons that tiny LEDs trigger when brain signals show a movement starting. In mice, the cells survived and eased the effects of dopamine loss; the company plans first human tests of the cells in 2028. Mouse results and company plans, reported by WIRED.",
+   "pillar": "intelligence",
+   "evidence": "Mouse study and company plans",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "THIS WEEK",
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "WIRED",
+     "url": "https://www.wired.com/story/science-corp-living-brain-implant/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2035-7",
+     "key": "ca504892b2",
+     "relation": "early",
+     "note": "Science Corp. is building an implant that reads movement signals and triggers engineered dopamine cells; so far its cells have only been tested in mice."
+    }
+   ]
+  },
+  {
+   "id": "myelin-practice",
+   "title": "Practice rewires the brain's insulation so signals arrive in sync, in mice",
+   "summary": "Nagoya University researchers found that as mice learned a lever task, the myelin insulating a motor pathway thickened and its gaps shrank, speeding signals by an estimated 20% so they arrived together; blocking that stalled learning, and two weeks off cut success from 58% to 38%. A mouse study in Science Advances.",
+   "pillar": "intelligence",
+   "evidence": "Mouse study",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "IN MICE",
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "Nagoya University (Neuroscience News)",
+     "url": "https://neurosciencenews.com/practice-myelin-motor-learning-neuroscience-32497/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "gpt-astra-surveillance",
+   "title": "Viral clips claim OpenAI's GPT-6.3 Astra can read lips and guess PINs; tests were mixed",
+   "summary": "Days after OpenAI's GPT-6.3 Astra came out, viral clips claimed it can read lips, guess PINs and rebuild shredded documents. Many are of unclear origin, and The Verge's own attempts to repeat them gave mixed results, but some held up: a sign of how much private information capable AI could expose. Reported.",
+   "pillar": "intelligence",
+   "evidence": "Reported (partly replicated by The Verge)",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "REPORTED",
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "atsn101-vision",
+   "title": "Three years after gene therapy, patients with inherited blindness still see far better in dim light",
+   "summary": "In a Phase 1/2 trial of ATSN-101 in 15 people with LCA1, an inherited blindness that starts in infancy, most patients on the top dose kept an average 100-fold gain in a dim-light test three years after one injection under the retina, with no serious side effects. A 30-person Phase 3 is due to start soon. Published in JAMA Ophthalmology.",
+   "pillar": "longevity",
+   "evidence": "Phase 1/2 trial, 15 people",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "EARLY TRIAL",
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "Penn Medicine (Neuroscience News)",
+     "url": "https://neurosciencenews.com/gene-therapy-visual-restoration-32501/"
+    },
+    {
+     "outlet": "JAMA Ophthalmology",
+     "url": "https://dx.doi.org/10.1001/jamaophthalmol.2026.5778"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "kidney-senolytic",
+   "title": "A senolytic flipped old mice's kidney immune cells from inflaming to repairing",
+   "summary": "A Cell Reports study found worn-out (senescent) kidney cells and inflammatory immune cells called macrophages feed each other. In old mice, the senolytic navitoclax, a drug that clears worn-out cells, left repair-type macrophages outnumbering inflammatory ones and cut kidney scarring after injury. A mouse study with human tissue.",
+   "pillar": "longevity",
+   "evidence": "Mouse study",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "IN MICE",
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "Lifespan.io",
+     "url": "https://lifespan.io/reversing-a-feedback-loop-of-kidney-senescence/"
+    },
+    {
+     "outlet": "Cell Reports",
+     "url": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01484-1"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "axolotl-limb-maps",
+   "title": "Adult mouse limbs keep much of the gene map axolotls use to regrow theirs",
+   "summary": "Whitehead Institute researchers mapped gene activity in nearly 300,000 cells from adult axolotl and mouse limbs: in both, genes that tell cells where they sit in the limb stay switched on, mostly in connective tissue. Mice still can't regrow limbs, but some of the machinery for regeneration may be there. Published in Nature Communications.",
+   "pillar": "longevity",
+   "evidence": "Animal study (gene maps in mice and axolotls)",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "IN MICE",
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "GEN",
+     "url": "https://www.genengnews.com/topics/translational-medicine/mice-share-some-genes-that-axolotls-use-to-regenerate-limbs/"
+    },
+    {
+     "outlet": "Nature Communications",
+     "url": "https://doi.org/10.1038/s41467-026-79708-x"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "orb2-memory-flies",
+   "title": "Steering a memory protein back to its young shape restored memory in old fruit flies",
+   "summary": "University of Hong Kong researchers mapped seven shapes of Orb2, a protein flies need for long-term memory, and found it settles into stiffer, less useful forms with age. Boosting a helper protein, Funes, shifted it back toward its young forms and restored long-term memory in older flies. A fruit fly study in Cell.",
+   "pillar": "longevity",
+   "evidence": "Fruit fly study",
+   "chapter": "SUPER LONGEVITY",
+   "badge": null,
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "University of Hong Kong (Medical Xpress)",
+     "url": "https://medicalxpress.com/news/2026-12-aging-journey-memory-protein-reveals.html"
+    },
+    {
+     "outlet": "Cell",
+     "url": "https://linkinghub.elsevier.com/retrieve/pii/S0092867426012201"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "touch-grass",
+   "title": "Five minutes of touching grass left students calmer than touching wood",
+   "summary": "In a small randomised study of 44 female college students in China, five minutes with a palm on grass, rather than on hardwood, lowered anxiety scores, and diastolic blood pressure was about 73 versus 77.5 mmHg afterwards, both in the healthy range. How long the effect lasts wasn't measured.",
+   "pillar": "wellbeing",
+   "evidence": "Small randomised study, 44 students",
+   "chapter": "SUPER WELLBEING",
+   "badge": null,
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/simply-touching-grass-for-5-minutes-has-a-surprisingly-powerful-effect-on-your-body-study-finds"
+    },
+    {
+     "outlet": "Journal of Behavior Therapy and Experimental Psychiatry",
+     "url": "https://doi.org/10.1016/j.jbtep.2026.102123"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "psilocybin-fear-mice",
+   "title": "One dose of psilocybin eased fear memories in mice for about a week",
+   "summary": "In 48 male mice trained to fear a sound, a single injection of psilocybin, the compound in magic mushrooms, lowered fear responses for about a week, with new neurons and restored connections in emotional-memory areas. A small mouse study in the Journal of Psychopharmacology, relevant to PTSD research.",
+   "pillar": "wellbeing",
+   "evidence": "Mouse study, 48 mice",
+   "chapter": "SUPER WELLBEING",
+   "badge": "IN MICE",
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "PsyPost",
+     "url": "https://www.psypost.org/psilocybin-reduces-fear-memory-in-mice-by-altering-brain-structure/"
+    },
+    {
+     "outlet": "Journal of Psychopharmacology",
+     "url": "https://doi.org/10.1177/02698811261453819"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "pets-stress",
+   "title": "Pets lift our mood, but didn't soften stress in the moment, a Dutch study finds",
+   "summary": "In nearly 8,000 real-time phone check-ins from cat and dog owners over five days, time with pets went with better mood, but interacting with them during stressful moments didn't ease stress's effect on mood. An observational study from The Open University in the Netherlands, in Frontiers in Psychology.",
+   "pillar": "wellbeing",
+   "evidence": "Observational study, about 8,000 check-ins",
+   "chapter": "THE CATCH",
+   "badge": "OBSERVATIONAL",
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "Frontiers (ScienceDaily)",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215225742.htm"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "nature-retraction",
+   "title": "Nature retracted a gene-editing study after the same approach was tried in a child who died",
+   "summary": "On 15 Dec Nature retracted a February 2026 base-editing study in mice and monkeys, citing concerns over its data, protocols and the ethics approval of its animal work. The paper never mentioned that the same approach was given to a six-year-old girl in Shanghai in March 2025, who died a week later; the lead author disagrees with the retraction.",
+   "pillar": "longevity",
+   "evidence": "Journal retraction",
+   "chapter": "THE CATCH",
+   "badge": "THIS WEEK",
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "Nature",
+     "url": "https://www.nature.com/articles/d41586-026-04134-4"
+    },
+    {
+     "outlet": "Forschung und Wissen",
+     "url": "https://www.forschung-und-wissen.de/nachrichten/medizin/nature-zieht-gentherapie-artikel-nach-tod-einer-sechsjaehrigen-zurueck-133717474"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "atlas-hyundai-test",
+   "title": "Atlas finished 98% of its tasks in a week-long Hyundai factory test, with help every 20 minutes",
+   "summary": "In a week-long demonstration at a test centre inside Hyundai's Georgia plant, Boston Dynamics' Atlas humanoid took orders from the factory's software and fetched, scanned and sequenced car parts, completing 98% of tasks by the company's own count. Workers stepped in about every 20 minutes, and Atlas needs to get about twice as fast.",
+   "pillar": "frontier",
+   "evidence": "Company demonstration",
+   "chapter": "THE FRONTIER",
+   "badge": "THIS WEEK",
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "Superpower Daily",
+     "url": "https://superpowerdaily.com/posts/boston-dynamics-shows-atlas-sorting-car-parts-with-human-help-every-20-minutes"
+    },
+    {
+     "outlet": "Interesting Engineering",
+     "url": "https://interestingengineering.com/ai-robotics/atlas-robot-completes-car-parts-sequencing"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2026-3",
+     "key": "0bfb45572e",
+     "relation": "challenges",
+     "note": "Atlas finished 98% of its tasks at a Hyundai test centre, not a live line, needing help about every 20 minutes and about twice the speed."
+    }
+   ]
+  },
+  {
+   "id": "slim-moon-overturn",
+   "title": "Japan's upside-down Moon lander found evidence the young Moon turned inside out",
+   "summary": "Images from JAXA's SLIM lander, which landed on its nose in January 2024, show a rock nicknamed 'Dalmatian' rich in olivine from deep in the Moon's mantle, backing the idea that the cooling young Moon's layers overturned. Published in Science Advances by Ritsumeikan University researchers.",
+   "pillar": "frontier",
+   "evidence": "Peer-reviewed study (Science Advances)",
+   "chapter": "THE FRONTIER",
+   "badge": null,
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/japans-upside-down-lunar-lander-finds-evidence-the-moon-once-turned-inside-out"
+    },
+    {
+     "outlet": "Science Advances",
+     "url": "https://www.science.org/doi/10.1126/sciadv.aef2247"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "drude-model-test",
+   "title": "A 125-year-old rule for how metals reflect light failed a lab test",
+   "summary": "Paul Drude's 1900 model of how metals respond to electromagnetic fields missed the field reflected off a copper plate by 11% to 28% for low-frequency, surface-hugging waves, physicists from UC Riverside and Russia report in Physical Review A, pinpointing the source of a long-running mismatch called the Casimir puzzle.",
+   "pillar": "frontier",
+   "evidence": "Peer-reviewed lab experiment",
+   "chapter": "THE FRONTIER",
+   "badge": "THIS WEEK",
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/a-century-old-theory-of-how-light-reflects-off-metal-just-failed-a-crucial-test"
+    },
+    {
+     "outlet": "UC Riverside",
+     "url": "https://insideucr.ucr.edu/stories/2026/12/11/new-experiment-challenges-125-year-old-theory-how-light-reflects-metals"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "Welcome to the Transhuman Daily, Friday edition."
+  },
+  {
+   "s": 6.56,
+   "t": "Here's your day in transhumanism, in 3 minutes flat."
+  },
+  {
+   "s": 15.0,
+   "t": "Put it to the test. Anthropic's AI agents just published 270 new biology ideas."
+  },
+  {
+   "s": 22.03,
+   "t": "It'll fund labs to check them, and Google's paying nine teams to test AI's ideas too."
+  },
+  {
+   "s": 31.88,
+   "t": "Brain implants now."
+  },
+  {
+   "s": 33.1,
+   "t": "The FDA let Paradromics open its speech trial to people who can still walk."
+  },
+  {
+   "s": 38.91,
+   "t": "This week, Science Corp revealed a living Parkinson's implant: engineered cells that release dopamine on cue."
+  },
+  {
+   "s": 45.94,
+   "t": "Practice rewires you. In mice, learning a skill thickened nerve insulation, so signals synced up."
+  },
+  {
+   "s": 52.97,
+   "t": "Meanwhile, viral clips claim OpenAI's new model can read lips and guess PIN codes."
+  },
+  {
+   "s": 58.76,
+   "t": "Tests were mixed."
+  },
+  {
+   "s": 60.0,
+   "t": "Three years after gene therapy, most top-dose patients with inherited blindness see 100 times better in dim light."
+  },
+  {
+   "s": 67.5,
+   "t": "In old mice, a senolytic, a drug that clears worn-out cells, flipped kidney immune cells from inflaming to repairing."
+  },
+  {
+   "s": 75.0,
+   "t": "Axolotls regrow lost limbs, and it turns out adult mice keep much of the same genetic map in theirs."
+  },
+  {
+   "s": 82.5,
+   "t": "And in old fruit flies, coaxing one memory protein back into its young shape brought long-term memory back."
+  },
+  {
+   "s": 90.0,
+   "t": "Wellbeing now. Five minutes of touching grass left students calmer than touching wood, in a small study."
+  },
+  {
+   "s": 97.5,
+   "t": "And in mice, one dose of psilocybin, the compound in magic mushrooms, eased fear memories for a week."
+  },
+  {
+   "s": 105.0,
+   "t": "Now, the catch. Pets do lift our mood, but in a Dutch study they didn't soften stress in the moment."
+  },
+  {
+   "s": 112.5,
+   "t": "And this week, Nature retracted a gene-editing study, after the same approach was tried in a child who died."
+  },
+  {
+   "s": 121.88,
+   "t": "This week, Atlas the humanoid finished 98% of its factory tasks, with a human nudge every 20 minutes."
+  },
+  {
+   "s": 129.38,
+   "t": "Japan's upside-down Moon lander spotted deep mantle rock, evidence the young Moon once turned inside out."
+  },
+  {
+   "s": 136.41,
+   "t": "And a 125-year-old rule for how metals reflect light just failed a lab test."
+  },
+  {
+   "s": 143.44,
+   "t": "From AI ideas to old physics, the lesson's the same: put it to the test."
+  },
+  {
+   "s": 150.0,
+   "t": "Every day, the curve gets a little steeper."
+  },
+  {
+   "s": 153.75,
+   "t": "And the future keeps arriving ahead of schedule."
+  },
+  {
+   "s": 157.5,
+   "t": "One day, all of this. Tomorrow, probably more."
+  },
+  {
+   "s": 165.0,
+   "t": "That's the Transhuman Daily for today."
+  },
+  {
+   "s": 168.75,
+   "t": "Live long. See you tomorrow."
+  },
+  {
+   "s": 172.5,
+   "t": "Want more? Meet us in North Sydney on January 29."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-18/The-Transhuman-Daily_2026-12-18.mp4",
+  "mb": 56.7,
+  "bytes": 56690069,
+  "seconds": 180.01
+ },
+ "links": {}
+}
