@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T02:04:14+00:00",
- "latest": "2026-12-18",
+ "updated": "2026-12-18T21:30:21+00:00",
+ "latest": "2026-12-19",
  "site": "https://peterxing.com/",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "repo": "https://github.com/peterxing/singularity-daily",
@@ -18,8 +18,36 @@
   "price": "Free",
   "url": "https://www.eventbrite.com.au/e/ai-singularity-syndicate-monthly-meetup-tickets-2004177233055"
  },
- "data": "1c8abd7dfd2f",
+ "data": "677277eaacc2",
  "episodes": [
+  {
+   "date": "2026-12-19",
+   "ep": 76,
+   "hook": "IT CAN SEE NOW.",
+   "day": "Saturday 19 December 2026",
+   "stories": 16,
+   "forecasts": 3,
+   "links": {
+    "supports": 0,
+    "early": 3,
+    "challenges": 0
+   },
+   "titles": [
+    "ChatGPT gets live video: GPT-Live-1.2 can listen, talk and see at the same time",
+    "Google launches Gemini Helium, a faster, cheaper model that beats Gemini Hydrogen",
+    "Science names AI's revolution in mathematics its 2026 Breakthrough of the Year"
+   ],
+   "cover": "daily/media/2026-12-19/cover.webp",
+   "thumb": "daily/media/2026-12-19/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/media/2026-12-19/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-19/Singularity-Daily_2026-12-19.mp4",
+    "mb": 69.1,
+    "bytes": 69110632,
+    "seconds": 180.01
+   }
+  },
   {
    "date": "2026-12-18",
    "ep": 75,
@@ -208,7 +236,7 @@
    "cover": "daily/media/2026-12-12/cover.webp",
    "thumb": "daily/media/2026-12-12/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/media/2026-12-12/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-12/Singularity-Daily_2026-12-12.mp4",
     "mb": 70.0,

@@ -1,0 +1,524 @@
+{
+ "date": "2026-12-19",
+ "ep": 76,
+ "hook": "IT CAN SEE NOW.",
+ "day": "Saturday 19 December 2026",
+ "chapters": [
+  "IT CAN SEE",
+  "THE MINDS",
+  "THE MONEY",
+  "FOR PEOPLE",
+  "THE CATCH",
+  "THE MACHINES"
+ ],
+ "window": "Window: the 24 hours to 07:48 AEDT, Sat 19 Dec 2026.",
+ "notes": [
+  "Caveats: GPT-Live-1.2 and Gemini Helium benchmarks are the companies' own; Science's math claims (incl. the Riemann hypothesis) are still being checked by mathematicians; Huawei's 2027 target is a Reuters scoop from unnamed sources; Anthropic's UK pay is an average, mostly shares; Nvidia's new checks come from documents seen by CNBC; OpenAI's oversight figures are from its own internal study; Sprout still relies on a nearby teleoperator; 'first' right-hand-drive robotaxi is WeRide's claim.",
+  "This week: Science's Breakthrough of the Year (17 Dec), the Erra Epic's 120 new lines (LMU, 16 Dec) and Thinking Machines' Inkling Interaction preview (17 Dec).",
+  "Screenshots are the publishers' public article pages as captured on 19 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "IT CAN SEE NOW. 👀\n\nThe last 24h in superintelligence:\n- ChatGPT gets live video\n- Google's Gemini Helium: faster, cheaper\n- Anthropic joins the Nasdaq-100 Monday\n- A Google researcher quits, warning of an 'AI Chernobyl'\n\nWhat would you show it first?",
+  "alt": "A 3-minute, fast-cut motion-graphics showreel of the last day in superintelligence (19 Dec 2026), hosted by Claudia: ChatGPT's live video, Google's Gemini Helium, Science naming AI's math revolution its Breakthrough of the Year, AI helping rebuild a Babylonian epic, Anthropic joining the Nasdaq-100 and its UK pay, Huawei's chip plans, Nvidia's new checks on cloud customers, Microsoft's faster encryption upgrade, a floating wind-powered data center, a Google DeepMind researcher's resignation, OpenAI's study of agent oversight, Amazon's Sprout home robot and WeRide's right-hand-drive robotaxis, with captions, sources and screenshots of the news articles."
+ },
+ "ticker": [
+  "GPT-LIVE-1.2 IS NOW CHATGPT'S DEFAULT VOICE FOR PLUS, PRO, BUSINESS AND ENTERPRISE",
+  "CHATGPT ADDS 15 NEW VOICES: 41 ACROSS 11 LANGUAGES",
+  "CHATGPT CAN NOW SEE YOUR PHONE SCREEN TOO, ON IOS AND ANDROID",
+  "GEMINI HELIUM: $1.50 PER MILLION TOKENS IN, $7.50 OUT, WITH A 1 MILLION-TOKEN WINDOW",
+  "GOOGLE'S GEMINI LIVE DUPLEX 1 CAN SEE, LISTEN AND TALK AT ONCE",
+  "SCIENCE'S RUNNERS-UP INCLUDE THE FIRST NUCLEAR CLOCKS AND NEW EVIDENCE FOR THE GLUEBALL",
+  "OPENAI POSTED 722 AI-WRITTEN MATH MANUSCRIPTS IN ONE EVENING, THEN WITHDREW THREE",
+  "ABOUT 90% OF THE BABYLONIAN ERRA EPIC CAN NOW BE READ",
+  "JPMORGAN SEES ABOUT $18.7 BILLION OF INDEX BUYING FOR ANTHROPIC",
+  "ANTHROPIC PLANS A LONDON OFFICE FOR UP TO 800 PEOPLE",
+  "US ADDS MEGASPEED'S INDONESIA UNIT TO ITS TRADE BLACKLIST OVER NVIDIA CHIPS",
+  "HUAWEI ASKS SOME CUSTOMERS TO BRING THEIR OWN HIGH-BANDWIDTH MEMORY",
+  "SATYA NADELLA: 'WE MUST ADVANCE SAFETY AND SECURITY WITH EQUAL URGENCY'",
+  "NORWAY BACKS THE FLOATING DATA CENTER WITH A NEARLY 10 MILLION KRONER GRANT",
+  "NEEL NANDA JOINS AI EVALUATOR METR: 'I'M NOT A WHISTLEBLOWER HERE'",
+  "OPENAI: RESEARCH DECISIONS MADE BY CODEX ROSE 16X FROM APRIL TO NOVEMBER",
+  "STAT: AT NEURIPS, AI AGENTS STILL STRUGGLE TO REASON ABOUT SCIENCE",
+  "AMAZON'S FAUNA HAS SHIPPED HUNDREDS OF SPROUTS TO DEVELOPERS AND LABS",
+  "WERIDE EXPECTS 200 TO 300 RIGHT-HAND-DRIVE ROBOTAXIS ON THE ROAD IN 2027",
+  "DEEP ROBOTICS' LYNX P50 ROBOT DOG CARRIES 70 KG FOR UP TO 30 KM",
+  "CHATGPT'S FIRST APPLE WATCH APP TALKS TO YOUR DOT AGENT",
+  "OPENAI BANNED NEARLY 10,000 ACCOUNTS IN 2026 OVER ELECTION INTERFERENCE",
+  "THINKING MACHINES' INKLING INTERACTION OPENS AS A LIMITED US WEB PREVIEW"
+ ],
+ "sources": [
+  "OpenAI",
+  "Google",
+  "Science",
+  "China Daily",
+  "LMU Munich",
+  "Tom's Hardware",
+  "CNBC",
+  "Barron's",
+  "The Guardian",
+  "Reuters",
+  "StratNews Global",
+  "The Straits Times",
+  "AP",
+  "Bloomberg",
+  "Los Angeles Times",
+  "eletric-vehicles.com",
+  "Financial Times",
+  "The Next Web",
+  "TechCrunch"
+ ],
+ "scanned": 5713,
+ "stories": [
+  {
+   "id": "chatgpt-live-video",
+   "title": "ChatGPT gets live video: GPT-Live-1.2 can listen, talk and see at the same time",
+   "summary": "OpenAI's new voice model, GPT-Live-1.2, lets ChatGPT see through your phone camera or shared screen while you talk, for help like assembling furniture or translating signs. It is now the default voice for paid plans.",
+   "chapter": "IT CAN SEE",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+    },
+    {
+     "outlet": "TechCrunch"
+    },
+    {
+     "outlet": "Engadget"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "gemini-helium",
+   "title": "Google launches Gemini Helium, a faster, cheaper model that beats Gemini Hydrogen",
+   "summary": "Google says Gemini Helium matches Gemini Hydrogen's top intelligence score with over 40% fewer output tokens, at $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million-token context window.",
+   "chapter": "THE MINDS",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+     "outlet": "Ars Technica"
+    },
+    {
+     "outlet": "CNBC"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "science-math-breakthrough",
+   "title": "Science names AI's revolution in mathematics its 2026 Breakthrough of the Year",
+   "summary": "The journal Science named AI's transformation of mathematics its 2026 Breakthrough of the Year, citing a claimed AI proof of the 167-year-old Riemann hypothesis announced by Anthropic's Levent Alpöge. Science notes it is unclear how many such results will withstand scrutiny.",
+   "chapter": "THE MINDS",
+   "badge": "THIS WEEK",
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "China Daily (Xinhua)",
+     "url": "https://global.chinadaily.com.cn/a/202612/18/WS6b244ff5e4b03ebf851a2f54.html"
+    },
+    {
+     "outlet": "Science"
+    },
+    {
+     "outlet": "India Today"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2037-0",
+     "key": "7413d2bddc",
+     "relation": "early",
+     "note": "Science says AI brought a blizzard of landmark math proofs this year, though mathematicians are still checking how many will hold up."
+    }
+   ]
+  },
+  {
+   "id": "erra-epic-ai",
+   "title": "AI helps scholars recover 120 lost lines of the Babylonian Erra Epic",
+   "summary": "Researchers at LMU Munich and the University of Baghdad found about 120 previously unknown lines of the roughly 3,000-year-old Erra Epic, making about 90% of it readable. Tom's Hardware reports AI matched tablet fragments faster than people could.",
+   "chapter": "THE MINDS",
+   "badge": "THIS WEEK",
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "LMU Munich",
+     "url": "https://www.lmu.de/en/about-lmu/structure/central-university-administration/media-relations-and-communications/press-room/press-release/babylonian-erra-epic-120-previously-unknown-lines-discovered-25402000.html"
+    },
+    {
+     "outlet": "Tom's Hardware"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "anthropic-nasdaq-100",
+   "title": "Anthropic joins the Nasdaq-100 on Monday, about a month after its IPO",
+   "summary": "Anthropic is set to join the Nasdaq-100 index on Monday, 21 December. JPMorgan estimates about $18.7 billion of index-related buying, though Barron's argues inclusion may not spark a rally.",
+   "chapter": "THE MONEY",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html"
+    },
+    {
+     "outlet": "Barron's"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "anthropic-uk-pay",
+   "title": "Anthropic paid its UK staff about £1.2 million each on average in 2025",
+   "summary": "Filings show Anthropic spent £120.8 million on its 103 UK employees in 2025, about £1.2 million each and almost double the year before, with £82.5 million of it in share-based pay.",
+   "chapter": "THE MONEY",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year"
+    },
+    {
+     "outlet": "Bloomberg"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "huawei-2m-ai-chips",
+   "title": "Huawei reportedly aims to double its AI chip shipments to over 2 million in 2027",
+   "summary": "Huawei aims to ship more than 2 million AI chips in 2027, double this year's volume, according to three people cited by Reuters. A shortage of high-bandwidth memory threatens the goal.",
+   "chapter": "THE MONEY",
+   "badge": "REPORTED",
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "StratNews Global",
+     "url": "https://stratnewsglobal.com/technology/huawei-ai-chip-shipments-2027-nvidia-china/"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "nvidia-customers-customers",
+   "title": "Nvidia asks AI cloud providers to vet their customers' customers",
+   "summary": "According to documents seen by CNBC, Nvidia asks AI cloud providers to report suspected export-control violations and to vet companies using computing power downstream of their direct customers. Jensen Huang had told senators such tracking was nearly impossible.",
+   "chapter": "THE MONEY",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "microsoft-quantum-safe-2027",
+   "title": "Microsoft moves its quantum-safe encryption deadline up to the end of 2027",
+   "summary": "Microsoft now aims to protect its products and services against quantum attacks on encryption by the end of 2027 rather than 2029, after the NSA urged vendors to move faster once AI labs disclosed discoveries that could threaten existing systems.",
+   "chapter": "FOR PEOPLE",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
+    },
+    {
+     "outlet": "Microsoft"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "floating-data-center-norway",
+   "title": "A wind-powered floating data center prototype heads for Norway's coast",
+   "summary": "California startup Aikido Technologies will float a wind-powered, sea-cooled data center prototype off Norway from early 2027 for about two years, backed by a Norwegian grant, to show how offshore wind could power AI. Environmental groups warn of harm to marine life.",
+   "chapter": "FOR PEOPLE",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "The Straits Times (AP)",
+     "url": "https://www.straitstimes.com/world/europe/floating-data-centre-will-operate-off-norway-to-show-how-offshore-wind-could-power-ai"
+    },
+    {
+     "outlet": "Hartford Courant"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-5",
+     "key": "1e2c8f439a",
+     "relation": "early",
+     "note": "AP says data center builders face local opposition and slow grid hookups; this prototype tests offshore wind as a way around the power squeeze."
+    }
+   ]
+  },
+  {
+   "id": "neel-nanda-resigns",
+   "title": "Google DeepMind researcher Neel Nanda quits, warning of an 'AI Chernobyl'",
+   "summary": "Neel Nanda, a lead on Google DeepMind's interpretability team, resigned saying the industry is moving too fast and risks losing the ability to monitor AI models, and could cause an 'AI Chernobyl'. He backs pacing AI rather than a pause and is joining METR.",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
+    },
+    {
+     "outlet": "HuffPost"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "openai-agent-oversight",
+   "title": "OpenAI study: researchers often can't tell what their AI agents decided",
+   "summary": "OpenAI says research design decisions made by its Codex agents rose 16x from April to November. Asked about the decisions they rated most important, its researchers correctly picked what their agent had done 51% of the time.",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/human-oversight-of-ai-research/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-2",
+     "key": "041b303e2d",
+     "relation": "early",
+     "note": "OpenAI's agents now make 16x more research design decisions than in April, though researchers still direct and oversee the work."
+    }
+   ]
+  },
+  {
+   "id": "amazon-sprout",
+   "title": "Amazon's home robot Sprout is charming, clumsy and still years from homes",
+   "summary": "Sprout, a soft-bodied humanoid about 3.5 feet tall from Amazon's Fauna Robotics, fell over several times in a demo seen by Bloomberg and still relies on a nearby teleoperator. Fauna has shipped hundreds to researchers and developers.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Los Angeles Times (Bloomberg)",
+     "url": "https://www.latimes.com/business/story/2026-12-18/amazons-new-home-robot-is-charming-still-falls-down-on-job"
+    },
+    {
+     "outlet": "Bloomberg"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "weride-rhd-robotaxi",
+   "title": "WeRide starts factory production of right-hand-drive robotaxis for Singapore and Hong Kong",
+   "summary": "WeRide says it has started factory production of a right-hand-drive version of its GXR robotaxi, which it calls a world first, and expects 200 to 300 of them on the road in 2027.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "eletric-vehicles.com",
+     "url": "https://eletric-vehicles.com/weride/weride-rolls-out-right-hand-drive-robotaxi-for-singapore-hong-kong/"
+    },
+    {
+     "outlet": "MarketScreener"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "ft-people-of-the-year-amodeis",
+   "title": "The Financial Times names Anthropic's Dario and Daniela Amodei its People of the Year",
+   "summary": "The Financial Times named Anthropic co-founders Dario and Daniela Amodei its People of the Year.",
+   "chapter": "THE MACHINES",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "The Next Web",
+     "url": "https://thenextweb.com/news/ft-people-of-the-year-dario-daniela-amodei-anthropic"
+    },
+    {
+     "outlet": "Financial Times"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "thinking-machines-inkling",
+   "title": "Thinking Machines opens a limited preview of its real-time model, Inkling Interaction",
+   "summary": "Mira Murati's Thinking Machines Lab opened a limited US web preview of Inkling Interaction, a real-time model that combines voice, video and screen sharing with continuous conversation.",
+   "chapter": "THE MACHINES",
+   "badge": "THIS WEEK",
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "TechCrunch (via MSN)",
+     "url": "https://www.msn.com/en-us/news/other/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/ar-AA2jPfQN"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "This is the Singularity Daily, for Saturday, December 19."
+  },
+  {
+   "s": 6.56,
+   "t": "Here's what happened in superintelligence in the last 24 hours."
+  },
+  {
+   "s": 15.0,
+   "t": "It can see now. ChatGPT got live video."
+  },
+  {
+   "s": 17.75,
+   "t": "Point your camera, and it talks you through it."
+  },
+  {
+   "s": 22.5,
+   "t": "Building furniture? Translating signs abroad?"
+  },
+  {
+   "s": 25.71,
+   "t": "It listens, talks and sees, all at once."
+  },
+  {
+   "s": 31.88,
+   "t": "Google launched Gemini Helium. It beats last month's model, and it's faster and cheaper, too."
+  },
+  {
+   "s": 39.38,
+   "t": "And this week, the journal Science named AI's revolution in math its Breakthrough of the Year."
+  },
+  {
+   "s": 45.94,
+   "t": "The headline? AI solved a 167-year-old puzzle."
+  },
+  {
+   "s": 49.67,
+   "t": "Mathematicians are still checking."
+  },
+  {
+   "s": 53.44,
+   "t": "And AI helped scholars rebuild an ancient Babylonian epic. 120 new lines."
+  },
+  {
+   "s": 60.0,
+   "t": "Now, the money. Anthropic joins the Nasdaq-100 on Monday, about a month after going public."
+  },
+  {
+   "s": 67.5,
+   "t": "Its British staff averaged about £1.2 million each last year, mostly in shares."
+  },
+  {
+   "s": 75.0,
+   "t": "Huawei reportedly wants to double its AI chip shipments next year, to over 2 million."
+  },
+  {
+   "s": 82.5,
+   "t": "And Nvidia now wants cloud firms to check their customers' customers."
+  },
+  {
+   "s": 86.7,
+   "t": "Its boss called that nearly impossible."
+  },
+  {
+   "s": 90.0,
+   "t": "Microsoft moved its encryption upgrade up two years, to late 2027. The reason? AI."
+  },
+  {
+   "s": 97.5,
+   "t": "And a floating data center, run on wind and cooled by the sea, is heading to Norway."
+  },
+  {
+   "s": 105.0,
+   "t": "The catch? A leading Google AI researcher just quit, warning of an 'AI Chernobyl'."
+  },
+  {
+   "s": 111.09,
+   "t": "And OpenAI says its researchers knew their a gents' biggest decisions only half the time."
+  },
+  {
+   "s": 116.72,
+   "t": "So... is it so over?"
+  },
+  {
+   "s": 119.06,
+   "t": "We're so back!"
+  },
+  {
+   "s": 121.88,
+   "t": "Meet Sprout, Amazon's new home robot, about as tall as a preschooler."
+  },
+  {
+   "s": 127.5,
+   "t": "In a demo, it fell over several times. Its excuse?"
+  },
+  {
+   "s": 130.85,
+   "t": "\"Some of my motors are reaching a critical temperature!\""
+  },
+  {
+   "s": 135.0,
+   "t": "And WeRide's right-hand-drive robotaxis are rolling off the line, bound for Singapore and Hong Kong."
+  },
+  {
+   "s": 142.5,
+   "t": "So, AI can see us now. Our job? Keeping an eye on it, too."
+  },
+  {
+   "s": 150.0,
+   "t": "Day after day, the curve keeps bending upward."
+  },
+  {
+   "s": 153.75,
+   "t": "Check the board: the future is running early."
+  },
+  {
+   "s": 157.5,
+   "t": "That was 24 hours. Tomorrow will be faster."
+  },
+  {
+   "s": 165.0,
+   "t": "This has been the Singularity Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Stay curious. See you tomorrow."
+  },
+  {
+   "s": 172.5,
+   "t": "Play the futures: Singularity, at peterxing.com/play."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-19/Singularity-Daily_2026-12-19.mp4",
+  "mb": 69.1,
+  "bytes": 69110632,
+  "seconds": 180.01
+ },
+ "host": "Claudia, an open character by anabology (claudia.gallery)"
+}

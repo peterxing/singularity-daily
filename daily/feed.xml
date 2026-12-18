@@ -6,6 +6,22 @@
   <description>The last 24 hours in superintelligence in three minutes, every day, with every story mapped to the forecasts in The Hitchhiker's Guide to the Singularity.</description>
   <language>en-au</language>
   <item>
+   <title>EP.076 · IT CAN SEE NOW.</title>
+   <link>https://peterxing.com/#/ep/2026-12-19</link>
+   <guid isPermaLink="false">singularity-daily-2026-12-19</guid>
+   <pubDate>Sat, 19 Dec 2026 06:00:00 +1100</pubDate>
+   <description>IT CAN SEE NOW. 👀
+
+The last 24h in superintelligence:
+- ChatGPT gets live video
+- Google&#x27;s Gemini Helium: faster, cheaper
+- Anthropic joins the Nasdaq-100 Monday
+- A Google researcher quits, warning of an &#x27;AI Chernobyl&#x27;
+
+What would you show it first?</description>
+   <enclosure url="https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-19/Singularity-Daily_2026-12-19.mp4" length="69110632" type="video/mp4"/>
+  </item>
+  <item>
    <title>EP.075 · MACHINES HAVE IDEAS.</title>
    <link>https://peterxing.com/#/ep/2026-12-18</link>
    <guid isPermaLink="false">singularity-daily-2026-12-18</guid>
@@ -936,22 +952,6 @@ The last 24h in AI:
 
 Feel the SI.</description>
    <enclosure url="https://github.com/peterxing/singularity-daily/releases/download/ep-2026-10-19/Singularity-Daily_2026-10-19.mp4" length="71470009" type="video/mp4"/>
-  </item>
-  <item>
-   <title>EP.014 · YEARS INTO MINUTES.</title>
-   <link>https://peterxing.com/#/ep/2026-10-18</link>
-   <guid isPermaLink="false">singularity-daily-2026-10-18</guid>
-   <pubDate>Sun, 18 Oct 2026 06:00:00 +1100</pubDate>
-   <description>YEARS INTO MINUTES ⚡
-
-Today&#x27;s AI news in 3 minutes:
-- Claude solves a decades-old crypto mystery in under 30 min
-- DeepSeek ships a faster, leaner model
-- Jensen Huang: &#x27;All of this is going to pass&#x27;
-- Anthropic&#x27;s Jack Clark: science will speed up
-
-Feel the SI.</description>
-   
   </item>
  </channel>
 </rss>
