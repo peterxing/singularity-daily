@@ -1,0 +1,540 @@
+{
+ "show": "The Transhuman Daily",
+ "date": "2026-12-19",
+ "ep": 48,
+ "hook": "KEEPING UP.",
+ "day": "Saturday 19 December 2026",
+ "note": "LONGEVITY · WELLBEING · INTELLIGENCE · SATURDAY 19 DECEMBER 2026",
+ "tldr": "Keeping up: OpenAI's researchers knew what their AI agents had decided only about half the time, US life expectancy hit a record 79.3 years, and video games sharpened memory in young and old.",
+ "chapters": [
+  "KEEPING UP.",
+  "SUPER INTELLIGENCE",
+  "SUPER LONGEVITY",
+  "SUPER WELLBEING",
+  "THE CATCH",
+  "THE FRONTIER"
+ ],
+ "window": "Window: the 24 hours to 10:00 AEDT, Sat 19 Dec 2026; US life expectancy (17 Dec), the Glemway approval (17 Dec) and the superconductor papers (16 Dec) are marked THIS WEEK.",
+ "notes": [
+  "This week: the CDC's US life expectancy figures (17 Dec), the FDA's approval of Glemway (17 Dec) and the three lanthanum-scandium superconductor papers in Nature (16 Dec).",
+  "Evidence: the brain-sensor and Alzheimer's drug results are in mice; the VR, video-game, AI-face and crash-diet studies are small; the speech clock and parenthood findings are observational; OpenAI's study and Google's Helium figures are company claims; the superconductor needs about 2 million atmospheres.",
+  "Screenshots are the publishers' public pages as captured on 19 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "KEEPING UP. 🏃\n\nThe last 24h in transhumanism:\n- OpenAI researchers knew what their AI agents decided only half the time\n- Sounding older than your age went with faster ageing\n- Video games sharpened memory in young and old alike\n- Titan's air holds a step toward amino acids",
+  "alt": "A 3-minute video recap of the last 24 hours in transhumanism (19 Dec 2026): OpenAI's study of how well researchers follow their AI agents, Neel Nanda's resignation from Google DeepMind, ChatGPT's live video, AI faces that look more real than real ones, red brain-chemical sensors in mice, Google's Gemini Helium, record US life expectancy, the FDA's Glemway approval, an AI speech clock for ageing, an Alzheimer's drug that reached the brain in mice, VR nature for children's needle fear, video games and working memory, protein loss on crash diets, parenthood and daily mood, superconductivity near freezing, methanimine on Titan and glowing wood, with captions, sources and screenshots of the articles."
+ },
+ "ticker": [
+  "OPENAI: CODEX'S RESEARCH DESIGN DECISIONS ROSE 16X FROM APRIL TO NOVEMBER",
+  "OPENAI: CODEX DISCLOSED JUST UNDER HALF OF ITS DECISIONS IN ITS FINAL ANSWERS",
+  "NEEL NANDA HAS JOINED METR, THE AI RISK-EVALUATION NON-PROFIT",
+  "GPT-LIVE-1.2 ADDS 15 VOICES, INCLUDING AUSTRALIAN ENGLISH: 41 VOICES IN 11 LANGUAGES",
+  "GEMINI HELIUM: CODING TURNS UP TO TWICE AS FAST AS GEMINI HYDROGEN, GOOGLE SAYS",
+  "OLDER ADULTS RATED AI FACES AS MORE REAL THAN YOUNGER ADULTS DID",
+  "RED BRAIN SENSORS: THE TEAM SCREENED ABOUT 2,500 VARIANTS",
+  "CDC: US WOMEN'S LIFE EXPECTANCY 81.8 YEARS, MEN'S 76.8",
+  "CDC: THE US DRUG OVERDOSE DEATH RATE FELL 13% IN 2025",
+  "GLEMWAY: 14% WEIGHT LOSS VS 3% ON PLACEBO IN PEOPLE WITH TYPE 2 DIABETES",
+  "SPEECH CLOCK: 2,928 PEOPLE IN ARGENTINA, CHILE, COLOMBIA, MEXICO AND PERU",
+  "UTAH'S ALZHEIMER'S DRUG IN MICE: NEXT COME CLINICAL-TRIAL REQUIREMENTS AND TESTS IN ALS",
+  "MONTELUKAST, AN ASTHMA DRUG, DIDN'T IMPROVE MEMORY IN A 59-PATIENT ALZHEIMER'S TRIAL",
+  "TAMPERE UNIVERSITY HOSPITAL NOW USES VR HEADSETS FOR CHILDREN'S NEEDLE PROCEDURES",
+  "VIDEO-GAME STUDY: WORKING-MEMORY UPDATING GAINS LASTED THREE MONTHS",
+  "COMPASS PATHWAYS PLANS TO DONATE ITS PSILOCYBIN THERAPY TO THE US VA IF THE FDA APPROVES IT",
+  "PARENTHOOD STUDY: A PARTNER PREDICTS DAILY MOOD BETTER THAN KIDS DO",
+  "SUPERCONDUCTOR: ZERO RESISTANCE AT UP TO -11°C IN ONE TEAM'S SAMPLES",
+  "ONE SUPERCONDUCTING SAMPLE STAYED THAT WAY UNDER PRESSURE FOR MORE THAN NINE MONTHS",
+  "TITAN: NEXT, ALMA WILL HUNT FOR AMMONIA AND METHYLAMINE",
+  "NASA'S DRAGONFLY ROTORCRAFT IS DUE AT TITAN IN THE 2030S",
+  "SPACEX AIMS TO FLY STARSHIP FLIGHT 16, A DOUBLE-LANDING TEST, ON 20 DEC",
+  "EMPA: PINE GLOWED BEST OF THE FOUR WOODS TESTED"
+ ],
+ "sources": [
+  "OpenAI",
+  "Reuters",
+  "Interesting Engineering",
+  "The Guardian",
+  "News18",
+  "NewsBytes",
+  "TechCrunch",
+  "PsyPost",
+  "Social Cognitive and Affective Neuroscience",
+  "Max Planck Florida Institute for Neuroscience",
+  "Medical Xpress",
+  "Neuroscience News",
+  "Cell",
+  "CNBC",
+  "VentureBeat",
+  "CDC",
+  "Associated Press",
+  "FDA",
+  "Longevity.Technology",
+  "Endpoints News",
+  "Trinity College Dublin",
+  "ScienceDaily",
+  "Science Advances",
+  "University of Utah Health",
+  "Journal of Controlled Release",
+  "Tampere University",
+  "Learning and Individual Differences",
+  "Curtin University",
+  "University of Aberdeen",
+  "Clinical Nutrition",
+  "Evolutionary Psychology",
+  "International Business Times",
+  "Seeking Alpha",
+  "Nature",
+  "ScienceAlert",
+  "NRAO",
+  "The Astrophysical Journal Letters",
+  "Empa",
+  "EurekAlert!",
+  "Matter & Light",
+  "Space.com"
+ ],
+ "scanned": 2069,
+ "stories": [
+  {
+   "id": "openai-oversight",
+   "title": "Quizzed on what their AI agents had decided, OpenAI's researchers got about half right",
+   "summary": "OpenAI says its Codex agents made 16 times more research design decisions in November than in April. Asked what their agent had done, 94 researchers got 51% right on the choices they rated most important (guessing scores 33%), and Codex disclosed only 60% of those. A company study of its own staff, on keeping humans in the loop.",
+   "pillar": "intelligence",
+   "evidence": "Company study, 94 researchers",
+   "chapter": "KEEPING UP.",
+   "badge": "COMPANY CLAIM",
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/human-oversight-of-ai-research/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-2",
+     "key": "041b303e2d",
+     "relation": "early",
+     "note": "OpenAI says Codex made 16 times more research design decisions in November than in April as its researchers hand experiments to agents, with humans still overseeing them."
+    }
+   ]
+  },
+  {
+   "id": "nanda-resigns",
+   "title": "A leading Google DeepMind safety researcher quit, urging AI labs to slow down",
+   "summary": "Neel Nanda, a lead on Google DeepMind's interpretability team, left on Thursday warning that the industry risks an 'AI Chernobyl' and losing the ability to monitor how its models work. He backs pacing AI development rather than a pause, says done right it could revolutionise medicine, and has joined the AI-risk non-profit METR.",
+   "pillar": "intelligence",
+   "evidence": "Report (one researcher's resignation)",
+   "chapter": "KEEPING UP.",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
+    },
+    {
+     "outlet": "The Guardian (Neel Nanda's op-ed)",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "gpt-live-1-2",
+   "title": "ChatGPT can now listen, talk and watch live video, all at once",
+   "summary": "OpenAI's GPT-Live-1.2 lets ChatGPT see through your phone's camera or shared screen while it talks with you, for step-by-step help, feedback and translating signs. It is the default voice for paying users, and 15 new voices include Australian English. A product launch; the benchmark results are OpenAI's own.",
+   "pillar": "intelligence",
+   "evidence": "Product launch",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+    },
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "ai-faces-older-adults",
+   "title": "AI-made faces looked more real than real ones, especially to older adults",
+   "summary": "In a University of Florida brain-scan study of 147 adults, both age groups rated AI-generated faces as more realistic than real photos, and the gap was biggest for people in their seventies. AI faces also drew less activity in the anterior insula, a region linked to spotting untrustworthy faces. A small study, useful for guarding against deepfake scams.",
+   "pillar": "intelligence",
+   "evidence": "Brain-imaging study, 147 adults",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "PsyPost",
+     "url": "https://www.psypost.org/older-adults-are-far-more-likely-to-think-ai-faces-are-real-and-brain-scans-help-explain-why/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "red-brain-sensors",
+   "title": "New red brain sensors let scientists watch two brain chemicals at once in learning mice",
+   "summary": "Max Planck Florida and UC Davis built red glutamate sensors (iHaloGluSnFR) that glow alongside green ones, so two brain signals can be recorded together. In mice learning to work for water, glutamate and dopamine signals sharpened and the lag between them shrank. A research tool, tested in mice, for understanding how brains learn.",
+   "pillar": "intelligence",
+   "evidence": "Mouse study (Cell)",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "IN MICE",
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Medical Xpress (Max Planck Florida)",
+     "url": "https://medicalxpress.com/news/2026-12-brain-imaging-captures-chemicals-behavior.html"
+    },
+    {
+     "outlet": "Neuroscience News",
+     "url": "https://neurosciencenews.com/chemigenetics-sensor-glutamate-neurotransmission-32503/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "gemini-helium",
+   "title": "Google launched Gemini Helium, which it says cuts some coding costs by 20% to 30%",
+   "summary": "Google's new everyday workhorse model replaces Gemini Hydrogen; Google says it finishes coding turns up to twice as fast, that developers reversed its edits 40% less often, and that it costs 25% less than rivals' comparable models. Company claims from internal tests.",
+   "pillar": "intelligence",
+   "evidence": "Product launch (company claims)",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "COMPANY CLAIM",
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "us-life-expectancy",
+   "title": "US life expectancy hit a record 79.3 years in 2025",
+   "summary": "The CDC's final 2025 figures put US life expectancy at birth at 79.3 years, up 0.3 from 2024 (women 81.8, men 76.8), as death rates fell for nine of the ten leading causes, including about 4% each for heart disease and cancer. The US still trails dozens of countries. National statistics, released 17 Dec.",
+   "pillar": "longevity",
+   "evidence": "National statistics (CDC)",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "THIS WEEK",
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "CDC (NCHS)",
+     "url": "https://www.cdc.gov/nchs/products/databriefs/db581.htm"
+    },
+    {
+     "outlet": "Medical Xpress (AP)",
+     "url": "https://medicalxpress.com/news/2026-12-life-high.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "glemway-approval",
+   "title": "The FDA approved Glemway, a weekly shot pairing GLP-1 and amylin drugs for weight loss",
+   "summary": "Novo Nordisk's Glemway (semaglutide plus cagrilintide, known in trials as CagriSema) is the first approved therapy to pair a GLP-1 drug with an amylin analogue. In a 68-week trial of 3,417 adults, people lost 20% of their body weight on average, vs 3% on placebo, and the label is the first for a weight-loss drug to include better physical function.",
+   "pillar": "longevity",
+   "evidence": "Approved by the FDA",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "THIS WEEK",
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "FDA",
+     "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-fixed-dose-combination-therapy-weight-reduction-and-long-term-maintenance"
+    },
+    {
+     "outlet": "Longevity.Technology",
+     "url": "https://longevity.technology/news/glemway-approved-for-weight-loss-function-makes-the-label/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "speech-clock",
+   "title": "An AI 'speech clock' linked sounding older than your age to faster ageing",
+   "summary": "Trinity College Dublin researchers trained machine learning on hundreds of speech features from 2,928 Spanish speakers in Latin America. People whose speech sounded older than their age had older-looking brain scans, older epigenetic clocks, weaker cognition and more dementia. An observational study; a possible cheap ageing marker, not a diagnosis.",
+   "pillar": "longevity",
+   "evidence": "Observational study, 2,928 people",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "OBSERVATIONAL",
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "ScienceDaily (Trinity College Dublin)",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "alzheimers-paclitaxel-mice",
+   "title": "An Alzheimer's drug given a 'passport' into the brain restored memory in mice",
+   "summary": "University of Utah Health linked paclitaxel, which steadies brain cells' internal scaffolding, to a peptide that carries it across the blood-brain barrier. In Alzheimer's model mice it reduced brain inflammation and brought a learning and memory task back to healthy levels. A mouse study; more preclinical testing comes before any trial.",
+   "pillar": "longevity",
+   "evidence": "Mouse study",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "IN MICE",
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Medical Xpress (University of Utah Health)",
+     "url": "https://medicalxpress.com/news/2026-12-drug-experimental-alzheimer-treatment-brain.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "vr-needles",
+   "title": "Virtual nature plus deep breathing helped Finnish children feel less fear during needle jabs",
+   "summary": "Tampere University's VR app puts children aged 8 to 12 in virtual nature with guided relaxation and breathing during needle procedures; that combination reduced fear and stress, while virtual nature alone was enjoyed but calmed them less. Tampere University Hospital now uses the headsets. Small clinical studies.",
+   "pillar": "wellbeing",
+   "evidence": "Small clinical studies in children",
+   "chapter": "SUPER WELLBEING",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Medical Xpress (Tampere University)",
+     "url": "https://medicalxpress.com/news/2026-12-virtual-nature-children-needles.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "video-games-cognition",
+   "title": "A month of custom video games boosted working memory, and older players gained as much as young ones",
+   "summary": "In a randomised trial of 140 adults in their twenties or late sixties, 20 half-hour sessions of a custom game improved working memory and impulse control equally in both age groups, compared with watching the game. Memory-updating gains lasted three months; impulse-control gains faded. A small trial.",
+   "pillar": "wellbeing",
+   "evidence": "Randomised trial, 140 adults",
+   "chapter": "SUPER WELLBEING",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "PsyPost",
+     "url": "https://www.psypost.org/custom-video-games-improve-mental-sharpness-in-both-young-and-older-adults/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "rapid-weight-loss-protein",
+   "title": "Crash dieting burned twice the share of body protein early on, a small study found",
+   "summary": "Curtin University and Aberdeen's Rowett Institute kept 18 men with obesity on different diets in a research unit: early on, protein was 8.5% of the weight lost on a very-low-calorie diet vs 4.2% on a moderate one. The authors say keeping muscle matters as GLP-1 drugs speed weight loss too. A small study.",
+   "pillar": "longevity",
+   "evidence": "Controlled study, 18 men",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "ScienceDaily (Curtin University)",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "parenthood-mood",
+   "title": "Having kids doesn't lift parents' everyday mood; partners matter more, a 10-country survey finds",
+   "summary": "Surveys of 5,556 adults in 10 countries found parents and non-parents report nearly identical daily happiness once relationships are taken into account; having a partner predicted mood far better. Parenthood brought short spikes of joy and a little more meaning. Self-reported surveys, not designed to capture the love of family.",
+   "pillar": "wellbeing",
+   "evidence": "Survey, 5,556 adults",
+   "chapter": "THE CATCH",
+   "badge": "OBSERVATIONAL",
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "PsyPost",
+     "url": "https://www.psypost.org/psychology-says-having-kids-likely-wont-lift-your-everyday-mood-researchers-found-the-joy-arrives-differently/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "lasc-superconductor",
+   "title": "Three teams got a superconductor going near water's freezing point, under 2 million atmospheres",
+   "summary": "Teams at Jilin University and the Max Planck Institutes independently made lanthanum-scandium hydrides superconduct, starting at up to 12°C in one team's samples, well above the old record of about -23°C; one sample held up for more than nine months. It only works at about 2 million atmospheres, but replication makes the result hard to doubt.",
+   "pillar": "frontier",
+   "evidence": "Peer-reviewed, three teams (Nature)",
+   "chapter": "THE FRONTIER",
+   "badge": "THIS WEEK",
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/massive-first-physicists-achieve-record-breaking-superconductivity-at-temperatures-close-to-freezing"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "titan-methanimine",
+   "title": "On Saturn's moon Titan, a radio telescope spotted methanimine, a stepping stone to amino acids",
+   "summary": "A Caltech-led team using the ALMA array in Chile made the first definitive detection of methanimine in Titan's air, at about 0.1 to 1 part per billion; it can lead to glycine and adenine, building blocks of proteins and DNA. A clue to Titan's chemistry, not a sign of life.",
+   "pillar": "frontier",
+   "evidence": "Peer-reviewed study",
+   "chapter": "THE FRONTIER",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/in-a-massive-first-scientists-just-found-a-key-ingredient-for-the-chemistry-of-life-on-saturns-moon-titan"
+    },
+    {
+     "outlet": "NRAO",
+     "url": "https://public.nrao.edu/news/stepping-stone-to-amino-acids-discovered-on-titan/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "glowing-wood",
+   "title": "Swiss scientists grew wood that glows in the dark for months, thanks to a fungus",
+   "summary": "Empa colonised ash, beech, maple and pine with the ringless honey mushroom, whose roots glow green; the glow peaked three to four months after infection and faded around six months, with pine doing best. The fungus slowly eats the wood, so it's a lab proof of concept, with a glowing necklace as a first idea.",
+   "pillar": "frontier",
+   "evidence": "Lab proof of concept",
+   "chapter": "THE FRONTIER",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/scientists-created-a-biohybrid-wood-that-glows-in-the-dark"
+    },
+    {
+     "outlet": "EurekAlert! (Empa)",
+     "url": "https://www.eurekalert.org/news-releases/1155141"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "It's Saturday, December 19, and this is the Transhuman Daily."
+  },
+  {
+   "s": 6.56,
+   "t": "Here's what happened in transhumanism in the last 24 hours."
+  },
+  {
+   "s": 15.0,
+   "t": "Keeping up."
+  },
+  {
+   "s": 15.67,
+   "t": "OpenAI quizzed its researchers on what their AI agents decided: they got about half right."
+  },
+  {
+   "s": 22.03,
+   "t": "And a leading Google DeepMind safety researcher quit, urging AI labs to slow down."
+  },
+  {
+   "s": 31.88,
+   "t": "Meanwhile, ChatGPT can now listen, talk and watch live video, all at once."
+  },
+  {
+   "s": 38.91,
+   "t": "In a brain-scan study, AI-made faces looked more real than real ones, especially to older adults."
+  },
+  {
+   "s": 45.94,
+   "t": "And new red brain sensors let scientists watch two brain chemicals at once, in learning mice."
+  },
+  {
+   "s": 52.97,
+   "t": "Google says its new Gemini Helium cuts some coding costs by 20 to 30 percent."
+  },
+  {
+   "s": 60.0,
+   "t": "Longevity now. Americans have never lived longer: a record 79.3 years."
+  },
+  {
+   "s": 67.5,
+   "t": "The FDA approved Glemway, a weekly shot mimicking two appetite hormones: 20% weight loss in trials."
+  },
+  {
+   "s": 75.0,
+   "t": "An AI speech clock found people who sound old er than their age show signs of faster ageing."
+  },
+  {
+   "s": 82.5,
+   "t": "And in mice, an Alzheimer's drug given a passport into the brain restored memory to healthy levels."
+  },
+  {
+   "s": 90.0,
+   "t": "Wellbeing now. In Finland, virtual nature plus deep breathing helped kids feel less fear during needle jabs."
+  },
+  {
+   "s": 97.5,
+   "t": "And in a small trial, a month of custom video games boosted working memory, and older players gained just as much."
+  },
+  {
+   "s": 105.0,
+   "t": "Now, the catch. Crash diets burned twice the share of body protein early on, a small study found."
+  },
+  {
+   "s": 112.5,
+   "t": "And kids don't lift parents' everyday mood, a 10-country survey finds. Partners matter more."
+  },
+  {
+   "s": 121.88,
+   "t": "This week, three teams got a superconductor going near water's freezing point, at 2 million atmospheres of pressure."
+  },
+  {
+   "s": 129.38,
+   "t": "On Saturn's moon Titan, a radio telescope spotted methanimine, a stepping stone to amino acids."
+  },
+  {
+   "s": 136.41,
+   "t": "Oh, and Swiss scientists grew wood that glows in the dark for months, thanks to a fungus."
+  },
+  {
+   "s": 143.44,
+   "t": "From smarter AI to longer lives, the future's speeding up. Our job is keeping up."
+  },
+  {
+   "s": 150.0,
+   "t": "Zoom out, and the line only goes up."
+  },
+  {
+   "s": 153.75,
+   "t": "Check the board: the future is running early."
+  },
+  {
+   "s": 157.5,
+   "t": "That was 24 hours. Tomorrow will be faster."
+  },
+  {
+   "s": 165.0,
+   "t": "You've been watching the Transhuman Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Stay curious. See you tomorrow."
+  },
+  {
+   "s": 172.5,
+   "t": "Want more? Meet us in North Sydney on January 29."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-19/The-Transhuman-Daily_2026-12-19.mp4",
+  "mb": 55.6,
+  "bytes": 55620094,
+  "seconds": 180.01
+ },
+ "links": {}
+}

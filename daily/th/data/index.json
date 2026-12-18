@@ -1,13 +1,48 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-18T00:27:38+00:00",
- "latest": "2026-12-18",
+ "updated": "2026-12-18T23:45:45+00:00",
+ "latest": "2026-12-19",
  "site": "https://peterxing.com/",
  "section": "https://peterxing.com/#/transhuman",
  "share": "https://peterxing.com/daily/transhuman",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2026-12-19",
+   "ep": 48,
+   "hook": "KEEPING UP.",
+   "day": "Saturday 19 December 2026",
+   "tldr": "Keeping up: OpenAI's researchers knew what their AI agents had decided only about half the time, US life expectancy hit a record 79.3 years, and video games sharpened memory in young and old.",
+   "stories": 17,
+   "forecasts": 1,
+   "links": {
+    "supports": 0,
+    "early": 1,
+    "challenges": 0
+   },
+   "pillars": {
+    "longevity": 5,
+    "wellbeing": 3,
+    "intelligence": 6,
+    "frontier": 3
+   },
+   "titles": [
+    "Quizzed on what their AI agents had decided, OpenAI's researchers got about half right",
+    "A leading Google DeepMind safety researcher quit, urging AI labs to slow down",
+    "ChatGPT can now listen, talk and watch live video, all at once"
+   ],
+   "cover": "daily/th/media/2026-12-19/cover.webp",
+   "thumb": "daily/th/media/2026-12-19/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/th/media/2026-12-19/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-19/The-Transhuman-Daily_2026-12-19.mp4",
+    "mb": 55.6,
+    "bytes": 55620094,
+    "seconds": 180.01
+   }
+  },
   {
    "date": "2026-12-18",
    "ep": 47,
@@ -105,7 +140,7 @@
    "cover": "daily/th/media/2026-12-16/cover.webp",
    "thumb": "daily/th/media/2026-12-16/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/th/media/2026-12-16/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-16/The-Transhuman-Daily_2026-12-16.mp4",
     "mb": 54.8,

@@ -1,8 +1,22 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-18T00:27:38+00:00",
- "episodes": 41,
+ "updated": "2026-12-18T23:45:45+00:00",
+ "episodes": 42,
  "links": [
+  {
+   "fid": "2027-2",
+   "key": "041b303e2d",
+   "relation": "early",
+   "note": "OpenAI says Codex made 16 times more research design decisions in November than in April as its researchers hand experiments to agents, with humans still overseeing them.",
+   "ep": 48,
+   "on": "2026-12-19",
+   "date": "2026-12-18",
+   "story": "openai-oversight",
+   "title": "Quizzed on what their AI agents had decided, OpenAI's researchers got about half right",
+   "pillar": "intelligence",
+   "outlet": "OpenAI",
+   "url": "https://openai.com/index/human-oversight-of-ai-research/"
+  },
   {
    "fid": "2037-0",
    "key": "7413d2bddc",
