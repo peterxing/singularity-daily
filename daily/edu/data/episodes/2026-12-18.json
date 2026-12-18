@@ -1,0 +1,450 @@
+{
+ "show": "Microsoft for Education Daily",
+ "name": "Microsoft for Education Daily",
+ "date": "2026-12-18",
+ "ep": 53,
+ "hook": "YOUR CALL.",
+ "day": "Friday 18 December 2026",
+ "note": "FOR EDUCATION · FRIDAY 18 DECEMBER 2026",
+ "tldr": "How you use AI decides what you learn, Excel lets you keep or undo Copilot's edits, and Windows will ask before apps use your camera.",
+ "chapters": [
+  "YOUR CALL",
+  "THE CLASSROOM",
+  "CAMPUS IT",
+  "THE CALM",
+  "THE FINE PRINT",
+  "AFTER HOURS"
+ ],
+ "window": "Window: the 24 hours to 12:42 AEDT, Fri 18 Dec 2026 (Thursday 17 Dec in the US).",
+ "notes": [
+  "A thin day for education news. This week: Microsoft's 2026 New Future of Work report (16 Dec), the Exchange Online SMTP reminder (16 Dec), and Microsoft's IIS2Bleed and Windows update notices (16 Dec; reported 17 Dec). Minecraft Education's decade and Hour of AI were covered on 11 and 17 Dec.",
+  "Status: Windows' per-app prompts are for Insiders now, broadly available over the next couple of months; Excel's Review edits is rolling out on the web (Insiders Beta on desktop); Edge browsing for Copilot is in development, due February 2027; Entra branding and Fabric policies are previews. The coding and writing studies are research the report cites. Gradebooks, applicant sign-ins, student portals and scanners are our examples.",
+  "Screenshots are the publishers' public pages as captured on 18 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "YOUR CALL. 🎓\n\nThe last 24h at Microsoft for education:\n- Learning with AI: how you use it matters, research finds\n- Excel: undo Copilot's edits one by one (rolling out)\n- Windows will soon ask before apps use your camera\n- Exchange starts blocking password-only mail in late Jan",
+  "alt": "A 3-minute motion-graphics showreel of Microsoft updates for education (18 Dec 2026): findings on learning with AI from Microsoft's 2026 New Future of Work report, Excel's review and undo for Copilot edits and Show Changes filters, Edge browsing data for Microsoft 365 Copilot, Windows' per-app camera, microphone and location prompts and Intune policies, Entra External ID sign-in branding, GitHub Copilot dotfiles in the cloud, Fabric policies, faster Power Pages refresh, Exchange Online's SMTP Basic Auth deadline, the IIS2Bleed patch and Windows update repair, Xbox Free Play Days and Bethesda add-ons on Game Pass, with captions, sources and article screenshots."
+ },
+ "ticker": [
+  "MICROSOFT'S 2026 NEW FUTURE OF WORK REPORT SYNTHESISES RESEARCH FROM MICROSOFT AND ACADEMIA ON HOW AI IS CHANGING WORK",
+  "NEW FUTURE OF WORK: THE RISK TO SKILLS IS 'REAL, BUT NOT INEVITABLE', MICROSOFT WRITES",
+  "IN ANOTHER STUDY THE REPORT CITES, IT APPRENTICES USING AI DID 26-31 POINTS BETTER ON TASKS BEYOND THEIR TRAINING",
+  "NEW FUTURE OF WORK: UNEMPLOYMENT AMONG RECENT GRADUATES IN SUMMER 2026 WAS NOT SIGNIFICANTLY HIGHER THAN IN EARLIER SUMMERS",
+  "US PAYROLL DATA: EMPLOYMENT OF 22-25-YEAR-OLDS IN AI-EXPOSED JOBS IS 19% BELOW WHERE IT WOULD HAVE BEEN",
+  "EXCEL: ONE COPILOT REQUEST CAN MAKE 11 EDITS; UNDO TWO AND KEEP THE OTHER NINE",
+  "EXCEL SHOW CHANGES: FILTER BY COPILOT OR PERSON, DATE RANGE OR ACTIVITY TYPE, GENERALLY AVAILABLE",
+  "EDGE BROWSING FOR COPILOT: INPRIVATE AND GUEST BROWSING ARE EXCLUDED, AND IT ISN'T USED TO TRAIN AI MODELS",
+  "WINDOWS PRIVACY: UNSIGNED DESKTOP APPS GET THEIR OWN SECTION IN SETTINGS",
+  "APP MAKERS: SIGN EVERY BINARY THAT USES THE CAMERA, MICROPHONE OR LOCATION, MICROSOFT ADVISES",
+  "ENTRA EXTERNAL ID: CUSTOM HTML AND JAVASCRIPT ON SIGN-IN PAGES NEEDS A CUSTOM DOMAIN",
+  "GITHUB: COPILOT CUSTOMIZATIONS FROM DOTFILES COME TO GITHUB ENTERPRISE SERVER 3.25",
+  "GITHUB: LIST CODE QUALITY FINDINGS WITH THE GITHUB MCP SERVER",
+  "GITHUB: RERUN CHECKS AND MANAGE REVIEWS FROM A PULL REQUEST'S OVERVIEW, IN PUBLIC PREVIEW",
+  "GITHUB SECRET RISK ASSESSMENTS NOW SHOW ENTERPRISE PUBLIC LEAKS",
+  "AZURE: SERVICE TAGS FOR INBOUND ACCESS RULES IN NETWORK SECURITY PERIMETER ARE GENERALLY AVAILABLE",
+  "AZURE DATABASE FOR POSTGRESQL ELASTIC CLUSTERS: CHANGE DATA CAPTURE IN PUBLIC PREVIEW",
+  "POWER PAGES: TABLES NEED DATAVERSE CHANGE TRACKING FOR THE FASTER REFRESH",
+  "FABRIC POLICIES: ALLOW ALL, BLOCK, OR ALLOW ONLY WHAT MATCHES YOUR RULES, CAPACITY BY CAPACITY",
+  "EXCHANGE ONLINE: EXEMPT UP TO 50 MAILBOXES FROM THE SMTP BASIC AUTH BLOCK UNTIL 31 MARCH 2027",
+  "IIS2BLEED: PATCHING DOESN'T INVALIDATE STOLEN ASP.NET KEYS, SO ROTATE THEM TOO, BLEEPINGCOMPUTER REPORTS",
+  "WINDOWS UPDATE ERROR 0x800F081F: SETTINGS > SYSTEM > RECOVERY > REINSTALL NOW KEEPS APPS, FILES AND SETTINGS",
+  "SURFACE LAPTOP ULTRA: A SECOND FIRMWARE UPDATE IN A WEEK ADDRESSES UNEXPECTED RESTARTS",
+  "XBOX: MEGA MAN LEGACY COLLECTION 1 AND 2 GET TWO-HOUR TRIALS FOR EVERYONE",
+  "CALL OF DUTY: MODERN WARFARE 4 IS FREE TO TRY FROM 18 TO 21 DECEMBER, PACIFIC TIME",
+  "GAME PASS: DOOM ETERNAL'S THE ANCIENT GODS EXPANSION REACHES ESSENTIAL MEMBERS TOO"
+ ],
+ "sources": [
+  "Microsoft New Future of Work Report",
+  "Microsoft Source",
+  "Microsoft Excel Blog",
+  "ZDNET",
+  "Neowin",
+  "Microsoft 365 Roadmap",
+  "Windows IT Pro Blog",
+  "Microsoft Entra Blog",
+  "GitHub Changelog",
+  "Microsoft Fabric Blog",
+  "Microsoft Power Platform Blog",
+  "Exchange Team Blog",
+  "The Register",
+  "Microsoft Security Response Center",
+  "Windows release health",
+  "BleepingComputer",
+  "SecurityWeek",
+  "Azure Updates",
+  "Xbox Wire",
+  "Windows Central",
+  "Pure Xbox"
+ ],
+ "scanned": 2262,
+ "stories": [
+  {
+   "id": "nfw-learning-with-ai",
+   "title": "Microsoft's 2026 New Future of Work report: how you use AI decides whether you learn",
+   "summary": "In a randomized experiment the report cites, developers who learned a new programming library with AI scored 17% lower on a mastery quiz than those without it, with the biggest gap in debugging, but cognitively engaged ways of using AI preserved learning. Microsoft calls the risk to skills \"real, but not inevitable\".",
+   "for": "Educators and anyone learning with AI",
+   "status": "Research",
+   "edu": true,
+   "chapter": "YOUR CALL",
+   "badge": "THIS WEEK",
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "Microsoft New Future of Work Report",
+     "url": "https://microsoft.github.io/nfw-reader/posts/five-concerns-ai-work"
+    }
+   ]
+  },
+  {
+   "id": "nfw-plan-first-writing",
+   "title": "Writers whose AI prompted them to plan first wrote better and remembered more",
+   "summary": "In an experiment the same report cites, 297 knowledge workers wrote with one AI assistant. Those whose tool also prompted them to clarify goals and break down tasks wrote better, kept the edge after the prompts stopped and recalled more three days later, though they reported more mental effort.",
+   "for": "Teachers designing AI tasks",
+   "status": "Research",
+   "edu": true,
+   "chapter": "THE CLASSROOM",
+   "badge": "THIS WEEK",
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "Microsoft New Future of Work Report",
+     "url": "https://microsoft.github.io/nfw-reader/posts/five-concerns-ai-work"
+    }
+   ]
+  },
+  {
+   "id": "excel-review-copilot-edits",
+   "title": "Excel lets you review and undo Copilot's edits, and filter changes by Copilot or people",
+   "summary": "Review edits summarises what Copilot changed for your latest request, so you can keep what helps and undo the rest: one request might make 11 edits, and you can undo two and keep nine. New Show Changes filters sort edits by Copilot or person, date and activity, handy for a shared gradebook, for example.",
+   "for": "Teachers and school office staff",
+   "status": "Rolling out; filters available now",
+   "edu": false,
+   "chapter": "THE CLASSROOM",
+   "badge": null,
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "Microsoft Excel Blog",
+     "url": "https://techcommunity.microsoft.com/blog/excelblog/your-workbook-your-call-review-filter-and-undo/4573869"
+    }
+   ]
+  },
+  {
+   "id": "edge-browsing-m365-copilot",
+   "title": "Microsoft 365 Copilot will be able to use your Edge browsing, if you opt in",
+   "summary": "People with an eligible Microsoft 365 Copilot licence will be able to let Copilot use their Edge browsing for more personal answers, like finding an article they read last week. It's off by default: admins enable a policy, then users opt in. InPrivate and guest browsing are excluded, and the data isn't used to train AI models.",
+   "for": "Staff with Microsoft 365 Copilot",
+   "status": "Due February 2027",
+   "edu": false,
+   "chapter": "THE CLASSROOM",
+   "badge": null,
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583238"
+    }
+   ]
+  },
+  {
+   "id": "windows-per-app-camera-mic-location",
+   "title": "Windows will ask before any desktop app uses your camera, microphone or location",
+   "summary": "Per-app consent is extending to every desktop app: a prompt on first use, a switch per app in Settings, and Intune policies to pre-approve trusted apps, block unapproved ones and set one rule for unsigned apps. Windows Insiders can try it now; broad availability is due over the next couple of months.",
+   "for": "Students, staff and school IT",
+   "status": "Insiders now; broad release coming",
+   "edu": false,
+   "chapter": "CAMPUS IT",
+   "badge": null,
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "Windows IT Pro Blog",
+     "url": "https://techcommunity.microsoft.com/blog/windows-itpro-blog/get-ready-for-per-app-camera-microphone-and-location-controls/4583436"
+    }
+   ]
+  },
+  {
+   "id": "entra-external-id-branding",
+   "title": "Entra External ID previews richer branding for sign-in and sign-up pages",
+   "summary": "Brand hosted sign-in and sign-up pages with a new Fluent-based design system: light and dark modes, brand colours, advanced styling, and custom HTML and JavaScript with a custom domain. It's only for External ID tenants, so think applicant or alumni sign-ins, for example, not staff and student accounts.",
+   "for": "University IT running applicant sign-ins",
+   "status": "Public preview",
+   "edu": false,
+   "chapter": "CAMPUS IT",
+   "badge": null,
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "Microsoft Entra Blog",
+     "url": "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/external-id-unveils-new-advanced-branding-and-visual-customizations-for-hosted-a/4581492"
+    }
+   ]
+  },
+  {
+   "id": "github-copilot-cloud-dotfiles",
+   "title": "GitHub Copilot's cloud sessions now pick up your personal skills and custom agents",
+   "summary": "Turn on syncing in Copilot in the cloud settings and it reads a .copilot folder from your dotfiles repository, so your personal skills, custom agents and custom instructions follow you across cloud sessions, from github.com to GitHub Mobile.",
+   "for": "Anyone coding with GitHub Copilot",
+   "status": "Available now",
+   "edu": false,
+   "chapter": "CAMPUS IT",
+   "badge": null,
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "GitHub Changelog",
+     "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/"
+    }
+   ]
+  },
+  {
+   "id": "fabric-policies-preview",
+   "title": "Fabric previews policies that decide what can be created, and where",
+   "summary": "In Microsoft's data platform, policy sets apply rules capacity by capacity: the Allow item creation policy can allow everything, block creation, or allow only what matches your rules, for example to keep experiments off the capacity production work needs.",
+   "for": "University data teams",
+   "status": "Preview",
+   "edu": false,
+   "chapter": "THE CALM",
+   "badge": null,
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "Microsoft Fabric Blog",
+     "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/plan-your-fabric-governance-architecture-with-policies-preview/5467448"
+    }
+   ]
+  },
+  {
+   "id": "power-pages-near-real-time-refresh",
+   "title": "Power Pages sites now show data changes in about 20 seconds",
+   "summary": "Changes to Dataverse tables made outside the site, through Power Apps, Power Automate flows or integrations, now clear the site's cache automatically, typically within 15-20 seconds rather than up to 15 minutes. Tables need Dataverse change tracking. Handy for a student portal, for example.",
+   "for": "University teams running portals",
+   "status": "Available now",
+   "edu": false,
+   "chapter": "THE CALM",
+   "badge": null,
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "Microsoft Power Platform Blog",
+     "url": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/introducing-near-real-time-data-refresh-for-power-pages/"
+    }
+   ]
+  },
+  {
+   "id": "exchange-smtp-auth-basic",
+   "title": "Exchange Online starts switching off Basic auth for SMTP AUTH from late January 2027",
+   "summary": "Apps and devices that send mail with just a username and password will gradually be blocked from toward the end of January 2027. Check the SMTP AUTH Clients Submission report, move to OAuth, and exempt up to 50 mailboxes until 31 March 2027 if you must. Scanners that email scans are our example.",
+   "for": "School IT",
+   "status": "Starts late January 2027",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": "THIS WEEK",
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "Exchange Team Blog",
+     "url": "https://techcommunity.microsoft.com/blog/exchange/reminder-smtp-auth-basic-authentication-will-be-disabled-by-default-soon/4583078"
+    },
+    {
+     "outlet": "The Register",
+     "url": "https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272"
+    }
+   ]
+  },
+  {
+   "id": "iis2bleed-exploited",
+   "title": "Patch IIS: Microsoft confirms the IIS2Bleed flaw is being exploited",
+   "summary": "CVE-2026-145705, an HTTP.sys flaw beneath IIS, was patched in the 8 December security updates, and Microsoft now has reliable evidence of exploitation. Install the update; BleepingComputer adds that patching doesn't invalidate stolen ASP.NET keys, so rotate them too.",
+   "for": "Campus IT running Windows web servers",
+   "status": "Security advisory",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": "THIS WEEK",
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "Microsoft Security Response Center",
+     "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705"
+    },
+    {
+     "outlet": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"
+    }
+   ]
+  },
+  {
+   "id": "windows-update-0x800f081f",
+   "title": "December's Windows 11 update failing with error 0x800f081f? There's a repair",
+   "summary": "Some devices fail to install KB5135566, sometimes after reaching 99%. Windows Update now repairs affected devices automatically, or go to Settings > System > Recovery > Fix problems using Windows Update > Reinstall now, which keeps your apps, files and settings.",
+   "for": "School IT and anyone on Windows 11",
+   "status": "Known issue with a repair",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": "THIS WEEK",
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/"
+    }
+   ]
+  },
+  {
+   "id": "xbox-free-play-days",
+   "title": "Xbox Free Play Days: three games free for everyone this weekend",
+   "summary": "Until Sunday 20 December, Bloodstained: Ritual of the Night, WWE 2K26 and PGA TOUR 2K25 are free to play with no Game Pass needed, and Game Pass members can also try NBA 2K27, Palworld, Thomas & Friends: Wonders of Sodor and more. Dates are US Pacific time.",
+   "for": "Students, after hours",
+   "status": "Until 20 December",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/17/free-play-days-12-16-2026/"
+    }
+   ]
+  },
+  {
+   "id": "bethesda-dlc-game-pass",
+   "title": "Six Bethesda add-ons join Xbox Game Pass, including Starfield: Shattered Space",
+   "summary": "From 17 December, six Bethesda DLC packs come to Game Pass. Starfield: Shattered Space is on Game Pass Ultimate, Premium and PC Game Pass, and the tiers differ from pack to pack.",
+   "for": "Students, after hours",
+   "status": "Available now",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/17/bethesda-dlc-xbox-game-pass/"
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "Welcome to the Microsoft for Education Daily, Friday edition."
+  },
+  {
+   "s": 6.56,
+   "t": "Here are the last 24 hours at Microsoft, in 3 minutes."
+  },
+  {
+   "s": 15.0,
+   "t": "Your call."
+  },
+  {
+   "s": 15.78,
+   "t": "Microsoft's new work report cites a study: coders learning with AI scored 17% lower."
+  },
+  {
+   "s": 22.5,
+   "t": "But engaged use kept the learning. It's how you use it."
+  },
+  {
+   "s": 31.88,
+   "t": "For teachers, another study: writers whose AI made them plan first wrote better, and remembered more."
+  },
+  {
+   "s": 38.91,
+   "t": "Excel's rolling out a review of Copilot's edits: keep the good ones, undo the rest."
+  },
+  {
+   "s": 45.47,
+   "t": "Sharing a gradebook? Show Changes can now filter edits by Copilot, or by people."
+  },
+  {
+   "s": 52.03,
+   "t": "Due in February: staff with Microsoft 365 Copilot can let it use their Edge browsing, if IT allows."
+  },
+  {
+   "s": 60.0,
+   "t": "Soon, Windows will ask the first time any desktop app wants your camera, mic or location."
+  },
+  {
+   "s": 67.5,
+   "t": "Intune will let school IT approve trusted apps, block unapproved ones, and set one rule for unsigned apps."
+  },
+  {
+   "s": 75.0,
+   "t": "Run applicant sign-ins on Entra External ID?"
+  },
+  {
+   "s": 77.92,
+   "t": "A new preview lets you brand those pages your way."
+  },
+  {
+   "s": 82.5,
+   "t": "Coding with GitHub Copilot?"
+  },
+  {
+   "s": 84.21,
+   "t": "Your personal skills and custom agents now follow you into its cloud sessions."
+  },
+  {
+   "s": 90.0,
+   "t": "Something calmer. Fabric, Microsoft's data platform, now previews rules for what can be created, and where."
+  },
+  {
+   "s": 97.5,
+   "t": "And Power Pages sites, like student portals, now show data changes in about 20 seconds, not 15 minutes."
+  },
+  {
+   "s": 105.0,
+   "t": "The fine print? From late January, Exchange Online starts blocking devices that send mail with just a password."
+  },
+  {
+   "s": 112.5,
+   "t": "Also, patch IIS servers, a flaw's under attack, and repair PCs whose update fails at 99%."
+  },
+  {
+   "s": 121.88,
+   "t": "After hours, three Xbox games are free for everyone this weekend, no Game Pass needed."
+  },
+  {
+   "s": 128.91,
+   "t": "With Game Pass, try NBA 2K27, Palworld, or Thomas & Friends for kids."
+  },
+  {
+   "s": 135.94,
+   "t": "And six Bethesda add-ons just joined Game Pass, including Starfield's Shattered Space expansion."
+  },
+  {
+   "s": 142.97,
+   "t": "Camera, Copilot, even how you learn with AI: more and more, it's your call."
+  },
+  {
+   "s": 150.0,
+   "t": "Every day, the changelog gets a little longer."
+  },
+  {
+   "s": 153.75,
+   "t": "Today's board: shipped. Tomorrow's: already building."
+  },
+  {
+   "s": 157.5,
+   "t": "That's one day of updates. Imagine a whole year."
+  },
+  {
+   "s": 165.0,
+   "t": "That's the Microsoft for Education Daily for today."
+  },
+  {
+   "s": 168.75,
+   "t": "Same time tomorrow?"
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-18/Microsoft-for-Education-Daily_2026-12-18.mp4",
+  "mb": 57.4,
+  "bytes": 57401247,
+  "seconds": 180.01
+ },
+ "links": {}
+}
