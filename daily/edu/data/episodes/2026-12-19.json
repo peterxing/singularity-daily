@@ -1,0 +1,495 @@
+{
+ "show": "Microsoft for Education Daily",
+ "name": "Microsoft for Education Daily",
+ "date": "2026-12-19",
+ "ep": 54,
+ "hook": "HOLIDAY HOMEWORK.",
+ "day": "Saturday 19 December 2026",
+ "note": "FOR EDUCATION · SATURDAY 19 DECEMBER 2026",
+ "tldr": "Microsoft now wants its key services quantum-safe by the end of 2027, teachers in Korea get a free AI literacy course, and Teams lets school IT decide who can record.",
+ "chapters": [
+  "HOLIDAY HOMEWORK",
+  "THE CLASSROOM",
+  "CAMPUS IT",
+  "THE CALM",
+  "THE FINE PRINT",
+  "AFTER HOURS"
+ ],
+ "window": "Window: the 24 hours to 14:50 AEDT, Sat 19 Dec 2026 (Friday 18 Dec in the US).",
+ "notes": [
+  "This week: the Microsoft Elevate for Educators course in Korea (reported 18 Dec, citing Microsoft) and the Windows Insider legacy-BIOS notice (14 Dec).",
+  "Status: Teams' recording policy is rolling out; SharePoint news targeting and Edge's per-tab Copilot chats are in development, due January 2027; Snipping Tool's text tool is for Windows Insiders; the next memory work reaches Insiders in January; AI Scan's crypto alerts are a preview. Microsoft's end-2027 quantum-safe target is for its own critical products and services. Class meetings, student records, research teams, staff posts and lab PCs are our examples.",
+  "Screenshots are the publishers' public pages as captured on 19 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "HOLIDAY HOMEWORK. 📚\n\nToday at Microsoft, for education:\n- Korea: a free AI literacy course for teachers\n- Teams: IT decides who can record and transcribe (rolling out)\n- Microsoft moves its own quantum-safe target to end-2027\n- Windows Insider builds drop legacy BIOS in January",
+  "alt": "A 3-minute motion-graphics showreel of Microsoft updates for education on 19 December 2026: Microsoft's end-2027 quantum-safe target, a free AI literacy course for teachers in Korea, Teams recording controls, Snipping Tool's new text tool, per-tab Copilot chats in Edge, GitHub's AI Scan and Gemini Helium, Windows memory work, Azure Databricks' private gateway, SharePoint news targeting, Database Mail and legacy BIOS notices, Minecraft Dungeons on iOS and new Xbox games, with captions, sources and article screenshots."
+ },
+ "ticker": [
+  "MICROSOFT ELEVATE FOR EDUCATORS: FREE TRAINING, LEARNING MATERIALS AND SKILLS CERTIFICATIONS FOR TEACHERS AND SCHOOL LEADERS",
+  "KOREA: SNU'S 'AI LITERACY FOR EDUCATORS' COURSE COUNTS TOWARD IN-SERVICE TEACHER TRAINING CREDIT",
+  "KOREA: TEACHER RESEARCH GROUPS GET ACTIVITY GRANTS AND TRAIN FELLOW TEACHERS FROM JANUARY TO JUNE",
+  "MICROSOFT TAUGHT AI TO 2,855 STUDENTS AT 57 BUSAN SCHOOLS IN MAY AND JUNE, FINANCIAL NEWS REPORTS",
+  "TEAMS: ADMINS CAN ALSO DECIDE WHETHER ORGANIZERS MAY CHANGE RECORDING AND TRANSCRIPTION SETTINGS",
+  "MICROSOFT HAS JOINED THE LINUX FOUNDATION'S POST-QUANTUM CRYPTOGRAPHY ALLIANCE",
+  "MICROSOFT WILL SHARE ITS UPDATED QUANTUM-SAFE PLAN AND ROADMAP IN LATE JANUARY 2027",
+  "EARLY 2027: PQC READINESS INITIATIVES COME TO MICROSOFT SECURITY EXPOSURE MANAGEMENT",
+  "EDGE HAS USED HYBRID POST-QUANTUM PROTECTION BY DEFAULT SINCE VERSION 147",
+  "WINDOWS SERVER 2025 AD CS CAN ISSUE POST-QUANTUM CERTIFICATES TO WINDOWS CLIENTS",
+  "GITHUB AI SCAN: NO COPILOT LICENCE NEEDED; SCANS USE CODE SECURITY AI CREDITS AND ACTIONS MINUTES",
+  "GITHUB COPILOT RETIRED KIMI K3 AND MAI-CODE-1.1-FLASH ON 18 DECEMBER",
+  "GEMINI HELIUM ISN'T IN ANNUAL COPILOT PLANS THAT STILL USE PREMIUM REQUESTS",
+  "SNIPPING TOOL: A NEW SHARE BUTTON ON THE CAPTURE NOTIFICATION SKIPS THE EDITOR",
+  "EDGE: TABS OPENED FROM A COPILOT CONVERSATION WILL KEEP THAT CONVERSATION",
+  "POWER APPS PREMIUM AUTO-CLAIM WILL ALSO COVER COPILOT MANAGED RUNTIME APP LAUNCHES FROM FEBRUARY",
+  "DATABASE MAIL OPTIONS: AN SMTP RELAY WITH MODERN AUTH, OR LOGIC APPS AND FUNCTIONS",
+  "LEGACY BIOS CHECK: SYSTEM INFORMATION (MSINFO32) > BIOS MODE",
+  "HYPER-V GENERATION 1 VMS WON'T START NEW INSIDER BUILDS FROM EARLY JANUARY",
+  "MINECRAFT DUNGEONS REACHED THE APP STORE ON 16 DECEMBER, AHEAD OF MOJANG'S POST",
+  "DUMPSTER GANG IS THE FIRST GAME FROM COYOTE HOUSE GAMES",
+  "NEXT WEEK ON XBOX: GOLD MINING SIMULATOR – DEFINITIVE EDITION ARRIVES 22 DECEMBER"
+ ],
+ "sources": [
+  "Microsoft Security Blog",
+  "Windows Experience Blog",
+  "CNBC",
+  "Bloomberg",
+  "Financial News (Korea)",
+  "Microsoft 365 Roadmap",
+  "Neowin",
+  "Windows Report",
+  "GitHub Changelog",
+  "Azure Updates",
+  "Windows Latest",
+  "Azure SQL Blog",
+  "Windows Insider Blog",
+  "Minecraft.net",
+  "Pocket Gamer",
+  "Xbox Wire"
+ ],
+ "scanned": 2088,
+ "stories": [
+  {
+   "id": "pqc-2027",
+   "title": "Microsoft moves its own quantum-safe target forward two years, to the end of 2027",
+   "summary": "Microsoft now aims to move its critical products and services to quantum-safe (hybrid) cryptography by the end of 2027, not 2029, citing AI finding new attacks on encryption; an updated plan is due late January. Windows adds that 'harvest now, decrypt later' attacks put long-lived data at risk today; research data and student records are our examples.",
+   "for": "University and school IT, and anyone holding long-lived data",
+   "status": "Microsoft's own target: end of 2027",
+   "edu": false,
+   "chapter": "HOLIDAY HOMEWORK",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Microsoft Security Blog",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/"
+    },
+    {
+     "outlet": "Windows Experience Blog",
+     "url": "https://blogs.windows.com/windowsexperience/2026/12/18/moving-to-post-quantum-cryptography-with-windows/"
+    }
+   ]
+  },
+  {
+   "id": "elevate-educators-korea",
+   "title": "Teachers in Korea get a free 15-session AI literacy course from Microsoft and Seoul National University",
+   "summary": "Through Microsoft Elevate for Educators, Seoul National University built 'AI Literacy for Educators' from Microsoft and ISTE+ASCD resources: creating content with AI, judging whether its output is appropriate, and using it in class. It's free through the i-Scream Remote Teacher Training Institute and counts toward in-service training credit.",
+   "for": "Teachers in South Korea",
+   "status": "Available now, in Korea",
+   "edu": true,
+   "chapter": "THE CLASSROOM",
+   "badge": "THIS WEEK",
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Financial News (Korea)",
+     "url": "https://en.fnnews.com/news/202612181112319246"
+    }
+   ]
+  },
+  {
+   "id": "teams-recording-policy",
+   "title": "Teams lets admins decide who can start recording and transcription",
+   "summary": "A new meeting policy restricts recording and transcription to organizers and co-organizers, or extends it to presenters, and admins decide whether organizers can change it. Keeping class meetings' recordings in teachers' hands is our example.",
+   "for": "School IT",
+   "status": "Rolling out",
+   "edu": false,
+   "chapter": "THE CLASSROOM",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579860"
+    }
+   ]
+  },
+  {
+   "id": "snipping-tool-text",
+   "title": "Snipping Tool adds text to screenshots and one-click sharing, for Windows Insiders",
+   "summary": "Version 11.2611.29.0 adds a Text tool with fonts, sizes, colours and highlighting, plus a Share button on the capture notification, so you can label a screenshot for a lesson without opening Paint, for example. It's rolling out to Windows Insiders in the Experimental, Beta and Release Preview channels.",
+   "for": "Teachers, students and staff on Windows 11",
+   "status": "Windows Insiders only",
+   "edu": false,
+   "chapter": "THE CLASSROOM",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Neowin",
+     "url": "https://www.neowin.net/news/microsoft-is-adding-a-long-overdue-feature-to-snipping-tool/"
+    }
+   ]
+  },
+  {
+   "id": "edge-copilot-tabs",
+   "title": "Copilot in Edge will keep a separate conversation for each tab",
+   "summary": "Switching tabs will show that tab's own Copilot conversation, and tabs opened from a conversation keep it, so you can research several things at once without mixing them up. It's in development.",
+   "for": "Anyone using Copilot in Edge with a work or school account",
+   "status": "Due January 2027",
+   "edu": false,
+   "chapter": "THE CLASSROOM",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583361"
+    }
+   ]
+  },
+  {
+   "id": "windows-pqc",
+   "title": "Windows 11 already supports quantum-safe encryption: start with TLS 1.3",
+   "summary": "Windows 11 24H2 and later and Windows Server 2025 support the standard post-quantum algorithms ML-KEM and ML-DSA and hybrid TLS 1.3 key exchange, which IT can roll out with Group Policy, Intune or PowerShell. Microsoft recommends starting with TLS 1.3 and hybrid key exchange.",
+   "for": "Campus IT",
+   "status": "Available now",
+   "edu": false,
+   "chapter": "CAMPUS IT",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Windows Experience Blog",
+     "url": "https://blogs.windows.com/windowsexperience/2026/12/18/moving-to-post-quantum-cryptography-with-windows/"
+    }
+   ]
+  },
+  {
+   "id": "github-ai-scan-crypto",
+   "title": "GitHub's AI Scan flags weak and pre-quantum cryptography in your code",
+   "summary": "Code scanning's AI Scan now flags weak cryptography to fix and classical cryptography to review before a post-quantum move, pointing to the exact code and explaining why. It works on public repositories, or organisation repositories with GitHub Code Security or Advanced Security; GitHub calls it a starting point, not a full inventory.",
+   "for": "University developers and research software teams",
+   "status": "Public preview",
+   "edu": false,
+   "chapter": "CAMPUS IT",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "GitHub Changelog",
+     "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/"
+    }
+   ]
+  },
+  {
+   "id": "gemini-helium-copilot",
+   "title": "Google's Gemini Helium arrives in GitHub Copilot",
+   "summary": "The model, built for agentic coding, is generally available on Copilot Pro, Pro+, Max, Business and Enterprise with usage-based billing, in VS Code, Visual Studio, the Copilot CLI, github.com and more. It's rolling out gradually.",
+   "for": "Coders on paid GitHub Copilot plans",
+   "status": "Available, rolling out gradually",
+   "edu": false,
+   "chapter": "CAMPUS IT",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "GitHub Changelog",
+     "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/"
+    }
+   ]
+  },
+  {
+   "id": "windows-memory-january",
+   "title": "Windows Insiders get the next round of speed and memory improvements in January",
+   "summary": "Microsoft's Marcus Ash says Windows Insiders will get a first look at the next round of performance and memory improvements across the Windows shell in January. There's no date for everyone yet.",
+   "for": "School IT and anyone on Windows 11",
+   "status": "Coming to Windows Insiders in January",
+   "edu": false,
+   "chapter": "CAMPUS IT",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Windows Latest",
+     "url": "https://www.windowslatest.com/2026/12/19/microsoft-confirms-a-windows-11-update-in-2027-will-reduce-ram-usage-again-and-testers-get-it-in-january/"
+    },
+    {
+     "outlet": "Neowin",
+     "url": "https://www.neowin.net/news/windows-11-is-getting-another-major-ram-improvement-soon/"
+    }
+   ]
+  },
+  {
+   "id": "databricks-private-gateway",
+   "title": "Azure Databricks connects serverless compute to your private network through one gateway",
+   "summary": "The private network gateway links Azure Databricks serverless compute to resources in your own virtual network, and networks connected to it, through a single managed gateway. University research and data teams are our example.",
+   "for": "University research and data teams",
+   "status": "Generally available",
+   "edu": false,
+   "chapter": "THE CALM",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Azure Updates",
+     "url": "https://azure.microsoft.com/updates?id=583590"
+    }
+   ]
+  },
+  {
+   "id": "sharepoint-news-audience",
+   "title": "SharePoint news posts will notify just the people they're meant for",
+   "summary": "Authors in organisational news sites, including home sites, will be able to notify only a post's intended audience instead of using SharePoint's automatic notifications, and readers won't need to follow the site. A post just for staff is our example.",
+   "for": "School and university comms teams",
+   "status": "Due January 2027",
+   "edu": false,
+   "chapter": "THE CALM",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583626"
+    }
+   ]
+  },
+  {
+   "id": "database-mail-smtp",
+   "title": "SQL Server's Database Mail may stop sending through Exchange Online from late January",
+   "summary": "Database Mail can't sign in with OAuth, so if it sends through Exchange Online with Basic auth it will fail once SMTP AUTH Basic auth is switched off, gradually from late January 2027. Admins can exempt up to 50 mailboxes until 31 March 2027; Microsoft has no long-term fix to share yet.",
+   "for": "University IT running SQL Server",
+   "status": "Action required before late January 2027",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Azure SQL Blog",
+     "url": "https://techcommunity.microsoft.com/blog/azuresqlblog/action-required-prepare-database-mail-for-upcoming-exchange-online-authenticatio/4583670"
+    }
+   ]
+  },
+  {
+   "id": "legacy-bios-uefi",
+   "title": "Windows is leaving legacy BIOS behind, starting with Insider builds in January",
+   "summary": "From early January 2027, Windows Insider builds support only UEFI firmware, so legacy BIOS PCs and Hyper-V Generation 1 VMs won't get or start new builds. Microsoft says the change applies to future Windows releases only. Check System Information > BIOS Mode; old lab PCs are our example.",
+   "for": "School IT with older PCs and virtual machines",
+   "status": "Insider builds from early January 2027",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": "THIS WEEK",
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "Windows Insider Blog",
+     "url": "https://blogs.windows.com/windows-insider/2026/12/14/announcing-new-builds-for-11-december-2026/"
+    }
+   ]
+  },
+  {
+   "id": "minecraft-dungeons-ios",
+   "title": "Minecraft Dungeons is now on iPhone and iPad, with all six DLCs",
+   "summary": "Mojang's dungeon crawler is now available on iOS with the base game and all six DLCs, from lush jungles to the End.",
+   "for": "Students, after hours",
+   "status": "Available now",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Minecraft.net",
+     "url": "https://www.minecraft.net/en-us/article/minecraft-dungeons-now-available-on-ios"
+    }
+   ]
+  },
+  {
+   "id": "dumpster-gang",
+   "title": "Dumpster Gang lets up to four friends play as mischievous raccoons on PC Game Pass",
+   "summary": "The viral co-op sandbox game is available now on Xbox PC and with PC Game Pass: one to four players team up as raccoons causing chaos in the human world while escaping an exterminator.",
+   "for": "Students, after hours",
+   "status": "Available now",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/18/dumpster-gang-on-pc/"
+    }
+   ]
+  },
+  {
+   "id": "next-week-xbox",
+   "title": "Next week on Xbox: Cast n Chill and Sokobear Goo",
+   "summary": "Cast n Chill, a laid-back fishing game, arrives on 21 December, and Sokobear Goo, with 40 slime-puzzle levels, on 22 December. Release dates are subject to change.",
+   "for": "Students, after hours",
+   "status": "Coming 21-22 December",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25/"
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "It's Saturday, and this is the Microsoft for Education Daily."
+  },
+  {
+   "s": 6.56,
+   "t": "Let's catch you up on everything new from Microsoft."
+  },
+  {
+   "s": 15.0,
+   "t": "Holiday homework, anyone?"
+  },
+  {
+   "s": 16.78,
+   "t": "Microsoft now wants its key services quantum-safe by the end of 2027."
+  },
+  {
+   "s": 22.5,
+   "t": "Data stolen today could be cracked later. Think research and student records."
+  },
+  {
+   "s": 31.88,
+   "t": "In Korea, Microsoft and Seoul National University built teachers a free, 15-session AI course."
+  },
+  {
+   "s": 39.38,
+   "t": "Teams is rolling out a policy that lets school I T decide who can record and transcribe meetings."
+  },
+  {
+   "s": 45.94,
+   "t": "Labelling a screenshot for class?"
+  },
+  {
+   "s": 48.02,
+   "t": "Snipping Tool now adds text and one-click sharing, for Windows Insiders first."
+  },
+  {
+   "s": 52.97,
+   "t": "And Copilot in Edge will soon keep a separate conversation for each tab."
+  },
+  {
+   "s": 57.61,
+   "t": "That's due in January."
+  },
+  {
+   "s": 60.0,
+   "t": "Windows 11 already supports quantum-safe encryption."
+  },
+  {
+   "s": 64.1,
+   "t": "Microsoft's advice: start with TLS 1.3."
+  },
+  {
+   "s": 67.5,
+   "t": "Code on GitHub?"
+  },
+  {
+   "s": 68.45,
+   "t": "Its AI Scan now flags weak and pre-quantum encryption, in preview."
+  },
+  {
+   "s": 75.0,
+   "t": "On a paid GitHub Copilot plan?"
+  },
+  {
+   "s": 77.0,
+   "t": "Google's Gemini Helium is rolling into the model picker."
+  },
+  {
+   "s": 82.5,
+   "t": "And in January, Windows Insiders get the next round of speed and memory improvements."
+  },
+  {
+   "s": 90.0,
+   "t": "Something calmer."
+  },
+  {
+   "s": 91.0,
+   "t": "Research teams on Azure Databricks can now reach private networks through one managed gateway."
+  },
+  {
+   "s": 97.5,
+   "t": "And due in January, SharePoint news posts can notify just the people they're meant for."
+  },
+  {
+   "s": 105.0,
+   "t": "The fine print?"
+  },
+  {
+   "s": 105.94,
+   "t": "SQL Server's Database Mail may stop sending through Exchange Online from late January."
+  },
+  {
+   "s": 112.5,
+   "t": "Old lab PCs? Windows is dropping legacy BIOS, Insider builds first, from early January."
+  },
+  {
+   "s": 121.88,
+   "t": "After hours, Minecraft Dungeons is now on iPhone and iPad, with all six expansions included."
+  },
+  {
+   "s": 129.38,
+   "t": "On PC Game Pass, Dumpster Gang lets up to four friends play as mischievous raccoons."
+  },
+  {
+   "s": 135.94,
+   "t": "Next week brings Cast n Chill, a laid-back fishing game, and Sokobear Goo, a slime puzzler."
+  },
+  {
+   "s": 142.97,
+   "t": "So that's the holiday homework: a little prep now, then a proper break. You've earned it."
+  },
+  {
+   "s": 150.0,
+   "t": "Zoom out, and it never stops shipping."
+  },
+  {
+   "s": 153.75,
+   "t": "Check the board: shipped today, and more on the way."
+  },
+  {
+   "s": 157.5,
+   "t": "All of that, in one day. And it keeps on shipping."
+  },
+  {
+   "s": 165.0,
+   "t": "You've been watching the Microsoft for Education Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Go build something. See you tomorrow."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-19/Microsoft-for-Education-Daily_2026-12-19.mp4",
+  "mb": 52.7,
+  "bytes": 52736791,
+  "seconds": 180.01
+ },
+ "links": {}
+}
