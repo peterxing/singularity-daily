@@ -6,6 +6,22 @@
   <description>The last 24 hours in superintelligence in three minutes, every day, with every story mapped to the forecasts in The Hitchhiker's Guide to the Singularity.</description>
   <language>en-au</language>
   <item>
+   <title>EP.077 · BRAKES OR GAS?</title>
+   <link>https://peterxing.com/#/ep/2026-12-20</link>
+   <guid isPermaLink="false">singularity-daily-2026-12-20</guid>
+   <pubDate>Sun, 20 Dec 2026 06:00:00 +1100</pubDate>
+   <description>BRAKES OR GAS? 🚦
+
+The last 24h in superintelligence:
+- Anthropic limits Claude&#x27;s help building new AI
+- Meta&#x27;s free model runs on one gaming PC
+- Anthropic closes above $2 trillion
+- AI forecasts flu waves in Singapore
+
+Which would you pick?</description>
+   <enclosure url="https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-20/Singularity-Daily_2026-12-20.mp4" length="73706683" type="video/mp4"/>
+  </item>
+  <item>
    <title>EP.076 · IT CAN SEE NOW.</title>
    <link>https://peterxing.com/#/ep/2026-12-19</link>
    <guid isPermaLink="false">singularity-daily-2026-12-19</guid>
@@ -936,22 +952,6 @@ The last 24h in AI:
 
 Feel the SI.</description>
    <enclosure url="https://github.com/peterxing/singularity-daily/releases/download/ep-2026-10-20/Singularity-Daily_2026-10-20.mp4" length="69682444" type="video/mp4"/>
-  </item>
-  <item>
-   <title>EP.015 · AI LEARNED TEAMWORK.</title>
-   <link>https://peterxing.com/#/ep/2026-10-19</link>
-   <guid isPermaLink="false">singularity-daily-2026-10-19</guid>
-   <pubDate>Mon, 19 Oct 2026 06:00:00 +1100</pubDate>
-   <description>AI LEARNED TEAMWORK 🤝
-
-The last 24h in AI:
-- 4 Google AI agents beat Minecraft, no humans
-- Anthropic reportedly asks lawyers how AI should haggle
-- World Bank: AI on a phone could turn centuries into decades
-- Altman: OpenAI will build a humanoid robot
-
-Feel the SI.</description>
-   <enclosure url="https://github.com/peterxing/singularity-daily/releases/download/ep-2026-10-19/Singularity-Daily_2026-10-19.mp4" length="71470009" type="video/mp4"/>
   </item>
  </channel>
 </rss>

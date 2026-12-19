@@ -1,0 +1,524 @@
+{
+ "date": "2026-12-20",
+ "ep": 77,
+ "hook": "BRAKES OR GAS?",
+ "day": "Sunday 20 December 2026",
+ "chapters": [
+  "THE BRAKES",
+  "THE GAS",
+  "THE MONEY",
+  "FOR PEOPLE",
+  "THE CATCH",
+  "THE WORLD"
+ ],
+ "window": "Window: the 24 hours to 07:43 AEDT, Sun 20 Dec 2026.",
+ "notes": [
+  "Caveats: Anthropic's blocks start with its next Opus model (not yet released) and don't apply to its internal research models; Meta's and OpenAI's benchmark figures are their own (Artificial Analysis's index score is independent); the NES demo is an early prototype that runs on original hardware through a modern flash cartridge; Amazon's reactor plans come from a document seen by Bloomberg; the FAA report comes from The New York Times, and the FAA calls any plan to replace controllers with AI 'categorically false'; market values are at Friday's close.",
+  "This week: Meta's Muse Glimmer 1.5 (18 Dec), OpenAI and Etched's kernel results (18 Dec) and Waymo's New York push (The New York Times, 18 Dec).",
+  "Screenshots are the publishers' public article pages as captured on 20 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "BRAKES OR GAS? 🚦\n\nThe last 24h in superintelligence:\n- Anthropic limits Claude's help building new AI\n- Meta's free model runs on one gaming PC\n- Anthropic closes above $2 trillion\n- AI forecasts flu waves in Singapore\n\nWhich would you pick?",
+  "alt": "A 3-minute, fast-cut motion-graphics showreel of the last day in superintelligence (20 Dec 2026), hosted by Claudia: Anthropic's new limits on Claude's help with AI research and the backlash, Meta's offline Muse Glimmer 1.5, a 3D game for the original NES written by AI, OpenAI's models tuning code for Etched's chip, Anthropic's $2 trillion close, Amazon's reported nuclear plans, Taiwan's chip-smuggling probe, Singapore's AI flu forecasts, AI finding hidden lung cancers in Florida, the FAA's reported AI push, the end of a hunger strike outside Anthropic, Wang Yi's call for AI guard rails, the humanoid robot race and Waymo's New York push, with captions, sources and screenshots of the news articles."
+ },
+ "ticker": [
+  "ANTHROPIC: CLAUDE'S NEW BLOCKS WILL BE VISIBLE, AND BLOCKED WORK FALLS BACK TO AN EARLIER MODEL",
+  "ANTHROPIC'S OWN INTERNAL RESEARCH MODELS WON'T HAVE THE NEW LIMITS",
+  "MUSK: THE 'BLAST RADIUS' OF ANTHROPIC'S SAFEGUARDS 'HAS BEEN WAY TOO LARGE'",
+  "MUSE GLIMMER 1.5: 30 BILLION PARAMETERS, A 1 MILLION-TOKEN WINDOW AND AN APACHE 2.0 LICENSE",
+  "OPENAI'S MODELS ALSO SPED UP DEEPSEEK-V3.1 ON ETCHED HARDWARE BY UP TO 116%",
+  "ANTHROPIC SHARES CLOSED AT A RECORD $155.07 ON FRIDAY, A SIXTH STRAIGHT GAIN",
+  "ANTHROPIC'S SEVEN CO-FOUNDERS ARE NOW WORTH NEARLY $260 BILLION ON PAPER",
+  "AMAZON'S REACTORS WOULD USE X-ENERGY'S XE-100 DESIGN, PER BLOOMBERG",
+  "US ADDS 10 ENTITIES AND 2 PEOPLE IN TAIWAN TO ITS ENTITY LIST OVER AI CHIP DIVERSION",
+  "TAIWAN REJECTS TRUMP'S REMARKS ON 'MADE IN CHINA' AI CHIPS",
+  "SINGAPORE'S CDA MAY EXTEND ITS AI FORECASTING TO OTHER INFECTIOUS DISEASES",
+  "FAA TO AFP: TALK OF REPLACING CONTROLLERS WITH AI IS 'CATEGORICALLY FALSE'",
+  "ELLIOT CALLENDER HAD EARLIER PROTESTED OUTSIDE OPENAI FOR 38 DAYS",
+  "NPR: IN COURT FILINGS, FORMER STAFF SAY OPENAI AND ANTHROPIC PUT WINNING AHEAD OF SAFETY",
+  "AP-NORC POLL: 64% OF AMERICANS THINK AI IS DEVELOPING TOO FAST",
+  "WANG YI: FRAGMENTED GLOBAL AI GOVERNANCE REMAINS A MAJOR ISSUE",
+  "CHINA TARGETS AT LEAST 100 KEY HUMANOID ROBOT STANDARDS BY 2028",
+  "X-HUMANOID LAUNCHES ITS TIANYI 3.0 ROBOT IN BEIJING",
+  "UNITREE OPEN-SOURCES A 300-HOUR HUMANOID MANIPULATION DATASET",
+  "GROK BUILD'S AGENTS CAN NOW BUILD AND TEST IPHONE APPS IN XCODE"
+ ],
+ "sources": [
+  "Anthropic",
+  "Reuters",
+  "Business Insider",
+  "Meta",
+  "Artificial Analysis",
+  "i-SCOOP",
+  "Gizmodo",
+  "OpenAI",
+  "Etched",
+  "CNBC",
+  "Anadolu Agency",
+  "Yahoo Finance",
+  "Blaze Trends",
+  "Calcalist",
+  "BigGo",
+  "Bloomberg",
+  "POWER Magazine",
+  "The Edge Singapore",
+  "The Straits Times",
+  "CNA",
+  "Sun Sentinel",
+  "The New York Times",
+  "The Guardian",
+  "NPR",
+  "AP",
+  "South China Morning Post",
+  "Global Times",
+  "Unite.AI",
+  "Pandaily",
+  "9to5Mac"
+ ],
+ "scanned": 5231,
+ "stories": [
+  {
+   "id": "anthropic-research-limits",
+   "title": "Anthropic will block Claude from AI pretraining research, starting with its next Opus model",
+   "summary": "Anthropic co-founder Sam McCandlish says its next Opus model will block research on pretraining large language models, and new models are trained to improve more slowly at it, so Claude doesn't feed 'an intelligence explosion that humans can't control'. Its internal research models keep those skills.",
+   "chapter": "THE BRAKES",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Anthropic",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-2",
+     "key": "041b303e2d",
+     "relation": "early",
+     "note": "Anthropic says AI models are getting better at finding algorithmic gains that make AI more powerful, and is limiting Claude's help with that research."
+    }
+   ]
+  },
+  {
+   "id": "hugging-face-backlash",
+   "title": "Hugging Face's CEO calls Anthropic's new Claude limits 'a very bad decision'",
+   "summary": "Clem Delangue said the limits make the world 'much more unsafe' by concentrating power and capabilities in fewer hands, and Elon Musk said the 'blast radius' of Anthropic's safeguards has been 'way too large', Business Insider reports.",
+   "chapter": "THE GAS",
+   "badge": null,
+   "date": "2026-12-19",
+   "sources": [
+    {
+     "outlet": "Business Insider",
+     "url": "https://www.businessinsider.com/anthropic-claude-ai-safety-backlash-distillation-china-model-training-2026-12"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "meta-muse-glimmer",
+   "title": "Meta releases Muse Glimmer 1.5, a free model that runs offline on a single consumer GPU",
+   "summary": "Meta's 30-billion-parameter open-weight model, under the Apache 2.0 license, runs coding and agent tasks on a Mac or PC with one consumer GPU, even offline. Artificial Analysis scores it 31, the highest of any open-weight model between 4 and 40 billion parameters.",
+   "chapter": "THE GAS",
+   "badge": "THIS WEEK",
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Meta",
+     "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+    },
+    {
+     "outlet": "i-SCOOP"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "nes-3d-codex",
+   "title": "A 3D demo runs on the original 8-bit NES, with all of its code written by AI",
+   "summary": "Video game historian Benj Edwards unveiled an early prototype of BX3D, a 3D engine running on original NES hardware through a modern flash cartridge. He says OpenAI's Codex, running GPT-6.3 Astra, wrote all of the code for the demo.",
+   "chapter": "THE GAS",
+   "badge": null,
+   "date": "2026-12-19",
+   "sources": [
+    {
+     "outlet": "Gizmodo",
+     "url": "https://gizmodo.com/developer-uses-ai-to-build-a-3d-mario-64-style-game-for-the-nes-2000854343"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "openai-etched-kernel",
+   "title": "OpenAI's models tuned code for Etched's unfamiliar AI chip to 97% of its peak in 28 hours",
+   "summary": "OpenAI says its models wrote a numerically accurate Kimi-K3 kernel for Etched's hardware, whose architecture wasn't in their training data, and optimized it to 97% of roofline in 28 hours. The figures are OpenAI's own.",
+   "chapter": "THE GAS",
+   "badge": "THIS WEEK",
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/faster-inference-with-etched/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "anthropic-2-trillion",
+   "title": "Anthropic's market value closes above $2 trillion for the first time",
+   "summary": "Anthropic shares rose about 12% on Friday to a record close, a sixth straight gain, taking its market value above $2 trillion a month after its record IPO. Its shares have more than doubled since 25 November, Anadolu reports.",
+   "chapter": "THE MONEY",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
+    },
+    {
+     "outlet": "Anadolu Agency"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "amazon-vistra-reactors",
+   "title": "Amazon reportedly plans to back a dozen small nuclear reactors in Pennsylvania",
+   "summary": "According to a document seen by Bloomberg, Amazon plans to invest in up to 960 megawatts of X-Energy Xe-100 small modular reactors at Vistra's Beaver Valley plant near Pittsburgh, to help power its AI build-out.",
+   "chapter": "THE MONEY",
+   "badge": "REPORTED",
+   "date": "2026-12-19",
+   "sources": [
+    {
+     "outlet": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-19/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania"
+    },
+    {
+     "outlet": "POWER Magazine"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-5",
+     "key": "1e2c8f439a",
+     "relation": "early",
+     "note": "Amazon reportedly plans to back up to 960 MW of new nuclear capacity at one plant to power its AI build-out, a sign power is becoming a constraint."
+    }
+   ]
+  },
+  {
+   "id": "taiwan-chip-probe",
+   "title": "Taiwan will investigate local firms the US blacklisted over AI chip smuggling",
+   "summary": "Taiwan's ministry said it will check whether companies the US added to its Entity List over AI chip diversion to China broke local rules. The US listed 10 entities and two individuals in Taiwan on Friday.",
+   "chapter": "THE MONEY",
+   "badge": null,
+   "date": "2026-12-19",
+   "sources": [
+    {
+     "outlet": "The Edge Singapore",
+     "url": "https://www.theedgesingapore.com/news/semiconductor/taiwan-probe-firms-sanctioned-us-over-chip-diversion"
+    },
+    {
+     "outlet": "Bloomberg"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "singapore-disease-forecast",
+   "title": "Singapore uses AI to forecast COVID-19 and flu waves up to four weeks ahead",
+   "summary": "Singapore's Communicable Diseases Agency combines AI-enabled and statistical models in weekly forecasts of COVID-19 and flu activity, including when waves may peak, to give health authorities early warning. It may extend them to other diseases.",
+   "chapter": "FOR PEOPLE",
+   "badge": null,
+   "date": "2026-12-19",
+   "sources": [
+    {
+     "outlet": "CNA",
+     "url": "https://www.channelnewsasia.com/singapore/communicable-diseases-agency-artificial-intelligence-forecast-covid-19-flu-6725431"
+    },
+    {
+     "outlet": "The Straits Times"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "florida-lung-scans",
+   "title": "Florida hospitals use AI to find hidden signs of lung cancer in existing scans",
+   "summary": "Memorial Healthcare System is one of a handful of Florida hospitals in a new wave of AI programs that comb through existing medical scans for hidden warning signs of lung cancer, the Sun Sentinel reports.",
+   "chapter": "FOR PEOPLE",
+   "badge": null,
+   "date": "2026-12-19",
+   "sources": [
+    {
+     "outlet": "Sun Sentinel",
+     "url": "https://www.sun-sentinel.com/2026/12/19/artificial-intelligence-is-catching-hidden-lung-cancers-in-south-florida/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "faa-ai-air-traffic",
+   "title": "The FAA's chief reportedly wants AI to take over some air traffic control duties",
+   "summary": "The New York Times reports the head of the FAA is pushing for AI to take over some duties of human air traffic controllers. The FAA told AFP that any suggestion it plans to replace controllers with AI is 'categorically false'.",
+   "chapter": "THE CATCH",
+   "badge": "REPORTED",
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "CNA",
+     "url": "https://www.channelnewsasia.com/world/us-faa-denies-ai-air-traffic-control-6727306"
+    },
+    {
+     "outlet": "The New York Times"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "hunger-strike-ends",
+   "title": "An AI-safety hunger striker outside Anthropic stops after nearly four weeks",
+   "summary": "Elliot Callender, 22, who fears AI that improves itself, ended his hunger strike outside Anthropic's San Francisco headquarters on Friday night, just short of 26 days, citing a respiratory infection. He said his demands weren't met.",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-19",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "wang-yi-guard-rails",
+   "title": "Wang Yi calls for joint AI guard rails as China-led WAICO holds its first council meeting",
+   "summary": "At the inaugural council meeting of the China-led global AI body WAICO in Shanghai, Chinese Foreign Minister Wang Yi called for joint AI guard rails and warned that fragmented global AI governance remains a major issue.",
+   "chapter": "THE WORLD",
+   "badge": null,
+   "date": "2026-12-19",
+   "sources": [
+    {
+     "outlet": "South China Morning Post",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3378722/wang-yi-calls-joint-ai-guard-rails-china-led-body-holds-first-plenary-session"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2029-4",
+     "key": "56b2e5c01c",
+     "relation": "early",
+     "note": "China's new multilateral AI body, WAICO, held its first council meeting, where Wang Yi called for joint AI guard rails."
+    }
+   ]
+  },
+  {
+   "id": "humanoid-race",
+   "title": "Experts warn China could lose its lead in humanoid robots to US firms",
+   "summary": "Industry experts told the South China Morning Post that US firms' approach of designing the hardware, software and production lines and building robots in-house may let them beat China.",
+   "chapter": "THE WORLD",
+   "badge": null,
+   "date": "2026-12-19",
+   "sources": [
+    {
+     "outlet": "South China Morning Post",
+     "url": "https://www.scmp.com/news/china/science/article/3378553/china-could-lose-lead-humanoid-robot-race-against-us-industry-experts-warn"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "waymo-new-york",
+   "title": "Waymo renews its push to legalize robotaxis in New York",
+   "summary": "Waymo is urging New York's leaders to reconsider a proposal to allow driverless for-hire vehicles outside New York City, months after Gov. Kathy Hochul shelved it, The New York Times reports.",
+   "chapter": "THE WORLD",
+   "badge": "THIS WEEK",
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/18/nyregion/waymo-robotaxis-new-york.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "nvidia-huang-letter",
+   "title": "Nvidia's board says officials assured it Jensen Huang was no security risk before it rehired him",
+   "summary": "Nvidia rehired CEO Jensen Huang after top Trump administration officials assured he was not a national security risk, its board told US Senator Cory Booker in a letter obtained by Reuters.",
+   "chapter": "THE WORLD",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "url": "https://www.reuters.com/world/china/nvidia-board-consulted-us-national-security-officials-before-huangs-return-2026-12-18/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "grok-build-macs",
+   "title": "Grok Build gives each AI coding agent its own virtual Mac with Xcode",
+   "summary": "SpaceX's Grok Build now gives each coding agent a virtual Mac with Xcode to build and test iPhone apps, and users can take control to try an app themselves, 9to5Mac reports.",
+   "chapter": "THE WORLD",
+   "badge": null,
+   "date": "2026-12-19",
+   "sources": [
+    {
+     "outlet": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/19/grok-build-virtual-mac-iphone-apps/"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "Welcome to the Singularity Daily, Sunday edition."
+  },
+  {
+   "s": 6.56,
+   "t": "Here are the last 24 hours in superintelligence, in 3 minutes."
+  },
+  {
+   "s": 15.0,
+   "t": "Brakes or gas? Anthropic chose brakes."
+  },
+  {
+   "s": 17.59,
+   "t": "Its next model will block research on building AI models."
+  },
+  {
+   "s": 22.03,
+   "t": "Why?"
+  },
+  {
+   "s": 22.27,
+   "t": "Its co-founder doesn't want Claude feeding an intelligence explosion that humans can't control."
+  },
+  {
+   "s": 31.88,
+   "t": "Critics weren't having it."
+  },
+  {
+   "s": 33.44,
+   "t": "Hugging Face's boss called it a very bad decision that concentrates power."
+  },
+  {
+   "s": 39.38,
+   "t": "Meta, meanwhile, gave away a model that runs on a single gaming PC, even offline."
+  },
+  {
+   "s": 45.94,
+   "t": "And a game historian got 3D running on the original Nintendo."
+  },
+  {
+   "s": 49.95,
+   "t": "AI wrote every line of code."
+  },
+  {
+   "s": 53.44,
+   "t": "OpenAI's models wrote fast code for a chip they'd never seen, in 28 hours."
+  },
+  {
+   "s": 60.0,
+   "t": "Now, the money."
+  },
+  {
+   "s": 61.02,
+   "t": "Anthropic's market value closed above $2 trillion for the first time."
+  },
+  {
+   "s": 67.5,
+   "t": "Its shares have more than doubled since late November, and it's closing in on SpaceX."
+  },
+  {
+   "s": 75.0,
+   "t": "And Amazon reportedly plans to back a dozen small nuclear reactors in Pennsylvania, to power AI."
+  },
+  {
+   "s": 82.5,
+   "t": "Over in Taiwan, officials will investigate local firms the US blacklisted over AI chip smuggling."
+  },
+  {
+   "s": 90.0,
+   "t": "In Singapore, AI now helps forecast flu and COVID waves up to four weeks ahead, so health officials can plan."
+  },
+  {
+   "s": 97.5,
+   "t": "And in Florida, hospitals are using AI to comb old scans for hidden signs of lung cancer."
+  },
+  {
+   "s": 105.0,
+   "t": "The catch?"
+  },
+  {
+   "s": 105.7,
+   "t": "America's aviation chief reportedly wants AI doing some air traffic control."
+  },
+  {
+   "s": 111.09,
+   "t": "And outside Anthropic, a hunger striker stopped after nearly four weeks."
+  },
+  {
+   "s": 116.72,
+   "t": "So... is it so over?"
+  },
+  {
+   "s": 119.06,
+   "t": "We're so back!"
+  },
+  {
+   "s": 121.88,
+   "t": "China's foreign minister called for shared AI guard rails, at a new China-led body's first meeting."
+  },
+  {
+   "s": 128.44,
+   "t": "Experts also warn China's lead in humanoid robots could slip to America."
+  },
+  {
+   "s": 135.0,
+   "t": "And Waymo's pushing New York again to allow robotaxis outside the city, after the governor shelved it."
+  },
+  {
+   "s": 142.5,
+   "t": "Brakes or gas? Either way, it's still us at the wheel."
+  },
+  {
+   "s": 150.0,
+   "t": "Every day, the curve gets a little steeper."
+  },
+  {
+   "s": 153.75,
+   "t": "Somehow, the future keeps landing early."
+  },
+  {
+   "s": 157.5,
+   "t": "That's one day of news. Imagine what a year looks like."
+  },
+  {
+   "s": 165.0,
+   "t": "That's the Singularity Daily for today."
+  },
+  {
+   "s": 168.75,
+   "t": "Same time tomorrow?"
+  },
+  {
+   "s": 172.5,
+   "t": "Want the whole month? Hear more on January 29."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-20/Singularity-Daily_2026-12-20.mp4",
+  "mb": 73.7,
+  "bytes": 73706683,
+  "seconds": 180.01
+ },
+ "host": "Claudia, an open character by anabology (claudia.gallery)"
+}

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T05:21:06+00:00",
- "latest": "2026-12-19",
+ "updated": "2026-12-19T21:45:08+00:00",
+ "latest": "2026-12-20",
  "site": "https://peterxing.com/",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "repo": "https://github.com/peterxing/singularity-daily",
@@ -18,8 +18,36 @@
   "price": "Free",
   "url": "https://www.eventbrite.com.au/e/ai-singularity-syndicate-monthly-meetup-tickets-2004177233055"
  },
- "data": "2e24e6290469",
+ "data": "ac200076c831",
  "episodes": [
+  {
+   "date": "2026-12-20",
+   "ep": 77,
+   "hook": "BRAKES OR GAS?",
+   "day": "Sunday 20 December 2026",
+   "stories": 17,
+   "forecasts": 3,
+   "links": {
+    "supports": 0,
+    "early": 3,
+    "challenges": 0
+   },
+   "titles": [
+    "Anthropic will block Claude from AI pretraining research, starting with its next Opus model",
+    "Hugging Face's CEO calls Anthropic's new Claude limits 'a very bad decision'",
+    "Meta releases Muse Glimmer 1.5, a free model that runs offline on a single consumer GPU"
+   ],
+   "cover": "daily/media/2026-12-20/cover.webp",
+   "thumb": "daily/media/2026-12-20/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/media/2026-12-20/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-20/Singularity-Daily_2026-12-20.mp4",
+    "mb": 73.7,
+    "bytes": 73706683,
+    "seconds": 180.01
+   }
+  },
   {
    "date": "2026-12-19",
    "ep": 76,
@@ -208,7 +236,7 @@
    "cover": "daily/media/2026-12-13/cover.webp",
    "thumb": "daily/media/2026-12-13/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/media/2026-12-13/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-13/Singularity-Daily_2026-12-13.mp4",
     "mb": 66.7,
