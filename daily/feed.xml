@@ -6,6 +6,22 @@
   <description>The last 24 hours in superintelligence in three minutes, every day, with every story mapped to the forecasts in The Hitchhiker's Guide to the Singularity.</description>
   <language>en-au</language>
   <item>
+   <title>EP.078 · YOUR MOVE.</title>
+   <link>https://peterxing.com/#/ep/2026-12-21</link>
+   <guid isPermaLink="false">singularity-daily-2026-12-21</guid>
+   <pubDate>Mon, 21 Dec 2026 06:00:00 +1100</pubDate>
+   <description>YOUR MOVE. ♟️
+
+The last 24h in superintelligence:
+- OpenAI says AI cracked another $1M math problem
+- The US Senate passes AI chip export curbs
+- Chalamet asks for AI guardrails on SNL
+- A badminton champ beats a robot, 2-1
+
+What&#x27;s your move?</description>
+   <enclosure url="https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-21/Singularity-Daily_2026-12-21.mp4" length="73135817" type="video/mp4"/>
+  </item>
+  <item>
    <title>EP.077 · BRAKES OR GAS?</title>
    <link>https://peterxing.com/#/ep/2026-12-20</link>
    <guid isPermaLink="false">singularity-daily-2026-12-20</guid>
@@ -936,22 +952,6 @@ The last 24h in AI:
 
 Feel the SI.</description>
    <enclosure url="https://github.com/peterxing/singularity-daily/releases/download/ep-2026-10-21/Singularity-Daily_2026-10-21.mp4" length="69885155" type="video/mp4"/>
-  </item>
-  <item>
-   <title>EP.016 · A SLICE FOR EVERYONE.</title>
-   <link>https://peterxing.com/#/ep/2026-10-20</link>
-   <guid isPermaLink="false">singularity-daily-2026-10-20</guid>
-   <pubDate>Tue, 20 Oct 2026 06:00:00 +1100</pubDate>
-   <description>A SLICE FOR EVERYONE 🍰
-
-The last 24h in AI:
-- Anthropic pledges 5% of its shares to a public fund
-- Musk: a SpaceX share for every US kid
-- Claude Code catches a hidden crypto miner
-- One hacker&#x27;s AI agents breached 100+ sites
-
-Feel the SI.</description>
-   <enclosure url="https://github.com/peterxing/singularity-daily/releases/download/ep-2026-10-20/Singularity-Daily_2026-10-20.mp4" length="69682444" type="video/mp4"/>
   </item>
  </channel>
 </rss>

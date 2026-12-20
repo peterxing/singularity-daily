@@ -1,0 +1,505 @@
+{
+ "date": "2026-12-21",
+ "ep": 78,
+ "hook": "YOUR MOVE.",
+ "day": "Monday 21 December 2026",
+ "chapters": [
+  "THEIR MOVE",
+  "OUR MOVE",
+  "THE MONEY",
+  "FOR PEOPLE",
+  "THE CATCH",
+  "THE MATCH"
+ ],
+ "window": "Window: the 24 hours to 07:53 AEDT, Mon 21 Dec 2026.",
+ "notes": [
+  "Caveats: OpenAI's proof is not peer reviewed and covers the rank part of the Birch and Swinnerton-Dyer conjecture (the Clay problem as written), not the full conjecture; Andrew Sutherland confirmed its Lean formal proof; the Senate's chip bills still need the House; Nadella's essay names no product, price or timeline; OpenAI's tougher lender terms are a Financial Times report; Casado's smart-home details come from his TechCrunch interview; KAIST's eight materials are candidates, not yet made; the Washington Post-Ipsos poll was taken 4-8 Dec; Singapore police confirmed a report and an investigation, and the image is suspected, not confirmed, to be AI-made; EngineAI's flip is from its own video; the badminton match was an exhibition.",
+  "This week: EngineAI's T800 triple flip (18 Dec), Shi Yuqi vs the Yulong No. 1 robot (Nanjing, 19 Dec) and Disney's court-approved Character.AI licence.",
+  "Screenshots are the publishers' public article pages as captured on 21 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "YOUR MOVE. ♟️\n\nThe last 24h in superintelligence:\n- OpenAI says AI cracked another $1M math problem\n- The US Senate passes AI chip export curbs\n- Chalamet asks for AI guardrails on SNL\n- A badminton champ beats a robot, 2-1\n\nWhat's your move?",
+  "alt": "A 3-minute, fast-cut motion-graphics showreel of the last day in superintelligence (21 Dec 2026), hosted by Claudia: OpenAI's claimed proof of a million-dollar math problem and an MIT mathematician's check of it, the US Senate's AI chip export bills, Satya Nadella's warning about AI cyberattacks and his call for defense at cost, Timothée Chalamet's SNL plea for guardrails, OpenAI's tougher lenders, an investor's AI agent with a $20,000 budget, two AIs finding new memory materials in Korea, Nvidia's AI health centre in Israel, a poll on Americans' AI fears, a suspected AI-made protest photo in Singapore, a humanoid robot's triple flip and a world badminton champion's comeback against a robot, with captions, sources and screenshots of the news articles."
+ },
+ "ticker": [
+  "OPENAI'S MAIN BSD PAPER RUNS 896 PAGES, WITH COMPANION PAPERS OF 988 AND 606 PAGES",
+  "SCIENTIFIC AMERICAN: JUST TWO OF THE SEVEN CLAY PROBLEMS NOW REMAIN FULLY INTACT",
+  "CLAY'S RULES: A SOLUTION MUST BE PUBLISHED AND SURVIVE TWO YEARS OF SCRUTINY",
+  "SUTHERLAND: BIRCH AND SWINNERTON-DYER 'HAS REALLY BEEN THE GUIDING LIGHT OF MY CAREER'",
+  "SEN. TOM COTTON: CHINA'S EFFORTS TO GET US CHIPS POSE 'A DIRECT THREAT'",
+  "ELIZABETH WARREN: THE CHIP BILLS ARE 'A CRITICAL STEP FORWARD'",
+  "THE EU AND THE NETHERLANDS OPPOSE THE MATCH ACT, WHICH WOULD HIT ASML",
+  "NADELLA: A WEEK TO TEST A CRITICAL PATCH MAY NOW BE 'ONLY MINUTES'",
+  "NADELLA WAS ANSWERING JAMIE DIMON'S 'FIRE EXTINGUISHER FROM THE ARSONISTS' LINE",
+  "CHALAMET CALLED AI ONE OF 2026'S 'VILLAINS' IN HIS SNL MONOLOGUE",
+  "ELIZABETH WARREN AND CHUCK SCHUMER PRAISED CHALAMET'S SNL PLEA",
+  "FT: OPENAI IS SEEKING TO EXPAND ITS $5.2 BILLION REVOLVING CREDIT FACILITY",
+  "CASADO IS ALSO BUILDING A PIXEL-ART 'WESTWORLD' WHERE AI CHARACTERS LIVE ON",
+  "CASADO'S AGENT EVEN ORDERED A CAMERA TO CHECK THAT THE LIGHTS CAME ON",
+  "SHEBA'S SDEROT CENTRE AIMS TO ENROL ABOUT 10,000 LOCAL RESIDENTS",
+  "WAPO-IPSOS: 68% SAY THE US GOVERNMENT ISN'T DOING ENOUGH TO REGULATE AI",
+  "SEN. ELISSA SLOTKIN WARNS THE US COULD FACE A 'CYBER OR AI 9/11'",
+  "BERNIE SANDERS RENEWS HIS CALL FOR A PAUSE ON ADVANCED AI",
+  "ENGINEAI: THE T800 IS THE FIRST MASS-PRODUCED HUMANOID TO LAND A 1080° FLIP",
+  "GENISOM'S NE01 HUMANOID CLIMBED 2,100 STEPS ON MOUNT TAI",
+  "SHI YUQI: RECREATIONAL PLAYERS WOULD STRUGGLE TO KEEP UP WITH THE ROBOT"
+ ],
+ "sources": [
+  "Scientific American",
+  "The Verge",
+  "Martin Cid Magazine",
+  "AFP",
+  "The Straits Times",
+  "Reuters",
+  "CNBC",
+  "The Washington Post",
+  "Bloomberg",
+  "Business Insider",
+  "LetsDataScience",
+  "HuffPost",
+  "Variety",
+  "Financial Times",
+  "Crypto Briefing",
+  "TechCrunch",
+  "The Chosun Daily",
+  "DongA Science",
+  "Ipsos",
+  "Free Malaysia Today",
+  "CNA",
+  "EngineAI",
+  "Qazinform",
+  "Xinhua",
+  "South China Morning Post",
+  "Global Times",
+  "Inshorts",
+  "Startup Fortune",
+  "Yahoo Finance",
+  "24/7 Wall St.",
+  "Interesting Engineering",
+  "Benzinga",
+  "Newsmax"
+ ],
+ "scanned": 4294,
+ "stories": [
+  {
+   "id": "openai-bsd-proof",
+   "title": "OpenAI says its AI proved the rank part of the Birch and Swinnerton-Dyer conjecture, a $1M Millennium problem",
+   "summary": "OpenAI posted a nearly 1,000-page claimed proof, credited to an unnamed internal model, with a proof in Lean. Within hours MIT mathematician Andrew Sutherland confirmed the Lean proof is correct. It is not yet peer reviewed.",
+   "chapter": "THEIR MOVE",
+   "badge": null,
+   "date": "2026-12-20",
+   "sources": [
+    {
+     "outlet": "Scientific American",
+     "url": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/"
+    },
+    {
+     "outlet": "The Verge"
+    },
+    {
+     "outlet": "Martin Cid Magazine",
+     "url": "https://www.martincid.com/technology-sv/openai-birch-swinnerton-dyer-rank-conjecture-proof-lean/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2037-0",
+     "key": "7413d2bddc",
+     "relation": "early",
+     "note": "An AI model produced a claimed proof of a Millennium Prize problem, and an outside mathematician confirmed its machine-checked Lean proof."
+    }
+   ]
+  },
+  {
+   "id": "senate-chip-bills",
+   "title": "US Senate passes three AI chip export-control bills after the Nvidia scandal",
+   "summary": "Early Sunday the Senate passed the Chip Security Act (verifying where exported chips go), the AI Overwatch Act (more congressional oversight) and the MATCH Act (similar rules for US allies). The House still has to pass them.",
+   "chapter": "OUR MOVE",
+   "badge": null,
+   "date": "2026-12-20",
+   "sources": [
+    {
+     "outlet": "The Straits Times (AFP)",
+     "url": "https://www.straitstimes.com/world/united-states/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal"
+    },
+    {
+     "outlet": "Reuters"
+    },
+    {
+     "outlet": "CNBC"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2026-5",
+     "key": "26bd2dce18",
+     "relation": "early",
+     "note": "The Senate passed a bill to verify the location of exported AI chips; it still needs the House before it becomes law."
+    },
+    {
+     "id": "2027-4",
+     "key": "4266dad71f",
+     "relation": "early",
+     "note": "One chamber of Congress passed chip-tracking and oversight bills, a step short of an enacted compute-tracking law."
+    }
+   ]
+  },
+  {
+   "id": "nadella-cyber-defense",
+   "title": "Satya Nadella warns AI has lowered the floor for cyberattacks and wants defense sold at cost",
+   "summary": "In an essay on Sunday, Microsoft's CEO wrote that one message to an AI agent can now unleash a persistent, nation-state-grade attacker, and called for defenders' early access to top AI and defense priced at the cost of compute.",
+   "chapter": "OUR MOVE",
+   "badge": null,
+   "date": "2026-12-20",
+   "sources": [
+    {
+     "outlet": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-20/microsoft-s-nadella-urges-cheap-ai-access-for-cyber-defenders"
+    },
+    {
+     "outlet": "Business Insider"
+    },
+    {
+     "outlet": "LetsDataScience",
+     "url": "https://letsdatascience.com/news/nadella-says-ai-has-lowered-cyberattack-floor-urges-cheaper-f5994f63"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "chalamet-snl-guardrails",
+   "title": "Timothée Chalamet ends 'SNL' with an unscripted plea for AI guardrails",
+   "summary": "Signing off as host, Chalamet asked 'those that are actually in power with this thing, please put some guardrails on, if those are what the experts are saying.' Elizabeth Warren and Chuck Schumer praised the speech.",
+   "chapter": "OUR MOVE",
+   "badge": null,
+   "date": "2026-12-20",
+   "sources": [
+    {
+     "outlet": "HuffPost",
+     "url": "https://www.huffpost.com/entry/timothee-chalamet-snl-ai-guardrails_n_6b27b73ae4b0246dde091539"
+    },
+    {
+     "outlet": "Variety"
+    },
+    {
+     "outlet": "TechCrunch"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "openai-lenders",
+   "title": "OpenAI's lenders are reportedly demanding tougher terms as doubts about its future grow",
+   "summary": "According to the Financial Times, banks are imposing stricter terms on OpenAI as it seeks to expand its $5.2 billion revolving credit facility, amid concerns about its creditworthiness.",
+   "chapter": "THE MONEY",
+   "badge": "REPORTED",
+   "date": "2026-12-20",
+   "sources": [
+    {
+     "outlet": "Financial Times",
+     "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f"
+    },
+    {
+     "outlet": "Reuters"
+    },
+    {
+     "outlet": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/openai-faces-stricter-lender-demands-as-doubts-about-future-grow-ft/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "casado-grokbot-house",
+   "title": "An a16z investor gave an AI agent $20,000 and a credit card to run his house",
+   "summary": "Martin Casado told TechCrunch his agent, Grokbot, bought smart bulbs, a Mac Mini and thermostats for an agent-run smart home; with no hands, it leaves him to install everything. He is also building a pixel-art 'Westworld'.",
+   "chapter": "THE MONEY",
+   "badge": null,
+   "date": "2026-12-20",
+   "sources": [
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "kaist-two-ais-materials",
+   "title": "Two AIs working together find eight candidate materials for next-generation memory",
+   "summary": "KAIST researchers combined Microsoft's MatterGen, which generates material structures, with a second AI model to identify eight candidate altermagnets for next-generation memory. They are candidates, not yet made.",
+   "chapter": "FOR PEOPLE",
+   "badge": null,
+   "date": "2026-12-20",
+   "sources": [
+    {
+     "outlet": "The Chosun Daily",
+     "url": "https://www.chosun.com/english/industry-en/2026/12/20/KBWX3N7C7ND75GZD7WUMGPUE44/"
+    },
+    {
+     "outlet": "DongA Science"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2034-0",
+     "key": "43b95a548c",
+     "relation": "early",
+     "note": "A research team used two AI models to find candidate materials for next-generation memory, a single demonstration of AI doing chip R&D work."
+    }
+   ]
+  },
+  {
+   "id": "sheba-nvidia-sderot",
+   "title": "Nvidia and Israel's Sheba Medical Center plan an AI centre to predict health risks",
+   "summary": "The centre in Sderot will build AI models to predict health and mental health risks and advance preventive medicine, aiming to enrol about 10,000 residents in long-term monitoring, with a grant of about $21 million.",
+   "chapter": "FOR PEOPLE",
+   "badge": null,
+   "date": "2026-12-20",
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "url": "https://sg.news.yahoo.com/nvidia-help-develop-research-centre-183350229.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "wapo-ipsos-ai-crisis-poll",
+   "title": "Seven in ten Americans worry about a major AI-driven crisis next year, poll finds",
+   "summary": "In a Washington Post-Ipsos poll of 2,473 US adults taken 4-8 Dec, 70% said they were worried about a major AI-driven crisis next year, and 68% said the government isn't doing enough to regulate AI.",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-20",
+   "sources": [
+    {
+     "outlet": "Free Malaysia Today (Bernama)",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/20/7-in-10-americans-expect-ai-driven-crisis-to-emerge-in-us-in-2027"
+    },
+    {
+     "outlet": "The Washington Post"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "singapore-ai-protest-image",
+   "title": "Singapore police investigate a suspected AI-made image of cyclists protesting",
+   "summary": "Police confirmed on Sunday that a report was lodged and investigations are ongoing over an image, posted on Facebook, of cyclists holding placards on Tanah Merah Coast Road that appeared to be AI-generated.",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-20",
+   "sources": [
+    {
+     "outlet": "CNA",
+     "url": "https://www.channelnewsasia.com/singapore/police-suspected-ai-generated-image-cyclists-protest-tanah-merah-coast-road-6727851"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "engineai-t800-triple-flip",
+   "title": "EngineAI's T800 humanoid lands a triple flip from a standing start",
+   "summary": "EngineAI says its T800, a mass-produced 1.73 m humanoid, became the first full-size one to land a bidirectional triple somersault, three full turns from a standing start, in a video it posted this week.",
+   "chapter": "THE MATCH",
+   "badge": "THIS WEEK",
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Qazinform",
+     "url": "https://qazinform.com/news/chinas-t800-robot-lands-a-triple-flip-0f981a"
+    },
+    {
+     "outlet": "Xinhua"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "shi-yuqi-badminton-robot",
+   "title": "World champion Shi Yuqi loses game one 4-21 to a badminton robot, then wins 2-1",
+   "summary": "In an exhibition in Nanjing on Saturday, the 2025 world champion lost the first game to the Yulong No. 1 robot 4-21, then came back to win 2-1. He said casual players would struggle to keep up and backed it as a training tool.",
+   "chapter": "THE MATCH",
+   "badge": "THIS WEEK",
+   "date": "2026-12-19",
+   "sources": [
+    {
+     "outlet": "South China Morning Post",
+     "url": "https://www.scmp.com/economy/china-economy/article/3378757/world-badminton-champion-shi-yuqi-outlasts-robot-real-world-ai-showdown"
+    },
+    {
+     "outlet": "Global Times",
+     "url": "https://www.globaltimes.cn/page/202612/1376573.shtml"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "disney-characterai-licence",
+   "title": "A court clears Disney's $20 million licence to bankrupt Character.AI's technology",
+   "summary": "US Bankruptcy Judge Brendan Shannon approved Disney's $20 million purchase of a non-exclusive, perpetual licence to Character.AI's technology this week.",
+   "chapter": "THE MATCH",
+   "badge": "THIS WEEK",
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Startup Fortune",
+     "url": "https://startupfortune.com/disney-wins-court-approval-for-a-20-million-characterai-license/"
+    },
+    {
+     "outlet": "Bloomberg"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "anthropic-nasdaq-100",
+   "title": "Anthropic joins the Nasdaq-100 on Monday, with about $19 billion of index buying expected",
+   "summary": "Anthropic joins the Nasdaq-100 before Monday's open, and JPMorgan expects about $19 billion of index-fund buying, according to 24/7 Wall St.",
+   "chapter": "THE MATCH",
+   "badge": null,
+   "date": "2026-12-20",
+   "sources": [
+    {
+     "outlet": "Yahoo Finance (24/7 Wall St.)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-sees-19-billion-index-152303576.html"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "It's Monday, December 21, and this is the Singularity Daily."
+  },
+  {
+   "s": 6.56,
+   "t": "Let's catch you up on the last 24 hours in superintelligence."
+  },
+  {
+   "s": 15.0,
+   "t": "Your move, humans."
+  },
+  {
+   "s": 16.18,
+   "t": "OpenAI says its AI just solved another million-dollar math problem."
+  },
+  {
+   "s": 22.03,
+   "t": "Within hours, a mathematician at MIT confirmed its computer-checked proof is correct."
+  },
+  {
+   "s": 31.88,
+   "t": "Our move? Overnight, the US Senate passed tougher AI chip export rules, after the Nvidia scandal."
+  },
+  {
+   "s": 39.38,
+   "t": "The bills would track chips, give Congress a say, and push allies to match."
+  },
+  {
+   "s": 45.94,
+   "t": "Satya Nadella warned that one message to an AI a gent can now unleash a nation-state-grade hacker."
+  },
+  {
+   "s": 53.44,
+   "t": "And on SNL, Timothée Chalamet asked those in power to please put some guardrails on."
+  },
+  {
+   "s": 60.0,
+   "t": "Now, the money. Nadella says AI defense should be sold at cost, to every defender."
+  },
+  {
+   "s": 67.5,
+   "t": "Meanwhile, the Financial Times says OpenAI's lenders are getting tougher, as doubts about its future grow."
+  },
+  {
+   "s": 75.0,
+   "t": "And one AI investor, Martin Casado, gave an AI agent $20,000 and a credit card."
+  },
+  {
+   "s": 82.5,
+   "t": "It bought bulbs, a Mac Mini and thermostats."
+  },
+  {
+   "s": 85.39,
+   "t": "He installs them, since it has no hands."
+  },
+  {
+   "s": 90.0,
+   "t": "In Korea, two AIs teamed up and found eight candidate materials for next-generation memory chips."
+  },
+  {
+   "s": 97.5,
+   "t": "And in Israel, Nvidia's helping build an AI centre to predict health risks before they hit."
+  },
+  {
+   "s": 105.0,
+   "t": "The catch? Seven in ten Americans worry about a major AI crisis next year."
+  },
+  {
+   "s": 111.09,
+   "t": "And Singapore police are probing a suspected AI-made protest photo."
+  },
+  {
+   "s": 116.72,
+   "t": "So... is it so over?"
+  },
+  {
+   "s": 119.06,
+   "t": "We're so back!"
+  },
+  {
+   "s": 121.88,
+   "t": "In China this week, a full-size humanoid robot landed a triple flip from a standing start."
+  },
+  {
+   "s": 128.44,
+   "t": "And a badminton robot crushed world champion Shi Yuqi in game one, 21-4."
+  },
+  {
+   "s": 135.0,
+   "t": "Then he figured it out, and won two games to one."
+  },
+  {
+   "s": 137.76,
+   "t": "He even backed it as a training tool."
+  },
+  {
+   "s": 142.5,
+   "t": "Machines took game one today. Your move, humans. The match is still ours to play."
+  },
+  {
+   "s": 150.0,
+   "t": "Zoom out, and the line only goes up."
+  },
+  {
+   "s": 153.75,
+   "t": "Every day, the future shows up a little earlier."
+  },
+  {
+   "s": 157.5,
+   "t": "All of that, in one day. And the days keep getting bigger."
+  },
+  {
+   "s": 165.0,
+   "t": "You've been watching the Singularity Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Go build something. See you tomorrow."
+  },
+  {
+   "s": 172.5,
+   "t": "Play the futures: Singularity, at peterxing.com/play."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-21/Singularity-Daily_2026-12-21.mp4",
+  "mb": 73.1,
+  "bytes": 73135817,
+  "seconds": 180.01
+ },
+ "host": "Claudia, an open character by anabology (claudia.gallery)"
+}
