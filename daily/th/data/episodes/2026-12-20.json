@@ -1,0 +1,504 @@
+{
+ "show": "The Transhuman Daily",
+ "date": "2026-12-20",
+ "ep": 49,
+ "hook": "THE LONG GAME.",
+ "day": "Sunday 20 December 2026",
+ "note": "LONGEVITY · WELLBEING · INTELLIGENCE · SUNDAY 20 DECEMBER 2026",
+ "tldr": "The long game: Anthropic's next Claude won't help train AI from scratch, fatty food left mice's immune systems on edge for weeks, and the Wow! signal may have been hydrogen.",
+ "chapters": [
+  "THE LONG GAME.",
+  "SUPER INTELLIGENCE",
+  "SUPER LONGEVITY",
+  "SUPER WELLBEING",
+  "THE CATCH",
+  "THE FRONTIER"
+ ],
+ "window": "Window: the 72 hours to 10:20 AEDT, Sun 20 Dec 2026 (the week's best); the Wow! signal paper (14 Dec) and saskemycin (16 Dec) are marked THIS WEEK.",
+ "notes": [
+  "This week: the Wow! signal paper in The Astrophysical Journal (14 Dec) and McMaster's saskemycin in Nature (16 Dec); the rest are from the last 72 hours.",
+  "Evidence: the fatty-food and weak-muscle results are in mice and saskemycin in lab tests; the blood-molecule and menopause findings are observational; the concert, music, chatbot-empathy and citation studies are small; Anthropic's, OpenAI's and Thinking Machines' items are company claims; the toy warning is an opinion piece.",
+  "Screenshots are the publishers' public pages as captured on 20 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "THE LONG GAME. ⏳\n\nThe week's best in transhumanism:\n- Anthropic's next Claude won't help train AI from scratch\n- Days of fatty food primed mice's immune cells for weeks\n- Music beat static at cutting a stress hormone\n- 1977's Wow! signal may be hydrogen, not aliens",
+  "alt": "A 3-minute video recap of the week's best in transhumanism (20 Dec 2026): Anthropic's limits on Claude helping build new AI models and its delayed training run, OpenAI's models writing software for Etched's chip, Yale's virtual-body brain models, Thinking Machines' real-time AI, chatbots and empathy, fatty food and immune memory in mice, an overactive brain and weak muscles in old mice, blood molecules and dementia risk, grey matter after menopause, brain sync at live concerts, music versus pink noise, fake AI citations, AI companion toys, a new explanation for the Wow! signal, ANU's nanowire infrared sensor and a new TB antibiotic from soil, with captions, sources and screenshots of the articles."
+ },
+ "ticker": [
+  "ANTHROPIC: MOST REINFORCEMENT-LEARNING AND KERNEL WORK WON'T BE BLOCKED ON ITS NEXT OPUS",
+  "ANTHROPIC'S OWN INTERNAL RESEARCH MODELS DON'T HAVE THE NEW LIMITS",
+  "ANTHROPIC IS TESTING A 14-DAY WAIT BEFORE USING A NEW MODEL TO HELP BUILD THE NEXT ONE",
+  "OPENAI ON ETCHED'S CHIP: DEEPSEEK-V3.1 DECODED UP TO 116% FASTER AT HIGH LOAD",
+  "YALE'S VIRTUAL-BODY BRAIN MODEL, MUSIM, IS OPEN SOURCE",
+  "THINKING MACHINES: 86.9 VS GEMINI 4 LIVE'S 86.6 ON ITS OWN SPEECH-TO-SPEECH TEST",
+  "FENDER REWROTE ITS INSTRUCTIONS FOR AI SHOPPING AGENTS AFTER PROMPT-INJECTION CLAIMS",
+  "UCSF: FOUR DAYS BACK ON NORMAL FOOD CALMED INFLAMMATION IN OBESE MICE",
+  "QUEEN MARY: LINOLEIC ACID MAY PARTLY LINK OBESITY AND VASCULAR DEMENTIA",
+  "MENOPAUSE SCANS: 1.87% MORE GREY MATTER IN THE AREA THAT DIFFERED MOST",
+  "BLUEBERRY POWDER RAISED BRAIN BLOOD FLOW IN A 60-PERSON TRIAL OF ADULTS AGED 65 TO 89",
+  "JAPAN COUNTS 107,677 CENTENARIANS; WSJ: EXOSKELETONS AND 'SOCK ROBOTS' ARE COMING TO HELP",
+  "CONCERT STUDY: ONE TRIO, FOUR AUDIENCE GROUPS, BRAINS READ WITH LIGHT (FNIRS)",
+  "MUSIC TRIAL: EACH PLAYLIST HID GENTLE 4 HZ BINAURAL BEATS",
+  "FAKE CITATIONS: THE AI'S MADE-UP DATES INCLUDED 2076 AND 2079",
+  "THE BMJ: PLAY WITH ANY AI TOY FIRST, AND KEEP IT IN A SHARED SPACE",
+  "WOW! SIGNAL: 72 SECONDS ON 15 AUGUST 1977, CAUGHT BY OHIO STATE'S BIG EAR TELESCOPE",
+  "ANU'S NANOWIRE SENSOR RUNS WITHOUT ANY EXTERNAL VOLTAGE",
+  "MCMASTER SCREENED ABOUT 4,000 SOIL-MICROBE EXTRACTS AGAINST TB",
+  "SASKEMYCIN WAS 1,000+ TIMES MORE POTENT THAN THE OTHER PROMISING EXTRACTS"
+ ],
+ "sources": [
+  "Anthropic",
+  "Reuters",
+  "The Straits Times",
+  "THE DECODER",
+  "OpenAI",
+  "Interesting Engineering",
+  "Yale Engineering",
+  "Nature Methods",
+  "Neuroscience News",
+  "Thinking Machines Lab",
+  "TechCrunch",
+  "Computers in Human Behavior",
+  "PsyPost",
+  "UCSF",
+  "Nature",
+  "ScienceDaily",
+  "University of Missouri",
+  "Aging Cell",
+  "Medical Xpress",
+  "Queen Mary University of London",
+  "eBioMedicine",
+  "George Mason University",
+  "Brain Structure and Function",
+  "Tsinghua University",
+  "National Psychological Sciences",
+  "International Journal of Psychophysiology",
+  "The Conversation",
+  "Curtin University",
+  "Tech Xplore",
+  "The BMJ",
+  "The Astrophysical Journal",
+  "ScienceAlert",
+  "ARC Centre of Excellence TMOS",
+  "Australian National University",
+  "Advanced Functional Materials",
+  "Phys.org",
+  "McMaster University",
+  "University of Kansas",
+  "The Japan Times",
+  "The Wall Street Journal",
+  "Engadget"
+ ],
+ "scanned": 2297,
+ "stories": [
+  {
+   "id": "anthropic-research-limits",
+   "title": "Anthropic's next Claude will refuse to help train AI models from scratch, and its next big run is delayed",
+   "summary": "Anthropic says its next Opus will block research on pretraining large language models, and public models are trained to improve more slowly at it, as AI may soon find in hours shortcuts that took experts a year. Reuters reports it also pushed back its next big training run by at least six weeks. Its internal models keep those skills.",
+   "pillar": "intelligence",
+   "evidence": "Company announcement",
+   "chapter": "THE LONG GAME.",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Anthropic",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+     "outlet": "Reuters (The Straits Times)",
+     "url": "https://www.straitstimes.com/world/united-states/anthropic-expands-claude-safeguards-on-ai-research"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-2",
+     "key": "041b303e2d",
+     "relation": "early",
+     "note": "Anthropic says AI models are getting better at finding algorithmic gains that make AI more powerful, and is limiting Claude's help with that research."
+    }
+   ]
+  },
+  {
+   "id": "openai-etched-kernel",
+   "title": "OpenAI's models wrote software for an unfamiliar AI chip, reaching 97% of its top speed in 28 hours",
+   "summary": "Given only the documentation for Etched's chip, which wasn't in their training data, OpenAI's models wrote a numerically accurate kernel for the Kimi-K3 model and tuned it to 97% of the chip's theoretical peak in 28 hours, work OpenAI says took teams weeks. The figures are OpenAI's own.",
+   "pillar": "intelligence",
+   "evidence": "Company claim",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "COMPANY CLAIM",
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/faster-inference-with-etched/"
+    },
+    {
+     "outlet": "Interesting Engineering",
+     "url": "https://www.msn.com/en-us/news/other/openai-models-write-software-for-unfamiliar-chips-hit-97-of-peak-speed-in-28-hours/ar-AA2jTY8H"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "musim-virtual-body",
+   "title": "Given a virtual arm, AI models of the brain's movement centre started firing like the real thing",
+   "summary": "Yale's open-source muSim links an AI 'motor cortex' to a simulated monkey or mouse arm. Trained only on the animals' movements, never on brain data, it matched real motor-cortex recordings, even at speeds it never practised, where a model without a body broke down. A research tool, in Nature Methods.",
+   "pillar": "intelligence",
+   "evidence": "Computer model compared with animal recordings",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Neuroscience News (Yale Engineering)",
+     "url": "https://neurosciencenews.com/virtual-body-motor-control-neurotech-32506/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "inkling-interaction",
+   "title": "Thinking Machines' new AI listens while it talks, and decides when to chime in",
+   "summary": "Mira Murati's Thinking Machines Lab opened a limited preview of Inkling Interaction, a voice, video and screen-sharing model of about 410 billion parameters that decides from context when to jump in. A free web demo is open in the US; by the company's own test it narrowly beats Gemini 4 Live, but checks video only once a second.",
+   "pillar": "intelligence",
+   "evidence": "Limited preview; company benchmarks",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": "COMPANY CLAIM",
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "empathy-offloading",
+   "title": "People offered less empathy once they heard someone had confided in a chatbot",
+   "summary": "In four online experiments with about 2,200 US adults, Ohio State psychologists found that hearing someone had turned to an AI chatbot made people ask fewer questions about their feelings and offer less help; in one exploratory study, indifference ran over 2.5 times as high as when a student turned to friends.",
+   "pillar": "wellbeing",
+   "evidence": "Online experiments, about 2,200 adults",
+   "chapter": "SUPER INTELLIGENCE",
+   "badge": null,
+   "date": "2026-12-19",
+   "sources": [
+    {
+     "outlet": "PsyPost",
+     "url": "https://www.psypost.org/confiding-in-an-ai-chatbot-during-a-tough-week-comes-with-a-hidden-social-cost-new-psychology-research-suggests/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "fatty-food-immune-memory",
+   "title": "A few days of fatty food primed mice's immune systems to overreact, even weeks later",
+   "summary": "UCSF researchers found that about four days of high-fat food made normal-weight mice react to a skin irritant as badly as obese mice. Weeks after going back to low-fat food, a second exposure still brought an unusually strong reaction, with memory T cells left in the skin. A mouse study in Nature on how recent meals may shape inflammation.",
+   "pillar": "longevity",
+   "evidence": "Mouse study",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "IN MICE",
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "ScienceDaily (UCSF)",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215075919.htm"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "overactive-motor-cortex",
+   "title": "In old mice, weaker muscles went with an overactive movement centre in the brain",
+   "summary": "University of Missouri researchers found that hyperexcitability in the motor cortex was coupled to neuromuscular decline in aged mice, likening it to an engine pushed to its limit. In people strength fades faster than muscle mass, so the brain may be part of age-related weakness. A link in mice, not proof of cause, published in Aging Cell.",
+   "pillar": "longevity",
+   "evidence": "Mouse study (association)",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "IN MICE",
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "Medical Xpress (University of Missouri)",
+     "url": "https://medicalxpress.com/news/2026-12-neuron-hyperactivity-contribute-muscle-weakness.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "blood-metabolites-dementia",
+   "title": "Small blood molecules improved predictions of who would develop dementia",
+   "summary": "In 269,284 UK Biobank participants, adding 327 blood-metabolite measures improved dementia risk prediction beyond established risk factors, and in nearly 28,000 brain scans some went with smaller brain volume. An observational study in eBioMedicine; whether changing these molecules prevents dementia is unproven.",
+   "pillar": "longevity",
+   "evidence": "Observational study, 269,284 people",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "OBSERVATIONAL",
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "Medical Xpress (Queen Mary University of London)",
+     "url": "https://medicalxpress.com/news/2026-12-blood-metabolites-insights-dementia.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "postmenopausal-grey-matter",
+   "title": "Postmenopausal women had more grey matter in some brain areas, not less",
+   "summary": "In MRI scans of 4,098 UK Biobank women aged 45 to 58, those past menopause had more grey matter in several regions, including memory and emotion hubs, and up to 1.87% more in the area that differed most. A cross-sectional study in Brain Structure and Function: it can't say whether menopause caused the differences or whether they protect against dementia.",
+   "pillar": "longevity",
+   "evidence": "Observational (cross-sectional), 4,098 women",
+   "chapter": "SUPER LONGEVITY",
+   "badge": "OBSERVATIONAL",
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Medical Xpress (George Mason University)",
+     "url": "https://medicalxpress.com/news/2026-12-postmenopausal-brain.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "concert-brain-sync",
+   "title": "At live concerts, the players' and the audience's brains fell into step",
+   "summary": "Tsinghua University and Shanghai Mental Health Center researchers scanned a chamber trio and four audience groups during live sets with light-based brain imaging (fNIRS). Performer-audience coupling linked the musicians' own synchrony with the audience's, even after accounting for the music's sound. A small study on why shared live experiences feel good.",
+   "pillar": "wellbeing",
+   "evidence": "Small study: one trio, four audience groups",
+   "chapter": "SUPER WELLBEING",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Neuroscience News",
+     "url": "https://neurosciencenews.com/brain-synch-musician-audience-32505/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "music-vs-pink-noise",
+   "title": "Mood-matched music cut a stress hormone more than soothing static",
+   "summary": "In a randomized trial of 83 university students with anxiety symptoms, about 24 minutes of an algorithm-picked playlist with gentle beats and loudness-matched pink noise eased worry equally, but the music group's cortisol fell more, a gap that depended on how outlying readings were handled. A small trial from Toronto Metropolitan University.",
+   "pillar": "wellbeing",
+   "evidence": "Small randomized trial, 83 students",
+   "chapter": "SUPER WELLBEING",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "PsyPost",
+     "url": "https://www.psypost.org/scientists-pitted-mood-matched-music-against-pink-noise-and-listeners-feelings-and-biology-did-not-agree/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "fake-ai-citations",
+   "title": "Asked for a literature review, an AI gave 52 references. Only two checked out",
+   "summary": "A Curtin University lecturer testing a citation checker found that a leading, unnamed AI model invented most of its references, with dead links and impossible dates such as 2076, and stood by them when asked. One researcher's test, presented at the Australasian Conference on Information Systems, and a reminder to check AI's sources independently.",
+   "pillar": "intelligence",
+   "evidence": "One researcher's test",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "The Conversation",
+     "url": "https://theconversation.com/in-an-experiment-an-ai-model-produced-52-citations-only-two-were-real-297745"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "ai-companion-toys",
+   "title": "A BMJ expert says think twice before putting a chatty AI teddy under the tree",
+   "summary": "In The BMJ's Christmas issue, Robert Hughes of the London School of Hygiene and Tropical Medicine warns that AI companion toys could foster artificial attachments, crowd out caregivers and put always-on microphones in bedrooms. He urges pre-market checks, and parents to try a toy first. An opinion piece, not a new study.",
+   "pillar": "wellbeing",
+   "evidence": "Expert opinion",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "Medical Xpress (The BMJ)",
+     "url": "https://medicalxpress.com/news/2026-12-parents-ai-companion-toys-kids.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "wow-signal-hydrogen",
+   "title": "The 1977 Wow! signal may have been a flash from hydrogen, not aliens",
+   "summary": "In The Astrophysical Journal, Abel Méndez and colleagues traced fainter look-alikes of the famous 72-second radio burst in archived Arecibo data to cold hydrogen clouds, and propose 'superradiance': hydrogen atoms hit by one flare, perhaps from a neutron star, releasing their energy in unison. Still a hypothesis.",
+   "pillar": "frontier",
+   "evidence": "Peer-reviewed hypothesis",
+   "chapter": "THE FRONTIER",
+   "badge": "THIS WEEK",
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/the-mysterious-wow-signal-may-have-been-a-rare-quantum-phenomenon-in-space"
+    },
+    {
+     "outlet": "The Astrophysical Journal",
+     "url": "https://doi.org/10.3847/1538-4357/ae8d24"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "anu-nanowire-infrared",
+   "title": "ANU's nanowire sensor catches infrared light down to two photons, without cryogenics",
+   "summary": "At the ANU and the ARC Centre of Excellence TMOS, a self-powered array of indium gallium arsenide nanowires sensed infrared light at about two photons per pulse at -50°C, a first for such sensitivity without cryogenic cooling, with uses from night vision to medical imaging. A lab device, in Advanced Functional Materials.",
+   "pillar": "frontier",
+   "evidence": "Lab device",
+   "chapter": "THE FRONTIER",
+   "badge": null,
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "Phys.org (TMOS)",
+     "url": "https://phys.org/news/2026-12-tiny-nanowires-pave-ultrasensitive-infrared.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "saskemycin-tb",
+   "title": "Soil collected nearly two decades ago gave up a new antibiotic that kills TB bacteria in lab tests",
+   "summary": "McMaster University scientists found saskemycin, a new type of molecule, in a Streptomyces strain from a Saskatchewan farm field; in lab tests it was far more potent than other promising soil extracts against the bacteria behind tuberculosis. Published in Nature; it is a long way from a medicine.",
+   "pillar": "frontier",
+   "evidence": "Lab study",
+   "chapter": "THE FRONTIER",
+   "badge": "THIS WEEK",
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "outlet": "McMaster University",
+     "url": "https://news.mcmaster.ca/tb-antibiotic-saskemycin-just-has-to-look-at-mycobacteria-and-they-die/"
+    },
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/powerful-antibiotic-found-in-a-clump-of-dirt-packs-a-deadly-punch-against-tuberculosis"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "This is the Transhuman Daily, for Sunday, December 20."
+  },
+  {
+   "s": 6.56,
+   "t": "Here are the last 24 hours in transhumanism, in 3 minutes."
+  },
+  {
+   "s": 15.0,
+   "t": "The long game, this week: Anthropic's next Claude will refuse to help train AI models from scratch."
+  },
+  {
+   "s": 22.03,
+   "t": "It's also pushed back its next big training run by at least six weeks."
+  },
+  {
+   "s": 31.88,
+   "t": "Meanwhile, OpenAI's models wrote software for a chip they'd never seen, in just over a day."
+  },
+  {
+   "s": 38.91,
+   "t": "Over at Yale, AI brain models got a virtual arm, and started firing like real motor neurons."
+  },
+  {
+   "s": 45.94,
+   "t": "Thinking Machines' new AI listens while it talks, and decides for itself when to chime in."
+  },
+  {
+   "s": 52.97,
+   "t": "And in online studies, people offered less empathy once they heard someone had confided in a chatbot."
+  },
+  {
+   "s": 60.0,
+   "t": "Longevity now. In mice, a few days of fatty food primed immune cells to overreact weeks later."
+  },
+  {
+   "s": 67.5,
+   "t": "In old mice, weaker muscles went with an overactive movement centre in the brain, like an engine redlining."
+  },
+  {
+   "s": 75.0,
+   "t": "In over a quarter-million Brits, small blood molecules improved predictions of who'd develop dementia."
+  },
+  {
+   "s": 82.5,
+   "t": "And scans of 4,000 women found postmenopausal brains had more grey matter in some areas, not less."
+  },
+  {
+   "s": 90.0,
+   "t": "Wellbeing now. At live concerts, the players' and the audience's brains fell into step, beyond just the sound."
+  },
+  {
+   "s": 97.5,
+   "t": "And in a trial of 83 students, mood-matched music cut a stress hormone more than soothing static."
+  },
+  {
+   "s": 105.0,
+   "t": "Now, the catch. Asked for a literature review, an AI gave 52 references. Only two checked out."
+  },
+  {
+   "s": 112.5,
+   "t": "And a BMJ expert says think twice before putting a chatty AI teddy under the tree."
+  },
+  {
+   "s": 121.88,
+   "t": "This week, the 1977 Wow! signal got a new suspect: a hydrogen flash, not aliens."
+  },
+  {
+   "s": 129.38,
+   "t": "In Canberra, ANU's nanowire sensor caught infrared light down to two photons, without cryogenics."
+  },
+  {
+   "s": 136.41,
+   "t": "And from soil collected nearly two decades ago, an antibiotic that kills TB bacteria in lab tests."
+  },
+  {
+   "s": 143.44,
+   "t": "From slower AI to longer lives, the smartest move is often playing the long game."
+  },
+  {
+   "s": 150.0,
+   "t": "Day after day, the curve keeps bending upward."
+  },
+  {
+   "s": 153.75,
+   "t": "Somehow, the future keeps landing early."
+  },
+  {
+   "s": 157.5,
+   "t": "That's one day of news. Imagine what a year looks like."
+  },
+  {
+   "s": 165.0,
+   "t": "This has been the Transhuman Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Stay well. Same time tomorrow?"
+  },
+  {
+   "s": 172.5,
+   "t": "Want more? Meet us in North Sydney on January 29."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-20/The-Transhuman-Daily_2026-12-20.mp4",
+  "mb": 54.7,
+  "bytes": 54712179,
+  "seconds": 180.01
+ },
+ "links": {}
+}

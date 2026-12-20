@@ -1,8 +1,22 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-18T23:45:45+00:00",
- "episodes": 42,
+ "updated": "2026-12-20T00:26:30+00:00",
+ "episodes": 43,
  "links": [
+  {
+   "fid": "2027-2",
+   "key": "041b303e2d",
+   "relation": "early",
+   "note": "Anthropic says AI models are getting better at finding algorithmic gains that make AI more powerful, and is limiting Claude's help with that research.",
+   "ep": 49,
+   "on": "2026-12-20",
+   "date": "2026-12-18",
+   "story": "anthropic-research-limits",
+   "title": "Anthropic's next Claude will refuse to help train AI models from scratch, and its next big run is delayed",
+   "pillar": "intelligence",
+   "outlet": "Anthropic",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+  },
   {
    "fid": "2027-2",
    "key": "041b303e2d",
