@@ -687,10 +687,24 @@ button.pr-p-row:hover { background: rgba(245, 243, 239, 0.05); color: var(--whit
 .pr-list .src a, .pr-ai .src a { color: var(--bone); }
 .pr-ai { display: grid; grid-template-columns: minmax(250px, 0.8fr) minmax(0, 2fr); gap: 14px; margin: 12px 0 34px; align-items: start; }
 .pr-months { display: flex; align-items: stretch; gap: 10px; height: 240px; padding: 16px 16px 12px; background: var(--ink-2); border: 1px solid var(--line); border-radius: var(--radius); }
-.pr-months .col { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 6px; min-width: 0; }
-.pr-months .b { width: 100%; max-width: 44px; border-radius: 6px 6px 2px 2px; background: linear-gradient(180deg, var(--orange), rgba(255, 90, 31, 0.4)); }
+.pr-months .col { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 6px; min-width: 0; margin: 0; padding: 0 0 2px; border: 0; border-radius: 8px; background: none; color: inherit; font: inherit; cursor: pointer; }
+.pr-months .b { width: 100%; max-width: 44px; border-radius: 6px 6px 2px 2px; background: linear-gradient(180deg, var(--orange), rgba(255, 90, 31, 0.4)); transition: opacity 0.15s, box-shadow 0.15s; }
 .pr-months .v { color: var(--white); font-size: 13px; }
 .pr-months .m { color: var(--faint); font-size: 10.5px; white-space: nowrap; }
+.pr-months .col:not(:disabled):hover .b { box-shadow: 0 0 0 2px rgba(255, 90, 31, 0.45); }
+.pr-months .col:not(:disabled):hover .m { color: var(--bone); }
+.pr-months .col:disabled { cursor: default; }
+.pr-months .col:focus-visible { outline: 2px solid var(--orange); outline-offset: 2px; }
+.pr-months.picked .col .b { opacity: 0.35; }
+.pr-months.picked .col:hover .b { opacity: 0.7; }
+.pr-months .col.on .b { opacity: 1; background: var(--orange); box-shadow: 0 0 0 2px rgba(255, 90, 31, 0.45); }
+.pr-months .col.on .m { color: var(--white); font-weight: 700; }
+.pr-disc-wrap { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.pr-disc-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; min-height: 30px; }
+.pr-disc-head p { margin: 0; font: 400 12px/1.4 var(--mono); color: var(--dim); }
+.pr-disc-head b { color: var(--white); font-weight: 700; }
+.pr-disc-head button { font: 600 12.5px/1 var(--sans); color: var(--bone); background: rgba(245, 243, 239, 0.06); border: 1px solid var(--line-2); border-radius: 999px; padding: 7px 11px; cursor: pointer; }
+.pr-disc-head button:hover, .pr-disc-head button:focus-visible { color: var(--white); border-color: var(--white); }
 .pr-disc { list-style: none; margin: 0; padding: 0; border: 1px solid var(--line); border-radius: var(--radius); background: var(--ink-2); }
 .pr-disc li { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 12px; padding: 11px 14px; border-bottom: 1px solid var(--line); }
 .pr-disc li:last-child { border-bottom: 0; }
@@ -705,6 +719,10 @@ button.pr-p-row:hover { background: rgba(245, 243, 239, 0.05); color: var(--whit
 .pr-disc .new { color: var(--ink); background: var(--orange); box-shadow: none; }
 .pr-disc a { color: var(--bone); }
 .pr-ai .src { grid-column: 1 / -1; }
+@media (min-width: 1001px) {
+  /* a busy month's list runs long: the chart stays in view beside it, so another month is one click away */
+  .pr-ai .pr-months { position: sticky; top: calc(var(--top-h, 64px) + 12px); }
+}
 .pr-cats-wrap { margin: 12px 0 30px; }
 .pr-cats { width: 100%; min-width: 680px; border-collapse: separate; border-spacing: 0; font-size: 13.5px; }
 .pr-cats th, .pr-cats td { padding: 10px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }

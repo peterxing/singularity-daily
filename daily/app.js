@@ -29,6 +29,7 @@
     score: { tests: {}, due: [], soon: [] }, dueIds: new Set(), revs: { items: [] }, weekly: { items: [] },
     current: null, lastSync: 0, filters: { q: '', domain: 'all', rel: 'all', view: 'year', who: 'all' },
     sdTracker: null, th: null, fc: null, fcById: new Map(), people: new Map(), paths: null, bench: null, mk: null, mkById: new Map(), pr: null,
+    prMonth: null, prShow: null,
   };
 
   const $ = id => document.getElementById(id);
@@ -1021,14 +1022,10 @@
     card.append(src);
     return card;
   }
-  function prAi(A) {
-    const max = Math.max(1, ...A.months.map(m => m.count));
-    const bars = h('div', { class: 'pr-months', role: 'img', 'aria-label': A.months.map(m => `${longYm(m.month)}: ${m.count}`).join(', ') },
-      A.months.map(m => h('div', { class: 'col' },
-        h('span', { class: 'v mono', text: String(m.count) }),
-        h('span', { class: 'b', style: `height:${Math.max(3, Math.round(m.count / max * 100))}%` }),
-        h('span', { class: 'm mono', text: `${MONTHS[Number(m.month.slice(5, 7)) - 1]} ${m.month.slice(2, 4)}` }))));
-    const list = h('ol', { class: 'pr-disc' }, A.latest.map(e => h('li', null,
+  // AI's discoveries, month by month: each month's bar is a button that shows that month's discoveries (#/solved/ai/<yyyy-mm>);
+  // with no month picked, the list shows the latest ten
+  function prDisc(e) {
+    return h('li', null,
       h('span', { class: 'd mono', text: e.date.length === 10 ? short(e.date) : ymLabel(e.date) }),
       h('div', null,
         h('b', { text: e.topic }),
@@ -1037,11 +1034,50 @@
           h('span', { class: `rv ${e.class}`, text: PR_REVIEW[e.class] || e.class }),
           e.lean ? h('span', { class: 'lean', title: 'Comes with a computer-checked proof in Lean', text: 'Lean' }) : null,
           e.new ? h('span', { class: 'new', text: 'New' }) : null,
-          e.url ? outLink(e.url, `${prHost(e.url)} \u2197`) : null)))));
-    return [bars, list, h('p', { class: 'src' },
+          e.url ? outLink(e.url, `${prHost(e.url)} \u2197`) : null)));
+  }
+  function prAi(A) {
+    const full = Array.isArray(A.entries);
+    const all = full ? A.entries : A.latest || [];
+    const max = Math.max(1, ...A.months.map(m => m.count));
+    const n = k => `${prNum(k)} ${k === 1 ? 'discovery' : 'discoveries'}`;
+    const cols = new Map();
+    const bars = h('div', { class: 'pr-months', role: 'group', 'aria-label': 'AI\u2019s discoveries by month: pick a month to list its discoveries' });
+    const head = h('div', { class: 'pr-disc-head', 'aria-live': 'polite' });
+    const list = h('ol', { class: 'pr-disc', id: 'solvedAiList' });
+    A.months.forEach(m => {
+      const b = h('button', { type: 'button', class: 'col', 'aria-pressed': 'false', 'aria-controls': 'solvedAiList', disabled: !full,
+        'aria-label': `${longYm(m.month)}: ${n(m.count)}`, title: `${longYm(m.month)}: ${n(m.count)}. Click to list them`,
+        onclick: () => show(state.prMonth === m.month ? null : m.month, true) },
+        h('span', { class: 'v mono', text: String(m.count) }),
+        h('span', { class: 'b', style: `height:${Math.max(3, Math.round(m.count / max * 100))}%` }),
+        h('span', { class: 'm mono', text: `${MONTHS[Number(m.month.slice(5, 7)) - 1]} ${m.month.slice(2, 4)}` }));
+      cols.set(m.month, b);
+      bars.append(b);
+    });
+    function show(month, byClick) {
+      const pick = full && month && cols.has(month) ? month : null;
+      state.prMonth = pick;
+      bars.classList.toggle('picked', !!pick);
+      cols.forEach((b, k) => { b.classList.toggle('on', k === pick); b.setAttribute('aria-pressed', String(k === pick)); });
+      const shown = pick ? all.filter(e => (e.month || String(e.date).slice(0, 7)) === pick) : all.slice(0, 10);
+      const checked = shown.filter(e => e.class === 'checked').length;
+      head.replaceChildren(pick
+        ? h('p', null, h('b', { text: longYm(pick) }), ` \u00b7 ${n(shown.length)}${shown.length < (A.months.find(m => m.month === pick) || {}).count ? ` of ${(A.months.find(m => m.month === pick) || {}).count}` : ''}, ${prNum(checked)} checked by others`)
+        : h('p', null, h('b', { text: `The latest ${shown.length}` }), full ? ' \u00b7 pick a month in the chart to list all of its discoveries' : ''),
+        pick ? h('button', { type: 'button', onclick: () => show(null, true), text: 'Show the latest' }) : null);
+      list.replaceChildren(...shown.map(prDisc));
+      if (byClick) {
+        const want = pick ? `#/solved/ai/${pick}` : '#/solved/ai';
+        if (location.hash !== want) history.replaceState(null, '', want);
+      }
+    }
+    state.prShow = show;
+    show(state.prMonth);
+    return [bars, h('div', { class: 'pr-disc-wrap' }, head, list), h('p', { class: 'src' },
       `${prNum(A.count)} dated entries since July 2026, ${prNum(A.checked)} of them checked by other mathematicians, plus ${prNum(A.before)} from 2021 to mid-2026, on `,
       outLink(A.url, `Wikipedia's ${A.page || 'list of mathematical discoveries made with AI'} \u2197`),
-      ', which its editors keep. Most are claims that haven\u2019t yet been peer reviewed. The latest ten are shown; pulled every day.')];
+      ', which its editors keep. Most are claims that haven\u2019t yet been peer reviewed. Pick a month to list its discoveries; otherwise the latest ten are shown. Pulled every day.')];
   }
   function prCats(C) {
     const head = h('thead', null, h('tr', null, ['Field', 'Open problems it lists', 'Solved, as it lists them', 'The latest solved'].map(t => h('th', { scope: 'col', text: t }))));
@@ -1940,6 +1976,10 @@
     else if (parts[0] === 'paths' && parts[1]) { el = $(`path-${parts[1]}`) || $(`dim-${parts[1]}`) || $('paths'); if (el !== $('paths')) flash(el); }
     else if (parts[0] === 'benchmarks' && parts[1]) { el = $(`bm-${parts[1]}`) || $(`bb-${parts[1]}`) || $('benchmarks'); if (el !== $('benchmarks')) flash(el); }
     else if (parts[0] === 'solved' && parts[1]) {
+      if (parts[1] === 'ai') {
+        state.prMonth = /^\d{4}-\d{2}$/.test(parts[2] || '') ? parts[2] : null;
+        if (state.prShow) state.prShow(state.prMonth);
+      }
       el = $(`sl-${parts[1]}`) || (parts[1] === 'ai' ? $('solvedAiWrap') : parts[1] === 'light' ? $('solvedLight') : null) || $('solved');
       if (el !== $('solved')) flash(el);
     }
