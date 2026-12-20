@@ -1,0 +1,460 @@
+{
+ "show": "Microsoft for Education Daily",
+ "name": "Microsoft for Education Daily",
+ "date": "2026-12-20",
+ "ep": 55,
+ "hook": "BEFORE YOU LOG OFF.",
+ "day": "Sunday 20 December 2026",
+ "note": "FOR EDUCATION · SUNDAY 20 DECEMBER 2026",
+ "tldr": "Text and voice sign-in codes retire on 1 February, so UNM wants everyone on Authenticator or a passkey now; plus AI propaganda for media-literacy lessons and new GitHub controls.",
+ "chapters": [
+  "BEFORE YOU LOG OFF",
+  "THE CLASSROOM",
+  "CAMPUS IT",
+  "THE CALM",
+  "THE FINE PRINT",
+  "AFTER HOURS"
+ ],
+ "window": "Window: the week's best from the 72 hours to 12:20 AEDT, Sun 20 Dec 2026 (Thursday 17 to Saturday 19 Dec in the US).",
+ "notes": [
+  "A US-weekend 'week's best' edition. The University of New Mexico's notice (18 Dec) leads; Microsoft announced the 1 Feb 2027 retirement of SMS and voice sign-in in October (covered 29 Oct).",
+  "Status: GitHub's pull request Overview, GitHub App workload federation and Meta's Muse models are previews; GPT-6.3 Astra in Copilot for Word, Excel and PowerPoint is reported (Windows Report, Neowin), not confirmed by Microsoft; the driver rule starts in the second half of 2027. Media literacy, coding classes, student helpdesks and lab PCs are our examples.",
+  "Screenshots are the publishers' public pages as captured on 20 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "BEFORE YOU LOG OFF. 🔐\n\nThe week's best at Microsoft for education:\n- UNM: switch to Authenticator or a passkey before 1 Feb\n- Microsoft research: AI propaganda as entertainment\n- GitHub: rerun failed checks from the PR page (preview)\n- Azure SQL Data Sync retires 30 Sep 2027",
+  "alt": "A 3-minute motion-graphics showreel of the week's best Microsoft updates for education (20 Dec 2026): the University of New Mexico's move to Microsoft Authenticator and passkeys before text and voice sign-in codes retire on 1 February, Microsoft research on AI propaganda as entertainment, rerunning failed checks on GitHub's new pull request page, GPT-6.3 Astra in Copilot as reported, a GitHub Mobile Copilot policy, keyless GitHub App sign-in for Actions, GPT-Live-1.2 and Meta's Muse models in Foundry, stricter Windows driver testing, Project Hyenas, the 2023 Secure Boot certificate, Azure SQL Data Sync's retirement, CarX Street, Fell & Sell and the XBOX Nano Controller, with captions, sources and article screenshots."
+ },
+ "ticker": [
+  "UNM: SET UP MICROSOFT AUTHENTICATOR, A PASSKEY OR BOTH BEFORE 1 FEBRUARY TO KEEP USING LOBOMAIL, LOBOWEB AND CANVAS",
+  "UNM: REVIEW THE CHANGE, SET UP THE NEW METHOD, THEN CHECK IT WORKS WHEN YOU SIGN IN",
+  "ENTRA ID: MICROSOFT-PROVIDED SMS AND VOICE SIGN-IN RETIRE FROM 1 FEB 2027; MICROSOFT RECOMMENDS PASSKEYS",
+  "ORGANISATIONS CAN KEEP SMS AND VOICE CODES THROUGH THEIR OWN TELECOM PROVIDER",
+  "MTAC: RUSSIA, CHINA AND IRAN USE AI FOR SPEED AND SCALE, BUT THEIR COVERT OPERATIONS HAVE STRUGGLED TO BREAK THROUGH",
+  "MTAC: REACH ISN'T THE SAME AS CHANGING MINDS; BROADER INFLUENCE IS HARD TO ASSESS",
+  "GITHUB PR OVERVIEW (PREVIEW): DISMISS A REVIEW FROM ITS CARD, WITH A REASON",
+  "GITHUB: COPILOT IN GITHUB MOBILE FOLLOWS THE 'COPILOT IN THE CLOUD' POLICY UNTIL SWITCHED OFF",
+  "GITHUB APPS: UP TO 10 WORKLOAD FEDERATION POLICIES PER APP, ONE WORKFLOW EACH",
+  "GITHUB: LIST CODE QUALITY FINDINGS WITH THE GITHUB MCP SERVER",
+  "GPT-LIVE-1.2 JOINS GPT-LIVE-1.1, WHICH REACHED FOUNDRY A WEEK EARLIER",
+  "MUSE SPARK 1.3 AND MUSE EMBER 1.1 HAVE 1M-TOKEN CONTEXT WINDOWS",
+  "AZURE: SERVICE TAGS FOR INBOUND RULES IN NETWORK SECURITY PERIMETER ARE GENERALLY AVAILABLE",
+  "DRIVERS ALREADY ON PCS KEEP WORKING; HOW WINDOWS WILL TREAT ATTESTATION-SIGNED DRIVERS ISN'T FINAL YET",
+  "SECURE BOOT: THE 2011 CERTIFICATE EXPIRED ON 19 OCTOBER; PCS STILL BOOT AND GET MONTHLY UPDATES",
+  "AZURE SQL DATA SYNC: MICROSOFT'S AZURE SQL TEAM COMPARES FIVE ALTERNATIVES",
+  "WINDOWS 11 KEEPS LAPTOPS IN MODERN STANDBY ABOVE 80% BATTERY FOR MORE INSTANT WAKES, WINDOWS LATEST REPORTS",
+  "XBOX IS BRINGING HALO TO FILM AND WARCRAFT TO TV WITH SKYDANCE",
+  "OUTBREAK VENGEANCE, A TWO-GAME ARCADE PACK, IS OUT ON XBOX SERIES X|S AND XBOX PLAY ANYWHERE",
+  "CARX STREET: NEW OPEN-WORLD ACTIVITIES, A TUNING SYSTEM AND SMARTER AI RIVALS",
+  "XBOX NANO CONTROLLER: EVERY INPUT OF A REGULAR XBOX PAD, IN A SMALLER BODY",
+  "MICROSOFT SOLITAIRE COLLECTION'S AD-FREE PREMIUM ON WINDOWS NOW COSTS $19.99 A YEAR, CNET REPORTS"
+ ],
+ "sources": [
+  "UNM Newsroom",
+  "BleepingComputer",
+  "Microsoft On the Issues",
+  "GitHub Changelog",
+  "Windows Report",
+  "Neowin",
+  "Microsoft Foundry Blog",
+  "Microsoft Hardware Dev Center",
+  "Windows Latest",
+  "Microsoft Security Blog",
+  "Microsoft Support",
+  "Azure SQL Blog",
+  "Xbox Wire",
+  "CNET"
+ ],
+ "scanned": 2701,
+ "stories": [
+  {
+   "id": "unm-mfa",
+   "title": "Text and voice sign-in codes retire on 1 February; UNM asks everyone to switch to Authenticator or a passkey",
+   "summary": "Microsoft-provided SMS and voice authentication for work and school accounts retires starting 1 February 2027. The University of New Mexico is asking every student, faculty and staff member to set up Microsoft Authenticator, a passkey or both now, to keep signing in to LoboMail, LoboWeb and Canvas; its CIO says it takes a few minutes.",
+   "for": "School and university IT, students and staff",
+   "status": "Retires 1 February 2027",
+   "edu": true,
+   "chapter": "BEFORE YOU LOG OFF",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "UNM Newsroom",
+     "url": "https://news.unm.edu/news/unm-urges-campus-community-to-update-multi-factor-authentication-before-feb-1"
+    },
+    {
+     "outlet": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-reminds-entra-id-admins-to-migrate-users-to-passkeys/"
+    }
+   ]
+  },
+  {
+   "id": "mtac-propaganda",
+   "title": "Microsoft's threat analysts: some of the most successful AI propaganda is entertainment",
+   "summary": "New research from the Microsoft Threat Analysis Center finds openly AI-generated propaganda using entertainment to draw audiences; one network, Storm-3260, ran over 50 YouTube channels of AI music videos with more than seven million followers. Microsoft notes reach isn't the same as changing minds. Media-literacy lessons are our example.",
+   "for": "Teachers of media literacy",
+   "status": "Research",
+   "edu": false,
+   "chapter": "THE CLASSROOM",
+   "badge": null,
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "Microsoft On the Issues",
+     "url": "https://blogs.microsoft.com/on-the-issues/2026/12/17/when-propaganda-becomes-entertainment-how-ai-is-changing-foreign-influence-operations/"
+    }
+   ]
+  },
+  {
+   "id": "github-pr-overview-rerun",
+   "title": "GitHub's new pull request page lets you rerun a failed check right there",
+   "summary": "On the new pull request Overview page, expand Checks and choose Re-run job on a failed check, or dismiss a review from its card with a reason. It's in public preview on GitHub Free, Team and Enterprise; coding classes are our example.",
+   "for": "Coding students and teachers",
+   "status": "Public preview",
+   "edu": false,
+   "chapter": "THE CLASSROOM",
+   "badge": null,
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "GitHub Changelog",
+     "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/"
+    }
+   ]
+  },
+  {
+   "id": "astra-copilot-office",
+   "title": "GPT-6.3 Astra reportedly arrives in Copilot for Word, Excel and PowerPoint",
+   "summary": "Windows Report and Neowin report that OpenAI's GPT-6.3 Astra is now available in Microsoft Copilot, Word, Excel and PowerPoint, with Work IQ context and usage-based billing. We haven't found a Microsoft post confirming it.",
+   "for": "Staff with Copilot",
+   "status": "Reportedly available",
+   "edu": false,
+   "chapter": "THE CLASSROOM",
+   "badge": "REPORTED",
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Windows Report (via MSN)",
+     "url": "https://www.msn.com/en-xl/news/other/openai-s-gpt-63-astra-is-now-available-in-microsoft-copilot-word-excel-and-powerpoint/ar-AA2jSoZT"
+    }
+   ]
+  },
+  {
+   "id": "github-mobile-copilot-policy",
+   "title": "GitHub adds a separate on-off policy for Copilot in GitHub Mobile",
+   "summary": "Enterprise admins can now turn off Copilot in the GitHub Mobile app while keeping it on GitHub.com; the setting sits under the Copilot in the cloud policy and inherits it until switched off. For Copilot Business and Enterprise, in the enterprise's AI controls.",
+   "for": "Campus IT running GitHub Copilot",
+   "status": "Generally available",
+   "edu": false,
+   "chapter": "CAMPUS IT",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "GitHub Changelog",
+     "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/"
+    }
+   ]
+  },
+  {
+   "id": "github-app-workload-federation",
+   "title": "GitHub Actions workflows can act as a GitHub App without a stored private key",
+   "summary": "With workload federation, a trusted workflow swaps its OpenID Connect token for a short-lived installation token, so you no longer keep a GitHub App's private key in Actions secrets. The preview supports private apps installable only on their owning organization.",
+   "for": "University developers and research software teams",
+   "status": "Public preview",
+   "edu": false,
+   "chapter": "CAMPUS IT",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "GitHub Changelog",
+     "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/"
+    }
+   ]
+  },
+  {
+   "id": "foundry-gpt-live-1-2",
+   "title": "GPT-Live-1.2 in Microsoft Foundry: a voice model you can interrupt, and that can see",
+   "summary": "OpenAI's GPT-Live-1.2 listens and speaks at the same time, adapts when you say 'slow down' or 'just the highlights', and takes live video over WebRTC through the Azure OpenAI Realtime API. A student helpdesk is our example.",
+   "for": "University developers building voice apps",
+   "status": "Available in Foundry",
+   "edu": false,
+   "chapter": "CAMPUS IT",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Microsoft Foundry Blog",
+     "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/gpt-live-1-2-in-microsoft-foundry-smarter-more-steerable-real-time-voice/4583700"
+    }
+   ]
+  },
+  {
+   "id": "foundry-muse",
+   "title": "Three of Meta's Muse models arrive in Microsoft Foundry, in preview",
+   "summary": "Muse Wonder is Meta's frontier model for long, complex tasks; Muse Spark 1.3 is for everyday coding and agents; Muse Ember 1.1 is the smallest and most efficient, for repeatable work at volume. University researchers are our example.",
+   "for": "University developers and researchers",
+   "status": "Public preview",
+   "edu": false,
+   "chapter": "CAMPUS IT",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Microsoft Foundry Blog",
+     "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/announcing-availability-of-muse-models-from-meta-in-microsoft-foundry/4582214"
+    }
+   ]
+  },
+  {
+   "id": "driver-certification-2027",
+   "title": "From the second half of 2027, drivers for retail Windows PCs must pass Microsoft's tests",
+   "summary": "Microsoft says drivers that skipped its compatibility tests were still reaching retail PCs through other channels. From the second half of 2027, production drivers must pass HLK testing and be signed through WHCP; drivers already installed keep working. School and lab PCs are our example.",
+   "for": "School IT",
+   "status": "From the second half of 2027",
+   "edu": false,
+   "chapter": "THE CALM",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Microsoft Hardware Dev Center",
+     "url": "https://techcommunity.microsoft.com/blog/hardware-dev-center/driver-certification-requirements-are-changing-attestation-signing-for-testing-w/4583417"
+    },
+    {
+     "outlet": "Windows Latest",
+     "url": "https://www.windowslatest.com/2026/12/20/microsoft-confirms-drivers-that-skipped-its-tests-reached-windows-11-pcs-due-to-a-loophole-and-its-closing-it-in-2027/"
+    }
+   ]
+  },
+  {
+   "id": "project-hyenas-ksmbd",
+   "title": "How Microsoft's Project Hyenas scanner found a bug in Linux's file-sharing server",
+   "summary": "Microsoft's FORGE Lab explains how Project Hyenas, its code scanner and a research prototype of MDASH, traced a use-after-free in ksmbd, the Linux kernel's SMB server, now patched; the paper is on arXiv. Computer science researchers are our example.",
+   "for": "Computer science researchers",
+   "status": "Research",
+   "edu": false,
+   "chapter": "THE CALM",
+   "badge": null,
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "Microsoft Security Blog",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/"
+    }
+   ]
+  },
+  {
+   "id": "secure-boot-2023-cert",
+   "title": "Future Windows 11 versions won't install without the 2023 Secure Boot certificate",
+   "summary": "Microsoft says installation media for future major Windows releases will block installation on devices whose firmware lacks the Windows UEFI CA 2023 certificate; testers spotted the new Setup error this week. PCs without it still boot and get monthly updates. School lab fleets are our example.",
+   "for": "School IT",
+   "status": "Future Windows releases",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": null,
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "Windows Latest",
+     "url": "https://www.windowslatest.com/2026/12/17/microsoft-confirms-itll-block-future-windows-11-versions-on-fully-supported-pcs-missing-one-secure-boot-certificate-and-how-to-check-yours/"
+    },
+    {
+     "outlet": "Microsoft Support",
+     "url": "https://support.microsoft.com/en-us/servicing/os/secure-boot/2026/10/kb5132953-windows-production-ca-2011-expiration-bootloader-updates"
+    }
+   ]
+  },
+  {
+   "id": "azure-sql-data-sync",
+   "title": "Azure SQL Data Sync retires on 30 September 2027",
+   "summary": "Data Sync keeps a hub Azure SQL Database in step with member databases, including on-premises SQL Server. There's no single drop-in replacement, so Microsoft's Azure SQL team compares five alternatives by sync direction, effort and cost. University data teams are our example.",
+   "for": "University IT and data teams",
+   "status": "Retires 30 September 2027",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Azure SQL Blog",
+     "url": "https://techcommunity.microsoft.com/blog/azuresqlblog/azure-sql-data-sync-alternatives-and-how-to-choose/4583708"
+    }
+   ]
+  },
+  {
+   "id": "carx-street-beyond-the-limits",
+   "title": "CarX Street's Beyond the Limits update adds Elite Tournaments on Xbox",
+   "summary": "The update brings Elite Tournaments, where points across several races decide the standings and any car class can enter, plus new open-world activities, a tuning system and smarter AI rivals, on Xbox Series X|S.",
+   "for": "Students, after hours",
+   "status": "Out now",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/18/carx-street-beyond-the-limits-arrives-with-elite-tournaments/"
+    }
+   ]
+  },
+  {
+   "id": "fell-and-sell",
+   "title": "Fell & Sell: raid dungeons for loot, then run the shop that sells it",
+   "summary": "A first-person action-roguelike where you run a fantasy shop, decorating it for permanent boosts on your dungeon runs. It's out now on Xbox Series X|S with controller support.",
+   "for": "Students, after hours",
+   "status": "Out now",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/17/fell-sells-console-release/"
+    }
+   ]
+  },
+  {
+   "id": "xbox-nano-making-of",
+   "title": "The tiny XBOX Nano Controller started life on its designer's home 3D printer",
+   "summary": "Xbox Wire's making-of: the 3.5-ounce controller has every input of a regular Xbox pad, and lead designer Ryan Whitaker built the first versions on his home 3D printer, for people who find regular controllers intimidating or unwieldy.",
+   "for": "Students and families, after hours",
+   "status": "Available now",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/18/xbox-nano-controller-making-of/"
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "This is the Microsoft for Education Daily, for Sunday."
+  },
+  {
+   "s": 6.56,
+   "t": "Here's your day in Microsoft updates, in 3 minutes flat."
+  },
+  {
+   "s": 15.0,
+   "t": "Before you log off: on February 1, Microsoft retires text and voice sign-in codes for work and school accounts."
+  },
+  {
+   "s": 22.5,
+   "t": "The University of New Mexico wants everyone on Authenticator or a passkey, now."
+  },
+  {
+   "s": 31.88,
+   "t": "Teaching media literacy?"
+  },
+  {
+   "s": 33.31,
+   "t": "Microsoft's threat analysts say some of the most successful AI propaganda is entertainment."
+  },
+  {
+   "s": 39.38,
+   "t": "One network ran over 50 YouTube channels of AI music videos, with over seven million followers."
+  },
+  {
+   "s": 45.94,
+   "t": "Coding class on GitHub?"
+  },
+  {
+   "s": 47.33,
+   "t": "Its new pull request page lets you rerun a failed check, in preview."
+  },
+  {
+   "s": 52.97,
+   "t": "And Copilot in Word, Excel and PowerPoint reportedly now offers GPT-6.3 Astra."
+  },
+  {
+   "s": 60.0,
+   "t": "For campus IT on GitHub, Copilot in the mobile app now has its own on-off switch."
+  },
+  {
+   "s": 67.5,
+   "t": "GitHub Actions workflows can now act as a GitHub App with no stored key, in preview."
+  },
+  {
+   "s": 75.0,
+   "t": "Foundry's new voice model, GPT-Live-1.2, handles interruptions and can see through a camera."
+  },
+  {
+   "s": 82.5,
+   "t": "Also in Foundry, in preview: three Meta Muse models, from a frontier model to a small, efficient one."
+  },
+  {
+   "s": 90.0,
+   "t": "Something calmer. Starting in the second half of 2027, PC drivers must pass Microsoft's tests."
+  },
+  {
+   "s": 97.5,
+   "t": "And for computer science researchers, Microsoft explains how its research scanner, Project Hyenas, found a Linux bug."
+  },
+  {
+   "s": 105.0,
+   "t": "The fine print?"
+  },
+  {
+   "s": 106.02,
+   "t": "Future Windows 11 versions won't install without the 2023 Secure Boot certificate."
+  },
+  {
+   "s": 112.5,
+   "t": "And for university data teams, Azure SQL Data Sync retires on September 30, 2027."
+  },
+  {
+   "s": 121.88,
+   "t": "After hours, CarX Street's Beyond the Limits update adds Elite Tournaments, on Xbox Series X|S."
+  },
+  {
+   "s": 129.38,
+   "t": "In Fell & Sell, you raid dungeons for loot, then run the shop that sells it."
+  },
+  {
+   "s": 135.94,
+   "t": "And the tiny Xbox Nano controller starte d life on its designer's home 3D printer."
+  },
+  {
+   "s": 142.97,
+   "t": "So, before you log off: set up a passkey or Authenticator. Then enjoy the break."
+  },
+  {
+   "s": 150.0,
+   "t": "Day after day, the updates keep stacking up."
+  },
+  {
+   "s": 153.75,
+   "t": "Some of it's shipped. The rest is on its way."
+  },
+  {
+   "s": 157.5,
+   "t": "One day, all of this. Tomorrow, probably more."
+  },
+  {
+   "s": 165.0,
+   "t": "This has been the Microsoft for Education Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "See you tomorrow."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-20/Microsoft-for-Education-Daily_2026-12-20.mp4",
+  "mb": 55.2,
+  "bytes": 55184381,
+  "seconds": 180.01
+ },
+ "links": {}
+}
