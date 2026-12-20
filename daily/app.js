@@ -940,6 +940,9 @@
   function prHero(P) {
     const t = P.totals, mil = P.lists.find(l => l.id === 'millennium'), A = P.ai;
     const aiMil = mil && mil.problems ? mil.problems.filter(p => p.status === 'claimed' && p.ai) : [];
+    const aiNames = aiMil.map(p => p.name.replace(/^The /, 'the '));
+    const aiSaid = aiNames.length > 2 ? `${aiNames.slice(0, -1).join(', ')} and ${aiNames[aiNames.length - 1]}` : aiNames.join(' and ');
+    const isAre = n => `${n} ${n === 1 ? 'is' : 'are'}`;
     const cur = A && A.months.length ? A.months[A.months.length - 1] : null;
     return [
       h('div', { class: 'pr-tile total' },
@@ -949,7 +952,7 @@
         h('ul', { class: 'pr-legend' }, PR_ORDER.filter(s => t[s]).map(s => h('li', null, h('span', { class: `dot ${s}`, 'aria-hidden': 'true' }), `${prNum(t[s])} ${PR_SHORT[s]}`)))),
       mil ? h('a', { class: 'pr-tile mil', href: '#/solved/millennium' },
         h('span', { class: 'big', text: `${aiMil.length} of ${mil.count}` }),
-        h('p', { text: `Millennium Prize Problems have AI-made proofs being checked${aiMil.length ? `: ${aiMil.map(p => p.name.replace(/^The /, 'the ')).join(' and ')}` : ''}. ${mil.tally.solved} is solved, and ${mil.tally.open} are open.` })) : null,
+        h('p', { text: `Millennium Prize Problems have AI-made proofs being checked${aiMil.length ? `: ${aiSaid}` : ''}. ${isAre(mil.tally.solved)} solved, and ${isAre(mil.tally.open)} open.` })) : null,
       A ? h('a', { class: 'pr-tile ai', href: '#/solved/ai' },
         h('span', { class: 'big', text: prNum(A.count) }),
         h('p', { text: `mathematical discoveries made with AI since July 2026, as Wikipedia lists them${cur ? `, ${cur.count} of them so far in ${LONG_MONTHS[Number(cur.month.slice(5, 7)) - 1]}` : ''}.` })) : null];
