@@ -823,8 +823,9 @@
       h('p', { class: 'src' }, `${SRC_NAME[b.src]} \u00b7 `, outLink(b.url, 'About it \u2197')));
   }
   function benchCol(b) {
-    // a header may break between the words run together in a benchmark's name ("Frontier|Math 1-3", "Simple|QA")
-    return { id: b.id, label: b.short.replace(/^(Frontier|Simple)(?=[A-Z])/, '$1\u200b'), title: b.name, val: m => (m.scores[b.id] || {}).v, b };
+    // a header may break between the words run together in a benchmark's name ("Frontier|Math 1-3", "Simple|QA"); an index score
+    // from an earlier version of Artificial Analysis's index ("old") is shown but never sorted or ranked against today's
+    return { id: b.id, label: b.short.replace(/^(Frontier|Simple)(?=[A-Z])/, '$1\u200b'), title: b.name, val: m => { const s = m.scores[b.id]; return s && !s.old ? s.v : null; }, b };
   }
   function renderBenchmarks() {
     const sec = $('benchmarks'), B = state.bench;
@@ -879,10 +880,12 @@
       if (c.id === 'price') return h('td', { class: cls, title: `US dollars per million input / output tokens (Artificial Analysis${m.aa_seen && m.price ? `, as it last listed them on ${dayMonthYear(m.aa_seen)}` : ''})` }, h('span', { class: 'num', text: bprice(m.price) }));
       const s = m.scores[c.id], b = c.b;
       if (!s) return h('td', { class: cls, title: `Not yet scored by ${SRC_NAME[b.src]}` }, h('span', { class: 'num', text: '\u2014' }));
-      const tip = [`${m.name}: ${bfmt(b, s.v)} on ${b.name}`, s.set ? `at ${EFFORT[s.set] || s.set} reasoning effort` : '',
+      const tip = [`${m.name}: ${bfmt(b, s.v)} on ${b.name}${s.old ? ` v${s.ver}` : ''}`, s.set ? `at ${EFFORT[s.set] || s.set} reasoning effort` : '',
         s.kept ? `${SRC_NAME[b.src]}, as of ${dayMonthYear(s.kept)}: the last score it listed for this model` : SRC_NAME[b.src],
+        s.old ? `The index is now ${b.version ? `v${b.version}` : 'on a newer version'}, which rescored every model, so this score isn\u2019t ranked against the others` : '',
         s.ci ? `90% interval ${s.ci[0].toFixed(1)}\u2013${s.ci[1].toFixed(1)}` : ''].filter(Boolean).join(' \u00b7 ');
-      return h('td', { class: cls, title: tip }, h('span', { class: 'num', text: bfmt(b, s.v) }), s.kept ? h('span', { class: 'sub', text: `as of ${short(s.kept)}` }) : null);
+      return h('td', { class: cls, title: tip }, h('span', { class: 'num', text: bfmt(b, s.v) }),
+        s.kept ? h('span', { class: 'sub', text: s.old ? `v${s.ver} \u00b7 ${short(s.kept)}` : `as of ${short(s.kept)}` }) : null);
     };
     const rows = models.map(m => h('tr', { id: `bm-${m.id}` },
       h('th', { class: 'm', scope: 'row' },
@@ -901,6 +904,13 @@
       outLink(B.sources.aa.url, 'Artificial Analysis'), ' runs its evaluations the same way on every model, and ',
       outLink(B.sources.epoch.url, 'Epoch AI'), ' runs or compiles the rest (its data is shared under CC BY 4.0); a dash means that source hasn\u2019t scored the model yet. ',
       'A date under a score means its source has stopped publishing it (Artificial Analysis takes models off its leaderboard once they\u2019re deprecated), so the board keeps the last score it published. ',
+      ...(() => {
+        const ii = B.benchmarks.find(b => b.id === 'aa-index');
+        return ii && ii.version && B.models.some(m => (m.scores['aa-index'] || {}).old)
+          ? [`A greyed AA Index with a version under it is from an earlier version of the index: Artificial Analysis rescored every model when it moved to v${ii.version}${ii.version_since ? ` on ${dayMonthYear(ii.version_since)}` : ''}, so it isn\u2019t ranked against today\u2019s scores. `]
+          : [];
+      })(),
+      'Every day the scores are also checked against the figures each model\u2019s own card reports for these benchmarks. ',
       'Parameters are the lab\u2019s own figure where it gives one (\u201clab\u201d); otherwise they come from the ', outLink(B.sources.la.url, 'LifeArchitect.ai Models Table'),
       ' (\u201cLA\u201d), marked \u201cest.\u201d where they\u2019re its estimate: most labs don\u2019t disclose their models\u2019 size. Prices are from Artificial Analysis. ',
       'The state of the art is the best score any model has posted, on this board or not; for Epoch AI\u2019s long-running benchmarks its line shows the climb since early 2024. ',
