@@ -955,7 +955,7 @@
         h('p', { text: `Millennium Prize Problems have AI-made proofs being checked${aiMil.length ? `: ${aiSaid}` : ''}. ${isAre(mil.tally.solved)} solved, and ${isAre(mil.tally.open)} open.` })) : null,
       A ? h('a', { class: 'pr-tile ai', href: '#/solved/ai' },
         h('span', { class: 'big', text: prNum(A.count) }),
-        h('p', { text: `mathematical discoveries made with AI since July 2026, as Wikipedia lists them${cur ? `, ${cur.count} of them so far in ${LONG_MONTHS[Number(cur.month.slice(5, 7)) - 1]}` : ''}.` })) : null];
+        h('p', { text: `mathematical discoveries made with AI since July 2026, ${A.added ? `on Wikipedia\u2019s list and the famous lists below` : 'as Wikipedia lists them'}${cur ? `, ${cur.count} of them so far in ${LONG_MONTHS[Number(cur.month.slice(5, 7)) - 1]}` : ''}.` })) : null];
   }
   function prLight(L) {
     if (!L) return [];
@@ -1028,15 +1028,16 @@
   // AI's discoveries, month by month: each month's bar is a button that shows that month's discoveries (#/solved/ai/<yyyy-mm>);
   // with no month picked, the list shows the latest ten
   function prDisc(e) {
-    return h('li', null,
+    return h('li', { class: e.added ? 'added' : null },
       h('span', { class: 'd mono', text: e.date.length === 10 ? short(e.date) : ymLabel(e.date) }),
       h('div', null,
         h('b', { text: e.topic }),
         h('span', { class: 'meta', text: [e.field, e.who, e.model].filter(Boolean).join(' \u00b7 ') }),
         h('span', { class: 'tags' },
-          h('span', { class: `rv ${e.class}`, text: PR_REVIEW[e.class] || e.class }),
+          h('span', { class: `rv ${e.class}`, text: e.added && e.status ? PR_LABEL[e.status] : PR_REVIEW[e.class] || e.class }),
           e.lean ? h('span', { class: 'lean', title: 'Comes with a computer-checked proof in Lean', text: 'Lean' }) : null,
           e.new ? h('span', { class: 'new', text: 'New' }) : null,
+          e.added ? h('a', { class: 'add', href: `#/solved/${e.list}`, title: 'Not a dated entry on Wikipedia\u2019s list yet: the Daily adds it from the famous lists above, where its status is checked against the claimant\u2019s own page and the list\u2019s keeper', text: 'Added by the Daily' }) : null,
           e.url ? outLink(e.url, `${prHost(e.url)} \u2197`) : null)));
   }
   function prAi(A) {
@@ -1049,8 +1050,9 @@
     const head = h('div', { class: 'pr-disc-head', 'aria-live': 'polite' });
     const list = h('ol', { class: 'pr-disc', id: 'solvedAiList' });
     A.months.forEach(m => {
+      const said = `${longYm(m.month)}: ${n(m.count)}${m.added ? `, ${m.added} of them added by the Daily` : ''}`;
       const b = h('button', { type: 'button', class: 'col', 'aria-pressed': 'false', 'aria-controls': 'solvedAiList', disabled: !full,
-        'aria-label': `${longYm(m.month)}: ${n(m.count)}`, title: `${longYm(m.month)}: ${n(m.count)}. Click to list them`,
+        'aria-label': said, title: `${said}. Click to list them`,
         onclick: () => show(state.prMonth === m.month ? null : m.month, true) },
         h('span', { class: 'v mono', text: String(m.count) }),
         h('span', { class: 'b', style: `height:${Math.max(3, Math.round(m.count / max * 100))}%` }),
@@ -1078,9 +1080,9 @@
     state.prShow = show;
     show(state.prMonth);
     return [bars, h('div', { class: 'pr-disc-wrap' }, head, list), h('p', { class: 'src' },
-      `${prNum(A.count)} dated entries since July 2026, ${prNum(A.checked)} of them checked by other mathematicians, plus ${prNum(A.before)} from 2021 to mid-2026, on `,
+      `${prNum(A.count - (A.added || 0))} dated entries since July 2026, ${prNum(A.checked)} of them checked by other mathematicians, plus ${prNum(A.before)} from 2021 to mid-2026, on `,
       outLink(A.url, `Wikipedia's ${A.page || 'list of mathematical discoveries made with AI'} \u2197`),
-      ', which its editors keep. Most are claims that haven\u2019t yet been peer reviewed. Pick a month to list its discoveries; otherwise the latest ten are shown. Pulled every day.')];
+      `, which its editors keep${A.added ? `; and ${prNum(A.added)} the Daily adds from the famous lists above (marked \u201cAdded by the Daily\u201d), AI-made claims that the list doesn\u2019t have as dated entries yet, until it does` : ''}. Most are claims that haven\u2019t yet been peer reviewed. Pick a month to list its discoveries; otherwise the latest ten are shown. Pulled every day.`)];
   }
   function prCats(C) {
     const head = h('thead', null, h('tr', null, ['Field', 'Open problems it lists', 'Solved, as it lists them', 'The latest solved'].map(t => h('th', { scope: 'col', text: t }))));
