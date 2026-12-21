@@ -1,0 +1,419 @@
+{
+ "show": "Microsoft for Education Daily",
+ "name": "Microsoft for Education Daily",
+ "date": "2026-12-21",
+ "ep": 56,
+ "hook": "SAVE YOUR WORK.",
+ "day": "Monday 21 December 2026",
+ "note": "FOR EDUCATION · MONDAY 21 DECEMBER 2026",
+ "tldr": "Learning Zone retires on 15 January, so teachers should export their lessons now; plus Power Pages in Git, a GitHub scam warning and Office 2016's lost video button.",
+ "chapters": [
+  "SAVE YOUR WORK",
+  "THE CLASSROOM",
+  "CAMPUS IT",
+  "THE CALM",
+  "THE FINE PRINT",
+  "AFTER HOURS"
+ ],
+ "window": "Window: the week's best from the 72 hours to 14:00 AEDT, Mon 21 Dec 2026 (Friday 18 to Sunday 20 Dec in the US).",
+ "notes": [
+  "A US-weekend 'week's best' edition. Microsoft's Learning Zone retirement page (16-17 Dec) was reported by Neowin and Windows Forum on 20 Dec. This week: GitHub's usage-metrics change and PBA Pro Bowling 2027 (17 Dec); .NET 11's processor baseline was documented in November and reported by Neowin on 19 Dec.",
+  "Status: interactive lessons in Teach in Copilot are coming, with no date beyond 'the coming months'; Insert Online Video retires in Word and PowerPoint 2016 from 18 Dec to late December; the fake GitHub fixes are reported by BleepingComputer. Student portals, lab PCs, coding students and data teams are our examples.",
+  "Screenshots are the publishers' public pages as captured on 21 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "SAVE YOUR WORK. 💾\n\nThe week's best at Microsoft for education:\n- Learning Zone retires: export lessons by 15 Jan\n- Interactive lessons coming to Teach in Copilot\n- Word & PowerPoint 2016 lose Insert Online Video\n- GitHub Copilot retires Kimi K3 and MAI-Code-1.1-Flash",
+  "alt": "A 3-minute motion-graphics showreel of the week's best Microsoft updates for education (21 Dec 2026): Microsoft Learning Zone's retirement and how teachers export lessons and learner results by 15 January, interactive lessons coming to Teach in Copilot, Power Pages Git integration, .NET 11's processor baseline, fake fixes on GitHub bug reports, Copilot app versions in GitHub's usage metrics, December's on-premises data gateway, custom CodeQL queries, the end of Insert Online Video in Word and PowerPoint 2016, GitHub Copilot's retired models, PBA Pro Bowling 2027 and new Xbox games this week, with captions, sources and article screenshots."
+ },
+ "ticker": [
+  "LEARNING ZONE: CREATE, ASSIGN, TEACH AND EXPORT LESSONS UNTIL 15 JANUARY 2027; FROM 16 JANUARY IT'S NO LONGER AVAILABLE",
+  "LEARNING ZONE LEFT THE MICROSOFT STORE ON 16 DECEMBER; THE WINDOWS APP AND THE WEB VERSION KEEP WORKING UNTIL 15 JANUARY",
+  "LEARNING ZONE: KAHOOT! QUIZZES CAN STILL BE CREATED UNTIL 15 JANUARY",
+  "LEARNING ZONE: EXPORTED PDFS SHOW THE ANSWERS, SO KEEP THEM AS TEACHER COPIES",
+  "LEARNING ZONE: AFTER RETIREMENT, IT ADMINS CAN ASK MICROSOFT EDUCATION SUPPORT FOR ACCESS TO EXISTING LESSONS",
+  "LEARNING ZONE: FROM 16 JANUARY, LESSON LINKS AND JOIN CODES SHOW 'THIS LESSON IS NO LONGER AVAILABLE'",
+  "ETIH: MICROSOFT LETS SCHOOLS LOCK STUDENTS' COPILOT CHAT TO STUDY AND LEARN",
+  "POWER PAGES GIT INTEGRATION WORKS WITH AZURE DEVOPS FOR NOW; GITHUB SUPPORT IS PLANNED",
+  ".NET 11'S ARM64 HARDWARE BASELINE IS UNCHANGED",
+  "FAKE GITHUB FIXES: A RESEARCHER COUNTED 50 MALICIOUS COMMENTS FROM 36 ACCOUNTS ACROSS 45 REPOSITORIES, BLEEPINGCOMPUTER REPORTS",
+  "GITHUB CORRECTED VS CODE AGENT COUNTS IN COPILOT USAGE METRICS",
+  "POWER PLATFORM: MICROSOFT'S DATAVERSE TEAM ON CURATING AND CLEANING DATA BEFORE BUILDING AGENTS",
+  "ON-PREMISES DATA GATEWAY 3000.346 COMES IN STANDARD AND PERSONAL MODE",
+  "CODEQL CODE SCANNING RUNS IN DEFAULT SETUP, ADVANCED SETUP OR AN EXTERNAL CI SYSTEM",
+  "OFFICE 2016 REACHED END OF SUPPORT ON 14 OCTOBER 2025; WORD AND POWERPOINT FOR THE WEB STILL INSERT ONLINE VIDEOS",
+  "GITHUB COPILOT: BUSINESS AND ENTERPRISE ADMINS MAY NEED TO TURN ON KIMI K3.1 PRO OR MAI CODE 2 FLASH",
+  "SATYA NADELLA URGES EARLY, LOW-COST ACCESS TO ADVANCED AI FOR CYBER DEFENDERS, BLOOMBERG REPORTS",
+  "PBA PRO BOWLING 2027: SIX NEW PROS AND THREE NEW VENUES, INCLUDING AMF THUNDERBOWL LANES",
+  "CAST N CHILL, A LAID-BACK FISHING GAME, ARRIVES ON XBOX ON 21 DECEMBER"
+ ],
+ "sources": [
+  "Microsoft Support",
+  "Neowin",
+  "Windows Forum",
+  "Microsoft Power Platform Blog",
+  "Microsoft Learn",
+  "Born City",
+  "BleepingComputer",
+  "SC Media",
+  "GitHub Changelog",
+  "Microsoft Fabric Blog",
+  "GitHub Blog",
+  "Microsoft 365 Message Center",
+  "Xbox Wire",
+  "EdTech Innovation Hub",
+  "Bloomberg"
+ ],
+ "scanned": 2536,
+ "stories": [
+  {
+   "id": "learning-zone-retire",
+   "title": "Microsoft Learning Zone is retiring: export your lessons and reports by 15 January 2027",
+   "summary": "Teachers can keep using Learning Zone and export until 15 January 2027. Export all saves a ZIP with a PDF of each lesson you own (answers included) and an Excel workbook of learner results; copy shared or library lessons into My lessons first. Grades already synced to Teams or an LMS are kept.",
+   "for": "Teachers and school IT",
+   "status": "Available until 15 January 2027",
+   "edu": true,
+   "chapter": "SAVE YOUR WORK",
+   "badge": null,
+   "date": "2026-12-20",
+   "sources": [
+    {
+     "outlet": "Microsoft Support",
+     "url": "https://support.microsoft.com/en-us/education/learning-zone/microsoft-learning-zone-retirement"
+    },
+    {
+     "outlet": "Neowin",
+     "url": "https://www.neowin.net/news/microsoft-killing-a-free-m365-windows-11-education-app-after-just-one-year/"
+    }
+   ]
+  },
+  {
+   "id": "teach-interactive-lessons",
+   "title": "Interactive lessons are coming to Teach in Copilot",
+   "summary": "Microsoft says interactive lessons will become available as part of Microsoft 365 in Teach in Copilot in the coming months, as Learning Zone retires. There's no date yet.",
+   "for": "Teachers",
+   "status": "Coming, no date yet",
+   "edu": true,
+   "chapter": "THE CLASSROOM",
+   "badge": null,
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "Microsoft Support",
+     "url": "https://support.microsoft.com/en-us/education/copilot/teach-in-the-microsoft-365-copilot-app"
+    },
+    {
+     "outlet": "Microsoft Support",
+     "url": "https://support.microsoft.com/en-us/education/learning-zone/microsoft-learning-zone-retirement"
+    }
+   ]
+  },
+  {
+   "id": "power-pages-git",
+   "title": "Power Pages sites can now sync with Azure DevOps Git",
+   "summary": "Connect a Power Pages site in a development environment to an Azure DevOps Git repository, then commit changes, pull teammates' work and review every site change in a pull request. GitHub support is planned. Student portals are our example.",
+   "for": "Campus developers",
+   "status": "Generally available",
+   "edu": false,
+   "chapter": "CAMPUS IT",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Microsoft Power Platform Blog",
+     "url": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/power-platform-git-integration-support-for-power-pages/"
+    }
+   ]
+  },
+  {
+   "id": "dotnet11-hardware",
+   "title": ".NET 11 needs x86-64-v2 processors, so very old PCs can't run it",
+   "summary": ".NET 11 moves its x86/x64 baseline to x86-64-v2, which Windows 11 already requires; chips without it left Intel and AMD support around 2013, Microsoft says. It was documented in November and reported by Neowin this week. Old lab PCs are our example.",
+   "for": "Campus developers and school IT",
+   "status": "In effect with .NET 11",
+   "edu": false,
+   "chapter": "CAMPUS IT",
+   "badge": null,
+   "date": "2026-12-19",
+   "sources": [
+    {
+     "outlet": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/dotnet/core/compatibility/jit/11/minimum-hardware-requirements"
+    },
+    {
+     "outlet": "Born City",
+     "url": "https://borncity.com/news/net-11-microsoft-hebt-cpu-mindestanforderung-auf-x86-64-v2-an/"
+    }
+   ]
+  },
+  {
+   "id": "github-fake-fixes",
+   "title": "Fake fixes on GitHub bug reports reportedly install malware",
+   "summary": "BleepingComputer reports that replies to GitHub bug reports, including on OpenAI's Codex and Anthropic's Claude Code, offer tailored fake fixes that tell people to paste a PowerShell command that installs malware; a researcher counted 50 such comments from 36 accounts. Don't run strangers' commands.",
+   "for": "Coding students and school IT",
+   "status": "Reported by BleepingComputer",
+   "edu": false,
+   "chapter": "CAMPUS IT",
+   "badge": "REPORTED",
+   "date": "2026-12-19",
+   "sources": [
+    {
+     "outlet": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+    },
+    {
+     "outlet": "SC Media",
+     "url": "https://www.scworld.com/brief/github-bug-reports-targeted-by-malware-campaign-using-fake-fixes"
+    }
+   ]
+  },
+  {
+   "id": "github-metrics-versions",
+   "title": "GitHub's Copilot usage reports now show each person's app version",
+   "summary": "Per-user Copilot usage metrics reports now include the latest Copilot app version seen for each user, so admins can track rollouts and find people on older versions. The Copilot usage metrics policy must be on.",
+   "for": "Campus IT",
+   "status": "Generally available",
+   "edu": false,
+   "chapter": "CAMPUS IT",
+   "badge": "THIS WEEK",
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "GitHub Changelog",
+     "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/"
+    }
+   ]
+  },
+  {
+   "id": "data-gateway-dec",
+   "title": "December's on-premises data gateway is out, in step with Power BI Desktop",
+   "summary": "Version 3000.346 of the on-premises data gateway brings security, reliability and diagnostics improvements, and refreshes now use the same query logic as December's Power BI Desktop. University data teams are our example.",
+   "for": "University data teams",
+   "status": "Released 18 December",
+   "edu": false,
+   "chapter": "THE CALM",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Microsoft Fabric Blog",
+     "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/On-premises-data-gateway-December-2026-release/ba-p/5468677"
+    }
+   ]
+  },
+  {
+   "id": "codeql-custom-queries",
+   "title": "GitHub's guide to adding your own CodeQL checks to code scanning",
+   "summary": "A GitHub walkthrough of code scanning's advanced setup and custom CodeQL queries, to catch bug classes specific to your code; code scanning with CodeQL is free for open-source repositories. Secure-coding classes are our example.",
+   "for": "Coding teachers and campus developers",
+   "status": "How-to",
+   "edu": false,
+   "chapter": "THE CALM",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "GitHub Blog",
+     "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/"
+    }
+   ]
+  },
+  {
+   "id": "office2016-online-video",
+   "title": "Word and PowerPoint 2016 are losing Insert Online Video",
+   "summary": "From 18 December to late December, the legacy Insert Online Video dialog retires in Word 2016 and PowerPoint 2016, so no YouTube search or embed codes there. Microsoft 365 Apps aren't affected, and local video files still work.",
+   "for": "Teachers on Office 2016",
+   "status": "Retiring from 18 December 2026",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": null,
+   "date": "2026-12-19",
+   "sources": [
+    {
+     "outlet": "Neowin",
+     "url": "https://www.neowin.net/news/microsoft-retires-legacy-feature-in-office-2016-forcing-users-to-consider-an-upgrade/"
+    },
+    {
+     "outlet": "Message Center MC1598968 (mirror)",
+     "url": "https://message.cengizyilmaz.net/message/mc1598968-microsoft-office-2016-retirement-of-insert-online-video-in-word-and-powerpoint"
+    }
+   ]
+  },
+  {
+   "id": "copilot-models-retired",
+   "title": "GitHub Copilot retires Kimi K3 and MAI-Code-1.1-Flash",
+   "summary": "Both models are gone from all Copilot experiences as of 18 December; GitHub suggests Kimi K3.1 Pro and MAI Code 2 Flash instead. Copilot Business and Enterprise admins may need to enable the alternatives.",
+   "for": "Coding students and campus IT",
+   "status": "Retired 18 December 2026",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "GitHub Changelog",
+     "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/"
+    }
+   ]
+  },
+  {
+   "id": "pba-pro-bowling-2027",
+   "title": "PBA Pro Bowling 2027 is out on Xbox and Windows",
+   "summary": "Online tournaments, leagues and ranked play, over 350 bowling balls (55 new), six new pros and three new venues, including Scallywag Strikes, a pirate ship-themed alley. Out now on Xbox Series X|S and Windows.",
+   "for": "Students, after hours",
+   "status": "Out 17 December",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": "THIS WEEK",
+   "date": "2026-12-17",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/17/pba-pro-bowling-2027-is-here/"
+    }
+   ]
+  },
+  {
+   "id": "xbox-this-week",
+   "title": "New on Xbox this week: Gold Mining Simulator and Merge Match March",
+   "summary": "Gold Mining Simulator – Definitive Edition arrives on 22 December with Xbox Play Anywhere, and Merge Match March, a puzzle-and-battle RPG, on 23 December. Release dates can change.",
+   "for": "Students, after hours",
+   "status": "Out 22-23 December",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25/"
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "Welcome to the Microsoft for Education Daily, Monday edition."
+  },
+  {
+   "s": 6.56,
+   "t": "Here's what shipped at Microsoft in the last 24 hours."
+  },
+  {
+   "s": 15.0,
+   "t": "Save your work: Microsoft Learning Zone is retiring, and teachers can export their lessons until January 15."
+  },
+  {
+   "s": 22.5,
+   "t": "Open Lessons, choose Export all, and you get one ZIP file."
+  },
+  {
+   "s": 31.88,
+   "t": "Inside, every lesson comes as a PDF, answers included, plus an Excel workbook of learner results."
+  },
+  {
+   "s": 39.38,
+   "t": "Only lessons you own get exported, so copy shared and library lessons into My lessons first."
+  },
+  {
+   "s": 45.94,
+   "t": "Students can finish lessons until then, and grades already synced to Teams or your LMS are kept."
+  },
+  {
+   "s": 52.97,
+   "t": "And interactive lessons will come to Teach in Copilot, in Microsoft 365, in the coming months."
+  },
+  {
+   "s": 60.0,
+   "t": "Building a student portal in Power Pages?"
+  },
+  {
+   "s": 62.59,
+   "t": "It can now sync with Azure DevOps Git, and that's generally available."
+  },
+  {
+   "s": 67.5,
+   "t": "Coding with .NET 11? It needs newer processor instructions, so very old lab PCs can't run it."
+  },
+  {
+   "s": 75.0,
+   "t": "Coding students, watch out."
+  },
+  {
+   "s": 76.72,
+   "t": "Fake fixes on GitHub bug reports are installing malware, BleepingComputer reports."
+  },
+  {
+   "s": 82.5,
+   "t": "And for campus IT, GitHub's Copilot usage reports now show which app version each person last used."
+  },
+  {
+   "s": 90.0,
+   "t": "Something calmer. For university data teams, December's data gateway is out, matching Power BI Desktop."
+  },
+  {
+   "s": 97.5,
+   "t": "Teaching secure coding?"
+  },
+  {
+   "s": 98.82,
+   "t": "GitHub's new guide shows how to add your own CodeQL checks to code scanning."
+  },
+  {
+   "s": 105.0,
+   "t": "The fine print? Word and PowerPoint 2016 are losing Insert Online Video, so no YouTube search there."
+  },
+  {
+   "s": 112.5,
+   "t": "And GitHub Copilot has retired two models, Kimi K3 and MAI-Code-1.1-Flash."
+  },
+  {
+   "s": 121.88,
+   "t": "After hours, PBA Pro Bowling 2027 is out on Xbox and Windows, with online leagues."
+  },
+  {
+   "s": 129.38,
+   "t": "There are over 350 bowling balls, and an alley on a pirate ship."
+  },
+  {
+   "s": 135.94,
+   "t": "Also this week, there's Gold Mining Simulator's Definitive Edition, and a puzzle battler, Merge Match March."
+  },
+  {
+   "s": 142.97,
+   "t": "So, save your work: export your Learning Zone lessons by January 15."
+  },
+  {
+   "s": 147.84,
+   "t": "Then enjoy the break."
+  },
+  {
+   "s": 150.0,
+   "t": "Every day, the changelog gets a little longer."
+  },
+  {
+   "s": 153.75,
+   "t": "On the release board: shipped, and still shipping."
+  },
+  {
+   "s": 157.5,
+   "t": "That was 24 hours at Microsoft. Tomorrow, there's more."
+  },
+  {
+   "s": 165.0,
+   "t": "That's the Microsoft for Education Daily for today."
+  },
+  {
+   "s": 168.75,
+   "t": "Stay curious. See you tomorrow."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-21/Microsoft-for-Education-Daily_2026-12-21.mp4",
+  "mb": 54.8,
+  "bytes": 54773367,
+  "seconds": 180.01
+ },
+ "links": {}
+}

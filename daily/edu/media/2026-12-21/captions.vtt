@@ -1,0 +1,121 @@
+WEBVTT
+
+00:00:01.880 --> 00:00:05.790
+Welcome to the Microsoft for Education Daily, Monday edition.
+
+00:00:06.560 --> 00:00:09.920
+Here's what shipped at Microsoft in the last 24 hours.
+
+00:00:15.000 --> 00:00:18.440
+Save your work: Microsoft Learning Zone is retiring,
+
+00:00:18.440 --> 00:00:22.150
+and teachers can export their lessons until January 15.
+
+00:00:22.500 --> 00:00:26.470
+Open Lessons, choose Export all, and you get one ZIP file.
+
+00:00:31.880 --> 00:00:35.700
+Inside, every lesson comes as a PDF, answers included,
+
+00:00:35.700 --> 00:00:38.750
+plus an Excel workbook of learner results.
+
+00:00:39.380 --> 00:00:41.560
+Only lessons you own get exported,
+
+00:00:41.560 --> 00:00:45.300
+so copy shared and library lessons into My lessons first.
+
+00:00:45.940 --> 00:00:48.350
+Students can finish lessons until then,
+
+00:00:48.350 --> 00:00:51.870
+and grades already synced to Teams or your LMS are kept.
+
+00:00:52.970 --> 00:00:56.760
+And interactive lessons will come to Teach in Copilot,
+
+00:00:56.760 --> 00:00:59.580
+in Microsoft 365, in the coming months.
+
+00:01:00.000 --> 00:01:02.590
+Building a student portal in Power Pages?
+
+00:01:02.590 --> 00:01:07.090
+It can now sync with Azure DevOps Git, and that's generally available.
+
+00:01:07.500 --> 00:01:11.630
+Coding with .NET 11? It needs newer processor instructions,
+
+00:01:11.630 --> 00:01:14.000
+so very old lab PCs can't run it.
+
+00:01:15.000 --> 00:01:16.720
+Coding students, watch out.
+
+00:01:16.720 --> 00:01:21.990
+Fake fixes on GitHub bug reports are installing malware, BleepingComputer reports.
+
+00:01:22.500 --> 00:01:23.670
+And for campus IT,
+
+00:01:23.670 --> 00:01:28.940
+GitHub's Copilot usage reports now show which app version each person last used.
+
+00:01:30.000 --> 00:01:33.090
+Something calmer. For university data teams,
+
+00:01:33.090 --> 00:01:37.240
+December's data gateway is out, matching Power BI Desktop.
+
+00:01:37.500 --> 00:01:38.820
+Teaching secure coding?
+
+00:01:38.820 --> 00:01:43.250
+GitHub's new guide shows how to add your own CodeQL checks to code scanning.
+
+00:01:45.000 --> 00:01:50.330
+The fine print? Word and PowerPoint 2016 are losing Insert Online Video,
+
+00:01:50.330 --> 00:01:52.410
+so no YouTube search there.
+
+00:01:52.500 --> 00:01:59.050
+And GitHub Copilot has retired two models, Kimi K3 and MAI-Code-1.1-Flash.
+
+00:02:01.880 --> 00:02:06.940
+After hours, PBA Pro Bowling 2027 is out on Xbox and Windows,
+
+00:02:06.940 --> 00:02:08.680
+with online leagues.
+
+00:02:09.380 --> 00:02:13.930
+There are over 350 bowling balls, and an alley on a pirate ship.
+
+00:02:15.940 --> 00:02:20.110
+Also this week, there's Gold Mining Simulator's Definitive Edition,
+
+00:02:20.110 --> 00:02:22.660
+and a puzzle battler, Merge Match March.
+
+00:02:22.970 --> 00:02:27.840
+So, save your work: export your Learning Zone lessons by January 15.
+
+00:02:27.840 --> 00:02:29.420
+Then enjoy the break.
+
+00:02:30.000 --> 00:02:32.820
+Every day, the changelog gets a little longer.
+
+00:02:33.750 --> 00:02:36.690
+On the release board: shipped, and still shipping.
+
+00:02:37.500 --> 00:02:41.410
+That was 24 hours at Microsoft. Tomorrow, there's more.
+
+00:02:45.000 --> 00:02:47.950
+That's the Microsoft for Education Daily for today.
+
+00:02:48.750 --> 00:02:51.310
+Stay curious. See you tomorrow.
