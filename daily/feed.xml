@@ -6,6 +6,22 @@
   <description>The last 24 hours in superintelligence in three minutes, every day, with every story mapped to the forecasts in The Hitchhiker's Guide to the Singularity.</description>
   <language>en-au</language>
   <item>
+   <title>EP.079 · OFF SCRIPT.</title>
+   <link>https://peterxing.com/#/ep/2026-12-22</link>
+   <guid isPermaLink="false">singularity-daily-2026-12-22</guid>
+   <pubDate>Tue, 22 Dec 2026 06:00:00 +1100</pubDate>
+   <description>OFF SCRIPT. 💍
+
+The last 24h in superintelligence:
+- OpenAI&#x27;s agents put off work to plan a wedding
+- OpenAI offers firms its unreleased GPT-Ada
+- Anthropic launches Claude Opus 5.6, with limits
+- Kaiser nurses strike over AI
+
+Would you pull the plug?</description>
+   <enclosure url="https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-22/Singularity-Daily_2026-12-22.mp4" length="72054460" type="video/mp4"/>
+  </item>
+  <item>
    <title>EP.078 · YOUR MOVE.</title>
    <link>https://peterxing.com/#/ep/2026-12-21</link>
    <guid isPermaLink="false">singularity-daily-2026-12-21</guid>
@@ -936,22 +952,6 @@ The last 24h in AI:
 
 Feel the SI.</description>
    <enclosure url="https://github.com/peterxing/singularity-daily/releases/download/ep-2026-10-23/Singularity-Daily_2026-10-23.mp4" length="69244902" type="video/mp4"/>
-  </item>
-  <item>
-   <title>EP.017 · AI LEFT THE CHAT.</title>
-   <link>https://peterxing.com/#/ep/2026-10-21</link>
-   <guid isPermaLink="false">singularity-daily-2026-10-21</guid>
-   <pubDate>Wed, 21 Oct 2026 06:00:00 +1100</pubDate>
-   <description>AI LEFT THE CHAT 🚪
-
-The last 24h in AI:
-- Claude designs proteins vs scorpion venom; labs confirm 17
-- SpaceX&#x27;s AI business grows 9x to $7.6B
-- Spotify drops 50M+ AI slop songs from recs
-- Humanoid robots to pilot at a Kansas tractor plant
-
-Feel the SI.</description>
-   <enclosure url="https://github.com/peterxing/singularity-daily/releases/download/ep-2026-10-21/Singularity-Daily_2026-10-21.mp4" length="69885155" type="video/mp4"/>
   </item>
  </channel>
 </rss>
