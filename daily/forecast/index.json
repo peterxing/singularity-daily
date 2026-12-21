@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T03:09:28+00:00",
+ "updated": "2026-12-21T23:59:38+00:00",
  "base": "https://peterxing.com/daily/forecast/",
  "image_base": "https://peterxing.github.io/singularity-daily/daily/forecast/",
  "items": {
@@ -193,10 +193,10 @@
    "window": "Jun–Dec 2027",
    "odds": "50%",
    "domain": "Governance",
-   "state": "live",
-   "verdict": null,
+   "state": "due",
+   "verdict": "right",
    "past": false,
-   "v": "6089d6d4f5",
+   "v": "0c6dfff18f",
    "url": "https://peterxing.com/daily/forecast/2027-4"
   },
   "2027-5": {
