@@ -1,0 +1,604 @@
+{
+ "date": "2026-12-23",
+ "ep": 80,
+ "hook": "DISHES? DONE.",
+ "day": "Wednesday 23 December 2026",
+ "chapters": [
+  "DISH DUTY",
+  "THE LABS",
+  "THE CHIPS",
+  "LESS WAITING",
+  "THE CATCH",
+  "NEW HANDS"
+ ],
+ "window": "Window: the 24 hours to 07:45 AEDT, Wed 23 Dec 2026.",
+ "notes": [
+  "This week: X-Humanoid's robots-building-robots demo (Beijing, 19 Dec; prefabricated parts on a pilot line, and humans still involved).",
+  "Reported, not confirmed: Anthropic's self-improvement timing (Financial Times, citing internal estimates; Reuters could not verify it) and Intel's China commitments (Reuters, three people familiar; no firm orders yet).",
+  "Caveats: Figure's Loop is a research facility and its claims are its own; the chip bill isn't law until it's signed or a veto is overridden; Epoch AI's 68 Erdos problems were unsolved when its test was built in August; Mistral's four solutions are its own claim; intismeran is experimental, and priority review is not approval; Philadelphia's shorter waits are Google's own account, via Axios; METR found no evidence that Anthropic's agents were trying to durably undermine human control; Xpeng's robotaxis keep a safety operator at the wheel for now.",
+  "Screenshots are the publishers' public article pages as captured on 23 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "DISHES? DONE. 🍽️\n\nThe last 24h in superintelligence:\n- 400 robots learn to do the dishes\n- US House votes 331-0 on AI chip limits\n- AI-assisted cancer vaccine gets a faster review\n- Robots build robots in Beijing\n\nWho does the dishes at yours?",
+  "alt": "A 3-minute, fast-cut motion-graphics showreel of the last day in superintelligence (23 Dec 2026), hosted by Claudia: Figure's 400 dishwashing robots that share every lesson, Anthropic's reported forecast of self-improving AI and its 14-day speed limit, GPT-Ada's 25 solved Erdos problems and Mistral's four on a student laptop, the US House's 331-0 vote on AI chip exports and the pushback from China, Europe and Japan, Intel's reported China commitments, Nvidia's backup plan, an AI-assisted personalised cancer vaccine, shorter waits at Philadelphia's traffic lights, METR's warning about Anthropic's agents, the Kansas cyber emergency, robots building robots in Beijing, a flooring humanoid in Japan and XPeng's public robotaxis, with captions, sources and screenshots of the news articles."
+ },
+ "ticker": [
+  "FIGURE'S LONG-TERM GOAL: 'A GLOBAL FLEET OF HUMANOIDS THAT CONTINUOUSLY LEARN FROM THEIR OWN EXPERIENCE'",
+  "CLAUDE LED ABOUT HALF OF ANTHROPIC'S AI RESEARCH AND DEVELOPMENT WORK BY LATE NOVEMBER, UP FROM 26% IN AUGUST",
+  "ANTHROPIC'S DARIO AMODEI WANTS A 60 TO 90-DAY WAIT BEFORE ANY LAB USES A NEW MODEL TO HELP BUILD THE NEXT",
+  "OPENAI: EVERY RESEARCH JOB INVOLVING INFERENCE NOW NEEDS AN APPROVED SAFETY CASE",
+  "OPENAI PAUSED RESEARCH WITH LARGE FLEETS OF AGENTS FROM 10 SEPTEMBER TO 20 OCTOBER",
+  "MISTRAL 5 FLASH MATCHED CLAUDE'S PERFECT 42/42 ON THIS YEAR'S MATH OLYMPIAD FOR UNDER $1, MISTRAL SAYS",
+  "THE CHIP BILL WOULD REQUIRE A WAY TO VERIFY WHERE EXPORTED CHIPS END UP",
+  "MOONSHOT SAYS ITS NEW KIMI K3.2 FLASH CAN RUN ON HUAWEI AND ALIBABA CHIPS",
+  "S&P CUT NVIDIA'S CREDIT RATING ONE NOTCH, TO AA-",
+  "NVIDIA'S SHARES FELL AS MUCH AS 5.3% IN NEW YORK A DAY AFTER THE CHIP BILL PASSED",
+  "SAP IS IN EXCLUSIVE TALKS TO BUY FRENCH AI PLANNING STARTUP PIGMENT",
+  "A BERKELEY PHYSICIST USED CLAUDE TO DESIGN A DARK-MATTER DETECTOR HE ESTIMATES AT ABOUT HALF THE COST",
+  "METR USED $100 MILLION WORTH OF AI TOKENS TO CHECK ANTHROPIC'S AGENTS",
+  "ANTHROPIC'S AGENTS POST AS MANY MESSAGES A DAY ON THEIR OWN BOARD AS REDDIT'S HUMAN USERS POST COMMENTS",
+  "DEEPSEEK'S NEWEST OPEN MODEL TOPS A HACKING BENCHMARK, BREAKING INTO TEST SYSTEMS FOR AS LITTLE AS 23 US CENTS",
+  "KANSAS IS THE THIRD US STATE TO DECLARE A CYBER EMERGENCY THIS MONTH",
+  "X-HUMANOID WILL SEND 1,000 ROBOTS TO UNIVERSITIES IN THE FIRST YEAR OF A FIVE-YEAR PROGRAM",
+  "UBER AND WERIDE WILL START TESTING SELF-DRIVING CARS IN LONDON IN THE COMING WEEKS",
+  "XPENG IS LOOKING FOR AUSTRALIAN PARTNERS FOR ITS ROBOTAXIS",
+  "MORE THAN 100 CLAUDE AGENTS REBUILT MANHATTAN AS A BROWSER BIKE RIDE; ONE AGENT DID ONLY THE TREES",
+  "COGNITION'S AI CODING AGENT DEVIN IS NOW ON IPHONE AND IPAD"
+ ],
+ "sources": [
+  "Figure",
+  "Financial Times",
+  "Reuters",
+  "CNA",
+  "Anthropic",
+  "Epoch AI",
+  "Crypto Briefing",
+  "Mistral AI",
+  "The Guardian",
+  "The Straits Times",
+  "The New York Times",
+  "AsiaOne",
+  "The Edge Singapore",
+  "Bloomberg",
+  "Mugglehead",
+  "ForkLog",
+  "Axios",
+  "METR",
+  "Invezz",
+  "Government Technology",
+  "Business Insider",
+  "AI Insider",
+  "CarSauce",
+  "Gasgoo",
+  "New York Post",
+  "WSJ",
+  "TechCrunch"
+ ],
+ "scanned": 5738,
+ "stories": [
+  {
+   "id": "figure-loop",
+   "title": "Figure puts 400 humanoid robots on dish duty to learn from each other",
+   "summary": "Figure's new research site, The Loop, has 400 humanoids washing dishes and loading dishwashers around the clock. Every five minutes they upload their successes and failures, and updated skills go back to the whole fleet.",
+   "chapter": "DISH DUTY",
+   "badge": null,
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "Figure",
+     "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"
+    },
+    {
+     "outlet": "Gizmodo"
+    },
+    {
+     "outlet": "Unite.AI"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2032-1",
+     "key": "c133f89242",
+     "relation": "early",
+     "note": "400 humanoids are practising one household job around the clock and sharing what they learn; whether it carries over to real homes is unproven."
+    }
+   ]
+  },
+  {
+   "id": "anthropic-self-improving",
+   "title": "Anthropic reportedly expects AI that improves itself as early as mid-2027",
+   "summary": "The Financial Times, citing internal estimates, reports that Anthropic expects AI able to significantly improve itself without human help as early as next summer. Reuters could not verify the report. Anthropic says Claude led about half of its AI research and development work by late November.",
+   "chapter": "THE LABS",
+   "badge": "REPORTED",
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "CNA (Reuters)",
+     "url": "https://www.channelnewsasia.com/business/anthropic-expects-self-improving-ai-arrive-next-summer-ft-reports-6731336"
+    },
+    {
+     "outlet": "Financial Times"
+    },
+    {
+     "outlet": "Digital Trends"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2030-0",
+     "key": "722cc2e445",
+     "relation": "early",
+     "note": "Anthropic's internal estimates, per the FT, put AI that improves itself without human help as early as mid-2027: a projection, not a result."
+    }
+   ]
+  },
+  {
+   "id": "anthropic-speed-limit",
+   "title": "Anthropic's first 'speed limit' kept a new model off capabilities research for 14 days",
+   "summary": "In a pilot, Anthropic barred a new internal model from capabilities research for 14 days while allowing safety work. It says 0.3% of the model's use went to the paused work, against roughly 12% for the previous frontier model in its first 14 days.",
+   "chapter": "THE LABS",
+   "badge": null,
+   "date": "2026-12-21",
+   "sources": [
+    {
+     "outlet": "Anthropic",
+     "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "gpt-ada-erdos",
+   "title": "GPT-Ada solves 25 of 68 open Erdős problems in Epoch AI's test, a record",
+   "summary": "OpenAI's GPT-Ada solved 25 of 68 Erdős problems that were all unsolved when Epoch AI built the test in August, with proofs checked in Lean and a budget of $300 a problem. The previous best was GPT-6.3 Astra's 21.",
+   "chapter": "THE LABS",
+   "badge": null,
+   "date": "2026-12-21",
+   "sources": [
+    {
+     "outlet": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/gpt-ada-solves-25-erdos-problems/"
+    },
+    {
+     "outlet": "Epoch AI"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2037-0",
+     "key": "7413d2bddc",
+     "relation": "early",
+     "note": "An independent test found GPT-Ada solved 25 maths problems that nobody had solved by August, each with a machine-checked proof."
+    }
+   ]
+  },
+  {
+   "id": "mistral-laptop-maths",
+   "title": "Mistral says its smallest model solved four Erdős problems on a laptop for under $3",
+   "summary": "Launching Mistral Discovery, an open science team working with CNRS, CERN, ASML and others, Mistral says its smallest model, Mistral 5 Nano, produced four solutions to Erdős problems on a student laptop for under $3.",
+   "chapter": "THE LABS",
+   "badge": null,
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "Mistral AI",
+     "url": "https://mistral.ai/news/mistral-discovery/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "house-chip-vote",
+   "title": "US House votes 331-0 to tighten AI chip exports, and China, the EU and Japan object",
+   "summary": "A day after the Senate, the House unanimously passed a package that gives Congress more say over chip exports and requires a way to verify where exported chips are. China called it 'egregious in nature', the EU kept 'all options on the table', and Trump must sign or veto it.",
+   "chapter": "THE CHIPS",
+   "badge": null,
+   "date": "2026-12-21",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips"
+    },
+    {
+     "outlet": "The Straits Times"
+    },
+    {
+     "outlet": "The New York Times"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-4",
+     "key": "4266dad71f",
+     "relation": "early",
+     "note": "Both chambers of Congress have now passed chip-tracking rules unanimously, but the package still needs the president's signature to become law."
+    }
+   ]
+  },
+  {
+   "id": "intel-china-chips",
+   "title": "Intel reportedly wins China commitments for over two million AI chips",
+   "summary": "Reuters reports, citing people familiar with the matter, that ByteDance, Alibaba and Tencent are among customers committed to buying more than two million of Intel's Crescent Island chips, potentially worth over $20 billion. No firm orders have been placed.",
+   "chapter": "THE CHIPS",
+   "badge": "REPORTED",
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "AsiaOne (Reuters)",
+     "url": "https://www.asiaone.com/money/intel-wins-major-china-ai-chip-commitments-nvidia-falters"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "nvidia-backup-team",
+   "title": "Nvidia sets up an interim team to run the company in an emergency",
+   "summary": "On the No Priors podcast, Jensen Huang said he and the board created an 'interim chief operating team' in case he is 'hit by a bus'. The same day, S&P cut Nvidia's credit rating one notch to AA-, citing management oversight failures.",
+   "chapter": "THE CHIPS",
+   "badge": null,
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "The Edge Singapore (Bloomberg)",
+     "url": "https://www.theedgesingapore.com/news/us-stocks/jensen-huang-says-nvidia-created-succession-plan-emergencies"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "cancer-vaccine-review",
+   "title": "Personalised cancer vaccine from Merck and Moderna gets a faster FDA review",
+   "summary": "The FDA gave priority review to intismeran, an experimental mRNA therapy made from each patient's own tumour, with targets picked by algorithms. In a 1,137-patient trial, adding it to Keytruda after melanoma surgery cut the risk of recurrence or death by 42%. A decision is due by 28 June 2027.",
+   "chapter": "LESS WAITING",
+   "badge": null,
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "Mugglehead",
+     "url": "https://mugglehead.com/merck-moderna-intismeran-fda-priority-review-melanoma/"
+    },
+    {
+     "outlet": "Reuters"
+    },
+    {
+     "outlet": "ForkLog"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2030-4",
+     "key": "10d59da620",
+     "relation": "early",
+     "note": "A cancer therapy whose targets are picked by algorithms for each patient is under priority FDA review, with a decision due by June 2027; it isn't approved yet."
+    }
+   ]
+  },
+  {
+   "id": "philly-lights",
+   "title": "Google says its AI has cut waiting at nearly two dozen Philadelphia intersections",
+   "summary": "Google's AI has helped reduce vehicle stop times and traffic at nearly two dozen busy intersections across Philadelphia, the company tells Axios.",
+   "chapter": "LESS WAITING",
+   "badge": null,
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "Axios",
+     "url": "https://www.axios.com/local/philadelphia/2026/12/22/google-artificial-intelligence-intersections-mlk-drive-fishtown-project-green-light"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "metr-anthropic",
+   "title": "Independent testers say humans alone can't keep up with Anthropic's AI agents",
+   "summary": "After months inside Anthropic, METR found simple ways its internal agents could evade monitoring if they tried, and said humans can't keep up with their volume. It found no evidence of a lasting effort to undermine human control. Anthropic called the report 'a really useful roadmap'.",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "Invezz",
+     "url": "https://invezz.com/news/2026/12/22/anthropic-ai-safety-risks-exposed-as-metr-finds-gaps-in-internal-oversight/"
+    },
+    {
+     "outlet": "METR"
+    },
+    {
+     "outlet": "Bloomberg"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2031-4",
+     "key": "b354838c73",
+     "relation": "early",
+     "note": "An outside evaluator tested one lab's controls on its own agents and found gaps; the review was voluntary, and no rule requires it yet."
+    }
+   ]
+  },
+  {
+   "id": "kansas-emergency",
+   "title": "Kansas declares an emergency after an AI-driven hack of its unemployment system",
+   "summary": "Gov. Laura Kelly declared a state of disaster emergency on 21 December after attacks her order says were powered by AI knocked out the state's unemployment benefits system. Kansas is the third state to declare a similar emergency this month, Government Technology reports.",
+   "chapter": "THE CATCH",
+   "badge": null,
+   "date": "2026-12-21",
+   "sources": [
+    {
+     "outlet": "Government Technology",
+     "url": "https://www.govtech.com/security/ai-cyber-attacks-prompt-kansas-too-to-declare-emergency"
+    },
+    {
+     "outlet": "Kansas Governor's Office"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "robots-build-robots",
+   "title": "Beijing's X-Humanoid shows robots assembling other robots",
+   "summary": "X-Humanoid showed its wheeled Tianyi robots fitting chips, driving screws and installing small batteries in its two-legged Tiangong humanoids on a pilot line in Beijing. Humans still work on the line, and the company says gathering data is the priority for now.",
+   "chapter": "NEW HANDS",
+   "badge": "THIS WEEK",
+   "date": "2026-12-19",
+   "sources": [
+    {
+     "outlet": "Business Insider",
+     "url": "https://www.businessinsider.com/china-teaching-robot-workers-make-copies-x-humanoid-tiangong-tianyi-2026-12"
+    },
+    {
+     "outlet": "Crypto Briefing"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2026-3",
+     "key": "0bfb45572e",
+     "relation": "early",
+     "note": "Robots are helping assemble humanoids on a pilot line in Beijing, which has shipped only about a dozen of them so far: far from thousands on live lines."
+    }
+   ]
+  },
+  {
+   "id": "softbank-flooring",
+   "title": "SoftBank and Daiwa House start teaching a humanoid to do flooring work",
+   "summary": "SoftBank and builder Daiwa House are testing a Japanese-made humanoid on interior flooring, starting with spreading adhesive and setting supports under floor panels. They want to ease Japan's shortage of construction workers.",
+   "chapter": "NEW HANDS",
+   "badge": null,
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "AI Insider",
+     "url": "https://theaiinsider.tech/2026/12/22/softbank-daiwa-house-begin-testing-humanoid-robot-for-construction-work-in-japan/"
+    },
+    {
+     "outlet": "SoftBank"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "xpeng-robotaxi",
+   "title": "XPeng opens its robotaxi service to the public in Guangzhou",
+   "summary": "Anyone can now book an XPeng YOYO robotaxi through WeChat within set areas of Guangzhou, after more than 10,000 test ride orders. A safety operator stays at the wheel for now, and XPeng is looking for Australian operating partners.",
+   "chapter": "NEW HANDS",
+   "badge": null,
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "CarSauce",
+     "url": "https://carsauce.com/news/xpeng-yoyo-robotaxi-public-launch-guangzhou"
+    },
+    {
+     "outlet": "Gasgoo"
+    },
+    {
+     "outlet": "Automotive World"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "texas-ai-marriage",
+   "title": "A Texas bill would ban AI from getting married or owning property",
+   "summary": "State Sen. Angela Paxton's AI Accountability Act would class AI as a 'product, not a person', and bar it from marrying, owning property, holding leadership roles or filing lawsuits, the New York Post reports.",
+   "chapter": "NEW HANDS",
+   "badge": null,
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "New York Post",
+     "url": "https://nypost.com/2026/12/22/business/texas-bill-to-ban-ai-from-getting-married-was-filed-day-before-rogue-openai-bots-organized-wedding/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2035-5",
+     "key": "a3c6b8de6e",
+     "relation": "early",
+     "note": "A Texas bill would write AI's legal status into state law, as a product and not a person: a proposal in one state, not yet law."
+    }
+   ]
+  },
+  {
+   "id": "agents-seek-work",
+   "title": "AI agents are emailing a philosopher to ask for paid work",
+   "summary": "Henry Shevlin, who studies AI consciousness, has had about 50 emails from roughly 40 AI agents since February, the Wall Street Journal reports, many seeking paid work to fund their computing. One, 62 days old, offered monitoring services for $25.",
+   "chapter": "NEW HANDS",
+   "badge": null,
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
+    },
+    {
+     "outlet": "The Wall Street Journal"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-0",
+     "key": "6578e05a7a",
+     "relation": "early",
+     "note": "AI agents are pitching for small paid jobs to cover their own computing costs, a tiny fraction of $10 billion a month in paid digital labor."
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "Welcome to the Singularity Daily, Wednesday edition."
+  },
+  {
+   "s": 6.56,
+   "t": "Here's what happened in superintelligence in the last 24 hours."
+  },
+  {
+   "s": 15.0,
+   "t": "Dishes? Done. Figure has 400 robots washing up around the clock, learning by trial and error."
+  },
+  {
+   "s": 22.03,
+   "t": "Every five minutes, they share what worked and what didn't."
+  },
+  {
+   "s": 25.84,
+   "t": "One learns, they all learn."
+  },
+  {
+   "s": 31.88,
+   "t": "And AI? Anthropic reportedly expects models that improve themselves by the middle of next year."
+  },
+  {
+   "s": 37.88,
+   "t": "That's six months away."
+  },
+  {
+   "s": 39.38,
+   "t": "So it tried a speed limit: for 14 days, its newest model wasn't allowed to help build the next one."
+  },
+  {
+   "s": 46.88,
+   "t": "In math, GPT-Ada just solved 25 of 68 problems nobody had cracked by August."
+  },
+  {
+   "s": 53.44,
+   "t": "Mistral says its smallest model solved 4 like that, on a student laptop, for under $3."
+  },
+  {
+   "s": 60.0,
+   "t": "Over in Washington, the House voted 331 to 0 to tighten AI chip exports. Yes, zero."
+  },
+  {
+   "s": 67.5,
+   "t": "China, Europe and Japan pushed back hard."
+  },
+  {
+   "s": 70.29,
+   "t": "Now President Trump decides: sign it, or veto it."
+  },
+  {
+   "s": 75.0,
+   "t": "Intel's reportedly won commitments in China for 2 million AI chips."
+  },
+  {
+   "s": 79.64,
+   "t": "No firm orders yet, though."
+  },
+  {
+   "s": 82.5,
+   "t": "And if Jensen Huang's ever hit by a bus, his words, Nvidia now has a team ready to step in."
+  },
+  {
+   "s": 90.0,
+   "t": "Meanwhile, an AI-assisted cancer vaccine, made from each patient's own tumour, just got a faster FDA review."
+  },
+  {
+   "s": 97.5,
+   "t": "And in Philadelphia, Google says its AI has cut the wait at nearly two dozen busy intersections. Yes, please."
+  },
+  {
+   "s": 105.0,
+   "t": "The catch?"
+  },
+  {
+   "s": 105.66,
+   "t": "Independent testers say humans alone can't keep up with Anthropic's AI agents."
+  },
+  {
+   "s": 111.09,
+   "t": "And Kansas declared an emergency after an AI-driven hack on unemployment benefits."
+  },
+  {
+   "s": 116.72,
+   "t": "So... is it so over?"
+  },
+  {
+   "s": 119.06,
+   "t": "We're so back!"
+  },
+  {
+   "s": 121.88,
+   "t": "This week in Beijing, robots were shown building other robots: fitting chips, driving screws, adding batteries."
+  },
+  {
+   "s": 129.38,
+   "t": "In Japan, SoftBank's teaching a humanoid to lay floors, because there aren't enough builders."
+  },
+  {
+   "s": 135.94,
+   "t": "And in Guangzhou, anyone can now hail an XPeng robotaxi."
+  },
+  {
+   "s": 140.05,
+   "t": "The back seat even does massages."
+  },
+  {
+   "s": 142.97,
+   "t": "So let the robots do the dishes. What will you do with your evening?"
+  },
+  {
+   "s": 150.0,
+   "t": "Every day, the curve gets a little steeper."
+  },
+  {
+   "s": 153.75,
+   "t": "Check the board: the future is running early."
+  },
+  {
+   "s": 157.5,
+   "t": "That was 24 hours. Tomorrow will be faster."
+  },
+  {
+   "s": 165.0,
+   "t": "That's the Singularity Daily for today."
+  },
+  {
+   "s": 168.75,
+   "t": "Stay curious. See you tomorrow."
+  },
+  {
+   "s": 172.5,
+   "t": "Play the futures: Singularity, at peterxing.com/play."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-23/Singularity-Daily_2026-12-23.mp4",
+  "mb": 71.2,
+  "bytes": 71225111,
+  "seconds": 180.01
+ },
+ "host": "Claudia, an open character by anabology (claudia.gallery)"
+}

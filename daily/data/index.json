@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T02:40:28+00:00",
- "latest": "2026-12-22",
+ "updated": "2026-12-22T21:43:27+00:00",
+ "latest": "2026-12-23",
  "site": "https://peterxing.com/",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "repo": "https://github.com/peterxing/singularity-daily",
@@ -18,8 +18,36 @@
   "price": "Free",
   "url": "https://www.eventbrite.com.au/e/ai-singularity-syndicate-monthly-meetup-tickets-2004177233055"
  },
- "data": "64896f988eeb",
+ "data": "16666b954d77",
  "episodes": [
+  {
+   "date": "2026-12-23",
+   "ep": 80,
+   "hook": "DISHES? DONE.",
+   "day": "Wednesday 23 December 2026",
+   "stories": 17,
+   "forecasts": 9,
+   "links": {
+    "supports": 0,
+    "early": 9,
+    "challenges": 0
+   },
+   "titles": [
+    "Figure puts 400 humanoid robots on dish duty to learn from each other",
+    "Anthropic reportedly expects AI that improves itself as early as mid-2027",
+    "Anthropic's first 'speed limit' kept a new model off capabilities research for 14 days"
+   ],
+   "cover": "daily/media/2026-12-23/cover.webp",
+   "thumb": "daily/media/2026-12-23/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/media/2026-12-23/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-23/Singularity-Daily_2026-12-23.mp4",
+    "mb": 71.2,
+    "bytes": 71225111,
+    "seconds": 180.01
+   }
+  },
   {
    "date": "2026-12-22",
    "ep": 79,
@@ -208,7 +236,7 @@
    "cover": "daily/media/2026-12-16/cover.webp",
    "thumb": "daily/media/2026-12-16/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/media/2026-12-16/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-16/Singularity-Daily_2026-12-16.mp4",
     "mb": 70.5,
