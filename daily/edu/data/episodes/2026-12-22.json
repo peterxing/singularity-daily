@@ -1,0 +1,534 @@
+{
+ "show": "Microsoft for Education Daily",
+ "name": "Microsoft for Education Daily",
+ "date": "2026-12-22",
+ "ep": 57,
+ "hook": "OPEN THE DOOR.",
+ "day": "Tuesday 22 December 2026",
+ "note": "FOR EDUCATION · TUESDAY 22 DECEMBER 2026",
+ "tldr": "Microsoft UK says it has helped 2.5 million people build AI skills for free, UK schools can join TechFirst, and the University of Toronto asks staff to keep offline copies.",
+ "chapters": [
+  "OPEN THE DOOR",
+  "THE CLASSROOM",
+  "CAMPUS IT",
+  "PLANS & DATA",
+  "THE FINE PRINT",
+  "AFTER HOURS"
+ ],
+ "window": "Window: the 24 hours to 14:00 AEDT, Tue 22 Dec 2026 (Monday 21 Dec in the US).",
+ "notes": [
+  "This week: Excel's 3D Maps retirement (Microsoft Support, 15 Dec) and NIEPA's data retreat (posted 18 Dec, education press 21 Dec). The 2.5 million figure is Microsoft UK's own.",
+  "Status: Perception's new playbooks and GitHub's Draft status are previews; GPT-Ada is a private preview, by application; Planner's custom views are due in January. Computing classes, student projects, term planning and geography are our examples.",
+  "Screenshots are the publishers' public pages as captured on 22 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "OPEN THE DOOR. 🚪\n\nThe last 24h at Microsoft for education:\n- Microsoft UK: 2.5M people have built AI skills for free\n- UK schools can join TechFirst\n- After a Microsoft warning, U of Toronto asks staff to keep offline copies\n- Excel's 3D Maps starts retiring in mid-March",
+  "alt": "A 3-minute motion-graphics showreel of Microsoft updates for education (22 Dec 2026): Microsoft UK's 2.5 million people with free AI skills, TechFirst for UK schools, Immersive Reader and Reading Coach in EdTech Magazine, a Microsoft Elevate Showcase School in Horn, Austria, GitHub's guide to a first Copilot skill, the University of Toronto's offline-copies memo, new Microsoft Perception security playbooks, GPT-Ada in Microsoft Foundry, draft issues on GitHub, Power BI training for education officers in Nigeria, Planner's coming saved views, the retirement of Excel's 3D Maps, Claude Opus 5.6 in GitHub Copilot, a new Windows wallpaper, Minecraft's Snowball Showdown and free Xbox demos, with captions, sources and article screenshots."
+ },
+ "ticker": [
+  "MICROSOFT UK: ITS NEW KING'S CROSS OFFICE WILL INCLUDE A LEARNING SPACE FOR LOCAL SCHOOLS AND COMMUNITY GROUPS",
+  "TECHFIRST: UK SCHOOLS AND COLLEGES JOIN THROUGH THEIR LOCAL DELIVERY PARTNER",
+  "ADA COMPUTER SCIENCE, BACKED BY TECHFIRST: FREE RESOURCES FOR TEACHERS AND STUDENTS AGED 11 TO 19",
+  "HORN'S CYBER.HAK BRANCH TEACHES SECURITY MANAGEMENT AND CYBER SECURITY, MEINBEZIRK REPORTS",
+  "ELEVATE FOR EDUCATORS: SCHOOLS START AS A PATHFINDER SCHOOL BEFORE APPLYING FOR SHOWCASE STATUS",
+  "GITHUB COPILOT STUDENT IS FREE FOR VERIFIED STUDENTS, AND EVERY COPILOT PLAN INCLUDES THE COPILOT APP",
+  "MICROSOFT FOUNDRY'S NEW EXPLAINER: WHAT FINE-TUNING DOES TO A MODEL'S WEIGHTS",
+  "TEAMS VOICE PHISHING DETECTION: PREVIEW NOW DUE MID-JANUARY, GENERAL AVAILABILITY IN FEBRUARY",
+  "TEAMS: FACILITATOR'S FOLLOW-UP MODE IS NOW DUE IN APRIL 2027",
+  "COPILOT DESKTOP APP: OPTIONAL SYNC WITH EDGE, PASSWORDS AND HISTORY INCLUDED, IS DUE FROM MID-JANUARY",
+  "WINDOWS AUTOPATCH'S DRIVER REPORTS SHOW WHICH UPDATES INSTALLED, FAILED OR ARE ON HOLD",
+  "GIT 2.98 IS OUT: THE JUMP FROM 2.56 SIGNALS THAT GIT 3.0 IS COMING",
+  "GITHUB ISSUES: THE FOCUSED TIMELINE PREVIEW TURNS ON BY DEFAULT OVER THE COMING WEEK",
+  "CLAUDE SONNET 5.6 IS IN GITHUB COPILOT TOO, FROM COPILOT PRO UP",
+  "PYTHON AND NODE.JS DRIVERS FOR AZURE SQL NOW HANDLE VECTOR DATA NATIVELY",
+  "AZURE FUNCTIONS HOSTED SKILLS, IN PREVIEW: INSTRUCTIONS IN MARKDOWN, RUN BY A MODEL",
+  ".NET MAUI'S CAMERAVIEW 9 ADDS PHOTO EFFECTS AND A WAY TO SCAN QR CODES",
+  "LIVE CAPTIONS ON BRAILLE DISPLAYS REACH THE EXPERIMENTAL (26H1) CHANNEL FOR WINDOWS INSIDERS",
+  "WINDOWS 10: A DEFENDER CRASH ON OLDER PCS LOOKS FIXED, PCWORLD REPORTS",
+  "CAST N CHILL, A LAID-BACK FISHING GAME, IS OUT NOW ON XBOX SERIES X|S",
+  "GAME PASS ULTIMATE SPANS FOUR GENERATIONS OF XBOX GAMES, FROM THE ORIGINAL CONSOLE TO SERIES X|S"
+ ],
+ "sources": [
+  "Microsoft UK Stories",
+  "GOV.UK",
+  "EdTech Magazine",
+  "MeinBezirk",
+  "Microsoft Education Blog",
+  "GitHub Blog",
+  "GitHub Docs",
+  "CBC News",
+  "Radio-Canada",
+  "Microsoft Security Blog",
+  "Microsoft Learn",
+  "Microsoft Azure Blog",
+  "GitHub Changelog",
+  "NIEPA",
+  "MySchoolGist",
+  "Microsoft 365 Roadmap",
+  "Microsoft Support",
+  "Microsoft 365 Message Center",
+  "Windows Insider Blog",
+  "Windows Latest",
+  "Minecraft",
+  "Pure Xbox",
+  "Xbox Wire",
+  "PCWorld"
+ ],
+ "scanned": 1868,
+ "stories": [
+  {
+   "id": "uk-ai-skills",
+   "title": "Microsoft UK says it has helped 2.5 million people build AI skills for free",
+   "summary": "It's Microsoft UK's own count, from a viewpoint by CEO Darren Hardman, who met students in North London learning to build AI agents. Microsoft UK's new King's Cross office will include a learning space for local schools and community groups; no opening date is given.",
+   "for": "Learners across the UK",
+   "status": "Microsoft UK's own count",
+   "edu": true,
+   "chapter": "OPEN THE DOOR",
+   "badge": null,
+   "date": "2026-12-21",
+   "sources": [
+    {
+     "outlet": "Microsoft UK Stories",
+     "url": "https://ukstories.microsoft.com/features/talent-is-everywhere-opportunity-must-be-too/"
+    }
+   ]
+  },
+  {
+   "id": "techfirst-schools",
+   "title": "UK secondary schools and colleges can join TechFirst, the government's tech skills programme",
+   "summary": "Schools and colleges can take part in AI activities, national competitions and employer engagement by contacting their local delivery partner. Microsoft, the programme's first industry partner, is adding 500 work placements and 5,000 employee volunteering hours over four years.",
+   "for": "UK secondary schools and colleges",
+   "status": "Open to UK schools and colleges",
+   "edu": true,
+   "chapter": "OPEN THE DOOR",
+   "badge": null,
+   "date": "2026-12-21",
+   "sources": [
+    {
+     "outlet": "GOV.UK",
+     "url": "https://www.gov.uk/guidance/techfirst-for-schools"
+    },
+    {
+     "outlet": "Microsoft UK Stories",
+     "url": "https://ukstories.microsoft.com/features/talent-is-everywhere-opportunity-must-be-too/"
+    },
+    {
+     "outlet": "EdTech Innovation Hub",
+     "url": "https://www.edtechinnovationhub.com/news/microsoft-joins-uk-government-techfirst-program-to-expand-ai-skills-training"
+    }
+   ]
+  },
+  {
+   "id": "built-in-reading-support",
+   "title": "EdTech Magazine on built-in reading support, from Immersive Reader to Reading Coach",
+   "summary": "Immersive Reader breaks words into syllables, adjusts spacing and focuses lines; Reading Coach gives students feedback as they practise. With built-in tools, students \"don't look any different from their peers\", a US school specialist says, and AI \"does not replace teachers\", says Microsoft.",
+   "for": "Teachers and students who find reading hard",
+   "status": "Existing tools",
+   "edu": true,
+   "chapter": "THE CLASSROOM",
+   "badge": null,
+   "date": "2026-12-21",
+   "sources": [
+    {
+     "outlet": "EdTech Magazine",
+     "url": "https://edtechmagazine.com/k12/article/2026/12/improving-access-assistive-technology-students-through-low-tech-options-perfcon"
+    }
+   ]
+  },
+  {
+   "id": "horn-showcase-school",
+   "title": "An Austrian school is a Microsoft Elevate Showcase School for the third time in a row",
+   "summary": "BHAK/BHAS Horn, a business school with a cyber security branch, is one of three Showcase Schools in Austria, MeinBezirk reports. Schools that want in start by becoming a Pathfinder school; applications for 2026-27 Showcase status have closed.",
+   "for": "School leaders and teachers",
+   "status": "Recognition announced",
+   "edu": true,
+   "chapter": "THE CLASSROOM",
+   "badge": null,
+   "date": "2026-12-21",
+   "sources": [
+    {
+     "outlet": "MeinBezirk.at",
+     "url": "https://www.meinbezirk.at/horn/c-wirtschaft/bhakbhas-horn-ist-eine-microsoft-elevate-showcase-school_a9083370"
+    },
+    {
+     "outlet": "Microsoft Education Blog",
+     "url": "https://www.microsoft.com/en-us/education/blog/2026/05/microsoft-elevate-for-educators-advanced-recognition-application-guide-2026-2027/"
+    }
+   ]
+  },
+  {
+   "id": "github-first-skill",
+   "title": "GitHub's walkthrough builds a first Copilot skill in three steps",
+   "summary": "In the GitHub Copilot app: write the instructions, run the skill, then test it on a file path it doesn't know. A skill is a folder with a SKILL.md file that tells Copilot when and how to do a task. Copilot Student is free for verified students. Computing classes are our example.",
+   "for": "Computing teachers and coding students",
+   "status": "How-to",
+   "edu": false,
+   "chapter": "THE CLASSROOM",
+   "badge": null,
+   "date": "2026-12-21",
+   "sources": [
+    {
+     "outlet": "GitHub Blog",
+     "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/"
+    },
+    {
+     "outlet": "GitHub Docs",
+     "url": "https://docs.github.com/copilot/get-started/plans-for-github-copilot"
+    }
+   ]
+  },
+  {
+   "id": "uoft-offline-copies",
+   "title": "University of Toronto asks staff to keep offline copies after a Microsoft cyberattack warning",
+   "summary": "A memo advised staff to keep offline copies of documents and contact lists over the next two months, after Microsoft warned of \"a period of increased cyberattacks\", the university told CBC News. It's a precaution: no attack on the university is reported.",
+   "for": "University staff and campus IT",
+   "status": "Precaution, next 60 days",
+   "edu": true,
+   "chapter": "CAMPUS IT",
+   "badge": null,
+   "date": "2026-12-20",
+   "sources": [
+    {
+     "outlet": "CBC News",
+     "url": "https://www.cbc.ca/news/canada/toronto/cyber-attacks-university-of-toronto-york-9.7469688"
+    },
+    {
+     "outlet": "blogTO",
+     "url": "https://www.blogto.com/tech/2026/12/university-toronto-memo-global-cyberattack-threats/"
+    }
+   ]
+  },
+  {
+   "id": "perception-playbooks",
+   "title": "Microsoft Perception's new playbooks hunt for threats and prepare fixes, in preview",
+   "summary": "From 22 December, new playbooks hunt for a threat, remediate an incident, test a web app and protect one; security teams approve fixes before they run. Perception is billed pay as you go, and Microsoft 365 A5 and A7 include the tools it draws on.",
+   "for": "Campus security teams",
+   "status": "Preview from 22 December 2026",
+   "edu": false,
+   "chapter": "CAMPUS IT",
+   "badge": null,
+   "date": "2026-12-21",
+   "sources": [
+    {
+     "outlet": "Microsoft Security Blog",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/"
+    },
+    {
+     "outlet": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/security/agentic-security/agentic-security-get-started"
+    }
+   ]
+  },
+  {
+   "id": "gpt-ada-foundry",
+   "title": "OpenAI's GPT-Ada is in private preview in Microsoft Foundry",
+   "summary": "It's a bigger model for problems where the usual approaches have stalled, and scientific research is the first use Microsoft lists. A select group of customers has it: organisations can apply, but that doesn't guarantee access. University research is our example.",
+   "for": "University researchers",
+   "status": "Private preview, by application",
+   "edu": false,
+   "chapter": "CAMPUS IT",
+   "badge": null,
+   "date": "2026-12-21",
+   "sources": [
+    {
+     "outlet": "Microsoft Azure Blog",
+     "url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/"
+    },
+    {
+     "outlet": "GitHub Changelog",
+     "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/"
+    }
+   ]
+  },
+  {
+   "id": "github-draft-issues",
+   "title": "GitHub issues get a Draft status, so nobody starts a task too soon",
+   "summary": "Mark an issue as a draft while you're still refining it, so others know it isn't ready to pick up yet. It's part of the public preview of issue statuses and repository boards. Student projects are our example.",
+   "for": "Student project teams and campus developers",
+   "status": "Public preview",
+   "edu": false,
+   "chapter": "CAMPUS IT",
+   "badge": null,
+   "date": "2026-12-21",
+   "sources": [
+    {
+     "outlet": "GitHub Changelog",
+     "url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/"
+    }
+   ]
+  },
+  {
+   "id": "niepa-power-bi",
+   "title": "Nigeria's education planning institute trains data officers on live Power BI dashboards",
+   "summary": "At a five-day retreat in Ondo, run by NIEPA, officers learned to collect school information on a mobile device and see it on a live Power BI dashboard, instead of waiting for paper returns. Speakers also called for trusted data, privacy safeguards and human oversight of AI.",
+   "for": "Education data teams",
+   "status": "Training held 14-18 December",
+   "edu": true,
+   "chapter": "PLANS & DATA",
+   "badge": "THIS WEEK",
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "NIEPA",
+     "url": "https://niepa.gov.ng/2026/12/18/from-data-to-decisions-niepa-retreat-puts-artificial-intelligence-at-the-heart-of-education-management/"
+    },
+    {
+     "outlet": "MySchoolGist",
+     "url": "https://myschoolgist.com/news/niepa-education-data-ai-training-ondo-2026-197298/"
+    }
+   ]
+  },
+  {
+   "id": "planner-custom-views",
+   "title": "Planner is due to let you save your own view of a plan in January",
+   "summary": "Save a custom view of a plan and come back to it later without setting up filters, sorting and grouping again. It's in development, for the web. The roadmap doesn't name education plans; term planning is our example.",
+   "for": "School and university staff",
+   "status": "Due January 2027",
+   "edu": false,
+   "chapter": "PLANS & DATA",
+   "badge": null,
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=576275"
+    }
+   ]
+  },
+  {
+   "id": "excel-3d-maps",
+   "title": "Excel for Windows loses 3D Maps from mid-March 2027, so export your tours first",
+   "summary": "3D Maps has been off by default since the 8 December security update. To keep a tour, export it as a video or capture its scenes before it retires; that means turning 3D Maps back on for a while, only if your organisation permits it. Worksheet data isn't affected. Geography lessons are our example.",
+   "for": "Geography teachers and school IT",
+   "status": "Retires from mid-March 2027",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": "THIS WEEK",
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "outlet": "Microsoft Support",
+     "url": "https://support.microsoft.com/en-us/excel/3d-maps-is-being-retired-from-excel-for-windows"
+    },
+    {
+     "outlet": "Message Center MC1594987 (mirror)",
+     "url": "https://mc.merill.net/message/MC1594987"
+    }
+   ]
+  },
+  {
+   "id": "claude-opus-5-6-copilot",
+   "title": "Claude Opus 5.6 is in GitHub Copilot, but off by default for most organisations",
+   "summary": "Admins must review a data retention notice and enable the Opus 5.6 policy before their Copilot Business or Enterprise users get it. Without zero data retention, Anthropic keeps prompts and outputs for safety checks, not to train its models. Sonnet 5.6 follows the normal default.",
+   "for": "Campus IT running GitHub Copilot",
+   "status": "Rolling out, off by default for most",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": null,
+   "date": "2026-12-21",
+   "sources": [
+    {
+     "outlet": "GitHub Changelog",
+     "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/"
+    }
+   ]
+  },
+  {
+   "id": "insider-horizon-wallpaper",
+   "title": "Microsoft thanks Windows Insiders with a new wallpaper that anyone can download",
+   "summary": "Windows Insider Horizon comes in light and dark versions in the Microsoft Store, and you don't have to be an Insider to get it, Windows Latest reports. The site also spotted a nod to Windows XP's Bliss in the page code.",
+   "for": "Students and staff, after hours",
+   "status": "Out now in the Microsoft Store",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-21",
+   "sources": [
+    {
+     "outlet": "Windows Insider Blog",
+     "url": "https://blogs.windows.com/windows-insider/2026/12/21/closing-out-2026-with-gratitude-to-the-windows-insider-community/"
+    },
+    {
+     "outlet": "Windows Latest",
+     "url": "https://www.windowslatest.com/2026/12/22/microsoft-just-remixed-windows-xps-bliss-for-windows-11-in-5k-including-a-night-version-with-stars-in-the-sky/"
+    }
+   ]
+  },
+  {
+   "id": "minecraft-snowball-showdown",
+   "title": "Minecraft's Snowball Showdown runs from 26 December to 2 January",
+   "summary": "Three teams, the Arctic Allays, Frosty Foxes and Frozen Frostbite, hurl snowballs in a drop-in arena on Bedrock Edition. Once you pick a team you're locked in, and players can earn capes.",
+   "for": "Students, after hours",
+   "status": "Starts 26 December 2026",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-21",
+   "sources": [
+    {
+     "outlet": "Minecraft.net",
+     "url": "https://www.minecraft.net/en-us/article/snowball-showdown"
+    },
+    {
+     "outlet": "Minecraft Wiki",
+     "url": "https://minecraft.wiki/w/Snowball_Showdown"
+    }
+   ]
+  },
+  {
+   "id": "xbox-free-demos",
+   "title": "Five big games have free demos on Xbox Series X|S",
+   "summary": "Exodus, Ace Combat 8: Wings of Theve, Inazuma Eleven: Victory Road, Panzer Dragoon Zwei: Remake and Stranger Than Heaven are free to try, Pure Xbox reports. Check the ratings first: Exodus is Mature 17+.",
+   "for": "Students, after hours",
+   "status": "Free demos available now",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-21",
+   "sources": [
+    {
+     "outlet": "Pure Xbox",
+     "url": "https://www.purexbox.com/news/2026/12/five-major-free-demos-are-now-available-to-download-on-xbox-series-xs"
+    },
+    {
+     "outlet": "Xbox",
+     "url": "https://www.xbox.com/en-US/games/store/exodus-demo/9mzknk48w582"
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "It's Tuesday, and this is the Microsoft for Education Daily."
+  },
+  {
+   "s": 6.56,
+   "t": "Here are the last 24 hours at Microsoft, in 3 minutes."
+  },
+  {
+   "s": 15.0,
+   "t": "Open the door."
+  },
+  {
+   "s": 16.01,
+   "t": "Microsoft UK says it's helped 2.5 million people build AI skills, for free."
+  },
+  {
+   "s": 22.5,
+   "t": "And UK schools can join TechFirst, the government skills programme it's backing."
+  },
+  {
+   "s": 31.88,
+   "t": "Got struggling readers in class? Built-in tools, like Microsoft's Immersive Reader, help without making anyone stand out."
+  },
+  {
+   "s": 39.38,
+   "t": "Reading Coach gives feedback as students practise."
+  },
+  {
+   "s": 42.48,
+   "t": "But AI \"does not replace teachers\", says Microsoft."
+  },
+  {
+   "s": 45.94,
+   "t": "In Austria, a secondary school in Horn is a Microsoft Elevate Showcase School for the third time running."
+  },
+  {
+   "s": 52.97,
+   "t": "Teaching computing?"
+  },
+  {
+   "s": 54.22,
+   "t": "GitHub's new guide walks you through a first Copilot skill: write it, run it, test it."
+  },
+  {
+   "s": 60.0,
+   "t": "After a cyberattack warning from Microsoft, the University of Toronto asked staff to keep offline copies and contact lists."
+  },
+  {
+   "s": 67.5,
+   "t": "For campus security, Microsoft Perception's new AI playbooks hunt for attacks and prepare fixes, in preview from today."
+  },
+  {
+   "s": 75.0,
+   "t": "And for research that's hit a wall, OpenAI's GPT-Ada is in Microsoft Foundry: private preview, by application."
+  },
+  {
+   "s": 82.5,
+   "t": "Running student projects on GitHub?"
+  },
+  {
+   "s": 84.66,
+   "t": "Tasks can now be marked as drafts, so nobody starts one too soon."
+  },
+  {
+   "s": 90.0,
+   "t": "Meanwhile, in Nigeria, education officers learned to send school data from phones to live Power BI dashboards."
+  },
+  {
+   "s": 97.5,
+   "t": "Planning next term? In January, Planner should let you save your view, instead of setting up filters every time."
+  },
+  {
+   "s": 105.0,
+   "t": "The fine print? Excel's 3D Maps retires from mid-March, so save your geography tours as videos."
+  },
+  {
+   "s": 112.5,
+   "t": "And if your university runs GitHub Copilot, Claude Opus 5.6 is usually off until an admin switches it on."
+  },
+  {
+   "s": 121.88,
+   "t": "Now, switch off. Microsoft thanked its Windows testers with a new wallpaper, and anyone can download it."
+  },
+  {
+   "s": 129.38,
+   "t": "In Minecraft, the Snowball Showdown starts on the 26th."
+  },
+  {
+   "s": 133.01,
+   "t": "Pick your team well: you're locked in."
+  },
+  {
+   "s": 135.94,
+   "t": "On a student budget? Five big games have free demos on Xbox, including Ace Combat 8."
+  },
+  {
+   "s": 142.97,
+   "t": "From the UK to Austria to Nigeria, talent's everywhere."
+  },
+  {
+   "s": 146.28,
+   "t": "Sometimes it just needs someone to open the door."
+  },
+  {
+   "s": 150.0,
+   "t": "Zoom out, and it never stops shipping."
+  },
+  {
+   "s": 153.75,
+   "t": "Today's board: shipped. Tomorrow's: already building."
+  },
+  {
+   "s": 157.5,
+   "t": "That's one day of updates. Imagine a whole year."
+  },
+  {
+   "s": 165.0,
+   "t": "You've been watching the Microsoft for Education Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Same time tomorrow?"
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-22/Microsoft-for-Education-Daily_2026-12-22.mp4",
+  "mb": 58.3,
+  "bytes": 58269395,
+  "seconds": 180.01
+ },
+ "links": {}
+}
