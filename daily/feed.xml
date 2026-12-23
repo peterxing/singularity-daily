@@ -6,6 +6,22 @@
   <description>The last 24 hours in superintelligence in three minutes, every day, with every story mapped to the forecasts in The Hitchhiker's Guide to the Singularity.</description>
   <language>en-au</language>
   <item>
+   <title>EP.081 · Special delivery.</title>
+   <link>https://peterxing.com/#/ep/2026-12-24</link>
+   <guid isPermaLink="false">singularity-daily-2026-12-24</guid>
+   <pubDate>Thu, 24 Dec 2026 06:00:00 +1100</pubDate>
+   <description>Special delivery. 🎁
+
+The last 24h in superintelligence:
+- A Tesla drives itself to its first owner
+- AI hears what you&#x27;re writing
+- A Parkinson&#x27;s therapy built with AI heads to human trials
+- A robot as fast as Usain Bolt
+
+Which one surprised you?</description>
+   <enclosure url="https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-24/Singularity-Daily_2026-12-24.mp4" length="47607733" type="video/mp4"/>
+  </item>
+  <item>
    <title>EP.080 · DISHES? DONE.</title>
    <link>https://peterxing.com/#/ep/2026-12-23</link>
    <guid isPermaLink="false">singularity-daily-2026-12-23</guid>
@@ -936,22 +952,6 @@ The last 24h in AI:
 
 Which one surprised you?</description>
    <enclosure url="https://github.com/peterxing/singularity-daily/releases/download/ep-2026-10-25/Singularity-Daily_2026-10-25.mp4" length="66055545" type="video/mp4"/>
-  </item>
-  <item>
-   <title>EP.020 · SOONER THAN YOU THINK.</title>
-   <link>https://peterxing.com/#/ep/2026-10-24</link>
-   <guid isPermaLink="false">singularity-daily-2026-10-24</guid>
-   <pubDate>Sat, 24 Oct 2026 06:00:00 +1100</pubDate>
-   <description>SOONER THAN YOU THINK ⏩
-
-The last 24h in AI:
-- Unitree&#x27;s founder: robots doing 80% of spoken tasks by 2028
-- Jensen Huang: turn energy into intelligence
-- Kimi K3.1 nearly ties Claude at coding (its own tests)
-- Nvidia backs Higgsfield, at $1B a year
-
-Which one surprised you?</description>
-   <enclosure url="https://github.com/peterxing/singularity-daily/releases/download/ep-2026-10-24/Singularity-Daily_2026-10-24.mp4" length="71598448" type="video/mp4"/>
   </item>
  </channel>
 </rss>

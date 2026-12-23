@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T23:38:20+00:00",
- "latest": "2026-12-23",
+ "updated": "2026-12-23T21:21:43+00:00",
+ "latest": "2026-12-24",
  "site": "https://peterxing.com/",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "repo": "https://github.com/peterxing/singularity-daily",
@@ -18,8 +18,36 @@
   "price": "Free",
   "url": "https://www.eventbrite.com.au/e/ai-singularity-syndicate-monthly-meetup-tickets-2004177233055"
  },
- "data": "f8a99e67cef8",
+ "data": "fe10eceaf8a9",
  "episodes": [
+  {
+   "date": "2026-12-24",
+   "ep": 81,
+   "hook": "Special delivery.",
+   "day": "Thursday 24 December 2026",
+   "stories": 18,
+   "forecasts": 6,
+   "links": {
+    "supports": 0,
+    "early": 6,
+    "challenges": 0
+   },
+   "titles": [
+    "The first privately owned Tesla Cybercab drives itself to its new owner in Austin",
+    "MKBHD bet his hair that a sub-$30,000 Cybercab wouldn't be on sale before 2027",
+    "Anthropic publishes 222 cryptography papers written by Claude"
+   ],
+   "cover": "daily/media/2026-12-24/cover.webp",
+   "thumb": "daily/media/2026-12-24/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/media/2026-12-24/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-24/Singularity-Daily_2026-12-24.mp4",
+    "mb": 47.6,
+    "bytes": 47607733,
+    "seconds": 180.01
+   }
+  },
   {
    "date": "2026-12-23",
    "ep": 80,
@@ -208,7 +236,7 @@
    "cover": "daily/media/2026-12-17/cover.webp",
    "thumb": "daily/media/2026-12-17/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/media/2026-12-17/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-17/Singularity-Daily_2026-12-17.mp4",
     "mb": 73.0,

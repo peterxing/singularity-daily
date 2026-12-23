@@ -1,0 +1,619 @@
+{
+ "date": "2026-12-24",
+ "ep": 81,
+ "hook": "Special delivery.",
+ "day": "Thursday 24 December 2026",
+ "chapters": [
+  "Special delivery",
+  "The labs",
+  "Big bets",
+  "New hope",
+  "The catch",
+  "Heavy lifting"
+ ],
+ "window": "Window: the 24 hours to 07:45 AEDT, Thu 24 Dec 2026.",
+ "notes": [
+  "Reported, not confirmed: SpaceX's $250 billion of Nvidia chips (The New York Times, unnamed sources; SpaceX didn't comment) and China's possible rare earth ban (Reuters, two people familiar; no decision known).",
+  "Caveats: Cybercab sales are invite-only, the car works only in Tesla-approved areas and US regulators are still checking its safety certification; the handwriting test was one person's 20 words, first posted on 21 Dec; Claude's papers are mostly theory; Google's dinosaur is its own demo; Anthropic's, Waymo's and KNR's figures are their own; the Parkinson's therapy has only shown promise in animals, and Neuralink's implant has no human data and no FDA clearance yet; Usain Bolt's 12.42 m/s is his average over his fastest 20 metres (Berlin, 2009).",
+  "Screenshots are the publishers' public article pages as captured on 24 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "Special delivery. 🎁\n\nThe last 24h in superintelligence:\n- A Tesla drives itself to its first owner\n- AI hears what you're writing\n- A Parkinson's therapy built with AI heads to human trials\n- A robot as fast as Usain Bolt\n\nWhich one surprised you?",
+  "alt": "A 3-minute showreel of the last day in superintelligence (24 Dec 2026), hosted by Claudia and set over one day at sea: the first privately owned Tesla Cybercab delivering itself, MKBHD's gold razor, Claude's 222 cryptography papers, OpenAI's Astra decoding handwriting from the sound of a pen, a walking dinosaur designed by Google's Gemini, 21,337 bugs fixed with Anthropic's scanner, President Trump's trade war warning and China's reported rare earth plans, SpaceX's reported $250 billion of Nvidia chips, Kodak's return to microfilm, Waymo's 7,000 robotaxis, an AI-built Parkinson's therapy cleared for human trials, Neuralink's vision implant, Canada's advice to keep cash at home, a robotaxi on three tyres, a humanoid that matches Usain Bolt's top speed, a 2.9-metre humanoid that lifts 600 kilos and robots that may build flat-pack furniture by next Christmas, with captions, sources and screenshots of the news articles."
+ },
+ "ticker": [
+  "The first Cybercab owner can't charge it at home: Tesla told him it has to go to a Supercharger",
+  "MKBHD has put down a deposit on a Cybercab himself, and says he'll 'honor the spirit of the bet'",
+  "'This is the beginning of a new era in cryptographic exploration, powered by AI systems,' says UCLA's Amit Sahai",
+  "In the handwriting test, Astra's first three guesses were 'Hello', 'World' and 'ChatGPT'. Zero for three",
+  "Outside reviewers backed 99 of 100 serious bugs found by Anthropic's scanner",
+  "OpenAI's proof of the Birch and Swinnerton-Dyer conjecture runs to nearly 900 pages",
+  "Z.ai has released the weights of its GLM-5.4 model",
+  "China refined 91% of the world's magnet rare earths in 2024, says the International Energy Agency",
+  "The US chip bill passed the House 331 to 0. The President can still sign it or veto it",
+  "SpaceX's AI arm already runs about 2 million advanced Nvidia chips, The New York Times reports",
+  "Xerox shares have more than doubled in five trading sessions, but are still down nearly 50% this year",
+  "Kodak's new microfilm is designed to last 500 years",
+  "Waymo says its cars had 84% fewer injury crashes than human drivers over the same distance",
+  "Waymo's next stops include New York, London and Tokyo",
+  "Tesla has roughly 3,000 robotaxis in eight US cities",
+  "The AI model behind the Parkinson's therapy predicts over 40 billion possible changes in stem cells",
+  "TD Bank asked some staff to leave their laptops running over the holidays to install security updates",
+  "The Bolt humanoid also ran 1,500 metres by itself, in 220 seconds",
+  "KNR Systems wants a robot dog that can carry a tonne by mid-2027",
+  "A four-year-old still has better motor control than the best robots, says Physical Intelligence's Sergey Levine",
+  "ChatGPT was gentler about Santa when the tester said they were six"
+ ],
+ "sources": [
+  "Reuters",
+  "CNA",
+  "Business Insider",
+  "Yahoo Finance",
+  "Scientific American",
+  "Strange Models",
+  "Gadget Review",
+  "Crypto Briefing",
+  "Anthropic",
+  "CASRAI",
+  "CNBC",
+  "The Wall Street Journal",
+  "The Straits Times",
+  "The New York Times",
+  "Oninvest",
+  "InsideEVs",
+  "South China Morning Post",
+  "Yicai Global",
+  "Benzinga",
+  "Electrek",
+  "The Verge",
+  "Frontiers in Neurorobotics",
+  "Interesting Engineering",
+  "Axios"
+ ],
+ "scanned": 5755,
+ "stories": [
+  {
+   "id": "cybercab-first-owner",
+   "title": "The first privately owned Tesla Cybercab drives itself to its new owner in Austin",
+   "summary": "Matt Holm, who leads the Tesla Owners Club of Austin, posted video of his two-seat Cybercab arriving by itself. It costs $29,990 plus $299 a month, has no steering wheel or pedals, and works only in areas Tesla has approved. US regulators are still checking its safety certification.",
+   "chapter": "Special delivery",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Business Insider",
+     "url": "https://www.businessinsider.com/tesla-cybercab-first-consumer-delivery-2026-12"
+    },
+    {
+     "outlet": "Reuters"
+    },
+    {
+     "outlet": "CNA"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "mkbhd-cybercab-bet",
+   "title": "MKBHD bet his hair that a sub-$30,000 Cybercab wouldn't be on sale before 2027",
+   "summary": "In 2024, tech reviewer Marques Brownlee said he'd shave his head on camera if Tesla sold the car in time. On Wednesday he posted a photo of a gold electric razor and said he'll 'honor the spirit of the bet'. He hasn't shaved it yet.",
+   "chapter": "Special delivery",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Business Insider",
+     "url": "https://www.businessinsider.com/mkbhd-hair-shaving-cybercab-bet-deadline-2026-12"
+    },
+    {
+     "outlet": "The Next Web"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "claude-crypto-papers",
+   "title": "Anthropic publishes 222 cryptography papers written by Claude",
+   "summary": "Every paper is credited only to Claude. UCLA's Amit Sahai calls it 'the beginning of a new era in cryptographic exploration'. Most of the work is unpolished and theoretical, so the effect on today's encryption is limited.",
+   "chapter": "The labs",
+   "badge": null,
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "Scientific American",
+     "url": "https://www.scientificamerican.com/article/anthropic-turns-cryptography-on-its-head-with-more-than-200-new-results/"
+    },
+    {
+     "outlet": "Anthropic"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2037-0",
+     "key": "7413d2bddc",
+     "relation": "early",
+     "note": "One AI wrote 222 cryptography papers that a UCLA expert says open a new era for the field; most are still theoretical and unpolished."
+    }
+   ]
+  },
+  {
+   "id": "astra-hears-handwriting",
+   "title": "OpenAI's GPT-6.3 Astra works out handwritten words from the sound of the pen",
+   "summary": "With a phone's microphone on and its camera covered, Astra got 11 of 20 words right from a writer it hadn't heard before, using an audio decoder it built itself. It's one blogger's small, informal test.",
+   "chapter": "The labs",
+   "badge": null,
+   "date": "2026-12-21",
+   "sources": [
+    {
+     "outlet": "Strange Models",
+     "url": "https://strangemodels.com/handwriting/"
+    },
+    {
+     "outlet": "Gadget Review"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "gemini-dino-robot",
+   "title": "Google says Gemini Helium designed and trained a walking Chrome Dino robot in a weekend",
+   "summary": "In Google's own demo, the AI model designed the 3D parts, planned the wiring and trained the browser game's dinosaur to walk, all over one weekend in its Antigravity tool.",
+   "chapter": "The labs",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/google-gemini-helium-walking-chrome-dino-robot/"
+    },
+    {
+     "outlet": "Google"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "anthropic-oss-scanner",
+   "title": "Open-source coders have fixed 21,337 bugs found by Anthropic's AI scanner",
+   "summary": "Since October, Anthropic's free OSS Scanner has sent 85,077 bug reports to 594 open-source projects, and about a quarter have been fixed. Outside reviewers backed 99 of the 100 serious findings they checked. The figures are Anthropic's.",
+   "chapter": "The labs",
+   "badge": null,
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "Anthropic",
+     "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
+    },
+    {
+     "outlet": "CASRAI"
+    },
+    {
+     "outlet": "The Hacker News"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "trump-chip-bill-warning",
+   "title": "Trump warns the AI chip bill could cause a 'large-scale trade war'",
+   "summary": "He told The Wall Street Journal the export bill passed by Congress would 'likely cause a large-scale trade war, and worse'. He can sign or veto it. China is weighing new rare earth curbs, possibly a ban, two people told Reuters, which couldn't tell if Beijing has decided.",
+   "chapter": "Big bets",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+    },
+    {
+     "outlet": "The Wall Street Journal"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "spacex-nvidia-chips",
+   "title": "SpaceX reportedly plans to buy about $250 billion of Nvidia chips in 2027",
+   "summary": "The New York Times, citing unnamed sources, says that would be about a third of Nvidia's expected sales for the year. SpaceX didn't comment, and it's unclear whether the total includes leased hardware.",
+   "chapter": "Big bets",
+   "badge": "REPORTED",
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Oninvest",
+     "url": "https://en.oninvest.com/article/spacex-plans-to-buy-250-billion-of-nvidia-chips-in-2027-nyt"
+    },
+    {
+     "outlet": "The New York Times"
+    },
+    {
+     "outlet": "Forbes"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2028-4",
+     "key": "ee51ff9514",
+     "relation": "early",
+     "note": "One company reportedly plans to spend about $250 billion on AI chips in 2027; the test is the whole industry's yearly data centre commitments passing the US defense budget."
+    }
+   ]
+  },
+  {
+   "id": "kodak-microfilm",
+   "title": "Traders pile into Kodak as AI hacking fears bring microfilm back",
+   "summary": "Kodak's shares had gained about 43% in the two weeks since it said it would make microfilm again after 15 years, Reuters reports, before slipping on Wednesday. The film is designed to last 500 years and needs no updates.",
+   "chapter": "Big bets",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Yahoo Finance (Reuters)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/retail-traders-flock-xerox-kodak-143857195.html"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "waymo-7000-robotaxis",
+   "title": "Waymo passes 7,000 robotaxis in 15 US cities, up from five cities in January",
+   "summary": "Waymo says its driverless cars now give nearly a million rides a week, after it tripled the number of cities it serves this year.",
+   "chapter": "Big bets",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "InsideEVs (via Yahoo)",
+     "url": "https://finance.yahoo.com/technology/ai/articles/waymo-now-over-7-000-095506216.html"
+    },
+    {
+     "outlet": "Waymo"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2031-1",
+     "key": "b8fb263b3d",
+     "relation": "early",
+     "note": "Waymo's driverless cars now give nearly a million rides a week in 15 US cities, up from five in January, though that's one company doing one kind of driving work."
+    }
+   ]
+  },
+  {
+   "id": "parkinsons-ai-therapy",
+   "title": "A Parkinson's cell therapy built with Alibaba's AI is cleared for its first human trials",
+   "summary": "Westlake University and Alibaba's Damo Academy used a virtual stem cell model to build ALC01, which is meant to replace the dopamine-producing brain cells lost to Parkinson's. The FDA cleared its first human trials; so far it has only shown promise in animals.",
+   "chapter": "New hope",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "South China Morning Post",
+     "url": "https://www.scmp.com/tech/tech-trends/article/3379154/experimental-parkinsons-therapy-built-alibaba-ai-model-cleared-us-clinical-trials"
+    },
+    {
+     "outlet": "Yicai Global"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2030-4",
+     "key": "10d59da620",
+     "relation": "early",
+     "note": "The FDA cleared a cell therapy built with AI for its first human trials; it has only shown promise in animals, and clearance to start trials isn't approval."
+    }
+   ]
+  },
+  {
+   "id": "neuralink-blindsight",
+   "title": "Musk says Neuralink's vision implant is ready for its first person, pending FDA approval",
+   "summary": "Blindsight sends pictures from a camera straight to the brain's visual area. Elon Musk says it's 'just awaiting FDA approval' after five years of tests in monkeys. There's no human data yet.",
+   "chapter": "New hope",
+   "badge": null,
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "Gadget Review",
+     "url": "https://www.gadgetreview.com/elon-musk-says-neuralinks-blindsight-brain-implant-is-ready-for-its-first-human-pending-fda-approval"
+    },
+    {
+     "outlet": "Benzinga"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2035-7",
+     "key": "ca504892b2",
+     "relation": "early",
+     "note": "Musk says Neuralink's sight-restoring implant is ready for a first person after five years of tests in monkeys, but the FDA hasn't cleared it and there's no human data."
+    }
+   ]
+  },
+  {
+   "id": "canada-keep-cash",
+   "title": "Canada tells people to keep some cash at home in case of cyberattacks",
+   "summary": "A government checklist suggests emergency cash in small bills and 72 hours of basic supplies, and demand for small amounts of cash is up at ATMs, Reuters reports. Canada's banks say they have safeguards in place.",
+   "chapter": "The catch",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "CNA (Reuters)",
+     "url": "https://www.channelnewsasia.com/business/warnings-cyber-disruptions-spur-demand-small-bills-canadian-atms-6734116"
+    },
+    {
+     "outlet": "The Straits Times"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "tesla-robotaxi-bare-rim",
+   "title": "A Tesla Robotaxi is filmed driving through Miami with a tyre missing",
+   "summary": "Video from Miami's Coral Way shows the car's rear left wheel running on its bare rim, with sparks flying. It isn't clear who, or what, was driving.",
+   "chapter": "The catch",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "The Verge",
+     "url": "https://www.theverge.com/transportation/1062071/a-tesla-robotaxi-was-caught-driving-with-no-tire"
+    },
+    {
+     "outlet": "Electrek"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "mirrorme-bolt-sprint",
+   "title": "MirrorMe's Bolt humanoid hits 12.44 metres a second, matching Usain Bolt's fastest stretch",
+   "summary": "In a peer-reviewed study, the robot ran 100 metres by itself in 12.4 seconds, with a GPS-measured peak of 12.44 m/s. Usain Bolt averaged 12.42 m/s over his fastest 20 metres in 2009, and he would still win the 100 metres by nearly three seconds.",
+   "chapter": "Heavy lifting",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Frontiers in Neurorobotics",
+     "url": "https://www.frontiersin.org/journals/neurorobotics/articles/10.3389/fnbot.2026.2043228/full"
+    },
+    {
+     "outlet": "Unite.AI"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "knr-super-humanoid",
+   "title": "South Korea's KNR Systems builds a 2.9-metre humanoid that lifts 600 kilos",
+   "summary": "The two-tonne Super Humanoid prototype is meant for shipyards, steelworks, construction and nuclear clean-up. A person steers it remotely for now, and the figures are the company's.",
+   "chapter": "Heavy lifting",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Interesting Engineering",
+     "url": "https://interestingengineering.com/ai-robotics/knr-systems-super-humanoid-industrial-robot"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "robots-ikea-furniture",
+   "title": "A robotics founder says robots could build your IKEA furniture within a year",
+   "summary": "Sergey Levine, co-founder of Physical Intelligence, called it 'plausible' on the Dwarkesh Podcast, though it depends on the furniture. He says a four-year-old still has better motor control than the best robots.",
+   "chapter": "Heavy lifting",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Business Insider",
+     "url": "https://www.businessinsider.com/robots-assemble-ikea-furniture-prediction-sergey-levine-2026-12"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2032-1",
+     "key": "c133f89242",
+     "relation": "early",
+     "note": "A robotics founder calls robots assembling flat-pack furniture 'plausible' within a year: his forecast, not a demonstration."
+    }
+   ]
+  },
+  {
+   "id": "santa-chatbots",
+   "title": "Santa says chatbots that deny he exists have been fed 'bad information'",
+   "summary": "When Axios asked ChatGPT about Santa, it was gentler if the tester said they were six. At Kansas City's Union Station, Santa set the record straight: 'Rest assured, I'm very real, and Christmas is coming!'",
+   "chapter": "Heavy lifting",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Axios",
+     "url": "https://www.axios.com/local/kansas-city/2026/12/23/kids-ai-santa-questions-parents"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "It's Thursday, December 24, and this is the Singularity Daily."
+  },
+  {
+   "s": 6.56,
+   "t": "Here are the last 24 hours in superintelligence, in 3 minutes."
+  },
+  {
+   "s": 15.0,
+   "t": "Special delivery."
+  },
+  {
+   "s": 16.01,
+   "t": "A Tesla with no steering wheel just drove itself to its very first owner."
+  },
+  {
+   "s": 21.56,
+   "t": "YouTuber Marques Brownlee bet his hair it wouldn't happen."
+  },
+  {
+   "s": 24.93,
+   "t": "Now he's posted a photo of a gold razor."
+  },
+  {
+   "s": 31.88,
+   "t": "In the labs, Claude just wrote 222 papers on secret codes."
+  },
+  {
+   "s": 36.21,
+   "t": "One expert calls it a new era."
+  },
+  {
+   "s": 39.38,
+   "t": "Someone wrote 20 words near a phone."
+  },
+  {
+   "s": 41.93,
+   "t": "Just from the sound of the pen, OpenAI's Astra got 11 right."
+  },
+  {
+   "s": 46.41,
+   "t": "Google's Gemini designed a little walking dinosaur in a weekend."
+  },
+  {
+   "s": 50.35,
+   "t": "And yes, there's a Christmas hat."
+  },
+  {
+   "s": 52.97,
+   "t": "And open-source coders have already fixed 21 ,000 bugs that Anthropic's AI found for them."
+  },
+  {
+   "s": 60.0,
+   "t": "President Trump says the chip bill could start a trade war."
+  },
+  {
+   "s": 63.56,
+   "t": "China's reportedly weighing a ban on rare earths."
+  },
+  {
+   "s": 67.5,
+   "t": "SpaceX reportedly plans to buy a quarter trillion dollars of Nvidia chips next year."
+  },
+  {
+   "s": 72.91,
+   "t": "That's a third of Nvidia's sales."
+  },
+  {
+   "s": 75.0,
+   "t": "With AI hacking on the rise, traders are buying Kodak."
+  },
+  {
+   "s": 78.51,
+   "t": "It's bringing back microfilm, which never needs an update."
+  },
+  {
+   "s": 82.5,
+   "t": "And Waymo's ending the year with 7,000 robotaxis, in 15 cities. In January, it was 5."
+  },
+  {
+   "s": 90.0,
+   "t": "Meanwhile, a Parkinson's therapy built with AI is cleared for human trials."
+  },
+  {
+   "s": 94.79,
+   "t": "It's meant to replace lost brain cells."
+  },
+  {
+   "s": 97.5,
+   "t": "And Elon Musk says Neuralink's vision implant is ready for its first person."
+  },
+  {
+   "s": 102.46,
+   "t": "It just needs the FDA's yes."
+  },
+  {
+   "s": 105.0,
+   "t": "The catch? Canada's telling people to keep some cash at home, in case hackers cut the networks."
+  },
+  {
+   "s": 111.09,
+   "t": "And in Miami, a Tesla robotaxi was filmed driving on 3 tyres."
+  },
+  {
+   "s": 116.72,
+   "t": "So... is it so over?"
+  },
+  {
+   "s": 119.06,
+   "t": "We're so back!"
+  },
+  {
+   "s": 121.88,
+   "t": "A humanoid called Bolt just matched Usain Bolt's top speed."
+  },
+  {
+   "s": 125.83,
+   "t": "Over 100 metres, though, he'd still win."
+  },
+  {
+   "s": 129.38,
+   "t": "South Korea's built one almost 3 metres tall."
+  },
+  {
+   "s": 133.05,
+   "t": "It can lift 600 kilos. So, a horse."
+  },
+  {
+   "s": 135.94,
+   "t": "Flat-pack furniture under the tree?"
+  },
+  {
+   "s": 137.89,
+   "t": "One robotics founder says robots could be building it by next Christmas."
+  },
+  {
+   "s": 142.5,
+   "t": "So if something pulls up tonight with nobody at the wheel, relax. It might just be Santa."
+  },
+  {
+   "s": 150.0,
+   "t": "Zoom out, and the line only goes up."
+  },
+  {
+   "s": 153.75,
+   "t": "Somehow, the future keeps landing early."
+  },
+  {
+   "s": 157.5,
+   "t": "That's one day of news. Imagine what a year looks like."
+  },
+  {
+   "s": 165.0,
+   "t": "You've been watching the Singularity Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Same time tomorrow?"
+  },
+  {
+   "s": 172.5,
+   "t": "Want the whole month? Hear more on January 29."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-24/Singularity-Daily_2026-12-24.mp4",
+  "mb": 47.6,
+  "bytes": 47607733,
+  "seconds": 180.01
+ },
+ "host": "Claudia, an open character by anabology (claudia.gallery)"
+}
