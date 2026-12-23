@@ -1391,10 +1391,7 @@
     for (const x of fcItems()) counts.set(x.who, (counts.get(x.who) || 0) + 1);
     const mem = memItems().length, mkn = mkLive().length;
     const all = sel.querySelector('option[value="all"]');
-    if (all) {
-      const who = ['the Guide', 'forecasters', mkn ? 'prediction markets' : '', mem ? 'members' : ''].filter(Boolean);
-      all.textContent = who.length > 2 ? `Everyone: ${who.slice(0, -1).join(', ')} and ${who[who.length - 1]}` : 'The Guide and the forecasters';
-    }
+    if (all) all.textContent = mkn || mem ? 'Everyone' : 'The Guide and the forecasters'; // short enough for its box; the count under the filters says who
     if (mem) sel.append(h('option', { value: 'members', 'data-dyn': '1', text: `Transhumanism Australia members (${mem})` }));
     if (mkn) {
       sel.append(h('option', { value: 'markets', 'data-dyn': '1', text: `Prediction markets (${mkn})` }));
@@ -1526,7 +1523,7 @@
       : (state.preds.years || {})[k];
     const count = [list.length ? (beyond ? `${list.length} conditional horizon${list.length === 1 ? '' : 's'}` : `${list.length} live forecast${list.length === 1 ? '' : 's'}`) : '',
       fc.length ? `${fc.length} from leading forecasters` : '', mem.length ? `${mem.length} from members` : '',
-      mk.length ? `${mk.length} from prediction markets` : ''].filter(Boolean).join(' · ');
+      mk.length ? `${mk.length} from prediction markets` : ''].filter(Boolean).map(x => x.replace(/ /g, '\u00a0')).join('\u00a0· '); // a line breaks between counts, never inside one or before its dot
     const rows = [...list.map(({ p, r }) => ({ o: order(p), el: () => forecastRow(p, r) })),
       ...fc.map(x => ({ o: (beyond ? 2e7 : 0) + fcOrder(x), el: () => fcRow(x) })),
       ...mem.map(x => ({ o: (beyond ? 2e7 : 0) + memOrder(x), el: () => memRow(x) })),
