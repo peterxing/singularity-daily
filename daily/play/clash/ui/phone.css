@@ -1,0 +1,157 @@
+/* A match on a small screen, and a match under two thumbs. They're separate: a short window on a computer is small with no thumbs, and a tablet
+   has thumbs and plenty of room. --t is the size of everything a thumb presses. */
+
+/* ---------------------------------------------------------------- small: a phone on its side, or a short or narrow window */
+:is([data-shape='low'], [data-shape='tall']) .next { top: calc(var(--u) * 6 + var(--safe-t)); gap: calc(var(--u) * 4); width: calc(var(--u) * 470); }
+:is([data-shape='low'], [data-shape='tall']) .nx-clock { font-size: calc(var(--u) * 19); gap: calc(var(--u) * 5); }
+:is([data-shape='low'], [data-shape='tall']) .nx-line { width: calc(var(--u) * 250); height: calc(var(--u) * 9); }
+:is([data-shape='low'], [data-shape='tall']) .nx-row { height: calc(var(--u) * 31); gap: calc(var(--u) * 8); padding: 0 calc(var(--u) * 4) 0 calc(var(--u) * 9); }
+:is([data-shape='low'], [data-shape='tall']) .nx-title { font-size: max(13px, calc(var(--u) * 15.5)); }
+:is([data-shape='low'], [data-shape='tall']) :is(.nx-date, .nx-judged, .nx-what) { font-size: 12px; }
+:is([data-shape='low'], [data-shape='tall']) .nx-row .flaps { font-size: calc(var(--u) * 15.5); }
+:is([data-shape='low'], [data-shape='tall']) .nx-call { position: relative; height: calc(var(--u) * 25); padding: 0 calc(var(--u) * 10); font-size: 13px; }
+:is([data-shape='low'], [data-shape='tall']) .nx-calls { margin-left: 0; }
+:is([data-shape='low'], [data-shape='tall']) .nx-gauge { width: calc(var(--u) * 118); height: calc(var(--u) * 17); }
+:is([data-shape='low'], [data-shape='tall']) .nx-mark { width: calc(var(--u) * 20); height: calc(var(--u) * 20); font-size: calc(var(--u) * 15); }
+:is([data-shape='low'], [data-shape='tall']) .said .nx-after { gap: calc(var(--u) * 8); padding: 0 calc(var(--u) * 9) calc(var(--u) * 5); }
+:is([data-shape='low'], [data-shape='tall']) .nx-mine { font-size: 13px; padding: 1px calc(var(--u) * 6) 2px; }
+
+:is([data-shape='low'], [data-shape='tall']) .side { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: calc(var(--u) * 3) calc(var(--u) * 8); top: calc(var(--u) * 6 + var(--safe-t)); width: calc(var(--u) * 176); padding: calc(var(--u) * 5) calc(var(--u) * 7) calc(var(--u) * 6); border-left-width: calc(var(--u) * 5); }
+:is([data-shape='low'], [data-shape='tall']) .side.s0 { left: calc(var(--u) * 6 + var(--safe-l)); }
+:is([data-shape='low'], [data-shape='tall']) .side.s1 { right: calc(var(--u) * 6 + var(--safe-r)); border-left-width: 0; border-right-width: calc(var(--u) * 5); }
+:is([data-shape='low'], [data-shape='tall']) .sd-top { grid-column: 1 / -1; gap: calc(var(--u) * 6); }
+:is([data-shape='low'], [data-shape='tall']) .sd-name { font-size: max(13px, calc(var(--u) * 14.5)); }
+:is([data-shape='low'], [data-shape='tall']) .sd-core { min-width: 0; }
+:is([data-shape='low'], [data-shape='tall']) .sd-core > :is(b, .sd-tower) { flex: none; }
+:is([data-shape='low'], [data-shape='tall']) .sd-hp { flex: 0 1 calc(var(--u) * 42); width: auto; min-width: 0; height: calc(var(--u) * 9); }
+:is([data-shape='low'], [data-shape='tall']) .sd-tower { width: calc(var(--u) * 5); height: calc(var(--u) * 9); }
+:is([data-shape='low'], [data-shape='tall']) .sd-core > b { font-size: 12px; min-width: 2.7em; }
+:is([data-shape='low'], [data-shape='tall']) .sd-mid { display: contents; }
+:is([data-shape='low'], [data-shape='tall']) .sd-money { align-self: center; min-width: 1.6em; font-size: calc(var(--u) * 27); }
+:is([data-shape='low'], [data-shape='tall']) .sd-mugs { grid-column: 2; grid-row: 2; justify-content: flex-end; gap: calc(var(--u) * 3); margin: 0; }
+:is([data-shape='low'], [data-shape='tall']) .mug { width: calc(var(--u) * 27); }
+:is([data-shape='low'], [data-shape='tall']) .mug b { margin-top: 1px; font-size: 12px; line-height: 1; }
+:is([data-shape='low'], [data-shape='tall']) .sd-econ { grid-column: 1 / -1; grid-row: 3; }
+:is([data-shape='low'], [data-shape='tall']) :is(.sd-rate, .sd-words) { display: none; }
+:is([data-shape='low'], [data-shape='tall']) .side.ready .sd-words { display: block; font-size: 12px; line-height: 1.15; }
+:is([data-shape='low'], [data-shape='tall']) .sd-ages { margin: 0; gap: calc(var(--u) * 2); }
+:is([data-shape='low'], [data-shape='tall']) .sd-ages > i { height: calc(var(--u) * 4); }
+:is([data-shape='low'], [data-shape='tall']) .sd-wonder { grid-column: 1 / -1; min-height: calc(var(--u) * 28); margin: calc(var(--u) * 3) calc(var(--u) * -7) calc(var(--u) * -6); padding: calc(var(--u) * 3) calc(var(--u) * 7); }
+:is([data-shape='low'], [data-shape='tall']) .sd-wonder { gap: calc(var(--u) * 5); }
+:is([data-shape='low'], [data-shape='tall']) .sd-wonder b { font-size: max(12px, calc(var(--u) * 12.5)); letter-spacing: 0; }
+:is([data-shape='low'], [data-shape='tall']) .sd-wonder .flaps { font-size: calc(var(--u) * 17); }
+
+:is([data-shape='low'], [data-shape='tall']) .hud-foot { bottom: calc(var(--u) * 10 + var(--safe-b)); gap: calc(var(--u) * 8); }
+:is([data-shape='low'], [data-shape='tall']) .yo-me > .head { width: calc(var(--u) * 48); border-bottom-width: calc(var(--u) * 5); }
+:is([data-shape='low'], [data-shape='tall']) .yo-num { min-width: calc(var(--u) * 92); }
+:is([data-shape='low'], [data-shape='tall']) .yo-pct { font-size: calc(var(--u) * 58); }
+:is([data-shape='low'], [data-shape='tall']) .yo-pct b { -webkit-text-stroke-width: calc(var(--u) * 8); }
+:is([data-shape='low'], [data-shape='tall']) .yo-lives { margin-top: calc(var(--u) * 4); gap: calc(var(--u) * 4); }
+:is([data-shape='low'], [data-shape='tall']) .yo-lives i { width: calc(var(--u) * 10); height: calc(var(--u) * 10); }
+:is([data-shape='low'], [data-shape='tall']) .yo-true { left: calc(var(--u) * 44); bottom: calc(var(--u) * 58); font-size: max(13px, calc(var(--u) * 15)); padding: calc(var(--u) * 3) calc(var(--u) * 8) calc(var(--u) * 4); }
+:is([data-shape='low'], [data-shape='tall']) .yo-true.is-long { font-size: calc(var(--u) * 21); }
+:is([data-shape='low'], [data-shape='tall']) .tile { width: calc(var(--u) * 46); height: calc(var(--u) * 46); }
+:is([data-shape='low'], [data-shape='tall']) .tile.t3 { width: calc(var(--u) * 50); height: calc(var(--u) * 50); }
+:is([data-shape='low'], [data-shape='tall']) .tile .icon { font-size: calc(var(--u) * 27); }
+:is([data-shape='low'], [data-shape='tall']) .tl-left { font-size: calc(var(--u) * 23); }
+:is([data-shape='low'], [data-shape='tall']) .tl-lock { font-size: 12px; padding: 0 2px; }
+:is([data-shape='low'], [data-shape='tall']) .tl-odds { font-size: 11px; right: 3px; top: 2px; }
+:is([data-shape='low'], [data-shape='tall']) .brawler .head { width: calc(var(--u) * 34); border-bottom-width: calc(var(--u) * 4); }
+:is([data-shape='low'], [data-shape='tall']) .brawler { gap: calc(var(--u) * 5); }
+:is([data-shape='low'], [data-shape='tall']) .bw-pct { font-size: calc(var(--u) * 24); -webkit-text-stroke-width: calc(var(--u) * 5); }
+:is([data-shape='low'], [data-shape='tall']) .bw-in { gap: calc(var(--u) * 3); }
+:is([data-shape='low'], [data-shape='tall']) .bw-lives { min-height: calc(var(--u) * 7); gap: calc(var(--u) * 3); }
+:is([data-shape='low'], [data-shape='tall']) .bw-lives i { width: calc(var(--u) * 7); height: calc(var(--u) * 7); }
+:is([data-shape='low'], [data-shape='tall']) .bw-side { gap: calc(var(--u) * 12); }
+:is([data-shape='low'], [data-shape='tall']) .brawlers { left: calc(var(--u) * 10 + var(--safe-l)); right: calc(var(--u) * 10 + var(--safe-r)); }
+
+:is([data-shape='low'], [data-shape='tall']) .of-use { min-height: 44px; }
+:is([data-shape='low'], [data-shape='tall']) .of-words b { font-size: max(15px, calc(var(--u) * 17)); }
+:is([data-shape='low'], [data-shape='tall']) .of-ring { width: calc(var(--u) * 32); height: calc(var(--u) * 32); }
+:is([data-shape='low'], [data-shape='tall']) .of-pick { width: calc(var(--u) * 98); padding: calc(var(--u) * 7) calc(var(--u) * 4); gap: calc(var(--u) * 3); }
+:is([data-shape='low'], [data-shape='tall']) .of-pick .icon { font-size: calc(var(--u) * 22); }
+:is([data-shape='low'], [data-shape='tall']) .of-pick b { font-size: 12px; }
+:is([data-shape='low'], [data-shape='tall']) .edge .head { width: calc(var(--u) * 26); margin: calc(var(--u) * -13); }
+:is([data-shape='low'], [data-shape='tall']) .ed-arrow::before { left: calc(var(--u) * 18); top: calc(var(--u) * -6); border-width: calc(var(--u) * 6); border-left-width: calc(var(--u) * 8); border-right-width: 0; }
+:is([data-shape='low'], [data-shape='tall']) .coach p { max-width: calc(var(--u) * 310); padding: calc(var(--u) * 6) calc(var(--u) * 10); font-size: 14px; }
+:is([data-shape='low'], [data-shape='tall']) .mo-word { font-size: calc(var(--u) * 78); -webkit-text-stroke-width: calc(var(--u) * 9); }
+:is([data-shape='low'], [data-shape='tall']) .mo-word.is-long { font-size: calc(var(--u) * 40); -webkit-text-stroke-width: calc(var(--u) * 7); }
+:is([data-shape='low'], [data-shape='tall']) .mo-word.is-count { font-size: calc(var(--u) * 150); }
+:is([data-shape='low'], [data-shape='tall']) .mo-word.won { font-size: calc(var(--u) * 104); -webkit-text-stroke-width: calc(var(--u) * 11); }
+:is([data-shape='low'], [data-shape='tall']) :is(.feed, .war .feed) { top: calc(var(--u) * 114 + var(--safe-t)); right: calc(var(--u) * 10 + var(--safe-r)); gap: calc(var(--u) * 3); }
+:is([data-shape='low'], [data-shape='tall']) .feed li { padding: calc(var(--u) * 3); gap: calc(var(--u) * 4); }
+:is([data-shape='low'], [data-shape='tall']) .feed .head { width: calc(var(--u) * 24); }
+:is([data-shape='low'], [data-shape='tall']) .feed .icon { font-size: calc(var(--u) * 16); }
+
+/* the breakthroughs: the odds along the top, the words under them */
+:is([data-shape='low'], [data-shape='tall']) .draft { width: calc(var(--u) * 404); }
+:is([data-shape='low'], [data-shape='tall']) .dr-row { gap: calc(var(--u) * 6); }
+:is([data-shape='low'], [data-shape='tall']) .ticket { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr; min-height: calc(var(--u) * 86); }
+:is([data-shape='low'], [data-shape='tall']) .tk-odds { display: flex; align-items: baseline; justify-content: space-between; padding: calc(var(--u) * 3) calc(var(--u) * 8); border-right: 0; border-bottom: max(1px, calc(var(--u) * 1.5)) dashed rgba(11, 11, 12, 0.45); }
+:is([data-shape='low'], [data-shape='tall']) .tk-odds b { font-size: calc(var(--u) * 21); }
+:is([data-shape='low'], [data-shape='tall']) .tk-odds i { font-size: 12px; }
+:is([data-shape='low'], [data-shape='tall']) .tk-what { align-content: start; gap: 2px; padding: calc(var(--u) * 5) calc(var(--u) * 8) calc(var(--u) * 6); }
+:is([data-shape='low'], [data-shape='tall']) .tk-what b { font-size: max(13px, calc(var(--u) * 14.5)); }
+:is([data-shape='low'], [data-shape='tall']) .tk-what span { font-size: 12px; line-height: 1.18; }
+
+/* and with keys in a short window, the same */
+[data-shape='low']:not([data-device='touch']) .hud-foot:not(.is-many) .draft { position: absolute; left: 50%; bottom: calc(100% + var(--u) * 134); transform: translateX(-50%); width: calc(var(--u) * 480); }
+
+/* upright, the clock goes under the two sides */
+[data-shape='tall'] .war .next { top: calc(var(--u) * 92 + var(--safe-t)); width: 100%; }
+[data-shape='tall'] .nx-date { display: none; }
+[data-shape='tall'] .draft { width: calc(var(--u) * 374); }
+
+/* ---------------------------------------------------------------- two thumbs */
+[data-device='touch'] .hud { --t: var(--u); }
+[data-device='touch'][data-shape='wide'] .hud { --t: calc(var(--u) * 1.4); }
+[data-device='touch'] .thumbs { display: contents; }
+/* the stick's area is large and can't be seen, so anything you can press goes in front of it */
+[data-device='touch'] .offer { z-index: 2; }
+[data-device='touch'] .th-zone { position: absolute; left: 0; bottom: 0; width: 44%; height: calc(100% - var(--u) * 134); pointer-events: auto; touch-action: none; }
+/* the stick appears wherever the thumb lands; until then a faint ring shows where it's meant to */
+.th-zone::before { content: ''; position: absolute; left: calc(var(--t) * 48 + var(--safe-l)); bottom: calc(var(--t) * 38 + var(--safe-b)); width: calc(var(--t) * 104); height: calc(var(--t) * 104); border-radius: 50%; border: max(2px, calc(var(--t) * 2.5)) solid rgba(245, 243, 239, 0.5); background: rgba(19, 18, 17, 0.3); }
+.th-zone.is-held::before { display: none; }
+.th-stick { position: absolute; left: 0; top: 0; width: calc(var(--t) * 104); height: calc(var(--t) * 104); margin: calc(var(--t) * -52); display: grid; place-items: center; border-radius: 50%; border: max(2px, calc(var(--t) * 2.5)) solid var(--paper); background: rgba(19, 18, 17, 0.45); visibility: hidden; }
+.th-stick.is-on { visibility: visible; }
+.th-stick i { width: calc(var(--t) * 46); height: calc(var(--t) * 46); border-radius: 50%; background: var(--paper); }
+[data-device='touch'] :is(.th-attack, .th-jump, .th-dash) { position: absolute; display: grid; place-items: center; background: rgba(19, 18, 17, 0.8); color: var(--paper); font: 400 calc(var(--t) * 19)/1 var(--display); letter-spacing: 0.012em; box-shadow: 0 0 0 max(1px, calc(var(--t) * 2)) rgba(245, 243, 239, 0.55); }
+[data-device='touch'] .th-attack { right: calc(var(--t) * 20 + var(--safe-r)); bottom: calc(var(--t) * 22 + var(--safe-b)); width: calc(var(--t) * 86); height: calc(var(--t) * 86); font-size: calc(var(--t) * 31); }
+[data-device='touch'] .th-jump { right: calc(var(--t) * 120 + var(--safe-r)); bottom: calc(var(--t) * 30 + var(--safe-b)); width: calc(var(--t) * 64); height: calc(var(--t) * 64); }
+[data-device='touch'] .th-dash { right: calc(var(--t) * 56 + var(--safe-r)); bottom: calc(var(--t) * 116 + var(--safe-b)); width: calc(var(--t) * 58); height: calc(var(--t) * 58); }
+[data-device='touch'] :is(.th-attack, .th-jump, .th-dash).down { background: var(--paper); color: var(--ink); }
+
+/* your powers are the buttons: an arc round the thumb. Your percent goes between the hands */
+[data-device='touch'] .hud-foot:not(.is-many) { inset: 0; display: block; transform: none; pointer-events: none; }
+[data-device='touch'] .hud-foot:not(.is-many) :is(.yours, .you, .yo-tiles) { display: contents; }
+[data-device='touch'] .hud-foot:not(.is-many) .yo-me { position: absolute; left: 50%; bottom: calc(var(--u) * 10 + var(--safe-b)); transform: translateX(-50%); }
+[data-device='touch'] .hud-foot:not(.is-many) .tile { position: absolute; width: calc(var(--t) * 54); height: calc(var(--t) * 54); }
+[data-device='touch'] .hud-foot:not(.is-many) .tile .icon { font-size: calc(var(--t) * 31); }
+[data-device='touch'] .hud-foot:not(.is-many) .t0 { right: calc(var(--t) * 198 + var(--safe-r)); bottom: calc(var(--t) * 48 + var(--safe-b)); }
+[data-device='touch'] .hud-foot:not(.is-many) .t1 { right: calc(var(--t) * 184 + var(--safe-r)); bottom: calc(var(--t) * 114 + var(--safe-b)); }
+[data-device='touch'] .hud-foot:not(.is-many) .t2 { right: calc(var(--t) * 122 + var(--safe-r)); bottom: calc(var(--t) * 176 + var(--safe-b)); }
+[data-device='touch'] .hud-foot:not(.is-many) .t3 { right: calc(var(--t) * 50 + var(--safe-r)); bottom: calc(var(--t) * 182 + var(--safe-b)); width: calc(var(--t) * 60); height: calc(var(--t) * 60); }
+/* the cards hang under the board, above your hero's head: you're still fighting */
+[data-device='touch'] .hud-foot:not(.is-many) .draft { position: absolute; left: calc(var(--t) * 158 + var(--safe-l)); right: calc(var(--t) * 190 + var(--safe-r)); top: calc(var(--u) * 88 + var(--safe-t)); width: auto; z-index: 3; }
+[data-device='touch'][data-shape='wide'] .hud-foot:not(.is-many) .draft { top: calc(var(--u) * 160); }
+
+/* with thumbs in the bottom corners, everyone else moves up */
+[data-device='touch'] .brawlers { top: calc(var(--u) * 8 + var(--safe-t)); bottom: auto; }
+[data-device='touch'] .hud-pause { position: absolute; z-index: 4; display: grid; place-items: center; left: calc(var(--u) * 6 + var(--safe-l)); top: calc(var(--under, 0px) + var(--u) * 5); width: max(44px, calc(var(--u) * 40)); height: max(44px, calc(var(--u) * 40)); background: rgba(19, 18, 17, 0.8); font-size: calc(var(--u) * 22); }
+[data-device='touch'][data-shape='wide'] .hud-pause { left: calc(var(--u) * 10); }
+[data-device='touch'] :is(.feed, .war .feed) { left: calc(var(--u) * 58 + var(--safe-l)); right: auto; top: calc(var(--under, 0px) + var(--u) * 5); justify-items: start; }
+[data-device='touch'][data-shape='wide'] :is(.feed, .war .feed) { left: calc(var(--u) * 70); }
+/* yes and no look small but take a whole fingertip */
+[data-device='touch'] .nx-call::before { content: ''; position: absolute; inset: -11px -3px; }
+[data-device='touch'] .nx-call { position: relative; }
+
+/* ---------------------------------------------------------------- held upright: ask for it to be turned */
+.turn { position: absolute; inset: 0; z-index: 9; display: grid; place-content: center; justify-items: center; gap: 22px; padding: 28px; background: var(--board); text-align: center; }
+.turn .icon { font-size: 104px; stroke-width: 1.1; }
+.turn b { font: 400 34px/1.05 var(--display); letter-spacing: 0.012em; }
+.turn .plain { background: var(--board-2); margin-top: 6px; }
+.turn p { max-width: 17em; font-size: 16px; line-height: 1.4; color: var(--soft); }
+
+/* a line of news on paper, under the board */
+.hud-note { position: absolute; left: 50%; top: calc(var(--u) * 128 + var(--safe-t)); transform: translateX(-50%); padding: calc(var(--u) * 8) calc(var(--u) * 16) !important; background: var(--paper); color: var(--ink); font: 550 max(14px, calc(var(--u) * 20))/1.25 var(--serif); width: max-content; max-width: min(90%, calc(var(--u) * 620)); text-align: center; text-wrap: balance; }
+:is([data-shape='low'], [data-shape='tall']) .hud-note { top: calc(var(--u) * 92 + var(--safe-t)); max-width: min(56%, calc(var(--u) * 420)); }

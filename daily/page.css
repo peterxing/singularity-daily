@@ -61,6 +61,7 @@
 .plays h3 { margin-bottom: 9px; font: 400 clamp(26px, 2.5vw, 36px)/1 var(--display); text-transform: uppercase; }
 .od { font: 400 27px/1 var(--display); color: var(--white); white-space: nowrap; }
 .od i { margin-left: 1px; font-style: normal; font-size: 0.62em; color: var(--dim); }
+.od.wd { font-size: 16.5px; line-height: 1.5; }
 .nm { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 12px; }
 .wn { font-size: 14px; color: var(--dim); text-decoration-color: var(--line-2); white-space: nowrap; }
 .wn:hover { color: var(--orange); }

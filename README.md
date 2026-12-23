@@ -117,27 +117,41 @@ opens on its verdict; add `?stay` to see the page itself). The shows' posts link
 forecast the day's stories touched, so each link shows its forecast's card. Crawlers don't run scripts, so they stay on the
 card; the page has no meta refresh, which Facebook's crawler would follow to the home page's card instead.
 
-**The game** (since 12 December 2026, Peter's request: "embed this game into the website and use it for promoting
-peterxing.com") is at **peterxing.com/play** (`play.html`): *Singularity: Navigate the Future*, Peter's 3D game of the
-possible futures of AI, which The Singularity Daily presents. The game itself runs from
+**The game** (since 23 December 2026) is at **peterxing.com/play** (`play.html`): *Singularity: Clash of Futures*, a platform
+fighter crossed with a lane battler and an age-building strategy game (Peter's request, 22 December 2026: "reimagine the game to
+make it more fun, engaging and multiplayer like a mario smash brothers cross with dota 2 and age of empires but using the future
+predictions for all the abilities and themes"). Every ability, breakthrough card, building and world event is one of the Guide's
+forecasts and rolls its real odds, which the game reads from `daily/data/predictions.json` as it loads, so a revised forecast
+changes the game the same day; once a forecast is judged (`daily/data/scorecard.json`), right always comes true, wrong never
+does, and partly is a coin toss. A match clock runs from December 2026 to December 2040, players can call each coming forecast,
+and the end of a match is a front page from the future it made. It's played alone against bots, on one screen, or online:
+players' browsers connect to each other (WebRTC), introduced by PeerJS's public server, so the Online screen says before anyone
+connects that the people you play with could see your IP address. Nothing about how anyone plays is collected.
+
+It all runs in the browser from `daily/play/clash/`, with no build step: `data.js` is the design (heroes, abilities, cards, events,
+maps, words; **change its words and forecasts only with Peter**), `sim/` the match (the same seed and inputs always give the same
+match), `net/` rooms and prediction, `view/` the 3D picture (three.js), `audio/` the sound (synthesised, no audio files), `ui/` the
+screens, `main.js` and `boot.js` the way in. `odds-fallback.js` is a snapshot of the odds for when the live file can't be read.
+`play.html#shot=title` (or `#shot=<hero>`, `#shot=<year>`) poses the world with nothing over it, for pictures: the share card
+`daily/play/clash-og.jpg` and the front page's `daily/play/clash-key.webp` were made that way. Under the game, `daily/play/cast.js`
+lists every hero, power, event and card with its forecast and today's odds, from the same data. The show's morning automation runs
+`engine/build/game.py check`, which reports a forecast the game uses that the Guide has dropped or any claim here that the game
+contradicts, and the show's end card promotes the game on alternate days. The site links it from the bar ("Play"), the front page,
+under the paths in Which path are we on? and the footer.
+
+**The first game** (since 12 December 2026, Peter's request: "embed this game into the website and use it for promoting
+peterxing.com") is at **peterxing.com/navigate** (`navigate.html`; it was at `/play` until 23 December): *Singularity: Navigate the
+Future*, Peter's 3D game of the possible futures of AI. The game itself runs from
 peterxing-singularity.peterxing.chatgpt.site and is framed here, filling the first screen (its own full-screen button works,
 since the frame allows it), so it updates whenever Peter updates it there. Because he keeps changing it, the site's own words
 about it stay general ("the possible futures of AI"), and the page quotes the game's own words (its premise and tagline,
-"In the game's own words") from `daily/data/game.json`, which `publish.py` writes on every rebuild from the production
-project's daily game check (`engine/build/game.py check`; since 12 December 2026, Peter's request: "check the descriptions for
-the game daily to ensure it's up to date and include this in the daily automation for the promo video"). The show's morning
-automation runs that check: it also reports what changed in the game since the day before, any claim of the site's that the
-game now contradicts, and whether the game's own copies of the forecasts and the path map are behind the site's, and from 13
-December 2026 the show's end card promotes the game on alternate days (its name, tagline and key art, with a QR code to
-peterxing.com/play). Under the game, a strip and a section send players to the real forecasts behind it (Which path are we on?,
-Predictions vs reality, the scorecard and today's episode), then buttons to share peterxing.com/play on X, LinkedIn and
-Facebook, or through the device's share sheet (or copy the link; `daily/page.js`, which also fills in the game's words).
-Its share card is `daily/play/og.jpg`, drawn from the game's own key art, which is also `daily/play/key.webp`, the background
-of the game's card on the front page. The site links it from the bar ("Play"), the front page, under the paths in Which path are
-we on? and the footer. If chatgpt.site ever refuses to be framed, the page's fine print links to the game directly.
+"In the game's own words") from `daily/data/game.json`, which `publish.py` writes on every rebuild from the same daily check; it
+also reports what changed in the game since the day before, and whether the game's own copies of the forecasts and the path map
+are behind the site's. Its share card is `daily/play/og.jpg`, drawn from the game's own key art, which is also
+`daily/play/key.webp`. If chatgpt.site ever refuses to be framed, the page's fine print links to the game directly.
 
 **The labs** (since 13 and 22 December 2026, Peter's requests) are interactive models of new physics papers, each shown in
-Problems solved and at an address of its own, framed full screen like the game: the **Chiral Lattice Lab**
+Problems solved and at an address of its own, framed full screen like the first game: the **Chiral Lattice Lab**
 (**peterxing.com/chiral-lattice**, from chiral-lattice.peterxing.chatgpt.site: Nathaniel Craig's December 2026 paper putting
 theories like the Standard Model on a grid, written with extensive help from OpenAI's GPT-Ada), the **de Sitter Lab**
 (**peterxing.com/de-sitter-lab**, from de-sitter-lab.peterxing.chatgpt.site: De Luca, Silverstein and Torroba's December 2026
@@ -248,7 +262,7 @@ Older episodes stream from their release (or download).
 
 peterxing.com is served by the [`post-agi-planning`](https://github.com/peterxing/post-agi-planning) Vercel project. Its
 Routing Middleware (`middleware.ts`) serves this site at the bare domain, and `vercel.json` proxies `/daily` (an alias),
-`/daily/*`, `/support`, `/speaking`, `/play`, `/light-geometry`, `/chiral-lattice` and `/de-sitter-lab` here. `/support` is
+`/daily/*`, `/support`, `/speaking`, `/play`, `/navigate`, `/light-geometry`, `/chiral-lattice` and `/de-sitter-lab` here. `/support` is
 `support.html`, the supporter page (US$5 a month or a tip,
 through Stripe Payment Links in Transhumanism Australia's account); `engine/build/support.js page` in the
 production project fills in its links and prices (`data-pay`, `data-price`) from Stripe. `/speaking` is `speaking.html`, Peter's speaking page (keynotes, the AI futures briefing and
@@ -315,7 +329,7 @@ Members' predictions are theirs, not the Guide's, and aren't judged.
 | `daily/data/paths.json` | "Which path are we on?": the four dimensions with each state's forecasters' odds and evidence-weighted odds, the voices on each state and today's reading with its sources; the eight paths with their shares, matched readings, holders and signposts; every voice's positions with their basis; the method; a daily history |
 | `daily/data/benchmarks.json` | the Benchmarks section: each benchmark (name, group, what it measures, source, its state of the art with model and date, the best a year ago and its history where long-running) and each frontier model on the board (lab, release date, open weights, context window, price, parameters with where they come from, system card, and its best score on each benchmark with the reasoning-effort setting), from the production project's `benchmarks.json` and what `engine/build/benchmarks.py refresh` pulled |
 | `daily/data/markets.json` | the prediction markets: each platform (what it is), and each question on the board (platform, its own words and outcome, link, topic, the Guide forecast or predictions it tests and how it differs, status and result, close date, the month it sits in, its odds now with 7- and 30-day moves and 120 days of history, bid and ask and volume or Metaculus forecasters, the Community Prediction where Metaculus's API shares it, its embed link, and an excerpt of its rules), from the production project's `markets.json` and what `engine/build/markets.py refresh` pulled |
-| `daily/data/game.json` | the game's own words (name, subtitle, premise, tagline and description), as the production project's daily `engine/build/game.py check` last read them from the game, with when they last changed; peterxing.com/play quotes them |
+| `daily/data/game.json` | the first game's own words (name, subtitle, premise, tagline and description), as the production project's daily `engine/build/game.py check` last read them from the game, with when they last changed; peterxing.com/navigate quotes them |
 | `daily/data/problems.json` | Problems solved: the totals; each famous list (what it is, who set it and when, its keeper, its tally, and each problem's status, who and when, whether AI took part, a note and its source; for the Erdős problems the database's counts); each science's open and solved problems as Wikipedia's lists name them, with the latest solved; AI's mathematical discoveries month by month and the latest ten (date, topic, field, people, model, review status, Lean, source); the labs (the site's words about each, the app's own words, its sections, whether it can be framed, and its paper); and the Guide forecast and prediction the section links, from the production project's `problems.json` and what `engine/build/problems.py refresh` pulled |
 | `daily/edu/data/index.json` | Microsoft for Education Daily: every episode (newest first), hook, counts, cover, video location |
 | `daily/edu/data/episodes/<date>.json` | one of its episodes: updates (title, summary, who it's for, status, education-specific or not, chapter, date, sources), TL;DR, transcript, ticker, notes, post links |

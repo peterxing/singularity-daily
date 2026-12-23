@@ -1,0 +1,413 @@
+// Singularity: Clash of Futures, on a page. mount() puts the game in an element: the title is there and usable at once, and the 3D world,
+// the simulation and the sound arrive behind it. This file holds what every screen shares; the screens are in ui/, the match in ui/play.js.
+import { HEROES, buildOdds } from './data.js';
+import { FALLBACK } from './odds-fallback.js';
+import { Input } from './input.js';
+import { Memory } from './ui/save.js';
+import { calm, focusFirst, h, longDay, moveFocus, wait } from './ui/dom.js';
+import { Title } from './ui/title.js';
+
+const HERE = new URL('./', import.meta.url);
+const SHEETS = ['ui/menus.css', 'ui/screens.css', 'ui/hud.css', 'ui/phone.css', 'ui/paper.css'];
+const SCREENS = {
+  pick: () => import('./ui/pick.js'), online: () => import('./ui/online.js'), lobby: () => import('./ui/lobby.js'), seats: () => import('./ui/seats.js'),
+  howto: () => import('./ui/howto.js'), settings: () => import('./ui/settings.js'), end: () => import('./ui/end.js'),
+};
+
+/** Put the game in an element. data: where the site's forecasts are, from this file. Returns { destroy }. */
+export function mount(el, opts = {}) {
+  const game = new Game(el, opts);
+  return { destroy: () => game.destroy(), game };
+}
+
+function sheet(path) {
+  const { href, pathname } = new URL(path, HERE);      // the page may have added it already, with a version on the end
+  if ([...document.styleSheets].some(s => s.href && new URL(s.href).pathname === pathname)) return Promise.resolve();
+  return new Promise(ok => {
+    const link = h('link', { rel: 'stylesheet', href, onload: ok, onerror: ok });
+    document.head.append(link);
+  });
+}
+
+export class Game {
+  constructor(el, { data = '../../data/', onExit = null } = {}) {
+    Object.assign(this, { host: el, onExit, dataUrl: new URL(data, HERE).href });
+    this.memory = new Memory();
+    this.odds = buildOdds(null, null, FALLBACK);
+    this.asOf = '';
+    this.view = this.scenes = this.sound = this.scene = this.match = this.screen = this.over = null;
+    this.steps = 0;
+    this.gone = false;
+    this.last = 0;
+    this.shown = true;                                 // whether enough of the box is on screen to be worth drawing
+
+    this.canvas = h('canvas.c-view', { 'aria-hidden': 'true' });
+    this.cover = h('div.c-cover', { 'aria-hidden': 'true' }, h('i'), h('i'));
+    this.hudLayer = h('div.c-hud');
+    this.layer = h('div.c-screen');
+    this.overLayer = h('div.c-over');
+    this.live = h('div.sr', { 'aria-live': 'polite' });
+    this.root = h('div.clash', { role: 'application', tabindex: -1, 'aria-label': 'Singularity: Clash of Futures, a game' }, this.canvas, this.cover, this.hudLayer, this.layer, this.overLayer, this.live);
+    el.replaceChildren(this.root);
+    el.classList.add('clash-host');
+
+    this.input = new Input(this.root, { onmenu: (act, dev, e) => this.menu(act, dev, e), ondevice: () => this.relabel(), onany: () => this.wake() });
+    this.input.tapjump = this.memory.settings.tapjump;
+    this.input.numpad = this.memory.settings.numpad;
+    this.root.addEventListener('pointerdown', e => this.pointer(e), true);
+    this.root.addEventListener('pointerover', e => this.hover(e));
+    this.vis = () => this.hidden();
+    document.addEventListener('visibilitychange', this.vis);
+    this.blur = () => { if (this.match) this.match.pause(true); };
+    window.addEventListener('blur', this.blur);
+    this.sizer = new ResizeObserver(() => this.resize());
+    this.sizer.observe(this.root);
+    this.seen = new IntersectionObserver(list => this.onscreen(list[list.length - 1]), { threshold: [0, 0.15, 0.5] });
+    this.seen.observe(this.root);
+    this.resize();
+
+    this.sheets = Promise.all([sheet('clash.css'), ...SHEETS.map(sheet)]);
+    this.show(new Title(this));
+    this.route();
+    this.ready = this.load();
+    this.tick = now => this.step(now);
+    this.raf = requestAnimationFrame(this.tick);
+  }
+
+  // ---------------------------------------------------------------- arriving
+  /** #join=CODE opens the door to a friend's room; #shot=... poses the world for a poster. */
+  route() {
+    const m = /[#&]join=([A-Za-z]{5})\b/.exec(location.hash);
+    if (m) this.go('online', { code: m[1].toUpperCase() });
+    this.shotOf = (/[#&]shot=([^&]+)/.exec(location.hash) || [])[1] || null;
+    if (this.shotOf) this.root.classList.add('is-shot');
+  }
+
+  async load() {
+    const json = async name => (await fetch(this.dataUrl + name)).json();
+    this.data = Promise.allSettled([json('predictions.json'), json('scorecard.json')]).then(([p, s]) => {
+      if (p.value || s.value) this.odds = buildOdds(p.value, s.value, FALLBACK);
+      this.asOf = longDay((p.value || {}).updated) || '';
+      this.progress(1);
+      if (this.screen && this.screen.data) this.screen.data();
+    });
+    import('./audio/index.js').then(({ Sound }) => {
+      const { music, effects } = this.memory.settings;
+      this.sound = new Sound({ music, effects });
+      this.sound.scene('menu');
+      this.hush();
+      if (this.touched) this.sound.unlock();
+    }, () => {});
+    this.net = import('./net/index.js');
+    try {
+      await this.stage();
+    } catch (e) {
+      this.flat(e);
+    }
+  }
+  /** One more of the seven things to load has arrived. */
+  progress(n = 1) {
+    this.steps = Math.min(7, this.steps + n);
+    if (this.screen && this.screen.progress) this.screen.progress(this.steps / 7);
+  }
+
+  /** Bring up the 3D world behind the menu, in slices so the page never stalls for long. */
+  async stage() {
+    const probe = document.createElement('canvas').getContext('webgl2');
+    if (!probe) throw Object.assign(new Error('WebGL2 is not available'), { code: 'nogl' });
+    const lose = probe.getExtension('WEBGL_lose_context');
+    if (lose) lose.loseContext();
+    const [{ View }, scenes, { fontsReady }] = await Promise.all([import('./view/view.js').then(m => (this.progress(2), m)), import('./view/scenes.js'), import('./view/signs.js')]);
+    await fontsReady();
+    if (this.gone) return;
+    this.progress();
+    await wait(0);
+    const s = this.memory.settings;
+    const view = new View(this.canvas, { quality: s.graphics, reduced: calm(), shake: s.shake, markers: s.markers, onLost: () => this.lost(true), onBack: () => this.lost(false) });
+    this.scenes = scenes;
+    await wait(0);
+    if (this.gone) return void view.dispose();
+    view.load('meridian');
+    view.resize(this.w, this.h, window.devicePixelRatio || 1);
+    this.progress();
+    this.parade = new scenes.Parade();
+    this.parade.still = calm();
+    this.table = new scenes.Turntable();
+    await view.warm(this.parade.world);
+    if (this.gone) return void view.dispose();
+    this.progress();
+    this.view = view;
+    this.pose();
+    this.draw(1 / 60);
+    this.progress(7);
+    this.root.classList.add('is-lit');
+    if (this.shotOf) this.poster(this.shotOf);
+  }
+  /** No 3D here: say so plainly, with a picture. */
+  flat(e) {
+    this.noview = e && e.code === 'nogl' ? 'nogl' : 'broken';
+    this.steps = 7;
+    this.root.classList.add('is-flat');
+    if (this.screen && this.screen.flat) this.screen.flat(this.noview);
+    if (this.noview === 'broken') console.warn('The 3D view could not start:', e);
+  }
+  lost(gone) {
+    this.root.classList.toggle('is-lost', gone);
+    if (gone && this.match) this.match.pause(true);
+  }
+
+  // ---------------------------------------------------------------- the box
+  resize() {
+    const w = this.root.clientWidth, t = this.root.clientHeight;
+    if (!w || !t || (w === this.w && t === this.h && this.dpr === window.devicePixelRatio)) return;
+    this.w = w;
+    this.h = t;
+    this.dpr = window.devicePixelRatio;
+    const shape = w < t * 0.95 && w < 1000 ? 'tall' : t < 530 ? 'low' : 'wide';
+    const u = shape === 'tall' ? Math.min(1.7, Math.max(0.82, Math.min(w / 390, t / 700))) : shape === 'low' ? Math.min(1.35, Math.max(0.8, Math.min(w / 844, t / 390))) : Math.max(0.6, Math.min(w / 1440, t / 820));
+    this.shape = shape;
+    this.root.dataset.shape = shape;
+    this.root.style.setProperty('--u', `${u.toFixed(4)}px`);
+    this.u = u;
+    if (this.view) {
+      this.view.resize(w, t, window.devicePixelRatio || 1);
+      this.pose(true);
+    }
+    if (this.match) this.match.resize();
+    if (this.screen && this.screen.resize) this.screen.resize();
+  }
+  onscreen(entry) {
+    this.shown = entry.isIntersecting && entry.intersectionRatio > 0.02;
+    this.hush();
+    if (this.match && entry.intersectionRatio < 0.35 && !this.root.classList.contains('is-taking')) this.match.pause(true);
+  }
+  hidden() {
+    this.hush();
+    if (document.hidden && this.match) this.match.pause(true);
+    this.input.clear();
+  }
+  /** No sound from a tab, or a part of the page, that nobody's looking at. */
+  hush() {
+    if (this.sound) this.sound.hide(document.hidden || !this.shown);
+  }
+
+  // ---------------------------------------------------------------- the loop
+  step(now) {
+    if (this.gone) return;
+    this.raf = requestAnimationFrame(this.tick);
+    const ms = now - this.last, dt = Math.min(0.05, Math.max(0, ms / 1000));
+    this.last = now;
+    this.input.poll(now);
+    if (this.screen && this.screen.frame) this.screen.frame(dt, now);
+    if (this.match) this.match.frame(now, dt);
+    else if (this.shown && !this.asleep) this.draw(dt);
+    if (this.view && this.shown) this.view.tune(ms);
+  }
+  /** A frame of the menu's world. */
+  draw(dt) {
+    if (!this.view || !this.scene) return;
+    const s = this.scene;
+    s.update(dt);
+    this.view.frame(s.world, s.events, NOBODY, null, dt);
+    if (this.screen && this.screen.year) this.screen.year(s.world.year);
+  }
+  /** Point the camera for whichever menu is up. */
+  pose(snap = false) {
+    if (!this.view || this.match) return;
+    const table = this.screen && this.screen.stage === 'table';
+    this.scene = table ? this.table : this.parade;
+    const shot = this.screen && this.screen.shot ? this.screen.shot(this.w, this.h) : this.scene.shot(this.w, this.h);
+    this.view.eye.hold(shot, snap || calm());
+  }
+
+  // ---------------------------------------------------------------- screens
+  /** Go to a screen by name. The last call wins, however long each takes to arrive. */
+  async go(name, params = {}) {
+    const turn = this.turn = (this.turn || 0) + 1;
+    if (name === 'title') return this.show(new Title(this, params));
+    let made;
+    try {
+      const [{ Screen }] = await Promise.all([SCREENS[name](), this.sheets]);
+      if (turn !== this.turn || this.gone) return null;
+      made = new Screen(this, params);
+    } catch (e) {
+      console.error(e);
+      this.say('That part of the game didn\'t load. Check your connection and try again.');
+      return null;
+    }
+    return this.show(made);
+  }
+  show(next) {
+    const was = this.screen, had = this.root.contains(document.activeElement);
+    this.screen = next;
+    if (was && was.close) was.close();
+    if (next.name === 'title') this.surface();
+    this.layer.replaceChildren(next.el);
+    this.root.dataset.screen = next.name;
+    this.asleep = false;
+    this.pose();
+    if (next.enter) next.enter();
+    if (next.progress) next.progress(this.steps / 7);
+    if (this.noview && next.flat) next.flat(this.noview);
+    if (had) focusFirst(next.el);
+    return next;
+  }
+  /** Lay something over the top (settings, a question, the pause menu); null takes it away. */
+  lay(panel) {
+    const was = this.over;
+    this.over = panel;
+    if (was && was.close) was.close();
+    this.overLayer.replaceChildren(...(panel ? [panel.el] : []));
+    this.layer.inert = !!panel;
+    if (panel) {
+      this.before = document.activeElement;
+      if (panel.enter) panel.enter();
+      focusFirst(panel.el);
+    } else if (this.before && this.root.contains(this.before)) this.before.focus({ preventScroll: true });
+  }
+
+  /** A direction, a button or Escape in the menus. Returns false if the game had no use for it. */
+  menu(act, device, e) {
+    const top = this.over || this.screen;
+    if (top && top.menu && top.menu(act, device, e)) return true;
+    if (act === 'start') {
+      if (this.match) return this.match.pause();
+      act = 'ok';
+    }
+    if (act === 'back') return top && top.back ? (this.click('back'), top.back(), true) : false;
+    const root = this.over ? this.over.el : this.layer, dx = act === 'right' ? 1 : act === 'left' ? -1 : 0, dy = act === 'down' ? 1 : act === 'up' ? -1 : 0;
+    if (dx || dy) {
+      if (moveFocus(root, dx, dy)) this.click('move');
+      return true;
+    }
+    if (act === 'ok') {
+      const el = document.activeElement;
+      if (el && root.contains(el)) el.click();
+      else focusFirst(root);
+      return true;
+    }
+    return false;
+  }
+
+  // ---------------------------------------------------------------- small services
+  click(name) {
+    if (this.sound) this.sound.ui(name);
+  }
+  say(text) {
+    this.live.textContent = '';
+    requestAnimationFrame(() => { this.live.textContent = text; });
+  }
+  pointer(e) {
+    if (e.pointerType === 'touch') this.input.used('touch');
+    else if (e.pointerType === 'mouse' && this.input.device === 'touch') this.input.used('keys');
+    this.wake();
+    if (this.match && this.match.pointer) this.match.pointer(e);
+  }
+  /** With a mouse, whatever is under it is the one in focus, once the game has focus at all. */
+  hover(e) {
+    if (e.pointerType !== 'mouse' || this.match) return;
+    const el = e.target.closest('button, a[href]');
+    if (el && el !== document.activeElement && this.root.contains(document.activeElement) && document.activeElement.tagName !== 'INPUT') el.focus({ preventScroll: true });
+  }
+  /** The first tap or key lets the sound begin. */
+  wake() {
+    this.touched = true;
+    if (this.sound) this.sound.unlock();
+  }
+  relabel() {
+    this.root.dataset.device = this.input.device;
+    if (this.match) this.match.relabel();
+    if (this.screen && this.screen.relabel) this.screen.relabel();
+  }
+  setting(name, value) {
+    this.memory.put('settings', { [name]: value });
+    const { view, sound } = this;
+    if (name === 'music' || name === 'effects') sound && sound.volume({ [name]: value });
+    if (name === 'tapjump' || name === 'numpad') this.input[name] = value;
+    if (!view) return;
+    if (name === 'graphics') view.setQuality(value);
+    if (name === 'shake') view.setShake(value);
+    if (name === 'markers') view.actors.markers = value;
+  }
+  async full() {
+    const on = document.fullscreenElement || document.webkitFullscreenElement;
+    try {
+      if (on) await (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+      else await (this.host.requestFullscreen || this.host.webkitRequestFullscreen).call(this.host);
+    } catch {
+      // not allowed here: the box stays as it is
+    }
+  }
+
+  /** On a phone the match takes the whole screen, sideways, where the browser allows it. It has to be asked for straight from a tap. */
+  immerse() {
+    if (this.input.device !== 'touch' || document.fullscreenElement || !this.host.requestFullscreen || Math.min(window.innerWidth, window.innerHeight) > 620) return;
+    this.immersed = true;
+    this.host.requestFullscreen({ navigationUI: 'hide' }).then(() => window.screen.orientation.lock('landscape')).catch(() => {});
+  }
+  surface() {
+    if (this.immersed && document.fullscreenElement) document.exitFullscreen().catch(() => {});
+    this.immersed = false;
+  }
+
+  /** Start a match on this device. See ui/play.js for what info holds. */
+  async play(info) {
+    this.immerse();
+    const turn = this.turn = (this.turn || 0) + 1, [{ Play }] = await Promise.all([import('./ui/play.js'), this.net, this.sheets, this.data]);
+    if (turn !== this.turn || this.gone) return;
+    if (this.match) this.match.close();
+    this.match = new Play(this, info);
+    this.match.enter();
+  }
+  /** Back to the menus. */
+  endMatch() {
+    if (!this.match) return;
+    this.match.close();
+    this.match = null;
+    this.input.live = false;
+    if (this.view) {
+      this.view.clear();
+      this.view.load('meridian');
+      this.view.eye.hold(null);
+    }
+    if (this.sound) this.sound.scene('menu');
+  }
+
+  /** A posed scene with nothing over it, for making posters. #shot=title is the whole cast, #shot=lace one hero, #shot=2036 the stage that year. */
+  async poster(what) {
+    const { view, parade } = this, year = Number(what);
+    view.setQuality('high');
+    if (HEROES[what]) {
+      this.scene = this.table;
+      this.table.show(what);
+      view.eye.hold(this.table.shot(this.w, this.h, 'alone'), true);
+    } else if (year > 2000) {
+      parade.posed = true;
+      parade.world.year = year;
+      view.eye.hold({ ...parade.shot(this.w, this.h), yaw: 0 }, true);
+    } else {
+      parade.gather();
+      view.eye.hold(parade.card(this.w, this.h), true);
+    }
+    for (let i = 0; i < 90; i++) this.draw(1 / 60);
+    window.__clashShot = true;
+  }
+
+  destroy() {
+    this.gone = true;
+    cancelAnimationFrame(this.raf);
+    if (this.match) this.match.close();
+    if (this.room) this.room.leave();
+    if (this.screen && this.screen.close) this.screen.close();
+    this.input.destroy();
+    this.sizer.disconnect();
+    this.seen.disconnect();
+    document.removeEventListener('visibilitychange', this.vis);
+    window.removeEventListener('blur', this.blur);
+    if (this.view) this.view.dispose();
+    if (this.sound) this.sound.dispose();
+    this.root.remove();
+    this.host.classList.remove('clash-host');
+  }
+}
+const NOBODY = [];

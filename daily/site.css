@@ -262,10 +262,10 @@ a.fp-col:hover .t { color: var(--orange); }
 .fp-lab img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; margin-bottom: 9px; border-radius: 4px; box-shadow: 0 0 0 1px var(--line); transition: box-shadow 0.12s; }
 .fp-lab:hover img { box-shadow: 0 0 0 2px var(--fill); }
 .fp-lab small { display: block; margin-top: 2px; font-size: 13.5px; color: var(--dim); }
-.fp-game { position: relative; display: flex; flex-direction: column; justify-content: flex-end; align-items: flex-start; min-height: clamp(360px, 41vw, 560px); margin-top: clamp(48px, 6vw, 88px); padding: clamp(20px, 3vw, 40px); border-radius: var(--radius); overflow: hidden; background: linear-gradient(180deg, rgba(7, 7, 8, 0) 28%, rgba(7, 7, 8, 0.55) 62%, rgba(7, 7, 8, 0.92)), url(play/key.webp) 50% 40% / cover no-repeat, var(--screen); color: #f6f3ec; text-decoration: none; }
-.fp-game .k { margin-bottom: 10px; color: #ff8a5c; }
-.fp-game .t { font: 400 clamp(40px, 6.8vw, 104px)/0.92 var(--display); text-transform: uppercase; max-width: 13ch; }
-.fp-game .s { max-width: 58ch; margin: 16px 0 20px; font-size: 17.5px; line-height: 1.45; color: #e6e1d7; }
+.fp-game { position: relative; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; min-height: clamp(400px, 45vw, 620px); margin-top: clamp(48px, 6vw, 88px); padding: clamp(20px, 3vw, 44px); border-radius: var(--radius); overflow: hidden; background: linear-gradient(90deg, rgba(7, 7, 8, 0.95) 0, rgba(7, 7, 8, 0.87) 28%, rgba(7, 7, 8, 0.42) 41%, rgba(7, 7, 8, 0) 51%), url(play/clash-key.webp) 100% 50% / cover no-repeat, var(--screen); color: #f6f3ec; text-decoration: none; }
+.fp-game .k { margin-bottom: 12px; color: #ff8a5c; }
+.fp-game .t { font: 400 clamp(38px, 6.5vw, 96px)/0.93 var(--display); text-transform: uppercase; max-width: 7ch; text-wrap: initial; }
+.fp-game .s { max-width: min(40ch, 40%); margin: 18px 0 22px; font-size: 17.5px; line-height: 1.45; color: #e6e1d7; }
 .fp-game .go { display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; background: #ff5a1f; color: #0b0b0c; border-radius: var(--radius); font-weight: 750; font-size: 17px; }
 .fp-game:hover { color: #f6f3ec; }
 .fp-game:hover .go { background: #f6f3ec; }
@@ -929,7 +929,9 @@ html.reading { overflow: hidden; }
   .hook { font-size: 19vw; }
   .fp-list { grid-template-columns: minmax(0, 1fr); }
   .fp-list .fp-head:nth-last-child(2) { border-bottom: 1px solid var(--line); margin-bottom: 18px; padding-bottom: 18px; }
-  .fp-game { margin-inline: calc(var(--gut) * -1); border-radius: 0; min-height: 520px; }
+  .fp-game { justify-content: flex-end; margin-inline: calc(var(--gut) * -1); border-radius: 0; min-height: 0; padding-top: 80vw; background: linear-gradient(180deg, rgba(7, 7, 8, 0) 58vw, #070708 84vw), url(play/clash-key.webp) 76% 0 / auto 86vw no-repeat, #070708; }
+  .fp-game .t { font-size: 15.5vw; max-width: none; }
+  .fp-game .s { max-width: none; }
   .fp-labs { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .fp-lab { display: grid; grid-template-columns: 116px minmax(0, 1fr); gap: 0 14px; align-content: center; padding: 10px 0; border-top: 1px solid var(--line); }
   .fp-lab img { grid-row: 1 / span 2; margin: 0; }
