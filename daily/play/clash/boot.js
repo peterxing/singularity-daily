@@ -27,6 +27,7 @@ function afresh() {
 }
 
 if (el) {
+  import('./load.js').then(({ have }) => have('view/view.js')).catch(() => {});      // the big files can be on their way while the title is
   try {
     window.clash = (await main()).mount(el, { afresh });
   } catch (e) {

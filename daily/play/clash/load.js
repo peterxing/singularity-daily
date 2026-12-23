@@ -25,14 +25,18 @@ function get(url) {
   return files.get(url);
 }
 
-/** import() one of the game's files, by its path from this folder. */
-export async function load(path) {
-  const seen = new Set(), { href } = new URL(path, import.meta.url);
-  const walk = async url => {
+/** Have one of the game's files, by its path from this folder, and all it imports, ready in the browser's cache. */
+export function have(path) {
+  const seen = new Set(), walk = async url => {
     if (seen.has(url)) return;
     seen.add(url);
     await Promise.all((await get(url)).map(walk));
   };
-  await walk(href);
+  return walk(new URL(path, import.meta.url).href);
+}
+/** import() one of the game's files, once it's certain to be there. */
+export async function load(path) {
+  const { href } = new URL(path, import.meta.url);
+  await have(path);
   return import(href).catch(() => pause(500).then(() => import(href)));
 }

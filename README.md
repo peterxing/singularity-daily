@@ -133,9 +133,9 @@ maps, words; **change its words and forecasts only with Peter**), `sim/` the mat
 match), `net/` rooms and prediction, `view/` the 3D picture (three.js), `audio/` the sound (synthesised, no audio files), `ui/` the
 screens, `main.js` and `boot.js` the way in. `odds-fallback.js` is a snapshot of the odds for when the live file can't be read.
 
-A visit asks for over a hundred small files, so how they load matters. `play.html` asks for the ones the title and the 3D view start
-from all at once (its `preload` and `modulepreload` lines), which about halves the wait for the title on 4G; rename one and its line
-there has to follow. Now and then a file doesn't arrive, so everything after the title comes through `load.js`, which asks again and
+A visit asks for over a hundred small files, so how they load matters. `play.html` asks for the ones the title starts from all at once
+(its `preload` and `modulepreload` lines), which about halves the wait for it on 4G; rename one and its line there has to follow. `boot.js`
+sends for the 3D view's at the same time. Now and then a file doesn't arrive, so everything after the title comes through `load.js`, which asks again and
 makes sure that a file and all it imports are there before using them (Safari never asks twice for a module that failed): use
 `load('ui/x.js')`, not `import()`, for anything loaded later. The screens that come next are fetched quietly once the world is up, and
 when something truly can't be had the game says so.
