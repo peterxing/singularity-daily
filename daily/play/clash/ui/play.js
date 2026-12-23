@@ -1,6 +1,7 @@
 // A match, from the countdown to the moment the front page comes up: feeds the players' buttons to the simulation, the world to the view and
 // the interface, and keeps an eye out for a good photograph.
 import { HEROES, TEAMS } from '../data.js';
+import { load } from '../load.js';
 import { localSession } from '../net/index.js';
 import { h } from './dom.js';
 import { Flaps } from './flap.js';
@@ -153,10 +154,13 @@ export class Play {
     if (this.done) return;
     this.done = true;
     const { game } = this, { world, locals } = this.session, report = { world, info: this.info, locals, calls: this.calls, known: this.known, book: game.odds, photo: this.photos.best(world) };
-    await game.go('end', { report });
+    const page = await game.go('end', { report });
     this.hud.el.hidden = true;
     game.root.classList.remove('is-playing');
     this.take(false);
+    if (page || game.match !== this || game.screen) return;
+    game.endMatch();                                   // the page couldn't be had: better the title than nowhere
+    game.go('title');
   }
 
   // ---------------------------------------------------------------- pausing and leaving
@@ -168,8 +172,9 @@ export class Play {
     this.game.input.live = false;
     this.game.input.clear();
     if (this.game.sound) this.game.sound.pause(this.session.kind === 'local');
-    const { Pause } = await import('./pause.js');
+    const { Pause } = await load('ui/pause.js').catch(() => ({}));
     if (!this.paused || this.closed) return;
+    if (!Pause) return this.resume();
     this.game.lay(new Pause(this.game, this));
     if (!quiet) this.game.click('back');
   }

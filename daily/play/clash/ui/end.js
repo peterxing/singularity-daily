@@ -1,4 +1,5 @@
 // The end of a match: the front page slides up over the world, with what to do next always at its foot.
+import { load } from '../load.js';
 import { animate, h, wait, write } from './dom.js';
 import { glyph } from './icons.js';
 import { FrontPage, gather } from './paper.js';
@@ -90,7 +91,8 @@ export class Screen {
   }
   async share() {
     this.game.click('pick');
-    const { ShareSheet } = await import('./share.js');
-    this.game.lay(new ShareSheet(this.game, this.page));
+    const { ShareSheet } = await load('ui/share.js').catch(() => ({}));
+    if (ShareSheet) this.game.lay(new ShareSheet(this.game, this.page));
+    else this.game.tell();
   }
 }

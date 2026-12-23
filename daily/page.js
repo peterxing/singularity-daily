@@ -71,6 +71,35 @@
     }).catch(function () {});
   }
 
+  // The game (clash/boot.js calls this when it has given up; the timer is for when even that didn't arrive, or can't run here): say so, rather than
+  // leave a black box. If the game turns up after all, it takes this away.
+  function noGame() {
+    var box = $('clash'), p = document.createElement('p'), b = document.createElement('button'), a = document.createElement('a');
+    if (!box || box.querySelector('.clash, .no-game')) return;
+    p.className = 'no-game';
+    b.type = 'button'; b.className = 'btn solid'; b.textContent = 'Try again';
+    b.addEventListener('click', function () { location.reload(); });
+    a.href = 'navigate'; a.textContent = 'Or play the first game';
+    p.append('The game didn\u2019t load. It needs a recent browser and a steady connection.', b, a);
+    box.append(p);
+  }
+  window.sdNoGame = noGame;
+  /** The game's first file is the one nothing in the game can ask for again. */
+  function gameStart(tries) {
+    var first = document.querySelector('script[src*="clash/boot.js"]');
+    if (!first) return;
+    first.addEventListener('error', function () {
+      if (tries > 2) { noGame(); return; }
+      setTimeout(function () {
+        var s = document.createElement('script');
+        s.type = 'module'; s.src = first.src.replace(/&again=\d/, '') + '&again=' + tries;
+        first.replaceWith(s);
+        gameStart(tries + 1);
+      }, 500 * tries);
+    });
+  }
+  gameStart(1);
+
   function share() {
     var b = $('shareBtn'), msg = $('shareMsg');
     var canShare = Boolean(navigator.share), canCopy = Boolean(navigator.clipboard && window.isSecureContext);
@@ -91,5 +120,6 @@
     if (document.body.dataset.lab) lab(document.body.dataset.lab);
     gameWords();
     share();
+    if ($('clash')) setTimeout(noGame, 15000);
   });
 })();

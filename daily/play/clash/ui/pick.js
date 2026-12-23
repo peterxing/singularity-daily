@@ -162,6 +162,7 @@ export class Screen {
     game.click('go');
     if (game.table) game.table.react();
     this.go.disabled = true;
-    game.play(this.why === 'daily' ? dailyMatch(game.memory) : this.why === 'practice' ? practiceMatch(game.memory) : soloMatch(game.memory));
+    const match = this.why === 'daily' ? dailyMatch(game.memory) : this.why === 'practice' ? practiceMatch(game.memory) : soloMatch(game.memory);
+    game.play(match).then(() => { this.go.disabled = false; });    // still here if the match couldn't be had: let them try again
   }
 }

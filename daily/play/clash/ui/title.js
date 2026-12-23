@@ -57,7 +57,7 @@ export class Title {
   flat(why) {
     if (this.sorry) return;
     this.sorry = h('p.t-sorry', null, why === 'nogl' ? 'This game is drawn in 3D with WebGL 2, and this browser doesn\'t have it or has it turned off. A current Chrome, Edge, Firefox or Safari will run it.'
-      : 'The 3D picture couldn\'t start. Reloading the page usually fixes it.');
+      : 'The 3D picture couldn\'t start. Reloading the page usually fixes it. ', why === 'nogl' ? null : h('button.go', { onclick: () => location.reload() }, 'Reload the page'));
     this.menuEl.replaceWith(this.sorry);
     this.el.classList.add('is-flat');
     this.el.prepend(h('div.t-cast', { 'aria-hidden': 'true' }, ['helia', 'docket', 'overtime', 'divi', 'lace'].map(k => h('img', { src: new URL(`../art/${k}.webp`, import.meta.url).href, alt: '' }))));

@@ -1,5 +1,6 @@
 // Pause: carry on, change a setting, or leave, beside the whole timeline so far and what's still to come.
 import { EVENTS } from '../data.js';
+import { load } from '../load.js';
 import { animate, h, percent, shortDate } from './dom.js';
 import { glyph } from './icons.js';
 
@@ -31,8 +32,9 @@ export class Pause {
     return true;
   }
   async settings() {
-    const { Screen } = await import('./settings.js');
-    this.game.lay(new Screen(this.game, { back: () => this.game.lay(this) }));
+    const { Screen } = await load('ui/settings.js').catch(() => ({}));
+    if (Screen) this.game.lay(new Screen(this.game, { back: () => this.game.lay(this) }));
+    else this.game.tell();
   }
   /** Leaving asks once. */
   leave() {

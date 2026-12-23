@@ -52,7 +52,8 @@
 .also { margin-top: 26px !important; font-size: 16px; color: var(--dim); }
 
 /* ================================================================== the game's page (play): its rules, its cast and its odds */
-.stage .no-game { display: grid; place-content: center; height: 100%; margin: 0; padding: 24px; color: #f6f3ec; text-align: center; }
+.stage .no-game { display: grid; place-content: center; justify-items: center; gap: 16px; height: 100%; margin: 0; padding: 24px; color: #f6f3ec; text-align: center; }
+.stage .no-game a { color: inherit; }
 .say { max-width: 62ch; margin-bottom: 28px !important; font: 400 20px/1.45 var(--serif); color: var(--bone); }
 .plays { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: clamp(40px, 5vw, 68px) 0 0; padding: 0; list-style: none; border-top: 3px solid var(--white); }
 .plays li { padding: 18px calc(var(--gap) / 1.7) 6px; }

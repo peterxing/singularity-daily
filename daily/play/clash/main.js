@@ -3,35 +3,38 @@
 import { HEROES, buildOdds } from './data.js';
 import { FALLBACK } from './odds-fallback.js';
 import { Input } from './input.js';
+import { load } from './load.js';
 import { Memory } from './ui/save.js';
 import { calm, focusFirst, h, longDay, moveFocus, wait } from './ui/dom.js';
 import { Title } from './ui/title.js';
 
 const HERE = new URL('./', import.meta.url);
 const SHEETS = ['ui/menus.css', 'ui/screens.css', 'ui/hud.css', 'ui/phone.css', 'ui/paper.css'];
-const SCREENS = {
-  pick: () => import('./ui/pick.js'), online: () => import('./ui/online.js'), lobby: () => import('./ui/lobby.js'), seats: () => import('./ui/seats.js'),
-  howto: () => import('./ui/howto.js'), settings: () => import('./ui/settings.js'), end: () => import('./ui/end.js'),
-};
+const LATER = ['ui/pick.js', 'ui/play.js', 'ui/end.js', 'ui/pause.js', 'ui/online.js', 'ui/lobby.js', 'ui/howto.js', 'ui/settings.js', 'ui/seats.js', 'ui/share.js'];
+const LOST = 'That part of the game didn\'t arrive. Check your connection, then try again.';
 
-/** Put the game in an element. data: where the site's forecasts are, from this file. Returns { destroy }. */
+/** Put the game in an element. data: where the site's forecasts are, from this file; afresh: opens the page again if it hasn't lately. */
 export function mount(el, opts = {}) {
   const game = new Game(el, opts);
   return { destroy: () => game.destroy(), game };
 }
 
-function sheet(path) {
+function sheet(path, again = 0) {
   const { href, pathname } = new URL(path, HERE);      // the page may have added it already, with a version on the end
   if ([...document.styleSheets].some(s => s.href && new URL(s.href).pathname === pathname)) return Promise.resolve();
   return new Promise(ok => {
-    const link = h('link', { rel: 'stylesheet', href, onload: ok, onerror: ok });
+    const link = h('link', { rel: 'stylesheet', href: again ? `${href}?again=${again}` : href, onload: ok, onerror: () => {
+      link.remove();
+      if (again === 3) return ok();
+      setTimeout(() => ok(sheet(path, again + 1)), 300 * 2 ** again);
+    } });
     document.head.append(link);
   });
 }
 
 export class Game {
-  constructor(el, { data = '../../data/', onExit = null } = {}) {
-    Object.assign(this, { host: el, onExit, dataUrl: new URL(data, HERE).href });
+  constructor(el, { data = '../../data/', onExit = null, afresh = () => false } = {}) {
+    Object.assign(this, { host: el, onExit, afresh, dataUrl: new URL(data, HERE).href });
     this.memory = new Memory();
     this.odds = buildOdds(null, null, FALLBACK);
     this.asOf = '';
@@ -66,7 +69,7 @@ export class Game {
     this.seen.observe(this.root);
     this.resize();
 
-    this.sheets = Promise.all([sheet('clash.css'), ...SHEETS.map(sheet)]);
+    this.sheets = Promise.all([sheet('clash.css'), ...SHEETS.map(path => sheet(path))]);
     this.show(new Title(this));
     this.route();
     this.ready = this.load();
@@ -91,18 +94,28 @@ export class Game {
       this.progress(1);
       if (this.screen && this.screen.data) this.screen.data();
     });
-    import('./audio/index.js').then(({ Sound }) => {
+    load('audio/index.js').then(({ Sound }) => {
       const { music, effects } = this.memory.settings;
       this.sound = new Sound({ music, effects });
       this.sound.scene('menu');
       this.hush();
       if (this.touched) this.sound.unlock();
     }, () => {});
-    this.net = import('./net/index.js');
     try {
       await this.stage();
     } catch (e) {
+      if (e.code !== 'nogl' && !this.touched && this.afresh()) return;
       this.flat(e);
+    }
+    // With the world up and nothing else to do, get the screens that come next, so nobody waits for one or finds it missing.
+    if (navigator.connection && navigator.connection.saveData) return;
+    for (const path of LATER) {
+      if (this.gone) return;
+      try {
+        await load(path);
+      } catch {
+        if (!this.touched && this.afresh()) return;
+      }
     }
   }
   /** One more of the seven things to load has arrived. */
@@ -117,7 +130,7 @@ export class Game {
     if (!probe) throw Object.assign(new Error('WebGL2 is not available'), { code: 'nogl' });
     const lose = probe.getExtension('WEBGL_lose_context');
     if (lose) lose.loseContext();
-    const [{ View }, scenes, { fontsReady }] = await Promise.all([import('./view/view.js').then(m => (this.progress(2), m)), import('./view/scenes.js'), import('./view/signs.js')]);
+    const [{ View }, scenes, { fontsReady }] = await Promise.all([load('view/view.js').then(m => (this.progress(2), m)), load('view/scenes.js'), load('view/signs.js')]);
     await fontsReady();
     if (this.gone) return;
     this.progress();
@@ -149,6 +162,7 @@ export class Game {
     this.steps = 7;
     this.root.classList.add('is-flat');
     if (this.screen && this.screen.flat) this.screen.flat(this.noview);
+    else if (!this.match) this.go('title');
     if (this.noview === 'broken') console.warn('The 3D view could not start:', e);
   }
   lost(gone) {
@@ -227,12 +241,12 @@ export class Game {
     if (name === 'title') return this.show(new Title(this, params));
     let made;
     try {
-      const [{ Screen }] = await Promise.all([SCREENS[name](), this.sheets]);
+      const [{ Screen }] = await Promise.all([load(`ui/${name}.js`), this.sheets]);
       if (turn !== this.turn || this.gone) return null;
       made = new Screen(this, params);
     } catch (e) {
       console.error(e);
-      this.say('That part of the game didn\'t load. Check your connection and try again.');
+      this.tell();
       return null;
     }
     return this.show(made);
@@ -297,6 +311,13 @@ export class Game {
     this.live.textContent = '';
     requestAnimationFrame(() => { this.live.textContent = text; });
   }
+  /** Something didn't arrive: say so where everyone can see it. */
+  tell() {
+    const p = h('p.c-note', null, LOST, ' ', h('button', { onclick: () => location.reload() }, 'Reload the page'));
+    this.say(LOST);
+    this.root.append(p);
+    setTimeout(() => p.remove(), 9000);
+  }
   pointer(e) {
     if (e.pointerType === 'touch') this.input.used('touch');
     else if (e.pointerType === 'mouse' && this.input.device === 'touch') this.input.used('keys');
@@ -353,8 +374,15 @@ export class Game {
   /** Start a match on this device. See ui/play.js for what info holds. */
   async play(info) {
     this.immerse();
-    const turn = this.turn = (this.turn || 0) + 1, [{ Play }] = await Promise.all([import('./ui/play.js'), this.net, this.sheets, this.data]);
+    const turn = this.turn = (this.turn || 0) + 1, { Play } = await Promise.all([load('ui/play.js'), this.sheets, this.data]).then(([m]) => m, e => (console.error(e), {}));
     if (turn !== this.turn || this.gone) return;
+    if (!Play) {
+      this.tell();
+      if (!this.room) return;
+      this.room.leave();                               // the others are playing: don't leave them waiting for someone who can't
+      this.room = null;
+      return void this.go('online');
+    }
     if (this.match) this.match.close();
     this.match = new Play(this, info);
     this.match.enter();

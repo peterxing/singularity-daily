@@ -1,10 +1,12 @@
 // Playing here or online: the only file the view needs. The online half, with PeerJS in it, loads the first time someone uses it.
+import { load } from '../load.js';
+
 export { localSession } from './session.js';
 
 const online = async (what, ...args) => {
   let lib;
   try {
-    lib = await import('./online.js');
+    lib = await load('net/online.js');
   } catch {
     throw Object.assign(new Error('offline'), { code: 'offline' });
   }
