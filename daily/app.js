@@ -29,22 +29,24 @@
     score: { tests: {}, due: [], soon: [] }, dueIds: new Set(), revs: { items: [] }, weekly: { items: [] },
     current: null, lastSync: 0, filters: { q: '', domain: 'all', rel: 'all', view: 'year', who: 'all' },
     sdTracker: null, th: null, fc: null, fcById: new Map(), people: new Map(), paths: null, bench: null, mk: null, mkById: new Map(), pr: null,
-    prMonth: null, prShow: null,
+    prMonth: null, prShow: null, labIds: [], labShow: null,
   };
+  let front = null; // the front page (front.js)
 
   const $ = id => document.getElementById(id);
+  const curl = window.sdCurl; // typographic quotes (look.js)
   function h(tag, attrs, ...kids) {
     const el = document.createElement(tag);
     if (attrs) {
       for (const [k, v] of Object.entries(attrs)) {
         if (v == null || v === false) continue;
         if (k === 'class') el.className = v;
-        else if (k === 'text') el.textContent = v;
+        else if (k === 'text') el.textContent = curl(String(v));
         else if (k.startsWith('on')) el.addEventListener(k.slice(2), v);
         else el.setAttribute(k, v === true ? '' : v);
       }
     }
-    for (const kid of kids.flat()) if (kid != null && kid !== false) el.append(kid instanceof Node ? kid : String(kid));
+    for (const kid of kids.flat()) if (kid != null && kid !== false) el.append(kid instanceof Node ? kid : curl(String(kid)));
     return el;
   }
   const pad3 = n => String(n).padStart(3, '0');
@@ -231,9 +233,11 @@
   }
   function mkRow(x) {
     const det = h('details', { class: 'fc ext mk', id: `mk-${x.id}` });
+    const pct = x.prob != null && x.status !== 'resolved' ? Math.round(x.prob * 100) : null;
     det.append(h('summary', null,
-      h('span', { class: 'meta' }, h('span', { class: 'fy', text: x.by ? ymLabel(x.by).toUpperCase() : 'ONGOING' }),
-        h('span', { class: 'pr', title: 'Its odds now, and the change in points over 7 days', text: `${mkOdds(x)}${mkArrow(x)}` })),
+      h('span', { class: 'meta' }, h('span', { class: 'fy', text: x.by ? ymLabel(x.by) : 'Ongoing' }),
+        h('span', { class: 'pr', title: 'The change in its odds over 7 days, in points', text: mkArrow(x).replace(/^ \u00b7 /, '') })),
+      pct != null ? oddsMark(pct, `Its odds now: ${pctText(x.prob)}`) : h('span', { class: 'od said', text: mkOdds(x) }),
       h('span', { class: 'tx' }, mkQuestion(x), h('small', null, [mkPlat(x.platform).who, mkTopic(x.topic), mkVolume(x)].filter(Boolean).join(' \u00b7 '))),
       h('span', { class: 'sig' }, mkPill(x))));
     det.addEventListener('toggle', () => {
@@ -348,8 +352,9 @@
   function memRow(x) {
     const det = h('details', { class: 'fc ext mem', id: `mp-${x.id}` });
     det.append(h('summary', null,
-      h('span', { class: 'meta' }, h('span', { class: 'fy', text: ymLabel(x.by).toUpperCase() }),
-        h('span', { class: 'pr', text: `${x.prob ? `${x.prob}% · ` : ''}posted ${ymLabel(x.posted.slice(0, 7))}` })),
+      h('span', { class: 'meta' }, h('span', { class: 'fy', text: ymLabel(x.by) }),
+        h('span', { class: 'pr', text: `posted ${ymLabel(x.posted.slice(0, 7))}` })),
+      oddsMark(x.prob || null, x.prob ? `They put ${x.prob}% on it` : ''),
       h('span', { class: 'tx' }, x.claim, h('small', null, `${x.name} · ${memWho(x)}${x.topic ? ` · ${domainName(x.topic)}` : ''}`)),
       h('span', { class: 'sig' }, h('span', { class: 'who-pill mem', text: 'Member' }))));
     det.addEventListener('toggle', () => {
@@ -403,7 +408,9 @@
     renderStories(ep);
     renderTranscript(ep);
     document.querySelectorAll('.epcard').forEach(a => a.setAttribute('aria-current', String(a.dataset.date === entry.date)));
-    document.title = `${entry.hook ? `${entry.hook} · ` : ''}EP.${pad3(entry.ep)} · The Singularity Daily`;
+    epTitle = `${entry.hook ? `${entry.hook} · ` : ''}EP.${pad3(entry.ep)} · The Singularity Daily`;
+    if (!VIEW_NAME[viewNow()]) document.title = epTitle;
+    if (front) front.episode();
   }
 
   function tldrFrom(ep) {
@@ -428,7 +435,7 @@
   function renderHero(entry, ep) {
     const latest = entry.date === state.index.latest;
     $('epKicker').textContent = `EP.${pad3(entry.ep)} · ${longDay(entry.date)}${latest ? ' · Latest' : ''}`;
-    $('epHook').textContent = entry.hook || 'The Singularity Daily';
+    $('epHook').textContent = curl(entry.hook || 'The Singularity Daily');
     $('epTldr').replaceChildren(...tldrFrom(ep).map(t => h('li', { text: t })));
     const t = touched(ep);
     const stats = [`${ep.stories.length} stories`, `${t.length} forecast${t.length === 1 ? '' : 's'} touched`];
@@ -553,13 +560,11 @@
         h('span', { class: 'why', text: l.note })))) : null);
   }
 
-  // ------------------------------------------------------------------ start here
+  // ------------------------------------------------------------------ the front page's tally (the rest of it is front.js)
   function renderStart() {
-    const e = state.index.episodes[0];
-    $('startWatchT').textContent = `EP.${pad3(e.ep)} · ${e.hook || shortDay(e.date)}`;
     const due = state.score.due, n = k => due.filter(d => d.verdict === k).length;
     $('startScoreK').textContent = due.length ? `Is it holding up? · ${due.length} due so far` : 'Is it holding up?';
-    $('startScoreT').textContent = due.length ? `${n('right')} right · ${n('partly')} partly · ${n('wrong')} wrong` : 'Nothing has fallen due yet';
+    $('startScoreT').textContent = due.length ? `${n('right')}\u00a0right · ${n('partly')}\u00a0partly · ${n('wrong')}\u00a0wrong` : 'Nothing has fallen due yet';
   }
 
   // ------------------------------------------------------------------ countdown to the singularity
@@ -617,7 +622,7 @@
     if (!weeks.length) { sec.hidden = true; return; }
     sec.hidden = false;
     const w = weeks[0];
-    $('weeklyKicker').textContent = `The week in the forecasts · ${fmt(w.date, { day: 'numeric', month: 'long', year: 'numeric' })}`;
+    $('weeklyKicker').textContent = `The week in the forecasts\u00a0\u00b7 ${fmt(w.date, { day: 'numeric', month: 'long', year: 'numeric' })}`;
     $('weeklyList').replaceChildren(...w.developments.map((x, i) => weekItem(x, i)));
     $('weeklyImp').replaceChildren(h('span', { class: 'lab mono', text: 'One practical implication' }), h('h3', { text: w.implication.title }), h('p', { text: w.implication.text }));
     const past = weeks.slice(1);
@@ -683,7 +688,7 @@
       h('ol', { class: 'verdicts' }, due.length ? due.map(fcCard) : h('li', { class: 'empty', text: 'None of their dated predictions has fallen due yet.' })));
   }
 
-  function fcCard(x) {
+  function fcCard(x, i) {
     const row = (label, ...kids) => h('div', { class: 'vc-row' }, h('span', { class: 'lab mono', text: label }), h('div', null, ...kids));
     const p = x.forecast ? state.byId.get(x.forecast) : null;
     return h('li', { class: `vc ext ${x.verdict}`, id: `mv-${x.id}` },
@@ -691,14 +696,15 @@
         h('span', { class: 'vc-when mono', text: `${fcSpan(x)} · said ${dayMonthYear(x.said)} · ${topicName(x.topic)}${x.prob ? ` · they gave it ${x.prob}%` : ''}` }),
         x.on ? h('span', { class: 'vc-on mono', text: `Judged ${dayMonthYear(x.on)}` }) : null),
       h('p', { class: 'vc-t', text: x.claim }),
-      row('In their words', h('p', { class: 'mq', text: `\u201c${x.quote}\u201d` }),
-        h('p', { class: 'note' }, `${personName(x.who)}, ${x.where}. `, outLink(x.source.url, `${x.source.outlet} \u2197`))),
-      row('The test', h('p', { text: x.test })),
-      row('What happened', h('p', { text: x.finding || 'The date they gave has passed. The verdict will be written against its test, from the evidence, within a few days.' })),
-      (x.evidence || []).length ? row('Sources', h('ul', { class: 'vc-src' }, x.evidence.map(evidenceItem))) : null,
-      (x.was || []).length ? h('details', { class: 'vc-was' }, h('summary', { text: 'Earlier verdicts' }),
-        h('ul', null, x.was.map(w => h('li', null, `${VERDICT[w.verdict] ? VERDICT[w.verdict].label : w.verdict}${w.on ? ` (${dayMonthYear(w.on)})` : ''}${w.finding ? `: ${w.finding}` : ''}`)))) : null,
-      p ? row('The Guide', h('p', null, h('a', { href: forecastHref(p), text: p.t }), h('small', { class: 'mono', text: ` · ${when(p)} · ${odds(p)}` }))) : null);
+      working(i < 1,
+        row('In their words', h('p', { class: 'mq', text: `\u201c${x.quote}\u201d` }),
+          h('p', { class: 'note' }, `${personName(x.who)}, ${x.where}. `, outLink(x.source.url, `${x.source.outlet} \u2197`))),
+        row('The test', h('p', { text: x.test })),
+        row('What happened', h('p', { text: x.finding || 'The date they gave has passed. The verdict will be written against its test, from the evidence, within a few days.' })),
+        (x.evidence || []).length ? row('Sources', h('ul', { class: 'vc-src' }, x.evidence.map(evidenceItem))) : null,
+        (x.was || []).length ? h('details', { class: 'vc-was' }, h('summary', { text: 'Earlier verdicts' }),
+          h('ul', null, x.was.map(w => h('li', null, `${VERDICT[w.verdict] ? VERDICT[w.verdict].label : w.verdict}${w.on ? ` (${dayMonthYear(w.on)})` : ''}${w.finding ? `: ${w.finding}` : ''}`)))) : null,
+        p ? row('The Guide', h('p', null, h('a', { href: forecastHref(p), text: p.t }), h('small', { class: 'mono', text: ` · ${when(p)} · ${odds(p)}` }))) : null));
   }
 
   // ------------------------------------------------------------------ which path are we on?
@@ -715,7 +721,7 @@
     const prev = last ? hist.slice().reverse().find(x => daysBetween(x.on, last) >= 7) : null;
     const was = prev && prev.p ? prev.p[top.id] : null;
     const voices = (P.voices || []).length;
-    $('pathsIntro').textContent = `The Guide and ${voices - 1} leading forecasters take sides on four questions that decide what happens next. Today's evidence is read on each question, and the paths their answers make are weighed by their odds and then by the evidence, updated as both change.`;
+    $('pathsIntro').textContent = curl(`The Guide and ${voices - 1} leading forecasters take sides on four questions that decide what happens next. Today's evidence is read on each question, and the paths their answers make are weighed by their odds and then by the evidence, updated as both change.`);
     $('pathsLead').replaceChildren(
       h('span', { class: 'k mono', text: 'The path we appear to be on' }),
       h('h3', { text: top.name }),
@@ -725,7 +731,7 @@
     const dims = new Map(P.dimensions.map(d => [d.id, d]));
     $('pathsDims').replaceChildren(...P.dimensions.map(dimCard));
     $('pathsList').replaceChildren(...P.paths.map((p, i) => pathCard(p, i, dims)));
-    $('pathsMethod').textContent = P.method;
+    $('pathsMethod').textContent = curl(P.method);
   }
   function dimCard(d) {
     const r = d.reading;
@@ -837,12 +843,11 @@
     $('benchSota').replaceChildren(...B.benchmarks.map(b => sotaCard(b, onBoard)));
     const groups = [];
     B.benchmarks.forEach(b => { const g = groups[groups.length - 1]; if (g && g.name === b.group) g.n += 1; else groups.push({ name: b.group, n: 1 }); });
-    const cols = [
+    const cols = [...B.benchmarks.map(benchCol),
       { id: 'params', label: 'Parameters', title: 'Total parameters (and active per token)', val: m => (m.params ? m.params.total : null), plain: true },
       { id: 'ctx', label: 'Context', title: 'Context window, tokens', val: m => m.context, plain: true },
-      { id: 'price', label: 'Price', title: 'US dollars per million input / output tokens', val: m => (m.price && m.price[1] != null ? m.price[1] : null), low: true },
-      ...B.benchmarks.map(benchCol)];
-    const col = cols.find(c => c.id === bench.col) || cols[3];
+      { id: 'price', label: 'Price', title: 'US dollars per million input / output tokens', val: m => (m.price && m.price[1] != null ? m.price[1] : null), low: true }];
+    const col = cols.find(c => c.id === bench.col) || cols[0];
     const models = B.models.slice().sort((a, b) => {
       const va = col.val(a), vb = col.val(b);
       if (va == null && vb == null) return 0;
@@ -863,8 +868,8 @@
     groups.forEach(g => { grpStart.add(B.benchmarks[at].id); at += g.n; });
     const head = h('thead', null,
       h('tr', { class: 'grp' }, h('th', { class: 'm', rowspan: '2', scope: 'col' }, h('span', { text: 'Model' })),
-        h('th', { colspan: '3', scope: 'colgroup', text: 'Size and cost' }),
-        groups.map(g => h('th', { colspan: String(g.n), scope: 'colgroup', text: g.name }))),
+        groups.map(g => h('th', { colspan: String(g.n), scope: 'colgroup', text: g.name })),
+        h('th', { colspan: '3', scope: 'colgroup', text: 'Size and cost' })),
       h('tr', null, cols.map(c => h('th', { scope: 'col', class: grpStart.has(c.id) || c.id === 'params' ? 'grp-start' : '' }, sortBtn(c)))));
     const cell = (c, m) => {
       const v = c.val(m), top = !c.plain && v != null && v === best.get(c.id) && B.models.filter(x => c.val(x) != null).length > 1;
@@ -921,8 +926,7 @@
   // ------------------------------------------------------------------ problems solved (#/solved)
   // engine\build\problems.py pulls Wikipedia's tables and lists of the great open problems, the Erdős problems database and
   // Wikipedia's list of AI's mathematical discoveries every day, and checks PROJECT\problems.json (the famous lists and each
-  // problem's status) against them; publish.py writes daily/data/problems.json. Light Geometry (peterxing.com/light-geometry)
-  // sits with them, as a glimpse of where physics is heading.
+  // problem's status) against them; publish.py writes daily/data/problems.json. The labs sit with them.
   const setProblems = d => { state.pr = d && Array.isArray(d.lists) && d.lists.length ? d : null; };
   const PR_ORDER = ['solved', 'claimed', 'partly', 'open', 'vague'];
   const PR_LABEL = { solved: 'Solved', claimed: 'Claimed, being checked', partly: 'Partly solved', open: 'Open', vague: 'Too vague to settle' };
@@ -957,34 +961,67 @@
         h('span', { class: 'big', text: prNum(A.count) }),
         h('p', { text: `mathematical discoveries made with AI since July 2026, ${A.added ? `on Wikipedia\u2019s list and the famous lists below` : 'as Wikipedia lists them'}${cur ? `, ${cur.count} of them so far in ${LONG_MONTHS[Number(cur.month.slice(5, 7)) - 1]}` : ''}.` })) : null];
   }
-  function prLight(L) {
-    if (!L) return [];
-    const frame = h('div', { class: 'pr-frame' });
-    const views = (L.sections || []).filter(s => s && s.id);
-    const load = view => {
-      if (!L.frameable) { window.open(L.url, '_blank', 'noopener'); return; }
-      const src = view && view !== 'elements' ? `${L.url}?view=${encodeURIComponent(view)}` : L.url;
-      frame.replaceChildren(h('iframe', { src, title: `${L.name}${L.title ? `: ${L.title.replace(/^[^·]*·\s*/, '')}` : ''}`, allow: 'fullscreen' }));
-      frame.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
-    };
-    const poster = h('button', { type: 'button', class: 'pr-poster', 'aria-label': `Explore ${L.name} here`, onclick: () => load() },
-      h('img', { src: 'daily/light/poster.webp', alt: '', width: '960', height: '600', loading: 'lazy' }),
-      h('span', { class: 'play', 'aria-hidden': 'true', text: '\u25b6' }), h('span', { class: 'lbl', text: L.frameable ? 'Explore it here' : 'Open it \u2197' }));
-    frame.append(poster);
-    const paper = L.paper || {};
-    return [frame, h('div', { class: 'pr-light-text' },
-      h('div', { class: 'pr-lt-a' },
-        h('p', { class: 'k', text: L.kicker || 'Where this is heading' }),
-        h('h3', { text: L.name }),
-        h('p', { class: 'lede', text: L.lede })),
-      h('div', { class: 'pr-lt-b' },
-        L.description ? h('blockquote', { class: 'pr-words' }, h('span', { class: 'k', text: 'In its own words' }), h('span', { text: L.description })) : null,
-        views.length > 1 ? h('div', { class: 'pr-views', role: 'group', 'aria-label': `Open ${L.name} at` },
-          views.map(v => h('button', { type: 'button', onclick: () => load(v.id), text: v.label }))) : null,
-        h('p', { class: 'caveat', text: L.caveat }),
-        h('div', { class: 'cta' },
-          h('a', { class: 'btn btn-primary', href: 'light-geometry', text: 'Explore it full screen \u25b6' }),
-          paper.url ? h('a', { class: 'btn', href: paper.url, target: '_blank', rel: 'noopener', title: paper.title || '', text: 'The preprint \u2197' }) : null)))];
+  // The labs: interactive models of new physics papers, a glimpse of where physics is heading (Light Geometry since 13 Dec 2026; the
+  // Chiral Lattice Lab and the de Sitter Lab since 22 Dec 2026). Each runs from its own address and loads in place only when a reader
+  // asks for it; each has a full-screen page here too. #/solved/<id> opens one ('light' is Light Geometry).
+  function labList() {
+    const P = state.pr;
+    if (!P) return [];
+    const L = P.light, out = (P.labs || []).map(x => ({ ...x, page: x.page.replace(SITE, ''), quote: x.description, poster: `daily/labs/${x.id}.webp`,
+      views: (x.views || []).map(v => ({ label: v.label, src: `${x.url}#${v.id}` })) }));
+    if (L) {
+      const p = L.paper || {};
+      out.push({ id: 'light', name: L.name, url: L.url, page: 'light-geometry', kicker: (L.title || '').split('\u00b7')[1]?.trim() || L.kicker || 'Where this is heading', tag: 'Anonymous preprint \u00b7 unverified', short: L.description,
+        lede: L.lede, caveat: L.caveat, quote: L.description, frameable: L.frameable, poster: 'daily/light/poster.webp',
+        views: (L.sections || []).filter(s => s && s.id).map(s => ({ label: s.label, src: s.id === 'elements' ? L.url : `${L.url}?view=${encodeURIComponent(s.id)}` })),
+        paper: p.url ? { url: p.url, title: p.title, by: (p.creators || []).join(', ') || 'Anonymous', date: p.date, where: 'Zenodo' } : null });
+    }
+    return out;
+  }
+  function prLabs(labs) {
+    const panel = h('div', { class: 'labs-panel', role: 'tabpanel', id: 'labPanel', tabindex: '-1' });
+    const tabs = labs.map(L => h('button', { type: 'button', role: 'tab', id: `lab-${L.id}`, 'aria-controls': 'labPanel', onclick: () => show(L.id, true) },
+      h('span', { class: 'nm', text: L.name }), h('span', { class: 'kk', text: L.kicker }), h('span', { class: 'tg', text: L.tag })));
+    const bar = h('div', { class: 'labs-tabs', role: 'tablist', 'aria-label': 'Labs', 'aria-orientation': 'vertical', onkeydown: e => {
+      const i = tabs.indexOf(document.activeElement), d = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
+      if (i < 0 || !d) return;
+      e.preventDefault();
+      const n = (i + d + tabs.length) % tabs.length;
+      tabs[n].focus();
+      show(labs[n].id, true);
+    } }, tabs);
+    function show(id, byClick) {
+      const L = labs.find(x => x.id === id);
+      if (!L) return;
+      labs.forEach((x, i) => { const on = x === L; tabs[i].setAttribute('aria-selected', String(on)); tabs[i].tabIndex = on ? 0 : -1; });
+      panel.setAttribute('aria-labelledby', `lab-${L.id}`);
+      const frame = h('div', { class: 'pr-frame' });
+      const load = src => {
+        if (!L.frameable) { window.open(src, '_blank', 'noopener'); return; }
+        frame.replaceChildren(h('iframe', { src, title: `${L.name}: ${L.kicker}`, allow: 'fullscreen' }));
+        frame.scrollIntoView({ block: 'nearest', behavior: calm() ? 'auto' : 'smooth' });
+      };
+      frame.append(h('button', { type: 'button', class: 'pr-poster', 'aria-label': `Explore the ${L.name} here`.replace('the Light', 'Light'), onclick: () => load(L.url) },
+        h('img', { src: L.poster, alt: '', width: '1280', height: '800', loading: 'lazy' }),
+        h('span', { class: 'play', 'aria-hidden': 'true', text: '\u25b6' }), h('span', { class: 'lbl', text: L.frameable ? 'Explore it here' : 'Open it \u2197' })));
+      const p = L.paper;
+      panel.replaceChildren(frame, h('div', { class: 'lab-text' },
+        h('div', { class: 'lab-a' },
+          h('p', { class: 'lede', text: L.lede }),
+          h('p', { class: 'caveat', text: L.caveat })),
+        h('div', { class: 'lab-b' },
+          L.views.length > 1 ? h('div', { class: 'pr-views', role: 'group', 'aria-label': `Open ${L.name} at` }, L.views.map(v => h('button', { type: 'button', onclick: () => load(v.src), text: v.label }))) : null,
+          L.quote ? h('blockquote', { class: 'pr-words' }, h('span', { class: 'k', text: 'In its own words' }), h('span', { text: L.quote })) : null,
+          p ? h('p', { class: 'lab-paper' }, 'The paper: ', outLink(p.url, `${p.title} \u2197`), `, ${p.by}, ${p.where}, ${dayMonthYear(p.date)}.`) : null,
+          h('div', { class: 'cta' }, h('a', { class: 'btn btn-primary', href: L.page, text: 'Explore it full screen \u25b6' })))));
+      if (byClick && location.hash !== `#/solved/${id}`) history.replaceState(null, '', `#/solved/${id}`);
+    }
+    state.labIds = labs.map(x => x.id);
+    state.labShow = show;
+    show(labs[0].id);
+    return [h('div', { class: 'labs-head' }, h('h3', { class: 'sub-h', text: 'Labs: where physics is heading' }),
+      h('p', { class: 'section-sub', text: 'In 2026 AI began cracking famous problems in mathematics, and physics is next in line. Each lab is a new physics paper you can take apart by hand. None of them is a solved problem yet: each says what its paper hasn\u2019t shown.' })),
+      h('div', { class: 'labs-grid' }, bar, panel)];
   }
   function prProblem(l, p) {
     const has = p.who || p.when || p.note || p.url;
@@ -1067,10 +1104,10 @@
       cols.forEach((b, k) => { b.classList.toggle('on', k === pick); b.setAttribute('aria-pressed', String(k === pick)); });
       const shown = pick ? all.filter(e => (e.month || String(e.date).slice(0, 7)) === pick) : all.slice(0, 10);
       const checked = shown.filter(e => e.class === 'checked').length;
-      head.replaceChildren(pick
+      head.replaceChildren(...[pick
         ? h('p', null, h('b', { text: longYm(pick) }), ` \u00b7 ${n(shown.length)}${shown.length < (A.months.find(m => m.month === pick) || {}).count ? ` of ${(A.months.find(m => m.month === pick) || {}).count}` : ''}, ${prNum(checked)} checked by others`)
         : h('p', null, h('b', { text: `The latest ${shown.length}` }), full ? ' \u00b7 pick a month in the chart to list all of its discoveries' : ''),
-        pick ? h('button', { type: 'button', onclick: () => show(null, true), text: 'Show the latest' }) : null);
+        pick ? h('button', { type: 'button', onclick: () => show(null, true), text: 'Show the latest' }) : null].filter(Boolean));
       list.replaceChildren(...shown.map(prDisc));
       if (byClick) {
         const want = pick ? `#/solved/ai/${pick}` : '#/solved/ai';
@@ -1087,7 +1124,7 @@
   function prCats(C) {
     const head = h('thead', null, h('tr', null, ['Field', 'Open problems it lists', 'Solved, as it lists them', 'The latest solved'].map(t => h('th', { scope: 'col', text: t }))));
     const rows = C.map(c => {
-      let solved = h('td', { class: 'num', text: '\u2014' }), latest = h('td', { class: 'latest', text: 'None listed' });
+      let solved = h('td', { class: 'num none', text: '\u2014' }), latest = h('td', { class: 'latest none', text: 'None listed' });
       if (c.solved != null) {
         const yr = Object.keys(c.by_year || {}).sort().pop();
         const aiYr = (c.ai_by_year || {})[yr] || 0;
@@ -1097,7 +1134,7 @@
           x.url ? h('a', { href: x.url, target: '_blank', rel: 'noopener', text: x.name }) : x.name, ` (${x.year})`,
           x.ai ? h('span', { class: 'ai-tag', title: 'AI took part', text: 'AI' }) : null)));
       }
-      return h('tr', null, h('th', { scope: 'row' }, outLink(c.url, c.name)), h('td', { class: 'num', text: prNum(c.open) }), solved, latest);
+      return h('tr', null, h('th', { scope: 'row' }, outLink(c.url, c.name)), h('td', { class: 'num opn', text: prNum(c.open) }), solved, latest);
     });
     return [head, h('tbody', null, rows)];
   }
@@ -1121,11 +1158,12 @@
     if (!P) return;
     const t = P.totals, mil = P.lists.find(l => l.id === 'millennium');
     const aiMil = mil && mil.problems ? mil.problems.filter(p => p.status === 'claimed' && p.ai).length : 0;
-    if (also) $('solvedAlsoT').textContent = `${prNum(t.solved)} of ${prNum(t.problems)} on the famous lists so far${aiMil ? `, with AI-made proofs of ${aiMil} Millennium Prize Problems being checked` : ''}, and Light Geometry, a glimpse of where physics is heading`;
+    const labs = labList();
+    if (also) $('solvedAlsoT').textContent = `${aiMil ? `AI-made proofs of ${aiMil} of the seven Millennium Prize Problems are being checked. ` : ''}${labs.length ? `And ${labs.length === 1 ? 'one lab' : `${['two', 'three', 'four', 'five'][labs.length - 2] || labs.length} labs`} let you take new physics apart by hand:` : ''}`.trim();
     $('solvedHero').replaceChildren(...prHero(P).filter(Boolean));
     const light = $('solvedLight');
-    light.hidden = !P.light;
-    if (P.light && !light.querySelector('iframe')) light.replaceChildren(...prLight(P.light));
+    light.hidden = !labs.length;
+    if (labs.length && !light.querySelector('iframe')) light.replaceChildren(...prLabs(labs));
     $('solvedLists').replaceChildren(...P.lists.map(prList));
     $('solvedAiWrap').hidden = !P.ai;
     if (P.ai) $('solvedAi').replaceChildren(...prAi(P.ai));
@@ -1139,11 +1177,18 @@
       `A problem on two lists counts on each (the Riemann hypothesis is on three), and ${prNum((P.lists.find(l => l.erdos) || {}).count || 0)} of the ${prNum(t.problems)} are Erdős problems. `,
       'Statuses are checked every day against Wikipedia, whose text is shared under CC BY-SA 4.0; the Erdős counts come from its database on GitHub (Apache-2.0). ',
       'Each science\u2019s open problems are the top-level entries on Wikipedia\u2019s list of unsolved problems in that field, some of which group several questions, so the counts are a guide, not a census. ',
-      'Light Geometry is an interactive model of an anonymous preprint whose physics hasn\u2019t been verified: it\u2019s here as an example of where things are heading, not as a solved problem. ',
+      'The labs are interactive models of new physics papers that haven\u2019t been peer reviewed (Light Geometry\u2019s is anonymous, and its physics unverified): they\u2019re here as an example of where things are heading, not as solved problems. ',
       `Pulled ${[f.wikipedia, f.erdos].filter(Boolean).map(x => dayMonthYear(x.slice(0, 10)))[0] || 'daily'}.`);
   }
 
-  function verdictCard(d) {
+  // a verdict's working (its test, what happened, the sources) is open on the first ones and folded on the rest, so the claims and
+  // their verdicts read as a list; a link to one opens it
+  function working(open, ...rows) {
+    const d = h('details', { class: 'vc-work' }, h('summary', { text: 'The test, what happened and the sources' }), ...rows);
+    d.open = open;
+    return d;
+  }
+  function verdictCard(d, i) {
     const p = state.byId.get(d.id), test = (state.score.tests[d.id] || {}).test, r = trackerFor(p.id);
     const row = (label, ...kids) => h('div', { class: 'vc-row' }, h('span', { class: 'lab mono', text: label }), h('div', null, ...kids));
     const news = r ? h('details', { class: 'vc-news' }, h('summary', { text: `${r.items.length} ${r.items.length === 1 ? 'story' : 'stories'} in ${theShows()} on this forecast` })) : null;
@@ -1154,12 +1199,13 @@
         h('span', { class: 'vc-when mono', text: `Best guess ${when(p)} · window ${windowText(p)}${d.closed ? ' (closed)' : ''} · ${odds(p)} · ${domainName(p.d)}` }),
         d.on ? h('span', { class: 'vc-on mono', text: `Judged ${dayMonthYear(d.on)}` }) : null),
       h('p', { class: 'vc-t', text: p.t }),
-      test ? row('The test', h('p', { text: test })) : null,
-      row('What happened', h('p', { text: d.finding || 'Its month has passed. The verdict will be written against its test, from the evidence, within a few days.' })),
-      (d.evidence || []).length ? row('Sources', h('ul', { class: 'vc-src' }, d.evidence.map(evidenceItem))) : null,
-      (d.was || []).length ? h('details', { class: 'vc-was' }, h('summary', { text: 'Earlier verdicts' }),
-        h('ul', null, d.was.map(w => h('li', null, `${VERDICT[w.verdict] ? VERDICT[w.verdict].label : w.verdict}${w.on ? ` (${dayMonthYear(w.on)})` : ''}${w.finding ? `: ${w.finding}` : ''}`)))) : null,
-      revisionNote(p),
+      working(i < 2,
+        test ? row('The test', h('p', { text: test })) : null,
+        row('What happened', h('p', { text: d.finding || 'Its month has passed. The verdict will be written against its test, from the evidence, within a few days.' })),
+        (d.evidence || []).length ? row('Sources', h('ul', { class: 'vc-src' }, d.evidence.map(evidenceItem))) : null,
+        (d.was || []).length ? h('details', { class: 'vc-was' }, h('summary', { text: 'Earlier verdicts' }),
+          h('ul', null, d.was.map(w => h('li', null, `${VERDICT[w.verdict] ? VERDICT[w.verdict].label : w.verdict}${w.on ? ` (${dayMonthYear(w.on)})` : ''}${w.finding ? `: ${w.finding}` : ''}`)))) : null,
+        revisionNote(p)),
       news);
   }
 
@@ -1211,7 +1257,7 @@
     const thisMonth = (state.score.month || (state.index.latest || '').slice(0, 7));
     const inMonth = items.filter(r => (r.on || '').slice(0, 7) === thisMonth).length;
     const last = items[0];
-    $('changesIntro').textContent = `The Guide's odds move only when Peter revises them, and its dates only when he does or when the daily date review finds verified news that a best guess has clearly moved; every revision is dated, with its reason. ${inMonth
+    $('changesIntro').textContent = `The Guide\u2019s odds move only when Peter revises them, and its dates only when he does or when the daily date review finds verified news that a best guess has clearly moved; every revision is dated, with its reason. ${inMonth
       ? `${inMonth} revision${inMonth === 1 ? '' : 's'} so far this month.`
       : last ? `Nothing revised so far this month; the latest revisions were on ${dayMonthYear(last.on)}.` : 'No revisions recorded yet.'}`;
     const groups = new Map();
@@ -1220,14 +1266,14 @@
       if (!groups.has(k)) groups.set(k, []);
       groups.get(k).push(r);
     }
-    $('revisionList').replaceChildren(...[...groups].map(([k, rows]) => h('li', { class: 'rev-m' },
-      h('h4', { class: 'mono', text: `${LONG_MONTHS[Number(k.slice(5, 7)) - 1]} ${k.slice(0, 4)} · ${rows.length} revision${rows.length === 1 ? '' : 's'}` }),
-      h('ol', null, rows.map(revRow)))));
+    $('revisionList').replaceChildren(...[...groups].map(([k, rows], i) => h('li', { class: 'rev-m' }, h('details', { open: i === 0 },
+      h('summary', { text: `${LONG_MONTHS[Number(k.slice(5, 7)) - 1]} ${k.slice(0, 4)} · ${rows.length} revision${rows.length === 1 ? '' : 's'}` }),
+      h('ol', null, rows.map(revRow))))));
     const b = state.revs.basis;
     $('basisBox').hidden = !(b && b.text);
     if (b && b.text) {
-      $('basisSum').textContent = `Read the Guide's latest reassessment note${b.on ? ` (${dayMonthYear(b.on)})` : ''}`;
-      $('basisText').textContent = b.text;
+      $('basisSum').textContent = curl(`Read the Guide's latest reassessment note${b.on ? ` (${dayMonthYear(b.on)})` : ''}`);
+      $('basisText').textContent = curl(b.text);
     }
   }
   function revRow(r) {
@@ -1277,8 +1323,18 @@
     $('scoreboard').replaceChildren(...tiles, h('div', { class: 'domains' }, doms));
     const dated = live.filter(p => p.kind === 'dated'), first = dated.slice().sort((a, b) => order(a) - order(b))[0];
     const eps = state.index.episodes.length, due = state.score.due.length, thEps = thOn() ? state.th.episodes || 0 : 0;
-    $('forecastIntro').textContent = `The Guide's ${dated.length} live dated forecasts, from ${first ? when(first) : 'now'} to 2040, plus ${live.length - dated.length} beyond superintelligence, dated on the condition that aligned superintelligence and their prerequisites arrive first, each with its best-guess date, its odds and, for the dated ones, the test it will be judged against. Every morning, each story in ${thEps ? 'the Singularity Daily and the Transhuman Daily' : 'the show'} is checked against them, across ${eps} episode${eps === 1 ? '' : 's'}${thEps ? ` of the Singularity Daily and ${thEps} of the Transhuman Daily` : ''} so far.${due ? ` ${due} more ${due === 1 ? 'has' : 'have'} fallen due or come true and ${due === 1 ? 'is' : 'are'} judged in What it got right or wrong.` : ''}${fcLive().length ? ` Alongside them, in the year each gave, ${fcLive().length} dated predictions from ${state.people.size} leading forecasters, from Elon Musk and Ray Kurzweil to the AI 2027 team, in their own words and judged the same way once their date has passed.` : ''}`;
+    const box = $('forecastIntro'), was = box.querySelector('.intro-more');
+    box.replaceChildren(
+      h('p', { text: `The Guide\u2019s ${dated.length} live dated forecasts, from ${first ? when(first) : 'now'} to 2040, plus ${live.length - dated.length} beyond superintelligence, dated on the condition that aligned superintelligence and their prerequisites arrive first, each with its best-guess date, its odds and, for the dated ones, the test it will be judged against.` }),
+      h('details', { class: 'intro-more', open: was ? was.open : !small.matches },
+        h('summary', { text: 'How they\u2019re checked, and who else is on the timeline' }),
+        h('p', null, `Every morning, each story in ${thEps ? 'the Singularity Daily and the Transhuman Daily' : 'the show'} is checked against them, across ${eps} episode${eps === 1 ? '' : 's'}${thEps ? ` of the Singularity Daily and ${thEps} of the Transhuman Daily` : ''} so far.`,
+          ...(due ? [` ${due} more ${due === 1 ? 'has' : 'have'} fallen due or come true and ${due === 1 ? 'is' : 'are'} judged in `, h('a', { href: '#/scorecard', text: 'What it got right or wrong' }), '.'] : [])),
+        fcLive().length ? h('p', { text: `Alongside them, in the year each gave, ${fcLive().length} dated predictions from ${state.people.size} leading forecasters, from Elon Musk and Ray Kurzweil to the AI 2027 team, in their own words and judged the same way once their date has passed.` }) : null));
   }
+  // on a phone the longer half of that introduction folds away, so the timeline is the first thing under the title
+  const small = matchMedia('(max-width: 760px)');
+  small.addEventListener('change', () => { const d = document.querySelector('.intro-more'); if (d) d.open = !small.matches; });
   const order = p => (p.kind === 'horizon' ? 1e7 + (p.year ? (p.year * 12 + (p.m || 6)) * 100 : 0) : (p.year * 12 + (p.m || 12)) * 100) + (state.order.get(p.id) || 0);
 
   function renderMoving() {
@@ -1491,8 +1547,9 @@
   function fcRow(x) {
     const det = h('details', { class: 'fc ext', id: `m-${x.id}` });
     det.append(h('summary', null,
-      h('span', { class: 'meta' }, h('span', { class: 'fy', text: ymLabel(x.by).toUpperCase() }),
-        h('span', { class: 'pr', text: `${x.prob ? `${x.prob}% · ` : ''}said ${ymLabel(x.said.slice(0, 7))}` })),
+      h('span', { class: 'meta' }, h('span', { class: 'fy', text: ymLabel(x.by) }),
+        h('span', { class: 'pr', text: `said ${ymLabel(x.said.slice(0, 7))}` })),
+      oddsMark(x.prob, x.prob ? `They gave it ${x.prob}%` : ''),
       h('span', { class: 'tx' }, x.claim, h('small', null, `${personName(x.who)} · ${topicName(x.topic)}${x.until ? ` · at the latest ${ymLabel(x.until)}` : ''}`)),
       h('span', { class: 'sig' }, whoPill(x.who))));
     det.addEventListener('toggle', () => {
@@ -1522,14 +1579,24 @@
       h('div', { class: 'fc-foot' }, h('a', { href: fcHref(x), text: 'Link to this prediction' }), h('a', { href: `#/people/${x.who}`, text: `All of ${personName(x.who)}\u2019s predictions` })));
   }
 
+  // a forecast's odds as a number on a gauge, the same everywhere: the Guide's in white, others' in their own colour
+  function oddsMark(n, title) {
+    if (n == null || !Number.isFinite(Number(n))) return h('span', { class: 'od none', 'aria-hidden': 'true' });
+    const fill = h('i');
+    fill.style.width = `${Math.max(0, Math.min(100, n))}%`;
+    return h('span', { class: 'od', title: title || `${n}%` }, h('b', null, String(n), h('small', { text: '%' })), h('span', { class: 'g', 'aria-hidden': 'true' }, fill));
+  }
+
   function forecastRow(p, r) {
     const det = h('details', { class: `fc${r ? '' : ' quiet'}`, id: `f-${p.id}` });
     const lastRev = revisionsOf(p)[0];
     const fresh = lastRev && daysBetween(lastRev.on, state.index.latest) <= 45;
+    const hz = p.kind === 'horizon';
     det.append(h('summary', null,
-      h('span', { class: 'meta' }, h('span', { class: 'fy', text: when(p).toUpperCase() }), h('span', { class: 'pr', text: [spread(p), odds(p)].filter(Boolean).join(' · ') })),
-      h('span', { class: 'tx' }, p.t, h('small', null, domainName(p.d), fresh ? h('span', { class: 'revtag', text: ` · revised ${short(lastRev.on)}` }) : null)),
-      h('span', { class: 'sig' }, r ? h('span', { class: 'tally' }, tallyPills(r)) : h('span', { class: 'pr mono', text: 'No news yet' }), strip(r))));
+      h('span', { class: 'meta' }, h('span', { class: 'fy', text: when(p) }), h('span', { class: 'pr', text: spread(p) })),
+      oddsMark(hz ? p.cond : p.prob, hz ? `${p.cond}% if what it depends on arrives first` : `The Guide\u2019s odds: ${p.prob}%`),
+      h('span', { class: 'tx' }, p.t, h('small', null, domainName(p.d), hz ? ' \u00b7 conditional' : '', fresh ? h('span', { class: 'revtag', text: ` · revised ${short(lastRev.on)}` }) : null)),
+      h('span', { class: 'sig' }, r ? h('span', { class: 'tally' }, tallyPills(r)) : h('span', { class: 'pr', text: 'No news yet' }), strip(r))));
     det.addEventListener('toggle', () => {
       if (det.open && !det.dataset.filled) {
         det.dataset.filled = '1';
@@ -1594,9 +1661,11 @@
     flash(y);
     return y;
   }
+  const unfold = el => { const w = el.querySelector('.vc-work'); if (w) w.open = true; };
   function openVerdict(id) {
     const el = $(`v-${id}`);
     if (!el) return $('scorecard');
+    unfold(el);
     flash(el);
     return el;
   }
@@ -1615,7 +1684,7 @@
     if (!x) return $('forecasts');
     if (fcJudged(x)) {
       const v = $(`mv-${id}`);
-      if (v) flash(v);
+      if (v) { unfold(v); flash(v); }
       return v || $('scorecard');
     }
     let el = $(`m-${id}`);
@@ -1639,10 +1708,9 @@
   function renderEpisodes() {
     $('episodeGrid').replaceChildren(...state.index.episodes.map(e => h('li', null,
       h('a', { class: 'epcard', href: `#/ep/${e.date}`, 'data-date': e.date, 'aria-current': String(state.current ? state.current.date === e.date : e.date === state.index.latest) },
-        h('div', { class: 'th' }, e.thumb ? h('img', { src: MEDIA + e.thumb, alt: '', loading: 'lazy', width: '480', height: '270' }) : null,
-          h('span', { class: `tag${e.video ? ' play' : ''}`, text: e.video ? `▶ ${Math.round((e.video.seconds || 180) / 60)} min` : 'Stories only' })),
+        h('div', { class: 'th' }, e.thumb ? h('img', { src: MEDIA + e.thumb, alt: '', loading: 'lazy', width: '480', height: '270' }) : h('span', { class: 'no-pic', text: `EP.${pad3(e.ep)}` })),
         h('div', { class: 'bd' },
-          h('span', { class: 'k', text: `EP.${pad3(e.ep)} · ${shortDay(e.date)}` }),
+          h('span', { class: 'k' }, `EP.${pad3(e.ep)} · ${shortDay(e.date)}`, h('span', { class: e.video ? 'mn' : null, text: ` · ${e.video ? `${Math.round((e.video.seconds || 180) / 60)} min` : 'stories only'}` })),
           h('span', { class: 'hk', text: e.hook || 'The Singularity Daily' }),
           h('span', { class: 's', text: `${e.stories} stories · ${e.forecasts} forecasts touched` }))))));
   }
@@ -1653,9 +1721,9 @@
     const d = new Date(p.start);
     const day = new Intl.DateTimeFormat('en-AU', { timeZone: 'Australia/Sydney', weekday: 'short', day: 'numeric', month: 'short' }).format(d);
     const time = new Intl.DateTimeFormat('en-AU', { timeZone: 'Australia/Sydney', hour: 'numeric', minute: '2-digit' }).format(d).replace(':00', '').replace(' ', '');
-    box.replaceChildren(h('a', { href: p.url, target: '_blank', rel: 'noopener' },
+    box.replaceChildren(h('a', { href: p.url, target: '_blank', rel: 'noopener', title: p.talk || null },
       h('span', { class: 'mono', text: `Live in ${p.city || 'Sydney'}` }),
-      h('strong', { text: p.name }), ` · ${day}, ${time} · ${[p.venue, p.suburb].filter(Boolean).join(', ')} · ${p.talk || ''}${p.price ? ` · ${p.price} tickets` : ''} ↗`));
+      h('strong', { text: p.name }), ` · ${day}, ${time} · ${[p.venue, p.suburb].filter(Boolean).join(', ')}`, p.talk ? h('span', { class: 'talk', text: ` · ${p.talk}` }) : null, `${p.price ? ` · ${p.price} tickets` : ''} ↗`));
     box.hidden = false;
   }
 
@@ -1753,6 +1821,7 @@
     $('startBook').href = `#/guide/chapter-${guide.chapters[0].idx}`;
     $('startBookT').textContent = guide.chapters[0].title;
     $('startBookN').textContent = `${guide.chapters.length} chapters`;
+    if (front) front.book();
   }
 
   function renderAuthor(a) {
@@ -1903,6 +1972,51 @@
       ensureGuide().catch(() => {});
     }, { rootMargin: '900px 0px' });
     io.observe($('guide'));
+    io.observe($('startBook')); // the front page lists the first chapters too
+  }
+
+  // ------------------------------------------------------------------ views
+  // Each part of the site is a view (route.js sets the first one before the page is drawn): the sections marked with its name in
+  // data-in show, the rest don't. A link opens the view its target is in and lands on the target; Back and Forward return to where
+  // the reader was. A video that's playing keeps playing in the corner while they look around.
+  const VIEW_NAME = { week: 'The week in the forecasts', scorecard: 'What it got right or wrong', paths: 'Which path are we on?', forecasts: 'Predictions vs reality',
+    members: 'Members', benchmarks: 'Benchmarks', solved: 'Problems solved', guide: 'The Hitchhiker\u2019s Guide to the Singularity', episodes: 'Every episode',
+    about: 'About the show', transhuman: 'The Transhuman Daily', education: 'Microsoft for Education Daily' };
+  const root = document.documentElement;
+  const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let epTitle = '';
+  const viewNow = () => root.dataset.view;
+  function viewFor(el, want) {
+    const sec = el && el.closest('main > section');
+    const ins = sec && sec.dataset.in ? sec.dataset.in.split(' ') : [];
+    return !ins.length || ins.includes(want) ? want : ins[0];
+  }
+  function markNav(view) {
+    const group = window.sdGroup(view);
+    root.dataset.group = group;
+    document.querySelectorAll('.nav a[data-group]').forEach(a => { if (a.dataset.group === group) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+    document.querySelectorAll('.subnav a').forEach(a => {
+      const href = a.getAttribute('href');
+      const on = view === 'today' ? href === '#/stories' : view === 'guide' ? (location.hash.startsWith('#/guide/author') ? href === '#/guide/author' : href === '#/guide') : window.sdView(href) === view;
+      if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+    });
+    const cur = document.querySelector(`.subnav [data-group="${group}"] a[aria-current]`), row = cur && cur.parentNode;
+    if (row) row.scrollLeft = cur.offsetLeft - row.offsetLeft - (row.clientWidth - cur.offsetWidth) / 2; // on a phone the row scrolls: keep the current page in sight
+  }
+  function dock(view) {
+    const v = $('video'), away = !['front', 'today'].includes(view);
+    root.classList.toggle('docked', away && !v.paused && !v.ended);
+    $('playerBack').hidden = !root.classList.contains('docked');
+  }
+  async function setView(view) {
+    const changed = view !== viewNow();
+    if (changed && !firstRoute) dock(view);
+    const swap = () => { root.dataset.view = view; markNav(view); };
+    if (changed && !firstRoute && document.startViewTransition && !calm()) await document.startViewTransition(swap).updateCallbackDone.catch(() => {});
+    else swap();
+    document.title = VIEW_NAME[view] ? `${VIEW_NAME[view]} \u00b7 The Singularity Daily` : epTitle || document.title;
+    if (front) front.shown(view);
+    return changed;
   }
 
   // ------------------------------------------------------------------ routing
@@ -1916,6 +2030,8 @@
   let scrolled = false, letGo = null;
   ['wheel', 'touchmove'].forEach(t => addEventListener(t, () => { scrolled = true; }, { capture: true, passive: true, once: true }));
   function jump(el, how) {
+    const first = el.matches('main > section') && [...$('main').children].find(s => s.offsetHeight) === el;
+    if (first) { window.scrollTo({ top: 0, behavior: how }); return; } // a view's own first section: show the page from its top
     try { el.scrollIntoView({ block: 'start', behavior: how }); } catch (e) { el.scrollIntoView(true); }
   }
   function land(el, instant) {
@@ -1949,9 +2065,18 @@
   window.sdLand = el => land(el, firstRoute);
 
   let firstRoute = true;
+  // where the reader was on each page they've left, for Back and Forward (a link always starts at its target)
+  const left = new Map();
+  let byLink = false, here = location.hash;
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  document.addEventListener('click', e => { if (e.target.closest && e.target.closest('a[href^="#/"]')) byLink = true; }, true);
   async function route() {
     const hash = location.hash;
     if (hash && hash !== '#' && !hash.startsWith('#/')) return;
+    if (!firstRoute) left.set(here, scrollY);
+    const back = !firstRoute && !byLink && left.has(hash) ? left.get(hash) : null;
+    here = hash;
+    byLink = false;
     const parts = hash.replace(/^#\/?/, '').split('/').filter(Boolean).map(decodeURIComponent);
     let date = state.current ? state.current.date : state.index.latest;
     let target = null;
@@ -1985,7 +2110,8 @@
         state.prMonth = /^\d{4}-\d{2}$/.test(parts[2] || '') ? parts[2] : null;
         if (state.prShow) state.prShow(state.prMonth);
       }
-      el = $(`sl-${parts[1]}`) || (parts[1] === 'ai' ? $('solvedAiWrap') : parts[1] === 'light' ? $('solvedLight') : null) || $('solved');
+      if (state.labShow) state.labShow(parts[1] === 'light' ? 'light' : parts[1]);
+      el = $(`sl-${parts[1]}`) || (parts[1] === 'ai' ? $('solvedAiWrap') : state.labIds.includes(parts[1]) ? $('solvedLight') : null) || $('solved');
       if (el !== $('solved')) flash(el);
     }
     else if (parts[0] === 'members' && parts[1] === 'p' && parts[2]) el = await openMember(parts[2]);
@@ -1993,21 +2119,22 @@
     else if (parts[0] === 'scorecard' && parts[1]) el = parts[1] === 'changes' ? $('changes') : openVerdict(parts[1]);
     else if (parts[0] === 'weekly' && parts[1]) el = openWeek(parts[1]);
     else if (parts[0] === 'guide') el = guideRoute(parts[1]);
-    else if (target === 'top') { window.scrollTo({ top: 0 }); }
     else if (target && target.startsWith('s-')) { el = $(target); if (el) flash(el); }
     else if (target === 'now') el = $('today');
-    else if (target === 'today' && !firstRoute) el = $('today');
-    else if (target && target !== 'today') el = $(target);
+    else if (target && target !== 'top') el = $(target);
     if (letGo) letGo();
-    if (el && !(firstRoute && scrolled)) land(el, firstRoute);
-    const nav = location.hash.replace(/^#\/?/, '').split('/')[0];
-    document.querySelectorAll('.nav a[href^="#/"]').forEach(a => a.setAttribute('aria-current', String(a.getAttribute('href') === `#/${['ep', 'today'].includes(nav) ? '' : nav}`)));
+    const changed = await setView(viewFor(el, window.sdView(hash)));
+    if (location.hash !== hash && window.sdView(location.hash) !== viewNow()) return; // the reader has moved on meanwhile
+    if (back != null) { window.scrollTo({ top: back, behavior: 'instant' }); }
+    else if (el && !(firstRoute && scrolled)) land(el, firstRoute || changed);
+    else if (!el && (target === 'top' || changed)) { window.scrollTo({ top: 0, behavior: changed ? 'instant' : 'auto' }); }
     firstRoute = false;
   }
 
   // ------------------------------------------------------------------ sync: new episodes land every morning
   function renderAll() {
     renderPromo(); renderSingularity(); renderStart(); renderEpisodes(); renderWeekly(); renderScorecard(); renderPaths(); renderScoreboard(); renderMoving(); renderForecasts(); renderBenchmarks(); renderSolved(); footer();
+    if (front) front.render();
   }
   async function sync(manual) {
     state.lastSync = Date.now();
@@ -2094,13 +2221,9 @@
       $('player').scrollIntoView({ block: 'nearest' });
       v.play().catch(() => v.focus());
     });
-    $('startWatch').addEventListener('click', e => {
-      // Already showing today's episode: play it right here, inside the click, so browsers allow sound.
-      if (!state.current || !state.index || state.current.date !== state.index.latest || !state.current.entry.video) return;
-      e.preventDefault();
-      $('player').scrollIntoView({ block: 'center', behavior: 'smooth' });
-      $('video').play().catch(() => $('video').focus());
-    });
+    // docked in the corner while the reader looks around: back to its episode
+    $('playerBack').addEventListener('click', () => { byLink = true; location.hash = state.current && state.current.date !== state.index.latest ? `#/ep/${state.current.date}` : '#/today'; });
+    $('video').addEventListener('ended', () => { if (root.classList.contains('docked')) { root.classList.remove('docked'); $('playerBack').hidden = true; } });
     $('btnTranscript').addEventListener('click', () => toggleTranscript());
     $('btnShare').addEventListener('click', share);
     $('video').addEventListener('error', videoFailed);
@@ -2119,7 +2242,10 @@
     wireStatic();
     keepTopHeight();
     // members' predictions arrive from the members API on their own time (members.js): fold them into the timeline
-    document.addEventListener('sdm:data', () => { if (state.preds) { fillWho(); renderForecasts(); } });
+    document.addEventListener('sdm:data', () => {
+      if (state.preds) { fillWho(); renderForecasts(); }
+      document.querySelectorAll('.subnav a[href="#/members"]').forEach(a => { a.hidden = $('members').hidden; });
+    });
     try {
       const [index, preds, tracker, score, revs, weekly, th, fcData, pathsData, benchData, mkData, prData] = await Promise.all([getJSON('daily/data/index.json'), getJSON('daily/data/predictions.json'),
         getJSON('daily/data/tracker.json'), getOptional('daily/data/scorecard.json'), getOptional('daily/data/revisions.json'), getOptional('daily/data/weekly.json'),
@@ -2134,6 +2260,10 @@
     }
     state.lastSync = Date.now();
     buildFilters();
+    if (window.SDFront) {
+      front = window.SDFront({ state, h, $, MEDIA, MONTHS, REL, VERDICT, clip, short, pad3, shortDay, longDay, daysBetween, when, odds, windowText, domainName, isDue, verdictOf, liveItems,
+        trackerFor, forecastHref, itemEp, relPill, verdictPill, singularityForecast, bfmt, prBar, prNum, calm, guide, ensureGuide, labList });
+    }
     renderAll();
     watchGuide();
     await route();

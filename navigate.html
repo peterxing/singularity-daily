@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Play Singularity: Navigate the Future · a free 3D game from The Singularity Daily</title>
+<meta name="description" content="Play out the possible futures of AI in Singularity: Navigate the Future, a free 3D game from Peter Xing's Singularity Daily, then see how the real forecasts behind it are tracking.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'self'; frame-src https://peterxing-singularity.peterxing.chatgpt.site; base-uri 'self'; form-action 'none'; object-src 'none'">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="canonical" href="https://peterxing.com/navigate">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Singularity Daily">
+<meta property="og:title" content="Play Singularity: Navigate the Future">
+<meta property="og:description" content="Play out the possible futures of AI, free in your browser. The game is fiction; the forecasts behind it are real.">
+<meta property="og:url" content="https://peterxing.com/navigate">
+<meta property="og:image" content="https://peterxing.github.io/singularity-daily/daily/play/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Singularity: Navigate the Future. A car speeds along a wet harbour road towards a future Sydney skyline.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="daily/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://peterxing-singularity.peterxing.chatgpt.site">
+<link rel="stylesheet" href="daily/base.css?v=20261223a">
+<link rel="stylesheet" href="daily/page.css?v=20261223a">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Singularity: Navigate the Future","url":"https://peterxing.com/navigate","description":"A free 3D browser game from The Singularity Daily that plays out the possible futures of AI, based on the forecasts in The Hitchhiker's Guide to the Singularity.","image":"https://peterxing.github.io/singularity-daily/daily/play/og.jpg","author":{"@type":"Person","name":"Peter Xing","url":"https://peterxing.com/"},"publisher":{"@type":"Organization","name":"The Singularity Daily","url":"https://peterxing.com/"},"gamePlatform":"Web browser","applicationCategory":"Game","genre":["Driving","Arcade"],"inLanguage":"en","isAccessibleForFree":true}</script>
+<script src="daily/look.js?v=20261223a"></script>
+<script src="daily/page.js?v=20261223a" defer></script>
+</head>
+<body>
+<a class="skip" href="#real">Skip past the game</a>
+<header class="top">
+  <div class="top-in wrap">
+    <a class="brand" href="./" aria-label="The Singularity Daily, front page"><span class="brand-the">The</span> Singularity Daily<span class="brand-dot" aria-hidden="true"></span></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h13v13.5a1.5 1.5 0 0 0 3 0V9h-3M7 9h7M7 12.5h7M7 16h4M4 5v13.5A1.5 1.5 0 0 0 5.5 20h13"/></svg><span>Today</span></a>
+      <a href="./#/forecasts"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18M3 20V4"/><circle cx="8" cy="14" r="1.6"/><circle cx="12.5" cy="9" r="1.6"/><circle cx="18.5" cy="6.5" r="1.6"/><circle cx="16" cy="15" r="1.6"/></svg><span>Forecasts</span></a>
+      <a href="./#/solved"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="1.6"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(120 12 12)"/></svg><span>Frontier</span></a>
+      <a href="./#/guide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 4.8 7 4.3 3.5 4.5v13.6c3.5-.2 6.5.3 8.5 1.9 2-1.6 5-2.1 8.5-1.9V4.5C17 4.3 14 4.8 12 6.5Zm0 0V20"/></svg><span>The Guide</span></a>
+      <a href="./#/episodes"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3Z"/></svg><span>Shows</span></a>
+      <a class="nav-play" href="play" aria-current="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 8h9a4.5 4.5 0 0 1 4.4 5.4l-.7 3.3a2.4 2.4 0 0 1-4.3.9L14.5 16h-5l-1.4 1.6a2.4 2.4 0 0 1-4.3-.9l-.7-3.3A4.5 4.5 0 0 1 7.5 8ZM8 10.5v3M6.5 12h3M15.5 11h.01M17.5 13h.01"/></svg><span>Play</span></a>
+    </nav>
+    <div class="top-side">
+      <a href="#share">Share the game</a>
+      <button type="button" class="edition" id="editionBtn" aria-pressed="false" aria-label="Day edition: a light page for reading" title="Day edition"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="half" d="M12 4a8 8 0 0 1 0 16Z"/></svg></button>
+    </div>
+  </div>
+</header>
+<main>
+<section class="stage" aria-label="Singularity: Navigate the Future, the game" style="background-image:url(daily/play/key.webp)">
+<iframe src="https://peterxing-singularity.peterxing.chatgpt.site/" title="Singularity: Navigate the Future, a 3D game from The Singularity Daily" allow="fullscreen; autoplay; gamepad" allowfullscreen></iframe>
+</section>
+<a class="strip" href="#real"><span class="long">The game is fiction. <b>The forecasts behind it are real</b>: see where we are on the paths</span><span class="short">The game is fiction. <b>The forecasts are real</b></span> &darr;</a>
+<div class="pg wrap">
+<section id="real">
+<h1>Singularity: Navigate the Future</h1>
+<div class="two">
+<p class="kicker">A free game from The Singularity Daily</p>
+<div>
+<p class="lede">Peter's free game of the possible futures of AI. The game is fiction, but the futures it plays out aren't made up: they come from the forecasts on this site, which are checked against the news every morning and scored when they fall due.</p>
+<div class="aside">
+<blockquote class="words" id="gameWords"><p class="k">In the game's own words</p><p class="said" id="gameWordsText">Nine possible futures. Follow the people living through them, or join a faction and fight for the grid.</p><p class="said" id="gameTagline">Nine AI pathways. One connected world.</p></blockquote>
+</div>
+</div>
+</div>
+<div class="ways">
+<a class="way" href="./#/paths"><span class="k">Which path are we on?</span><span class="t">The paths, weighed</span><span class="s">Where the Guide and the leading forecasters stand on the four questions that decide the future, and what today's evidence says.</span></a>
+<a class="way" href="./#/forecasts"><span class="k">Predictions vs reality</span><span class="t">The Guide's forecasts</span><span class="s">Year by year to 2040 and beyond, each with its odds, its test and every story that bears on it.</span></a>
+<a class="way" href="./#/scorecard"><span class="k">Is it holding up?</span><span class="t">What it got right or wrong</span><span class="s">Every forecast that has fallen due, judged against a test written before it did.</span></a>
+<a class="way" href="./#/today"><span class="k">Every morning, 3 minutes</span><span class="t">Today's episode</span><span class="s">The last 24 hours in superintelligence, mapped to the same forecasts.</span></a>
+</div>
+</section>
+<section id="share">
+<h2>Share the game</h2>
+<div class="two">
+<p class="kicker">Know someone who'd like a drive?</p>
+<div>
+<p style="margin-bottom:18px">Send them to <b>peterxing.com/navigate</b>.</p>
+<div class="cta">
+<button class="btn solid" type="button" id="shareBtn" data-title="Singularity: Navigate the Future" data-text="Play out the possible futures of AI in Singularity, a free 3D game from The Singularity Daily." hidden>Copy link</button>
+<a class="btn" href="https://x.com/intent/post?text=Play%20out%20the%20possible%20futures%20of%20AI%20in%20Singularity%2C%20a%20free%203D%20game%20by%20%40peterxing&amp;url=https%3A%2F%2Fpeterxing.com%2Fnavigate" target="_blank" rel="noopener">Post on X &#8599;</a>
+<a class="btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fpeterxing.com%2Fnavigate" target="_blank" rel="noopener">LinkedIn &#8599;</a>
+<a class="btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpeterxing.com%2Fnavigate" target="_blank" rel="noopener">Facebook &#8599;</a>
+</div>
+<span class="status" id="shareMsg" role="status"></span>
+</div>
+</div>
+</section>
+<section class="more">
+<h2>Around the game</h2>
+<div class="two">
+<p class="kicker">The book behind it, and a place in it</p>
+<div class="aside">
+<p>The book behind the game: <a href="https://www.amazon.com.au/dp/B0HRRCXLRY" target="_blank" rel="noopener"><em>The Hitchhiker's Guide to the Singularity</em>, out now on Kindle &#8599;</a></p>
+<p>All supporters of the show will be able to add their own character to the game. <a href="support">Become a supporter &rarr;</a></p>
+<p><a href="speaking">Book Peter to speak</a></p>
+</div>
+</div>
+</section>
+<div class="fine">
+<p>Singularity is a game: its world and its endings are fiction, and playing never changes a forecast. It runs from peterxing-singularity.peterxing.chatgpt.site; if it doesn't load here, <a href="https://peterxing-singularity.peterxing.chatgpt.site/" target="_blank" rel="noopener">open it in its own tab &#8599;</a>.</p>
+</div>
+</div>
+</main>
+<footer class="foot"><div class="wrap"><a class="brand" href="./"><span class="brand-the">The</span> Singularity Daily<span class="brand-dot" aria-hidden="true"></span></a><p><a href="./#/today">Today's episode</a> · <a href="./#/guide">The Guide</a> · <a href="support">Support the show</a> · <a href="speaking">Book Peter to speak</a></p></div></footer>
+</body>
+</html>

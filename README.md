@@ -11,15 +11,23 @@ forwarded to peterxing.com (add `?stay` to the URL to view the copy itself).
 
 ## What's on the site
 
-- **Countdown to the singularity** — at the very top, a clock ticking down to the start (midnight, Sydney time) of the
+One page holds everything the show publishes, and shows one part of it at a time (since 23 December 2026; before, it was one
+very long page). The bar along the top, under the thumb on a phone, has five groups: **Today** (the front page, Stories, The
+week), **Forecasts** (Predictions vs reality, Right or wrong, Which path?, and Members once that's open), **Frontier**
+(Benchmarks, Problems solved), **The Guide** (the book, the author) and **Shows** (every episode, The Transhuman Daily,
+Microsoft for Education Daily, About the show), then **Play**, the game. Every address below opens its own part.
+
+- **The front page** — one line on what the site is; the countdown (below); the Horizon, a chart of every forecast in the
+  Guide by date and odds, with time itself bending around its best guess for superintelligence (point at a dot, or tap it, to
+  read its forecast); today's episode and its leading stories; where the forecasts stand (the verdicts so far, the path we
+  appear to be on, what's moving now); the frontier (the benchmark leaders, the tally of problems solved and the labs); the
+  game; the book; the week in the forecasts; the other two shows; and lines inviting readers to support the show
+  (`/support`) and to book Peter to speak (`/speaking`), which the footer also links to.
+- **Countdown to the singularity** — a clock ticking down to the start (midnight, Sydney time) of the
   best-guess month of the Guide's forecast that superintelligence emerges (today May 2028, window January–September
   2028, at the Guide's odds), with a link to that forecast and its test. It finds the forecast by its wording
   ("superintelligence emerges" or "arrives") in `daily/data/predictions.json`, so it moves whenever Peter revises the
   forecast. During that month it says the month is here; once the month has passed it shows the forecast's verdict.
-- **Start here** — one line on what the site is, then three ways in side by side: watch today's episode, start the book, and
-  see whether the Guide is holding up; under them, a card for the book on Kindle, a card for the game (`/play`, below), a
-  line on Problems solved (`#/solved`, below, with its live tally), a line inviting readers to support the show (`/support`)
-  and one to book Peter to speak (`/speaking`), all also linked from the footer.
 - **Today** — the newest episode, its TL;DR, a clickable transcript, and the forecasts the day's news moved.
 - **The stories** — every story in the episode, grouped by the show's chapters, with its source and a plain-language note on
   each forecast it touches.
@@ -38,7 +46,7 @@ forwarded to peterxing.com (add `?stay` to the URL to view the copy itself).
   **evidence for** it, an **early sign**, or **evidence against** it. Filters by domain and signal, a "moving now" view, and
   "latest news" and "most news" orderings.
 - **Benchmarks** (`#/benchmarks`, one model's row at `#/benchmarks/<model id>`; since 28 November 2026, Peter's request) —
-  after Predictions vs reality and the members' block: the frontier models on the tests that matter most. First the state
+  the frontier models on the tests that matter most. First the state
   of the art on each benchmark (its leader and, for Epoch AI's long-running benchmarks, its climb since 2024 and the best a
   year ago), then a sortable table of 10–16 frontier models with each one's best score on every benchmark (across its
   reasoning-effort settings), its parameters (the lab's own figure, else the
@@ -55,13 +63,14 @@ forwarded to peterxing.com (add `?stay` to the URL to view the copy itself).
   the last score it published, marked "as of" that date, and a model it no longer lists keeps the context window and price
   it last listed (`benchmarks.py` keeps them in a ledger in `benchmarks.sources.json`).
 - **Problems solved** (`#/solved`, one list at `#/solved/<millennium|hilbert|smale|landau|erdos|strings2000>`, AI's
-  discoveries at `#/solved/ai`, Light Geometry at `#/solved/light`; since 13 December 2026, Peter's request: "embed this Light
+  discoveries at `#/solved/ai`, one month's at `#/solved/ai/<yyyy-mm>`, a lab at `#/solved/<chiral-lattice|de-sitter-lab|light>`;
+  since 13 December 2026, Peter's request: "embed this Light
   Geometry solution ... as an example of the direction we're heading towards solving all maths and physics. also include all
   the maths, physics and other science problems solved to date out of all problems, and include this in the daily automation")
-  — after Benchmarks: the great open problems of mathematics and physics and how many are solved. First the tally across six
+  — the great open problems of mathematics and physics and how many are solved. First the tally across six
   famous lists (the Millennium Prize Problems, Hilbert's 23, Smale's 18, Landau's 4, the Erdős problems and the ten problems
   physics set itself at Strings 2000), how many Millennium problems have AI-made proofs being checked, and how many
-  mathematical discoveries AI has made since July 2026; then Light Geometry (below), loaded in place only when a reader asks
+  mathematical discoveries AI has made since July 2026; then the labs (below), each loaded in place only when a reader asks
   for it; then each list with every problem's status (solved, claimed and being checked, partly solved, open or too vague to
   settle, as its keeper or the consensus Wikipedia records), who solved it, when, and the source; AI's discoveries month by
   month with the latest ten and whether others have checked them; how many open problems Wikipedia's lists name in each
@@ -73,16 +82,16 @@ forwarded to peterxing.com (add `?stay` to the URL to view the copy itself).
   for the site sync to check. erdosproblems.com stopped showing statuses and solved counts in October 2026 so its problems
   read as questions rather than a scoreboard; the section reports the database's counts with that context and credits no one
   with a solution.
-- **The Guide** — *The Hitchhiker's Guide to the Singularity* on the same page (`#/guide`): its chapters, read in place
+- **The Guide** — *The Hitchhiker's Guide to the Singularity* (`#/guide`): its chapters, read in place
   (`#/guide/chapter-N`), and the author. The chapters and author notes are read live from the Guide's published page and
   data on the same origin (`/guide` and `/author.json`), so they never go stale. The site no longer links to the legacy
   `/guide` page, but it is still the source of the chapter text, so it has to stay deployed. Elsewhere (the Pages copy)
   the section points readers to peterxing.com. The book is also sold on Kindle
-  ([amazon.com.au/dp/B0HRRCXLRY](https://www.amazon.com.au/dp/B0HRRCXLRY)): the Start here card, the section's intro, the
+  ([amazon.com.au/dp/B0HRRCXLRY](https://www.amazon.com.au/dp/B0HRRCXLRY)): the front page, the section's intro, the
   end of every chapter in the reader, the author note, About the show and the footer link to it.
 - **Every episode** — the archive. The page checks for a new episode, verdict or revision every ten minutes while it's open.
 - **The Transhuman Daily** (`#/transhuman`, one episode at `#/transhuman/<date>`, one story at `#/transhuman/<date>/<story>`) —
-  a third daily show from the same pipeline, made with Transhumanism Australia, after About the show: the last 24 hours in
+  a third daily show from the same pipeline, made with Transhumanism Australia: the last 24 hours in
   super longevity, super wellbeing, super intelligence and frontier tech in three minutes, with every story's pillar, how strong
   its evidence is ("in mice", "Phase 3 trial", "approved") and its sources, the episode's transcript, and every episode. Its
   stories are mapped to the Guide's forecasts by the same rules as the Singularity Daily's, so they show on the story cards
@@ -90,15 +99,15 @@ forwarded to peterxing.com (add `?stay` to the URL to view the copy itself).
   **peterxing.com/daily/transhuman** (`daily/transhuman.html`), carries the show's own preview card and opens the section.
   (The same episodes also go on transhuman.com.au/daily.)
 - **Microsoft for Education Daily** (`#/education`, one episode at `#/education/<date>`) — a second daily show from the same
-  pipeline, at the very end of the page after About the show: the latest Microsoft updates for schools, universities and
+  pipeline: the latest Microsoft updates for schools, universities and
   TAFEs in three minutes, with every update's audience ("For teachers", "For school IT"), its status (out now, rolling out,
   preview, coming) and its sources, the episode's transcript, and every episode. Its share link,
   **peterxing.com/daily/education** (`daily/education.html`, which GitHub Pages serves for that address with no redirect),
   carries the show's own preview card and opens the section. Episodes before 2 November 2026 aired as The Microsoft Daily.
 
-A link to any section (`#/education`, `#/scorecard`, `#/episodes` …) lands on it at once, or scrolls there from elsewhere on
-the page, and then holds it in place for a few seconds while the page above it fills in (the Guide's chapters load as they
-come near), until the reader scrolls, taps or presses a key.
+A link to any part (`#/education`, `#/scorecard/changes`, `#/forecasts/2028` …) opens its view at once, scrolls to its place and
+holds it there for a few seconds while the view fills in, until the reader scrolls, taps or presses a key. Back returns to where
+the reader was. A playing episode moves to the corner while they look around.
 
 Every forecast also has a **share link** of its own, **peterxing.com/daily/forecast/&lt;id&gt;** (`daily/forecast/<id>.html`,
 since 28 November 2026): a page carrying that forecast's own preview card for X, LinkedIn and Facebook, an image of the
@@ -122,25 +131,68 @@ game now contradicts, and whether the game's own copies of the forecasts and the
 December 2026 the show's end card promotes the game on alternate days (its name, tagline and key art, with a QR code to
 peterxing.com/play). Under the game, a strip and a section send players to the real forecasts behind it (Which path are we on?,
 Predictions vs reality, the scorecard and today's episode), then buttons to share peterxing.com/play on X, LinkedIn and
-Facebook, or through the device's share sheet (or copy the link; `daily/play/play.js`, which also fills in the game's words).
+Facebook, or through the device's share sheet (or copy the link; `daily/page.js`, which also fills in the game's words).
 Its share card is `daily/play/og.jpg`, drawn from the game's own key art, which is also `daily/play/key.webp`, the background
-of the game's card in Start here. The home page links it from the tabs ("Play"), Start here, under the paths in Which path are
+of the game's card on the front page. The site links it from the bar ("Play"), the front page, under the paths in Which path are
 we on? and the footer. If chatgpt.site ever refuses to be framed, the page's fine print links to the game directly.
 
-**Light Geometry** (since 13 December 2026, the same request as Problems solved) is at **peterxing.com/light-geometry**
-(`light-geometry.html`): an interactive periodic table of Hopf fields, with the Standard Model and experiments on quantum
-gravity, dark matter and dark energy, from light-geometry.peterxing.chatgpt.site, framed full screen like the game
-(`?view=particles|gravity|matter|energy` opens one of its sections). It models an anonymous November 2026 preprint on Zenodo
-("The Intrinsic Geometry of Electromagnetism is the Poincaré Homology Sphere") whose physics is unverified, and the site says
-so wherever it appears: it's shown as an example of where maths and physics are heading, not as a solved problem. The page
-quotes the app's own description, names the preprint (title, date, licence, and any newer version) and shows the Solved
-section's numbers, all from `daily/data/problems.json` (`daily/light/light.js`), with buttons to share it. Its share card is
-`daily/light/og.jpg` and the section's poster `daily/light/poster.webp`, both from screenshots of the app. The daily refresh
-also checks the app still allows framing; if it ever stops, the page and the section link to it directly.
+**The labs** (since 13 and 22 December 2026, Peter's requests) are interactive models of new physics papers, each shown in
+Problems solved and at an address of its own, framed full screen like the game: the **Chiral Lattice Lab**
+(**peterxing.com/chiral-lattice**, from chiral-lattice.peterxing.chatgpt.site: Nathaniel Craig's December 2026 paper putting
+theories like the Standard Model on a grid, written with extensive help from OpenAI's GPT-Ada), the **de Sitter Lab**
+(**peterxing.com/de-sitter-lab**, from de-sitter-lab.peterxing.chatgpt.site: De Luca, Silverstein and Torroba's December 2026
+paper on an accelerating universe in M-theory) and **Light Geometry** (**peterxing.com/light-geometry**, from
+light-geometry.peterxing.chatgpt.site, with `?view=particles|gravity|matter|energy` for one of its sections: an interactive
+periodic table of Hopf fields that models an anonymous November 2026 preprint on Zenodo). None of the three papers is peer
+reviewed, and the site says so wherever a lab appears: they're examples of where maths and physics are heading, not solved
+problems, and they never count in the tallies. Each page quotes the app's own description, names its paper (title, authors,
+date and any newer version) and shows the Solved section's numbers, all from `daily/data/problems.json` (`daily/page.js`),
+with buttons to share it. Share cards and posters are in `daily/labs/` and `daily/light/`, made from screenshots of the apps.
+The daily refresh also checks each app still allows framing; if one ever stops, its page and the section link to it directly.
 
 It tracks the news, not the odds: the Guide's probabilities are Peter's own and change only when he revises them. A story
 that is "evidence for" a forecast shows part of its claim happening; only the test, once the forecast is due, says whether
 it came true.
+
+## The design
+
+Peter's brief, 22 December 2026: "keep the content from the website but improve it daily, everything based on your opus 5.6 max
+taste in web design". The site was redesigned that week, and a daily run (1:30pm Singapore time, the production project's
+`automation/design.md` and `design/design.mjs`) makes one more improvement a day, or none if nothing would be better. It
+publishes only what passes its checks: every word and link still there, nothing wider than its screen at five widths, readable
+contrast in both editions, old links still landing, no script errors, and no heavier than before.
+
+**The idea.** A book of dated forecasts, held up against the news every morning. Two materials carry it. Things you *read* are set
+like print: ruled columns, generous type, no boxes. Things you *operate* (the player, the Horizon, the labs, the game) are framed
+like screens.
+
+**Type.** Three families, each with one job: *Anton* is the show's voice (hooks, titles, numerals), *Newsreader* is the paper's
+(headlines, forecasts, chapters), *Schibsted Grotesk* is the interface and running text. Don't use tabular figures in Schibsted
+Grotesk: they widen its full stops.
+
+**Colour.** One signal colour, orange: the present moment, the thing that's moving, the button to press. Green, amber, rose and
+blue only ever mean right, partly right, wrong and someone else's. Every colour is a token at the top of `daily/base.css`, once
+for each edition: **night**, the default, and **day**, a light page for reading (the half-circle in the bar; kept in the
+reader's own browser as `sd-edition`). A new colour goes there or not at all.
+
+**The Horizon** (`daily/front.js`) is the site's signature: x is time, y is the odds, the size is how much news a forecast has
+had. The grid bends around the Guide's best guess for superintelligence, but the dots never move, so the chart stays true. Its
+labels take whichever spot hides the fewest dots, or go unsaid.
+
+**The files.**
+
+| File | What it does |
+| --- | --- |
+| `index.html` | the Daily's sections in order; `data-in` says which views each belongs to |
+| `daily/base.css` | what every page shares: fonts, colours, the bar, buttons, the footer |
+| `daily/site.css`, `daily/page.css` | the Daily's own styles; the standalone pages' (play, the labs, speaking, support) |
+| `daily/look.js` | in every page's head: the reader's edition, and typographic quotes (the data keeps plain ones) |
+| `daily/route.js` | before anything is drawn: which view an address opens, and where links to the old layouts go |
+| `daily/app.js` | loads the data and draws every view; `daily/front.js` the front page, `daily/th.js` and `daily/edu.js` the other shows, `daily/members.js` the members' part |
+| `daily/page.js` | the standalone pages: the labs' and the game's words, the share buttons |
+
+Every asset is loaded with `?v=<date><letter>`, which changes with each design release so readers' browsers fetch the new one.
+Inter and JetBrains Mono stay in `daily/fonts/` because the forecasts' share cards are drawn with them.
 
 ## How it's published
 
@@ -196,12 +248,13 @@ Older episodes stream from their release (or download).
 
 peterxing.com is served by the [`post-agi-planning`](https://github.com/peterxing/post-agi-planning) Vercel project. Its
 Routing Middleware (`middleware.ts`) serves this site at the bare domain, and `vercel.json` proxies `/daily` (an alias),
-`/daily/*`, `/support`, `/speaking`, `/play` and `/light-geometry` here. `/support` is `support.html`, the supporter page (US$5 a month or a tip,
-through Stripe Payment Links in Transhumanism Australia's account), written by `engine/build/support.js page` in the
-production project. `/speaking` is `speaking.html`, Peter's speaking page (keynotes, the AI futures briefing and
+`/daily/*`, `/support`, `/speaking`, `/play`, `/light-geometry`, `/chiral-lattice` and `/de-sitter-lab` here. `/support` is
+`support.html`, the supporter page (US$5 a month or a tip,
+through Stripe Payment Links in Transhumanism Australia's account); `engine/build/support.js page` in the
+production project fills in its links and prices (`data-pay`, `data-price`) from Stripe. `/speaking` is `speaking.html`, Peter's speaking page (keynotes, the AI futures briefing and
 workshops), written by hand here with its photos and share card in `daily/speaking/`; the briefing's deposit button is the
 Payment Link that `engine/build/support.js speaking` makes in the same Stripe account. `/play` is `play.html`, the game
-(above), and `/light-geometry` is `light-geometry.html` (above). Start here and the footer link to them;
+(above), and the labs' pages are named after their addresses. The front page and the footer link to them;
 `assemble_pages.py` publishes only the root files it lists, so a new root page needs adding there too. Links made for the
 Guide's old homepage are handled by `daily/route.js`, which opens the same place on this page: `/#chapter-3` the chapter,
 `/#event-2027-1` the forecast (in What it got right or wrong once it's due), `/#year-2030` that year of Predictions vs
@@ -263,7 +316,7 @@ Members' predictions are theirs, not the Guide's, and aren't judged.
 | `daily/data/benchmarks.json` | the Benchmarks section: each benchmark (name, group, what it measures, source, its state of the art with model and date, the best a year ago and its history where long-running) and each frontier model on the board (lab, release date, open weights, context window, price, parameters with where they come from, system card, and its best score on each benchmark with the reasoning-effort setting), from the production project's `benchmarks.json` and what `engine/build/benchmarks.py refresh` pulled |
 | `daily/data/markets.json` | the prediction markets: each platform (what it is), and each question on the board (platform, its own words and outcome, link, topic, the Guide forecast or predictions it tests and how it differs, status and result, close date, the month it sits in, its odds now with 7- and 30-day moves and 120 days of history, bid and ask and volume or Metaculus forecasters, the Community Prediction where Metaculus's API shares it, its embed link, and an excerpt of its rules), from the production project's `markets.json` and what `engine/build/markets.py refresh` pulled |
 | `daily/data/game.json` | the game's own words (name, subtitle, premise, tagline and description), as the production project's daily `engine/build/game.py check` last read them from the game, with when they last changed; peterxing.com/play quotes them |
-| `daily/data/problems.json` | Problems solved: the totals; each famous list (what it is, who set it and when, its keeper, its tally, and each problem's status, who and when, whether AI took part, a note and its source; for the Erdős problems the database's counts); each science's open and solved problems as Wikipedia's lists name them, with the latest solved; AI's mathematical discoveries month by month and the latest ten (date, topic, field, people, model, review status, Lean, source); Light Geometry (the site's words about it, the app's own words, its sections, whether it can be framed, and its preprint); and the Guide forecast and prediction the section links, from the production project's `problems.json` and what `engine/build/problems.py refresh` pulled |
+| `daily/data/problems.json` | Problems solved: the totals; each famous list (what it is, who set it and when, its keeper, its tally, and each problem's status, who and when, whether AI took part, a note and its source; for the Erdős problems the database's counts); each science's open and solved problems as Wikipedia's lists name them, with the latest solved; AI's mathematical discoveries month by month and the latest ten (date, topic, field, people, model, review status, Lean, source); the labs (the site's words about each, the app's own words, its sections, whether it can be framed, and its paper); and the Guide forecast and prediction the section links, from the production project's `problems.json` and what `engine/build/problems.py refresh` pulled |
 | `daily/edu/data/index.json` | Microsoft for Education Daily: every episode (newest first), hook, counts, cover, video location |
 | `daily/edu/data/episodes/<date>.json` | one of its episodes: updates (title, summary, who it's for, status, education-specific or not, chapter, date, sources), TL;DR, transcript, ticker, notes, post links |
 | `daily/th/data/index.json` | The Transhuman Daily: every episode (newest first), hook, counts by pillar, forecasts touched, cover, video location |
@@ -279,5 +332,5 @@ resolves them (and flags wording that changed after the link was made).
 ## Credits
 
 Hosted by Claudia, an open character by [anabology](https://claudia.gallery). News belongs to the publishers linked on each
-story; article screenshots in the videos belong to their publishers. Fonts: Anton, Inter and JetBrains Mono (SIL Open Font
-License 1.1, see `daily/fonts/OFL.txt`).
+story; article screenshots in the videos belong to their publishers. Fonts: Anton, Newsreader and Schibsted Grotesk, with Inter
+and JetBrains Mono on the forecasts' cards (SIL Open Font License 1.1, see `daily/fonts/OFL.txt`).

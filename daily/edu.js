@@ -19,12 +19,12 @@
       for (const [k, v] of Object.entries(attrs)) {
         if (v == null || v === false) continue;
         if (k === 'class') el.className = v;
-        else if (k === 'text') el.textContent = v;
+        else if (k === 'text') el.textContent = window.sdCurl(String(v));
         else if (k.startsWith('on')) el.addEventListener(k.slice(2), v);
         else el.setAttribute(k, v === true ? '' : v);
       }
     }
-    for (const kid of kids.flat()) if (kid != null && kid !== false) el.append(kid instanceof Node ? kid : String(kid));
+    for (const kid of kids.flat()) if (kid != null && kid !== false) el.append(kid instanceof Node ? kid : window.sdCurl(String(kid)));
     return el;
   }
   const pad3 = n => String(n).padStart(3, '0');
@@ -73,8 +73,8 @@
     const latest = entry.date === state.index.latest;
     const aired = ep.name && ep.name !== SHOW ? ` · aired as ${ep.name}` : '';
     $('eduKicker').textContent = `EP.${pad3(entry.ep)} · ${longDay(entry.date)}${latest ? ' · Latest' : ''}${aired}`;
-    $('eduHook').textContent = entry.hook || SHOW;
-    $('eduTldr').textContent = ep.tldr || '';
+    $('eduHook').textContent = window.sdCurl(entry.hook || SHOW);
+    $('eduTldr').textContent = window.sdCurl(ep.tldr || '');
     const nEdu = ep.stories.filter(s => s.edu).length;
     const stats = [`${ep.stories.length} updates`, `${nEdu} education-specific`];
     if (ep.scanned) stats.push(`${Number(ep.scanned).toLocaleString('en-AU')} posts and headlines scanned`);
@@ -188,16 +188,16 @@
   function renderEpisodes() {
     $('eduEpisodes').replaceChildren(...state.index.episodes.map(e => h('li', null,
       h('a', { class: 'epcard', href: `#/education/${e.date}`, 'data-date': e.date, 'aria-current': String(state.current ? state.current.date === e.date : e.date === state.index.latest) },
-        h('div', { class: 'th' }, e.thumb ? h('img', { src: MEDIA + e.thumb, alt: '', loading: 'lazy', width: '480', height: '270' }) : null,
-          h('span', { class: `tag${e.video ? ' play' : ''}`, text: e.video ? `\u25b6 ${Math.round((e.video.seconds || 180) / 60)} min` : 'Stories only' })),
+        h('div', { class: 'th' }, e.thumb ? h('img', { src: MEDIA + e.thumb, alt: '', loading: 'lazy', width: '480', height: '270' }) : h('span', { class: 'no-pic', text: `EP.${pad3(e.ep)}` })),
         h('div', { class: 'bd' },
-          h('span', { class: 'k', text: `EP.${pad3(e.ep)} \u00b7 ${shortDay(e.date)}` }),
+          h('span', { class: 'k' }, `EP.${pad3(e.ep)} \u00b7 ${shortDay(e.date)}`, h('span', { class: e.video ? 'mn' : null, text: ` \u00b7 ${e.video ? `${Math.round((e.video.seconds || 180) / 60)} min` : 'stories only'}` })),
           h('span', { class: 'hk', text: e.hook || SHOW }),
           h('span', { class: 's', text: `${e.stories} updates \u00b7 ${e.edu} education-specific${e.name && e.name !== SHOW ? ` \u00b7 aired as ${e.name}` : ''}` }))))));
     const e = state.index.episodes[0];
     const also = $('eduAlso');
     if (also && e) {
       also.hidden = false;
+      if ($('fpEduThumb') && e.thumb) $('fpEduThumb').replaceChildren(h('img', { src: MEDIA + e.thumb, alt: '', loading: 'lazy', width: '480', height: '270' }));
       $('eduAlsoT').textContent = `EP.${pad3(e.ep)} \u00b7 ${e.hook || shortDay(e.date)}`;
     }
   }

@@ -32,12 +32,12 @@
       for (const [k, v] of Object.entries(attrs)) {
         if (v == null || v === false) continue;
         if (k === 'class') el.className = v;
-        else if (k === 'text') el.textContent = v;
+        else if (k === 'text') el.textContent = window.sdCurl(String(v));
         else if (k.startsWith('on')) el.addEventListener(k.slice(2), v);
         else el.setAttribute(k, v === true ? '' : v);
       }
     }
-    for (const kid of kids.flat()) if (kid != null && kid !== false) el.append(kid instanceof Node ? kid : String(kid));
+    for (const kid of kids.flat()) if (kid != null && kid !== false) el.append(kid instanceof Node ? kid : window.sdCurl(String(kid)));
     return el;
   }
   const pad3 = n => String(n).padStart(3, '0');
@@ -102,8 +102,8 @@
   function renderHero(entry, ep) {
     const latest = entry.date === state.index.latest;
     $('thKicker').textContent = `EP.${pad3(entry.ep)} \u00b7 ${longDay(entry.date)}${latest ? ' \u00b7 Latest' : ''}`;
-    $('thHook').textContent = entry.hook || SHOW;
-    $('thTldr').textContent = ep.tldr || '';
+    $('thHook').textContent = window.sdCurl(entry.hook || SHOW);
+    $('thTldr').textContent = window.sdCurl(ep.tldr || '');
     const t = touched(ep);
     const stats = [`${ep.stories.length} stories`, `${t.length} forecast${t.length === 1 ? '' : 's'} touched`];
     if (ep.scanned) stats.push(`${Number(ep.scanned).toLocaleString('en-AU')} headlines and papers scanned`);
@@ -230,16 +230,16 @@
   function renderEpisodes() {
     $('thEpisodes').replaceChildren(...state.index.episodes.map(e => h('li', null,
       h('a', { class: 'epcard', href: `#/transhuman/${e.date}`, 'data-date': e.date, 'aria-current': String(state.current ? state.current.date === e.date : e.date === state.index.latest) },
-        h('div', { class: 'th' }, e.thumb ? h('img', { src: MEDIA + e.thumb, alt: '', loading: 'lazy', width: '480', height: '270' }) : null,
-          h('span', { class: `tag${e.video ? ' play' : ''}`, text: e.video ? `\u25b6 ${Math.round((e.video.seconds || 180) / 60)} min` : 'Stories only' })),
+        h('div', { class: 'th' }, e.thumb ? h('img', { src: MEDIA + e.thumb, alt: '', loading: 'lazy', width: '480', height: '270' }) : h('span', { class: 'no-pic', text: `EP.${pad3(e.ep)}` })),
         h('div', { class: 'bd' },
-          h('span', { class: 'k', text: `EP.${pad3(e.ep)} \u00b7 ${shortDay(e.date)}` }),
+          h('span', { class: 'k' }, `EP.${pad3(e.ep)} \u00b7 ${shortDay(e.date)}`, h('span', { class: e.video ? 'mn' : null, text: ` \u00b7 ${e.video ? `${Math.round((e.video.seconds || 180) / 60)} min` : 'stories only'}` })),
           h('span', { class: 'hk', text: e.hook || SHOW }),
           h('span', { class: 's', text: `${e.stories} stories \u00b7 ${e.forecasts || 0} forecast${e.forecasts === 1 ? '' : 's'} touched` }))))));
     const e = state.index.episodes[0];
     const also = $('thAlso');
     if (also && e) {
       also.hidden = false;
+      if ($('fpThThumb') && e.thumb) $('fpThThumb').replaceChildren(h('img', { src: MEDIA + e.thumb, alt: '', loading: 'lazy', width: '480', height: '270' }));
       $('thAlsoT').textContent = `EP.${pad3(e.ep)} \u00b7 ${e.hook || shortDay(e.date)}`;
     }
   }

@@ -3,13 +3,30 @@
       visitor who lands on peterxing.github.io is sent to the real address. Add ?stay to the URL to look at the copy itself.
    2. The Guide lives on this page (#/guide), and its timeline lives in Predictions vs reality (#/forecasts). Links made
       for its old homepage (peterxing.com/#chapter-3, /#event-2027-1, /#year-2030, /#post-superintelligence, /?fd=economic …)
-      open the same place here, on load and when the hash changes. */
+      open the same place here, on load and when the hash changes.
+   3. Each part of the site is a view of its own (since 22 Dec 2026; before, they were one very long page): html[data-view] says
+      which, html[data-group] says which tab it's under, and the style sheet shows only the sections that belong to it. They're
+      set here, before anything is drawn, so a link to one part never flashes the others; app.js keeps them in step after that. */
 (function () {
-  var host = location.hostname;
+  var host = location.hostname, root = document.documentElement;
   if (host === 'peterxing.github.io' && !/[?&]stay(=|&|$)/.test(location.search || '')) {
     location.replace('https://peterxing.com/' + (location.search || '') + (location.hash || ''));
     return;
   }
+  var GROUPS = {
+    today: ['front', 'today', 'week'], forecasts: ['forecasts', 'scorecard', 'paths', 'members'], frontier: ['benchmarks', 'solved'],
+    guide: ['guide'], shows: ['episodes', 'transhuman', 'education', 'about']
+  };
+  var ALIAS = { ep: 'today', stories: 'today', weekly: 'week', musk: 'forecasts', forecasters: 'forecasts', people: 'forecasts', predictions: 'forecasts', markets: 'forecasts' };
+  window.sdGroup = function (view) {
+    for (var g in GROUPS) if (GROUPS[g].indexOf(view) >= 0) return g;
+    return 'today';
+  };
+  window.sdView = function (hash) {
+    var p = String(hash || '').replace(/^#\/?/, '').split('/')[0], v = ALIAS[p] || p;
+    for (var g in GROUPS) if (v !== 'front' && GROUPS[g].indexOf(v) >= 0) return v;
+    return 'front';
+  };
   function legacy(h, q) {
     var m;
     if (/^#\//.test(h)) return null;
@@ -33,4 +50,7 @@
   }
   forward();
   window.addEventListener('hashchange', forward);
+  var view = window.sdView(legacy(location.hash || '', location.search || '') || location.hash);
+  root.setAttribute('data-view', view);
+  root.setAttribute('data-group', window.sdGroup(view));
 })();

@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="en-AU">
+<html lang="en-AU" data-view="front">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>The Singularity Daily · the last 24 hours in superintelligence, every day</title>
 <meta name="description" content="A 3-minute show on the last 24 hours in superintelligence, published every morning, with every story checked against the forecasts in The Hitchhiker's Guide to the Singularity, which you can read here too.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://peterxing.github.io https://peterxing-members.vercel.app; media-src 'self' https://peterxing.github.io https://github.com https://release-assets.githubusercontent.com https://objects.githubusercontent.com; connect-src 'self' https://peterxing-members.vercel.app; frame-src https://www.metaculus.com https://light-geometry.peterxing.chatgpt.site; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://peterxing.github.io https://peterxing-members.vercel.app; media-src 'self' https://peterxing.github.io https://github.com https://release-assets.githubusercontent.com https://objects.githubusercontent.com; connect-src 'self' https://peterxing-members.vercel.app; frame-src https://www.metaculus.com https://light-geometry.peterxing.chatgpt.site https://chiral-lattice.peterxing.chatgpt.site https://de-sitter-lab.peterxing.chatgpt.site; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
 <meta name="theme-color" content="#0b0b0c">
 <meta name="color-scheme" content="dark">
 <link rel="canonical" href="https://peterxing.com/">
@@ -22,118 +22,194 @@
 <link rel="alternate" type="application/rss+xml" title="Microsoft for Education Daily" href="daily/edu/feed.xml">
 <link rel="icon" href="daily/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="daily/fonts/Anton-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="daily/fonts/Inter-700.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="daily/app.css?v=20261220c">
-<link rel="stylesheet" href="daily/edu.css?v=20261101c">
-<link rel="stylesheet" href="daily/th.css?v=20261103a">
-<script src="daily/route.js?v=20261101a"></script>
-<script src="daily/members.js?v=20261130a" defer></script>
-<script src="daily/app.js?v=20261220c" defer></script>
-<script src="daily/th.js?v=20261122a" defer></script>
-<script src="daily/edu.js?v=20261101d" defer></script>
+<link rel="preload" href="daily/fonts/SchibstedGrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="daily/fonts/Newsreader-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="daily/base.css?v=20261223a">
+<link rel="stylesheet" href="daily/site.css?v=20261223a">
+<script src="daily/look.js?v=20261223a"></script>
+<script src="daily/route.js?v=20261223a"></script>
+<script src="daily/members.js?v=20261223a" defer></script>
+<script src="daily/front.js?v=20261223a" defer></script>
+<script src="daily/app.js?v=20261223a" defer></script>
+<script src="daily/th.js?v=20261223a" defer></script>
+<script src="daily/edu.js?v=20261223a" defer></script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to today's episode</a>
+<a class="skip" href="#main">Skip to the page</a>
 <header class="top">
-  <div class="top-in">
-    <a class="brand" href="#/" aria-label="The Singularity Daily, today's episode"><span class="brand-the">The</span> Singularity Daily<span class="brand-dot" aria-hidden="true"></span></a>
+  <div class="top-in wrap">
+    <a class="brand" href="#/" aria-label="The Singularity Daily, front page"><span class="brand-the">The</span> Singularity Daily<span class="brand-dot" aria-hidden="true"></span></a>
     <nav class="nav" aria-label="Sections">
-      <a href="#/">Today</a>
-      <a href="#/stories">Stories</a>
-      <a href="#/scorecard">Right or wrong</a>
-      <a href="#/paths">Which path?</a>
-      <a href="#/forecasts">Predictions vs reality</a>
-      <a href="#/benchmarks">Benchmarks</a>
-      <a href="#/solved">Solved</a>
-      <a class="nav-guide" href="#/guide">The Guide</a>
-      <a href="#/episodes">Episodes</a>
-      <a href="#/transhuman" title="The Transhuman Daily">Transhuman</a>
-      <a href="#/education" title="Microsoft for Education Daily">Microsoft Edu</a>
-      <a class="nav-play" href="play" title="Singularity: Navigate the Future, the game">Play <span aria-hidden="true">▶</span></a>
+      <a href="#/" data-group="today"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h13v13.5a1.5 1.5 0 0 0 3 0V9h-3M7 9h7M7 12.5h7M7 16h4M4 5v13.5A1.5 1.5 0 0 0 5.5 20h13"/></svg><span>Today</span></a>
+      <a href="#/forecasts" data-group="forecasts"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18M3 20V4"/><circle cx="8" cy="14" r="1.6"/><circle cx="12.5" cy="9" r="1.6"/><circle cx="18.5" cy="6.5" r="1.6"/><circle cx="16" cy="15" r="1.6"/></svg><span>Forecasts</span></a>
+      <a href="#/benchmarks" data-group="frontier"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="1.6"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(120 12 12)"/></svg><span>Frontier</span></a>
+      <a href="#/guide" data-group="guide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 4.8 7 4.3 3.5 4.5v13.6c3.5-.2 6.5.3 8.5 1.9 2-1.6 5-2.1 8.5-1.9V4.5C17 4.3 14 4.8 12 6.5Zm0 0V20"/></svg><span>The Guide</span></a>
+      <a href="#/episodes" data-group="shows"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3Z"/></svg><span>Shows</span></a>
+      <a class="nav-play" href="play" title="Singularity: Navigate the Future, the game"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 8h9a4.5 4.5 0 0 1 4.4 5.4l-.7 3.3a2.4 2.4 0 0 1-4.3.9L14.5 16h-5l-1.4 1.6a2.4 2.4 0 0 1-4.3-.9l-.7-3.3A4.5 4.5 0 0 1 7.5 8ZM8 10.5v3M6.5 12h3M15.5 11h.01M17.5 13h.01"/></svg><span>Play</span></a>
     </nav>
+    <div class="top-side">
+      <a href="speaking">Book Peter to speak</a>
+      <a href="support">Support the show</a>
+      <button type="button" class="edition" id="editionBtn" aria-pressed="false" aria-label="Day edition: a light page for reading" title="Day edition"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="half" d="M12 4a8 8 0 0 1 0 16Z"/></svg></button>
+    </div>
   </div>
+  <nav class="subnav" id="subnav" aria-label="In this section">
+    <div class="wrap" data-group="today"><a href="#/">Front page</a><a href="#/stories">Stories</a><a href="#/weekly">The week</a></div>
+    <div class="wrap" data-group="forecasts"><a href="#/forecasts">Predictions vs reality</a><a href="#/scorecard">Right or wrong</a><a href="#/paths">Which path?</a><a href="#/members" hidden>Members</a></div>
+    <div class="wrap" data-group="frontier"><a href="#/benchmarks">Benchmarks</a><a href="#/solved">Problems solved</a></div>
+    <div class="wrap" data-group="guide"><a href="#/guide">The book</a><a href="#/guide/author">The author</a></div>
+    <div class="wrap" data-group="shows"><a href="#/episodes">Every episode</a><a href="#/transhuman">The Transhuman Daily</a><a href="#/education">Microsoft for Education Daily</a><a href="#/about">About the show</a></div>
+  </nav>
 </header>
 
-<aside id="promo" class="promo" hidden></aside>
-
 <main id="main" tabindex="-1">
-  <section class="sing" id="singularity" aria-labelledby="singK">
-    <div class="sing-in">
-      <p class="mono sing-k" id="singK"><span class="sing-dot" aria-hidden="true"></span><span id="singKText">Countdown to the singularity</span></p>
+  <section class="dateline" data-in="front" aria-label="Today">
+    <div class="wrap">
+      <p id="dlDate">Every morning, Sydney time</p>
+      <aside id="promo" class="promo" hidden></aside>
+    </div>
+  </section>
+
+  <section class="sing wrap" id="singularity" data-in="front" aria-labelledby="singK">
+    <h1 class="start-pitch">A book of dated forecasts about superintelligence, <b>checked against the news every morning</b>, and scored when they fall due.</h1>
+    <div class="sing-count">
       <div class="sing-clock" id="singClock" role="timer" aria-describedby="singNote">
-        <span class="sing-u"><b id="singD">–</b><i>days</i></span>
+        <span class="sing-u days"><b id="singD">–</b><i>days</i></span>
         <span class="sing-u"><b id="singH">–</b><i>hours</i></span>
         <span class="sing-u"><b id="singM">–</b><i>minutes</i></span>
         <span class="sing-u"><b id="singS">–</b><i>seconds</i></span>
       </div>
       <div class="sing-text">
+        <p class="sing-k" id="singK"><span class="sing-dot" aria-hidden="true"></span><span id="singKText">Countdown to the singularity</span></p>
         <p class="sing-note" id="singNote">The Guide's best guess for superintelligence.</p>
-        <p class="mono sing-meta" id="singMeta"></p>
+        <p class="sing-meta" id="singMeta"></p>
       </div>
     </div>
   </section>
 
-  <section class="start wrap" id="start" aria-label="Start here">
-    <p class="start-pitch">A book of dated forecasts about superintelligence, <b>checked against the news every morning</b>, and scored when they fall due.</p>
-    <div class="start-grid">
-      <a class="start-card s-watch" id="startWatch" href="#/today">
-        <span class="k"><span aria-hidden="true">▶</span> Watch today · 3 min</span>
-        <span class="t" id="startWatchT">Today's episode</span>
-      </a>
-      <a class="start-card s-book" id="startBook" href="#/guide/chapter-0">
-        <span class="k">Start the book · <span id="startBookN">13 chapters</span></span>
-        <span class="t" id="startBookT">How to Use This Book</span>
-      </a>
-      <a class="start-card s-score" id="startScore" href="#/scorecard">
-        <span class="k" id="startScoreK">Is it holding up?</span>
-        <span class="t" id="startScoreT">What it got right or wrong</span>
-      </a>
-      <a class="start-card s-kindle" id="startKindle" href="https://www.amazon.com.au/dp/B0HRRCXLRY" target="_blank" rel="noopener">
-        <span class="k">New · the book is out now on Kindle</span>
-        <span class="t">The Hitchhiker's Guide to the Singularity</span>
-        <span class="s">A practical handbook for post-AGI planning, by Peter Xing</span>
-        <span class="go">Buy on Kindle ↗</span>
-      </a>
-      <a class="start-card s-game" id="startGame" href="play">
-        <span class="k">New · the game · free in your browser</span>
-        <span class="t">Singularity: Navigate the Future</span>
-        <span class="s">Play out the possible futures of AI in Peter's free 3D game, then see how the real forecasts behind it are tracking.</span>
-        <span class="go">Play now ▶</span>
-      </a>
+  <section class="hz" id="horizon" data-in="front" aria-labelledby="hzTitle" hidden>
+    <div class="hz-stage" id="hzStage"></div>
+    <div class="hz-foot wrap">
+      <p id="hzTitle"><b>Every forecast in the Guide.</b> <span id="hzSub">Further right is later, higher is likelier.</span></p>
+      <ul class="hz-key" id="hzKey"></ul>
+      <a class="more-link" href="#/forecasts">Read them year by year</a>
     </div>
-    <p class="start-also" id="thAlso" hidden><a href="#/transhuman"><span class="th-mark" aria-hidden="true">h+</span>Also every morning: <b>The Transhuman Daily</b>, the last 24 hours in longevity, wellbeing and intelligence in 3 minutes, mapped to the same forecasts · <span id="thAlsoT">today's episode</span> →</a></p>
-    <p class="start-also" id="eduAlso" hidden><a href="#/education"><span class="edu-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Also every morning: <b>Microsoft for Education Daily</b>, the latest Microsoft updates for schools and universities in 3 minutes · <span id="eduAlsoT">today's episode</span> →</a></p>
-    <p class="start-also" id="solvedAlso" hidden><a href="#/solved"><span class="solved-mark" aria-hidden="true">&sum;</span>New: <b>Problems solved</b>, <span id="solvedAlsoT">the great open problems of maths and physics, how many are solved so far and what AI is solving now</span> &rarr;</a></p>
-    <p class="start-also" id="supportAlso"><a href="support"><span class="support-mark" aria-hidden="true">&#9829;&#xFE0E;</span>Find it useful? <b>Support the show</b> for US$5 a month or with a one-off tip, and help keep it free for everyone →</a></p>
-    <p class="start-also" id="speakAlso"><a href="speaking"><svg class="speak-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></svg>Planning an event? <b>Book Peter to speak</b> on AI and the singularity: keynotes, leadership briefings and workshops →</a></p>
   </section>
 
-  <section id="today" class="hero wrap" aria-labelledby="epHook">
+  <section id="today" class="hero wrap" data-in="front today" aria-labelledby="epHook">
     <div class="player" id="player">
       <video id="video" controls playsinline webkit-playsinline preload="metadata" aria-describedby="epHook"></video>
       <div class="player-note" id="playerNote" hidden></div>
+      <button type="button" class="player-back" id="playerBack" hidden>Back to the episode</button>
     </div>
     <div class="ep">
-      <p class="mono ep-kicker" id="epKicker">Loading today's episode…</p>
-      <h1 class="hook" id="epHook">The Singularity Daily</h1>
+      <p class="ep-kicker" id="epKicker">Loading today's episode…</p>
+      <h2 class="hook" id="epHook">The Singularity Daily</h2>
       <ul class="tldr" id="epTldr"></ul>
-      <p class="ep-stats mono" id="epStats"></p>
-      <div class="ep-touch" id="epTouch" hidden></div>
       <div class="actions">
         <button type="button" class="btn btn-primary" id="btnPlay">▶ Play</button>
         <button type="button" class="btn" id="btnTranscript" aria-expanded="false" aria-controls="transcript">Transcript</button>
         <button type="button" class="btn" id="btnShare">Share</button>
         <a class="btn" id="btnDownload" href="#" hidden>Download</a>
       </div>
-      <p class="mono ep-window" id="epWindow"></p>
+    </div>
+    <div class="ep-under">
+      <div class="ep-touch" id="epTouch" hidden></div>
+      <p class="ep-stats" id="epStats"></p>
+      <p class="ep-window" id="epWindow"></p>
     </div>
   </section>
 
-  <section id="transcript" class="wrap transcript" hidden aria-label="Transcript">
+  <section id="transcript" class="wrap transcript" data-in="front today" hidden aria-label="Transcript">
     <ol id="transcriptList"></ol>
   </section>
 
-  <section id="stories" class="wrap section" aria-labelledby="storiesTitle">
+  <section class="fp wrap" id="start" data-in="front" aria-label="On this site">
+    <div class="fp-heads" id="fpHeads"></div>
+
+    <div class="fp-block">
+      <h2 class="fp-h">Where the forecasts stand</h2>
+      <div class="fp-three">
+        <a class="fp-col s-score" id="startScore" href="#/scorecard">
+          <span class="k" id="startScoreK">Is it holding up?</span>
+          <span class="fp-marks" id="fpMarks" aria-hidden="true"></span>
+          <span class="t" id="startScoreT">What it got right or wrong</span>
+          <span class="s" id="fpVerdict">Every forecast that has fallen due, judged against a test written before it did.</span>
+        </a>
+        <a class="fp-col s-path" id="fpPath" href="#/paths">
+          <span class="k">The path we appear to be on</span>
+          <span class="t" id="fpPathT">Which path are we on?</span>
+          <span class="fp-share" id="fpPathShare" aria-hidden="true"></span>
+          <span class="s" id="fpPathS">Four questions decide what happens next.</span>
+        </a>
+        <div class="fp-col s-moving" id="fpMoving"></div>
+      </div>
+    </div>
+
+    <div class="fp-block fp-frontier">
+      <h2 class="fp-h">The frontier</h2>
+      <div class="fp-two">
+        <div class="fp-col" id="fpBench"></div>
+        <div class="fp-col" id="solvedAlso" hidden>
+          <p class="k"><a href="#/solved">Problems solved</a></p>
+          <p class="fp-big" id="fpSolvedBig"></p>
+          <div id="fpSolvedBar"></div>
+          <p class="s"><span id="solvedAlsoT">The great open problems of maths and physics, how many are solved so far and what AI is solving now</span></p>
+          <div class="fp-labs" id="fpLabs"></div>
+        </div>
+      </div>
+    </div>
+
+    <a class="fp-game" id="startGame" href="play">
+      <span class="k">New · the game · free in your browser</span>
+      <span class="t">Singularity: Navigate the Future</span>
+      <span class="s">Play out the possible futures of AI in Peter's free 3D game, then see how the real forecasts behind it are tracking.</span>
+      <span class="go">Play now ▶</span>
+    </a>
+
+    <div class="fp-block fp-book">
+      <div class="fp-cover">
+        <span class="k">New · the book is out now on Kindle</span>
+        <span class="t">The Hitchhiker's Guide to the Singularity</span>
+        <span class="s">A practical handbook for post-AGI planning, by Peter Xing</span>
+        <a class="btn btn-kindle solid" id="startKindle" href="https://www.amazon.com.au/dp/B0HRRCXLRY" target="_blank" rel="noopener">Buy on Kindle ↗</a>
+      </div>
+      <div class="fp-read">
+        <a class="fp-first" id="startBook" href="#/guide/chapter-0">
+          <span class="k">Start the book · <span id="startBookN">13 chapters</span></span>
+          <span class="t" id="startBookT">How to Use This Book</span>
+        </a>
+        <ol class="fp-toc" id="fpToc"></ol>
+      </div>
+    </div>
+
+    <div class="fp-block" id="fpWeek" hidden></div>
+
+    <div class="fp-block">
+      <h2 class="fp-h">Also every morning</h2>
+      <div class="fp-two fp-shows">
+        <a class="fp-show" id="thAlso" href="#/transhuman" hidden>
+          <span class="fp-thumb" id="fpThThumb"></span>
+          <span class="b"><span class="k"><span class="th-mark" aria-hidden="true">h+</span>The Transhuman Daily</span>
+          <span class="t" id="thAlsoT">Today's episode</span>
+          <span class="s">The last 24 hours in longevity, wellbeing and intelligence in 3 minutes, mapped to the same forecasts.</span></span>
+        </a>
+        <a class="fp-show" id="eduAlso" href="#/education" hidden>
+          <span class="fp-thumb" id="fpEduThumb"></span>
+          <span class="b"><span class="k"><span class="edu-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Microsoft for Education Daily</span>
+          <span class="t" id="eduAlsoT">Today's episode</span>
+          <span class="s">The latest Microsoft updates for schools and universities in 3 minutes.</span></span>
+        </a>
+      </div>
+    </div>
+
+    <div class="fp-two fp-end">
+      <p id="supportAlso">Find it useful? <a href="support"><b>Support the show</b></a> for US$5 a month or with a one-off tip, and help keep it free for everyone.</p>
+      <p id="speakAlso">Planning an event? <a href="speaking"><b>Book Peter to speak</b></a> on AI and the singularity: keynotes, leadership briefings and workshops.</p>
+    </div>
+  </section>
+
+  <section id="stories" class="wrap section" data-in="today" aria-labelledby="storiesTitle">
     <div class="section-head">
       <h2 id="storiesTitle">The stories</h2>
       <p class="section-sub" id="storiesSub">Every story in the episode, with its source and the forecasts it touches.</p>
@@ -147,7 +223,7 @@
     <ul class="notes" id="epNotes"></ul>
   </section>
 
-  <section id="weekly" class="wrap section weekly" aria-labelledby="weeklyTitle" hidden>
+  <section id="weekly" class="wrap section weekly" data-in="week" aria-labelledby="weeklyTitle" hidden>
     <div class="section-head">
       <p class="mono eyebrow" id="weeklyKicker">The week in the forecasts</p>
       <h2 id="weeklyTitle">Three developments that changed the outlook</h2>
@@ -168,7 +244,7 @@
     </div>
   </section>
 
-  <section id="scorecard" class="wrap section scorecard" aria-labelledby="scoreTitle">
+  <section id="scorecard" class="wrap section scorecard" data-in="scorecard" aria-labelledby="scoreTitle">
     <div class="section-head">
       <p class="mono eyebrow">Holding the Guide to account</p>
       <h2 id="scoreTitle">What it got right or wrong</h2>
@@ -186,7 +262,7 @@
     </div>
   </section>
 
-  <section id="paths" class="wrap section paths" aria-labelledby="pathsTitle" hidden>
+  <section id="paths" class="wrap section paths" data-in="paths" aria-labelledby="pathsTitle" hidden>
     <div class="section-head">
       <p class="mono eyebrow">The Guide and the leading forecasters, weighed against the evidence</p>
       <h2 id="pathsTitle">Which path are we on?</h2>
@@ -196,15 +272,15 @@
     <div class="dims" id="pathsDims"></div>
     <h3 class="sub-h">The paths, weighed</h3>
     <ol class="path-list" id="pathsList"></ol>
-    <p class="start-also paths-play"><a href="play"><span class="play-mark" aria-hidden="true">▶</span>Play these futures out yourself in <b>Singularity</b>, Peter's free 3D game →</a></p>
+    <p class="start-also paths-play"><a href="play">Play these futures out yourself in <b>Singularity</b>, Peter's free 3D game →</a></p>
     <details class="basis"><summary>How this is worked out</summary><p id="pathsMethod"></p></details>
   </section>
 
-  <section id="forecasts" class="wrap section" aria-labelledby="forecastsTitle">
+  <section id="forecasts" class="wrap section" data-in="forecasts" aria-labelledby="forecastsTitle">
     <div class="section-head">
       <p class="mono eyebrow">The Hitchhiker's Guide to the Singularity</p>
       <h2 id="forecastsTitle">Predictions vs reality</h2>
-      <p class="section-sub" id="forecastIntro">The Guide's live forecasts, year by year from now to 2040 and beyond, each with its best-guess month, its odds and the test it will be judged against, and every story in the show that bears on it, with the dated predictions of leading forecasters, from Elon Musk and Ray Kurzweil to the AI 2027 team, alongside them, and the odds of the prediction markets (Kalshi, Polymarket) and Metaculus's forecasters on questions that test the same claims.</p>
+      <div class="section-sub" id="forecastIntro"><p>The Guide's live forecasts, year by year from now to 2040 and beyond, each with its best-guess month, its odds and the test it will be judged against, and every story in the show that bears on it, with the dated predictions of leading forecasters, from Elon Musk and Ray Kurzweil to the AI 2027 team, alongside them, and the odds of the prediction markets (Kalshi, Polymarket) and Metaculus's forecasters on questions that test the same claims.</p></div>
     </div>
     <div class="sponsors" id="sponsorStrip" hidden></div>
     <div class="scoreboard" id="scoreboard"></div>
@@ -236,18 +312,18 @@
     <p class="fineprint">This tracks the news, not the odds. The odds are the Guide's own and move only when Peter revises them. "Evidence for" means a story shows part of a forecast's claim happening, not that the forecast has come true: that is settled only by its test, once its month has passed. The months are the Guide's best guesses, and the "±" is how far either side the Guide allows. The tests and the links are the shows' reading, not an independent assessment. The leading forecasters' predictions are their own words, quoted from public sources with the date they gave; including one is not an endorsement, and each is judged against a test written when it was added here. The prediction markets, in amber, are other people's odds: Kalshi's and Polymarket's traders' prices and the Community Prediction of Metaculus's forecasters, pulled from each platform every day and shown next to the claims their questions test, with how each question differs. They are never the Guide's odds; including one is not an endorsement, and nothing here is advice to trade.</p>
   </section>
 
-  <section id="members" class="wrap section members" aria-labelledby="membersTitle" hidden>
+  <section id="members" class="wrap section members" data-in="forecasts members" aria-labelledby="membersTitle" hidden>
     <div class="section-head">
       <p class="mono eyebrow">Transhumanism Australia members</p>
       <h2 id="membersTitle">Add your prediction, or suggest a topic</h2>
-      <p class="section-sub">Members of Transhumanism Australia can put their own dated predictions on the timeline above, in green, next to the Guide's and the leading forecasters', and ask The Singularity Daily and The Transhuman Daily to cover a topic. Timeline sponsors put their logo on it.</p>
+      <p class="section-sub">Members of Transhumanism Australia can put their own dated predictions on <a href="#/forecasts">the timeline</a>, in green, next to the Guide's and the leading forecasters', and ask The Singularity Daily and The Transhuman Daily to cover a topic. Timeline sponsors put their logo on it.</p>
     </div>
     <div id="membersMain"></div>
     <div id="membersAdmin"></div>
     <p class="fineprint">Members' predictions are their own, shown under the name they choose once they've been checked for being on topic and civil. They aren't the Guide's, aren't endorsed by it, and aren't judged here, though the site's admins can edit or delete one (an edited one says so). You sign in with a one-time link sent to the email on your Transhumanism Australia membership, which is checked with Stripe each time you sign in or post. Topics you suggest are shown under that name once checked too; the shows cover one only when there's real, verified news on it, and we email you the story when yours makes an episode. We keep your email, the name and link you give, your predictions and your topics, and you can withdraw any of them at any time. Sponsors' logos link to their own sites and are checked before they go up.</p>
   </section>
 
-  <section id="benchmarks" class="wrap section bench" aria-labelledby="benchTitle" hidden>
+  <section id="benchmarks" class="wrap section bench" data-in="benchmarks" aria-labelledby="benchTitle" hidden>
     <div class="section-head">
       <p class="mono eyebrow">The frontier, measured</p>
       <h2 id="benchTitle">Benchmarks</h2>
@@ -261,14 +337,14 @@
     <p class="fineprint" id="benchNotes"></p>
   </section>
 
-  <section id="solved" class="wrap section solved" aria-labelledby="solvedTitle" hidden>
+  <section id="solved" class="wrap section solved" data-in="solved" aria-labelledby="solvedTitle" hidden>
     <div class="section-head">
       <p class="mono eyebrow">The frontier of knowledge</p>
       <h2 id="solvedTitle">Problems solved</h2>
       <p class="section-sub">The great open problems of mathematics and physics, and how many are solved so far: every problem on the famous lists with its status, the discoveries AI has started making, month by month, and how many open questions each science still lists. Checked every day.</p>
     </div>
     <div class="pr-hero" id="solvedHero"></div>
-    <div class="pr-light" id="solvedLight" hidden></div>
+    <div class="labs" id="solvedLight" hidden></div>
     <h3 class="sub-h">The famous lists</h3>
     <div class="pr-lists" id="solvedLists"></div>
     <div class="pr-ai-wrap" id="solvedAiWrap" hidden>
@@ -281,7 +357,7 @@
     <p class="fineprint" id="solvedNotes"></p>
   </section>
 
-  <section id="guide" class="wrap section guide" aria-labelledby="guideTitle">
+  <section id="guide" class="wrap section guide" data-in="guide" aria-labelledby="guideTitle">
     <div class="section-head guide-intro">
       <p class="mono eyebrow">A field guide by Peter Xing</p>
       <h2 id="guideTitle">The Hitchhiker's Guide to the Singularity</h2>
@@ -321,7 +397,7 @@
     </div>
   </section>
 
-  <section id="episodes" class="wrap section" aria-labelledby="episodesTitle">
+  <section id="episodes" class="wrap section" data-in="episodes" aria-labelledby="episodesTitle">
     <div class="section-head">
       <h2 id="episodesTitle">Every episode</h2>
       <p class="section-sub">A new one lands every morning, Sydney time. This page checks for it while you're here.</p>
@@ -329,7 +405,7 @@
     <ol class="episodes" id="episodeGrid"></ol>
   </section>
 
-  <section id="about" class="wrap section about" aria-labelledby="aboutTitle">
+  <section id="about" class="wrap section about" data-in="about episodes" aria-labelledby="aboutTitle">
     <h2 id="aboutTitle">About the show</h2>
     <div class="about-grid">
       <div>
@@ -344,7 +420,7 @@
     </div>
   </section>
 
-  <section id="transhuman" class="wrap section thd" aria-labelledby="thTitle">
+  <section id="transhuman" class="wrap section thd" data-in="transhuman" aria-labelledby="thTitle">
     <div class="section-head">
       <p class="mono eyebrow"><span class="th-mark" aria-hidden="true">h+</span>Another show, every morning</p>
       <h2 id="thTitle">The Transhuman Daily</h2>
@@ -360,15 +436,17 @@
         <p class="mono ep-kicker" id="thKicker">Loading the latest episode…</p>
         <h3 class="th-hook" id="thHook">The Transhuman Daily</h3>
         <p class="th-tldr" id="thTldr"></p>
-        <p class="ep-stats mono" id="thStats"></p>
-        <div class="ep-touch" id="thTouch" hidden></div>
         <div class="actions">
           <button type="button" class="btn btn-primary" id="thPlay">▶ Play</button>
           <button type="button" class="btn" id="thTranscriptBtn" aria-expanded="false" aria-controls="thTranscript">Transcript</button>
           <button type="button" class="btn" id="thShare">Share</button>
         </div>
-        <p class="mono th-posts" id="thPosts" hidden></p>
-        <p class="mono ep-window" id="thWindow"></p>
+      </div>
+      <div class="ep-under">
+        <div class="ep-touch" id="thTouch" hidden></div>
+        <p class="ep-stats" id="thStats"></p>
+        <p class="th-posts" id="thPosts" hidden></p>
+        <p class="ep-window" id="thWindow"></p>
       </div>
     </div>
     <div id="thTranscript" class="transcript" hidden aria-label="Transcript"><ol id="thTranscriptList"></ol></div>
@@ -401,7 +479,7 @@
     <p class="fineprint">Made every morning with Transhumanism Australia (transhuman.com.au) by the AI production pipeline Peter Xing built: it scans the science and tech press, checks every story against its source, says how strong the evidence is, then writes, voices and renders the show. The forecast links are the show's reading, made by the same rules as the Singularity Daily's. Not medical or financial advice. Article screenshots in the videos belong to their publishers.</p>
   </section>
 
-  <section id="education" class="wrap section edu" aria-labelledby="eduTitle">
+  <section id="education" class="wrap section edu" data-in="education" aria-labelledby="eduTitle">
     <div class="section-head">
       <p class="mono eyebrow"><span class="edu-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>A second show, every morning</p>
       <h2 id="eduTitle">Microsoft for Education Daily</h2>
@@ -416,14 +494,16 @@
         <p class="mono ep-kicker" id="eduKicker">Loading the latest episode…</p>
         <h3 class="edu-hook" id="eduHook">Microsoft for Education Daily</h3>
         <p class="edu-tldr" id="eduTldr"></p>
-        <p class="ep-stats mono" id="eduStats"></p>
         <div class="actions">
           <button type="button" class="btn btn-primary" id="eduPlay">▶ Play</button>
           <button type="button" class="btn" id="eduTranscriptBtn" aria-expanded="false" aria-controls="eduTranscript">Transcript</button>
           <button type="button" class="btn" id="eduShare">Share</button>
         </div>
-        <p class="mono edu-posts" id="eduPosts" hidden></p>
-        <p class="mono ep-window" id="eduWindow"></p>
+      </div>
+      <div class="ep-under">
+        <p class="ep-stats" id="eduStats"></p>
+        <p class="edu-posts" id="eduPosts" hidden></p>
+        <p class="ep-window" id="eduWindow"></p>
       </div>
     </div>
     <div id="eduTranscript" class="transcript" hidden aria-label="Transcript"><ol id="eduTranscriptList"></ol></div>
@@ -452,14 +532,19 @@
   </section>
 </main>
 
-<footer class="foot wrap">
-  <p>The book: <a href="https://www.amazon.com.au/dp/B0HRRCXLRY" target="_blank" rel="noopener"><em>The Hitchhiker's Guide to the Singularity</em> is out now on Kindle ↗</a></p>
-  <p>Support the show: <a href="support">US$5 a month or a one-off tip helps keep it free</a></p>
-  <p>Speaking: <a href="speaking">book Peter for keynotes, leadership briefings and workshops</a></p>
-  <p>The game: <a href="play">play out the possible futures of AI in <em>Singularity</em>, free in your browser</a></p>
-  <p>Problems solved: <a href="#/solved">the great problems of maths and physics, and how many are solved so far</a> · <a href="light-geometry">explore Light Geometry</a></p>
-  <p>© 2026 Peter Xing · Hosted by Claudia (claudia.gallery) · News belongs to the publishers linked on each story.</p>
-  <p class="mono" id="footUpdated"></p>
+<footer class="foot">
+  <div class="wrap">
+    <a class="brand" href="#/"><span class="brand-the">The</span> Singularity Daily<span class="brand-dot" aria-hidden="true"></span></a>
+    <div class="foot-cols">
+      <nav aria-label="Forecasts"><h2>Forecasts</h2><a href="#/forecasts">Predictions vs reality</a><a href="#/scorecard">What it got right or wrong</a><a href="#/paths">Which path are we on?</a><a href="#/weekly">The week in the forecasts</a></nav>
+      <nav aria-label="Frontier"><h2>Frontier</h2><a href="#/benchmarks">Benchmarks</a><a href="#/solved">Problems solved: the great problems of maths and physics, and how many are solved so far</a><a href="light-geometry">Explore Light Geometry</a><a href="chiral-lattice">Explore the Chiral Lattice Lab</a><a href="de-sitter-lab">Explore the de Sitter Lab</a></nav>
+      <nav aria-label="Shows"><h2>Shows</h2><a href="#/episodes">Every episode</a><a href="#/transhuman">The Transhuman Daily</a><a href="#/education">Microsoft for Education Daily</a><a href="daily/feed.xml">Every episode by RSS</a><a href="daily/weekly.xml">The weekly by RSS</a></nav>
+      <nav aria-label="The book and the game"><h2>Read and play</h2><a href="https://www.amazon.com.au/dp/B0HRRCXLRY" target="_blank" rel="noopener">The book: <em>The Hitchhiker's Guide to the Singularity</em> is out now on Kindle ↗</a><a href="#/guide">Read the Guide here</a><a href="play">The game: play out the possible futures of AI in <em>Singularity</em>, free in your browser</a></nav>
+      <nav aria-label="Peter and the show"><h2>Peter and the show</h2><a href="speaking">Speaking: book Peter for keynotes, leadership briefings and workshops</a><a href="support">Support the show: US$5 a month or a one-off tip helps keep it free</a><a href="#/guide/author">About the author</a><a href="#/about">About the show</a></nav>
+    </div>
+    <p>© 2026 Peter Xing · Hosted by Claudia (claudia.gallery) · News belongs to the publishers linked on each story.</p>
+    <p id="footUpdated"></p>
+  </div>
 </footer>
 
 <dialog class="reader" id="reader" aria-labelledby="readerTitle">

@@ -1,0 +1,125 @@
+/* The look every page of peterxing.com shares (since 22 Dec 2026): fonts, colours, the bar, buttons, the footer. index.html adds
+   site.css (the Daily itself); the standalone pages (play, navigate, light-geometry, chiral-lattice, de-sitter-lab, speaking,
+   support) add page.css.
+   The idea: things you read are set like print, on ruled columns with no boxes; things you operate (the player, the chart, the labs,
+   the game) are framed like screens. Anton is the show's voice (hooks, titles, numerals), Newsreader is the paper's (headlines,
+   forecasts, chapters) and Schibsted Grotesk is the interface. Orange is the one signal colour: the present moment, the thing that's
+   moving, the button to press. Green, amber, rose and blue only ever mean right, partly, wrong and someone else's.
+   Two editions share every rule: night (the default) and day (html[data-edition="day"]). Colours live only in the two blocks below;
+   the few fixed ones elsewhere sit on pictures or on the book's cover, which look the same in both. */
+
+@font-face { font-family: Anton; src: url(fonts/Anton-400.woff2) format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: Anton; src: url(fonts/Anton-ext-400.woff2) format('woff2'); font-weight: 400; font-display: swap; unicode-range: U+0100-0130, U+0132-0151, U+0154-02BA, U+1E00-1E9F, U+1EF2-1EFF; } /* Erdős and friends */
+@font-face { font-family: 'Schibsted Grotesk'; src: url(fonts/SchibstedGrotesk-var.woff2) format('woff2'); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: Newsreader; src: url(fonts/Newsreader-var.woff2) format('woff2'); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: Newsreader; src: url(fonts/Newsreader-italic-var.woff2) format('woff2'); font-weight: 400; font-style: italic; font-display: swap; }
+
+:root {
+  color-scheme: dark;
+  --ink: #0b0b0c; --ink-2: #141416; --ink-3: #1d1d20;
+  --white: #f6f3ec; --bone: #d9d4c9; --dim: #a7a298; --faint: #878279;
+  --line: rgba(246, 243, 236, 0.14); --line-2: rgba(246, 243, 236, 0.3); --tint: rgba(246, 243, 236, 0.055); --tint-2: rgba(246, 243, 236, 0.11);
+  --orange: #ff5a1f; --fill: #ff5a1f; --on-fill: #0b0b0c; --orange-soft: rgba(255, 90, 31, 0.13); --orange-line: rgba(255, 90, 31, 0.5);
+  --green: #7fd8a6; --amber: #f2c14e; --rose: #ff8a80; --cool: #9db4ff; --on-mark: #0b0b0c;
+  --screen: #070708;
+  --display: Anton, 'Arial Narrow', Impact, sans-serif;
+  --serif: Newsreader, 'Iowan Old Style', Georgia, serif;
+  --sans: 'Schibsted Grotesk', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --max: 1360px; --gut: clamp(18px, 3.4vw, 48px); --radius: 6px; --gap: clamp(24px, 3vw, 44px);
+}
+[data-edition="day"] {
+  color-scheme: light;
+  --ink: #f5f6f4; --ink-2: #ffffff; --ink-3: #e9ebe8;
+  --white: #101113; --bone: #2d2f31; --dim: #565a5d; --faint: #666a6d;
+  --line: rgba(16, 17, 19, 0.16); --line-2: rgba(16, 17, 19, 0.38); --tint: rgba(16, 17, 19, 0.045); --tint-2: rgba(16, 17, 19, 0.09);
+  --orange: #c23a08; --orange-soft: rgba(255, 90, 31, 0.12); --orange-line: rgba(194, 58, 8, 0.5);
+  --green: #17744a; --amber: #8a5b00; --rose: #b0342a; --cool: #3450bd; --on-mark: #ffffff;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--top-h, 60px) + 20px); -webkit-text-size-adjust: 100%; background: var(--ink); }
+body { margin: 0; min-height: 100vh; background: var(--ink); color: var(--bone); font: 450 17px/1.5 var(--sans); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; overflow-x: clip; }
+a { color: var(--white); text-decoration-color: var(--orange-line); text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+a:hover { color: var(--orange); }
+b, strong { font-weight: 700; color: var(--white); }
+p { text-wrap: pretty; }
+h1, h2, h3, h4 { text-wrap: balance; }
+::selection { background: var(--fill); color: var(--on-fill); }
+:focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; border-radius: 3px; }
+main:focus { outline: none; }
+.wrap { max-width: var(--max); margin-inline: auto; padding-inline: max(var(--gut), env(safe-area-inset-left)); }
+.skip { position: absolute; left: -999px; top: 8px; z-index: 60; padding: 10px 16px; background: var(--fill); color: var(--on-fill); font-weight: 700; }
+.skip:focus { left: 12px; }
+.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* ================================================================== the bar: along the top, and on a phone under the thumb */
+.top { position: sticky; top: 0; z-index: 20; background: var(--ink); border-bottom: 1px solid var(--line); }
+.top-in { display: flex; align-items: center; gap: clamp(20px, 3vw, 48px); height: 60px; }
+.brand { display: inline-flex; align-items: baseline; gap: 0.28em; font: 400 23px/1 var(--display); text-transform: uppercase; letter-spacing: 0.015em; color: var(--white); text-decoration: none; white-space: nowrap; }
+.brand:hover { color: var(--white); }
+.brand-the { color: var(--faint); }
+.brand-dot { width: 0.4em; height: 0.4em; border-radius: 50%; background: var(--fill); align-self: center; margin-left: 0.1em; }
+.nav { display: flex; gap: clamp(14px, 1.9vw, 28px); height: 100%; }
+.nav a { position: relative; display: inline-flex; align-items: center; font-weight: 600; font-size: 15.5px; color: var(--dim); text-decoration: none; white-space: nowrap; }
+.nav a:hover, .nav a[aria-current] { color: var(--white); }
+.nav a[aria-current]::after { content: ''; position: absolute; left: 0; right: 0; bottom: -1px; height: 3px; background: var(--fill); }
+.nav svg { display: none; width: 23px; height: 23px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.nav .nav-play { color: var(--orange); }
+.nav .nav-play:hover, .nav .nav-play[aria-current] { color: var(--white); }
+.top-side { margin-left: auto; display: flex; align-items: center; gap: 22px; font-size: 14px; }
+.top-side a { color: var(--dim); text-decoration: none; white-space: nowrap; }
+.top-side a:hover, .top-side a[aria-current] { color: var(--white); }
+.edition { display: grid; place-items: center; width: 36px; height: 36px; margin-right: -8px; padding: 0; border: 0; background: none; color: var(--dim); cursor: pointer; }
+.edition svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.7; }
+.edition .half { fill: currentColor; stroke: none; }
+.edition:hover { color: var(--white); }
+.edition[aria-pressed="true"] svg { transform: rotate(180deg); }
+
+/* ================================================================== buttons */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 42px; padding: 0 17px; border: 1px solid var(--line-2); border-radius: var(--radius); background: transparent; color: var(--white); font: 650 15px/1.15 var(--sans); text-decoration: none; cursor: pointer; transition: background-color 0.12s, border-color 0.12s, color 0.12s; }
+.btn:hover { border-color: var(--white); color: var(--white); background: var(--tint); }
+.btn:active { transform: translateY(1px); }
+.btn-primary, .btn.solid { background: var(--fill); border-color: var(--fill); color: var(--on-fill); }
+.btn-primary:hover, .btn.solid:hover { background: var(--white); border-color: var(--white); color: var(--ink); }
+.btn-kindle.solid { background: var(--white); border-color: var(--white); color: var(--ink); }
+.btn-kindle.solid:hover { background: var(--fill); border-color: var(--fill); color: var(--on-fill); }
+.btn[aria-expanded="true"], .btn[aria-pressed="true"] { background: var(--white); border-color: var(--white); color: var(--ink); }
+.btn[disabled] { opacity: 0.5; cursor: default; }
+.more-link { font-size: 15px; font-weight: 600; color: var(--white); text-decoration: none; }
+.more-link::after { content: ' →'; color: var(--orange); }
+.more-link:hover { color: var(--orange); }
+
+/* ================================================================== the footer */
+.foot { margin-top: clamp(70px, 9vw, 130px); padding: 34px 0 calc(44px + env(safe-area-inset-bottom)); border-top: 1px solid var(--line-2); font-size: 14.5px; color: var(--faint); }
+.foot .brand { font-size: clamp(26px, 8.6vw, 66px); margin-bottom: 34px; }
+.foot-cols { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 30px var(--gap); margin-bottom: 40px; }
+.foot-cols nav { display: grid; gap: 9px; align-content: start; }
+.foot h2 { margin: 0 0 4px; font-weight: 650; font-size: 15px; color: var(--white); }
+.foot nav a { line-height: 1.4; color: var(--dim); text-decoration: none; }
+.foot nav a:hover { color: var(--orange); }
+.foot p { margin: 0 0 6px; }
+
+@media (max-width: 1180px) {
+  .top-side a { display: none; }
+}
+@media (max-width: 940px) {
+  .foot-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  body { font-size: 16.5px; padding-bottom: calc(62px + env(safe-area-inset-bottom)); }
+  .top-in { height: 52px; justify-content: space-between; }
+  .brand { font-size: 21px; }
+  .nav { position: fixed; inset: auto 0 0; z-index: 25; height: calc(62px + env(safe-area-inset-bottom)); padding: 0 4px env(safe-area-inset-bottom); gap: 0; background: var(--ink); border-top: 1px solid var(--line-2); }
+  .nav a { flex: 1 1 0; min-width: 0; flex-direction: column; justify-content: center; gap: 4px; font-size: 12px; font-weight: 600; }
+  .nav svg { display: block; }
+  .nav a[aria-current]::after { top: -1px; bottom: auto; left: 22%; right: 22%; }
+  .foot-cols { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 350px) {
+  .nav a { font-size: 10.5px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

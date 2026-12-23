@@ -1,6 +1,8 @@
 Fonts in this folder are used under the SIL Open Font License, Version 1.1 (https://openfontlicense.org):
 
-- Anton-400.woff2 — Anton, Copyright 2020 The Anton Project Authors (https://github.com/googlefonts/AntonFont)
+- Anton-400.woff2, Anton-ext-400.woff2 — Anton (Latin; extended Latin), Copyright 2020 The Anton Project Authors (https://github.com/googlefonts/AntonFont)
+- Newsreader-*.woff2 — Newsreader, Copyright 2020 The Newsreader Project Authors (https://github.com/productiontype/Newsreader); Latin, limited to the weights the site uses
+- SchibstedGrotesk-var.woff2 — Schibsted Grotesk, Copyright 2023 The Schibsted Grotesk Project Authors (https://github.com/schibsted/schibsted-grotesk); Latin
 - Inter-*.woff2 — Inter, Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
 - JBMono-*.woff2 — JetBrains Mono, Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
 

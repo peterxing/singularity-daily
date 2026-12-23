@@ -6,8 +6,7 @@
 <title>Light Geometry · where maths and physics are heading · The Singularity Daily</title>
 <meta name="description" content="Explore Light Geometry, an interactive periodic table of Hopf fields with the Standard Model and experiments on quantum gravity, dark matter and dark energy, then see how many of the great problems of maths and physics are solved so far.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'self'; frame-src https://light-geometry.peterxing.chatgpt.site; base-uri 'self'; form-action 'none'; object-src 'none'">
-<meta name="theme-color" content="#0c0c13">
-<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b0b0c">
 <link rel="canonical" href="https://peterxing.com/light-geometry">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Singularity Daily">
@@ -21,127 +20,87 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="daily/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://light-geometry.peterxing.chatgpt.site">
+<link rel="stylesheet" href="daily/base.css?v=20261223a">
+<link rel="stylesheet" href="daily/page.css?v=20261223a">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Light Geometry","url":"https://peterxing.com/light-geometry","description":"An interactive periodic table of Hopf fields, with the Standard Model and experiments on quantum gravity, dark matter and dark energy, shown on The Singularity Daily beside the great problems of maths and physics and how many are solved.","image":"https://peterxing.github.io/singularity-daily/daily/light/og.jpg","isPartOf":{"@type":"WebSite","name":"The Singularity Daily","url":"https://peterxing.com/"},"about":{"@type":"ScholarlyArticle","name":"The Intrinsic Geometry of Electromagnetism is the Poincaré Homology Sphere","url":"https://zenodo.org/records/24616012","datePublished":"2026-11-28","license":"https://creativecommons.org/licenses/by/4.0/"},"inLanguage":"en"}</script>
-<script src="daily/light/light.js" defer></script>
-<style>
-@font-face{font-family:Anton;src:url(daily/fonts/Anton-400.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:Inter;src:url(daily/fonts/Inter-500.woff2) format("woff2");font-weight:500;font-display:swap}
-@font-face{font-family:Inter;src:url(daily/fonts/Inter-700.woff2) format("woff2");font-weight:700;font-display:swap}
-:root{--ink:#0b0b0c;--ink-2:#121315;--ink-3:#191a1d;--white:#f5f3ef;--bone:#ebe8e1;--orange:#ff5a1f;--green:#7fd8a6;--amber:#f2c14e;--cool:#9db4ff;--dim:rgba(245,243,239,.68);--faint:rgba(245,243,239,.48);--line:rgba(245,243,239,.14);--bar:52px;--strip:46px}
-*{box-sizing:border-box}
-[hidden]{display:none!important}
-html,body{margin:0;background:var(--ink);color:var(--white);font:500 17px/1.55 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-html{scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-a{color:var(--orange)}
-:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
-.bar{height:var(--bar);display:flex;align-items:center;gap:18px;padding:0 clamp(14px,3vw,28px);border-bottom:1px solid var(--line)}
-.brand{color:var(--white);text-decoration:none;font:400 1.3rem/1 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.02em;white-space:nowrap}
-.brand span{color:var(--orange)}
-.bar nav{margin-left:auto;display:flex;gap:4px;min-width:0}
-.bar nav a{color:var(--dim);text-decoration:none;font:700 .82rem/1 Inter,system-ui,sans-serif;padding:9px 10px;border-radius:999px;white-space:nowrap}
-.bar nav a:hover{color:var(--white);background:rgba(245,243,239,.07)}
-.bar nav a.share{color:var(--orange);border:1px solid rgba(255,90,31,.5)}
-/* Light Geometry fills the first screen, with the strip under it */
-.stage{position:relative;height:calc(100vh - var(--bar) - var(--strip));height:calc(100svh - var(--bar) - var(--strip));min-height:440px;background:#0c0c13 url(daily/light/key.webp) center/cover no-repeat}
-.stage iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;background:transparent}
-.strip{display:flex;align-items:center;justify-content:center;gap:.5em;height:var(--strip);padding:0 16px;background:linear-gradient(90deg,rgba(255,90,31,.2),rgba(157,180,255,.08));border-top:1px solid rgba(255,90,31,.35);border-bottom:1px solid var(--line);color:var(--bone);text-decoration:none;font-size:.92rem;white-space:nowrap;overflow:hidden}
-.strip b{color:var(--white)}
-.strip:hover b{color:var(--orange)}
-.strip .long{overflow:hidden;text-overflow:ellipsis}
-.in{max-width:64rem;margin:0 auto;padding:0 1.5rem}
-.real{padding:3.2rem 0 1rem;scroll-margin-top:8px}
-.kicker{margin:0 0 .8rem;color:var(--orange);font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase}
-h1{font:400 clamp(2.6rem,7vw,4.4rem)/.95 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;margin:0 0 1.1rem}
-h2{font:400 clamp(1.6rem,3.6vw,2.1rem)/1 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;margin:0 0 .8rem}
-.lede{font-size:1.1rem;color:var(--bone);margin:0 0 1.2rem;max-width:48rem}
-.words{margin:0 0 1.2rem;padding:1rem 1.25rem;max-width:48rem;border-left:3px solid var(--orange);border-radius:0 12px 12px 0;background:rgba(255,90,31,.07)}
-.words p{margin:0}
-.words .k{font:700 .72rem/1.2 Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--orange);margin-bottom:.45rem}
-.words .said{font-size:1.12rem;color:var(--white)}
-.caveat{margin:0 0 1.2rem;max-width:48rem;color:var(--dim);font-size:.95rem}
-.paper{margin:0 0 2rem;max-width:48rem;padding:.9rem 1.1rem;border:1px solid var(--line);border-radius:12px;background:var(--ink-2);font-size:.92rem;color:var(--dim)}
-.paper b{color:var(--white);font-weight:700}
-.paper a{color:var(--bone)}
-.cards{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(14.5rem,1fr))}
-.card{display:flex;flex-direction:column;gap:6px;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--ink-2);color:var(--white);text-decoration:none}
-.card:hover{background:var(--ink-3);border-color:rgba(245,243,239,.28)}
-.card .k{font:700 .72rem/1.2 Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
-.card .t{font:400 1.45rem/1.05 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em}
-.card .s{color:var(--dim);font-size:.92rem;line-height:1.45}
-.card.green .t{color:var(--green)}
-.card.amber .t{color:var(--amber)}
-.card.hot{border-color:rgba(255,90,31,.5);background:linear-gradient(180deg,rgba(255,90,31,.17),rgba(255,90,31,.04))}
-.card.hot .k{color:var(--orange)}
-.sharebox{margin:3rem 0 0;padding:1.6rem;border:1px solid rgba(255,90,31,.4);border-radius:14px;background:rgba(255,90,31,.06)}
-.sharebox p{margin:0 0 1.1rem;color:var(--bone)}
-.cta{display:flex;flex-wrap:wrap;gap:.6rem}
-.btn{display:inline-block;padding:.75rem 1.15rem;border-radius:999px;font:700 .95rem/1 Inter,system-ui,sans-serif;text-decoration:none;border:1px solid var(--white);color:var(--white);background:none;cursor:pointer}
-.btn.solid{background:var(--orange);border-color:var(--orange);color:var(--ink)}
-.btn:hover,.btn:focus-visible{filter:brightness(1.12);outline:2px solid var(--white);outline-offset:2px}
-.status{display:block;min-height:1.4em;margin-top:.7rem;color:var(--dim);font-size:.9rem}
-.status:empty{min-height:0;margin:0}
-.more{margin:2.4rem 0 3.5rem;color:var(--dim)}
-.more p{margin:.5rem 0}
-.more .fine{margin-top:1.4rem;font-size:.85rem;color:var(--faint)}
-.more .fine a{color:var(--dim)}
-footer{border-top:1px solid var(--line);padding:1.5rem 0;font-size:.92rem;color:var(--dim)}
-@media (max-width:760px){
-  .bar nav a:not(.share){display:none}
-  .strip{font-size:.85rem}
-  .strip .long{display:none}
-}
-@media (min-width:761px){.strip .short{display:none}}
-</style>
+<script src="daily/look.js?v=20261223a"></script>
+<script src="daily/page.js?v=20261223a" defer></script>
 </head>
-<body>
-<header class="bar">
-<a class="brand" href="./">The Singularity Daily<span>.</span></a>
-<nav aria-label="peterxing.com">
-<a href="./#/solved">Problems solved</a>
-<a href="./#/solved/ai">AI's discoveries</a>
-<a href="./#/today">Today's episode</a>
-<a class="share" href="#share">Share</a>
-</nav>
+<body data-lab="light">
+<a class="skip" href="#real">Skip past the lab</a>
+<header class="top">
+  <div class="top-in wrap">
+    <a class="brand" href="./" aria-label="The Singularity Daily, front page"><span class="brand-the">The</span> Singularity Daily<span class="brand-dot" aria-hidden="true"></span></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h13v13.5a1.5 1.5 0 0 0 3 0V9h-3M7 9h7M7 12.5h7M7 16h4M4 5v13.5A1.5 1.5 0 0 0 5.5 20h13"/></svg><span>Today</span></a>
+      <a href="./#/forecasts"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18M3 20V4"/><circle cx="8" cy="14" r="1.6"/><circle cx="12.5" cy="9" r="1.6"/><circle cx="18.5" cy="6.5" r="1.6"/><circle cx="16" cy="15" r="1.6"/></svg><span>Forecasts</span></a>
+      <a href="./#/solved" aria-current="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="1.6"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(120 12 12)"/></svg><span>Frontier</span></a>
+      <a href="./#/guide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 4.8 7 4.3 3.5 4.5v13.6c3.5-.2 6.5.3 8.5 1.9 2-1.6 5-2.1 8.5-1.9V4.5C17 4.3 14 4.8 12 6.5Zm0 0V20"/></svg><span>The Guide</span></a>
+      <a href="./#/episodes"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3Z"/></svg><span>Shows</span></a>
+      <a class="nav-play" href="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 8h9a4.5 4.5 0 0 1 4.4 5.4l-.7 3.3a2.4 2.4 0 0 1-4.3.9L14.5 16h-5l-1.4 1.6a2.4 2.4 0 0 1-4.3-.9l-.7-3.3A4.5 4.5 0 0 1 7.5 8ZM8 10.5v3M6.5 12h3M15.5 11h.01M17.5 13h.01"/></svg><span>Play</span></a>
+    </nav>
+    <div class="top-side">
+      <a href="#share">Share the lab</a>
+      <button type="button" class="edition" id="editionBtn" aria-pressed="false" aria-label="Day edition: a light page for reading" title="Day edition"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="half" d="M12 4a8 8 0 0 1 0 16Z"/></svg></button>
+    </div>
+  </div>
 </header>
 <main>
-<section class="stage" aria-label="Light Geometry">
-<iframe id="lgFrame" src="https://light-geometry.peterxing.chatgpt.site/" title="Light Geometry: a periodic table of Hopf fields" allow="fullscreen"></iframe>
+<section class="stage" aria-label="Light Geometry" style="background-image:url(daily/light/poster.webp)">
+<iframe id="labFrame" src="https://light-geometry.peterxing.chatgpt.site/" title="Light Geometry: a periodic table of Hopf fields" allow="fullscreen"></iframe>
 </section>
 <a class="strip" href="#real"><span class="long">An interactive model of an unverified preprint. <b>See how many of the great problems are solved so far</b></span><span class="short">An unverified preprint, made explorable. <b>What's solved?</b></span> &darr;</a>
-<div class="in">
-<section class="real" id="real">
-<p class="kicker">Where maths and physics are heading</p>
+<div class="pg wrap">
+<section id="real">
 <h1>Light Geometry</h1>
-<p class="lede" id="lgLede">In 2026 AI began cracking famous problems in mathematics. Physics may be next, and Light Geometry is a glimpse of what that could look like: an interactive model of a new preprint that proposes the geometry of electromagnetism is the Poincaré homology sphere, explored across all 118 elements and the Standard Model, with hands-on experiments in quantum gravity, dark matter and dark energy.</p>
-<blockquote class="words" id="lgWords"><p class="k">In its own words</p><p class="said" id="lgWordsText">Explore 118 elements, the Standard Model and three interactive experiments on quantum gravity, dark matter and dark energy.</p></blockquote>
-<p class="caveat" id="lgCaveat">The preprint is anonymous and hasn't been peer reviewed, and its physical claims are unverified; the shapes show a mathematical field, not atoms. It's here as an example of the direction we're heading, not as settled science.</p>
-<p class="paper" id="lgPaper">The preprint: <a href="https://zenodo.org/records/24616012" target="_blank" rel="noopener"><b>The Intrinsic Geometry of Electromagnetism is the Poincaré Homology Sphere</b> &#8599;</a>, Anonymous, on Zenodo, 28 November 2026 (CC BY 4.0).</p>
-<div class="cards">
-<a class="card green" href="./#/solved"><span class="k">Problems solved</span><span class="t" id="lgSolvedT">The great problems</span><span class="s" id="lgSolvedS">Every problem on the famous lists of maths and physics, and how many are solved so far.</span></a>
-<a class="card amber" href="./#/solved/millennium"><span class="k">The Millennium Prize</span><span class="t" id="lgMilT">Seven problems</span><span class="s" id="lgMilS">The hardest open problems in mathematics, and the AI-made proofs now being checked.</span></a>
-<a class="card" href="./#/solved/ai"><span class="k">AI's discoveries</span><span class="t" id="lgAiT">Month by month</span><span class="s" id="lgAiS">The mathematics AI has started to discover, as Wikipedia lists it.</span></a>
-<a class="card hot" href="./#/today"><span class="k">&#9654; Every morning &middot; 3 min</span><span class="t">Today's episode</span><span class="s">The last 24 hours in superintelligence, mapped to the Guide's forecasts.</span></a>
+<div class="two">
+<p class="kicker">Where maths and physics are heading</p>
+<div>
+<p class="lede" id="labLede">In 2026 AI began cracking famous problems in mathematics. Physics may be next, and Light Geometry is a glimpse of what that could look like: an interactive model of a new preprint that proposes the geometry of electromagnetism is the Poincaré homology sphere, explored across all 118 elements and the Standard Model, with hands-on experiments in quantum gravity, dark matter and dark energy.</p>
+<div class="aside">
+<p class="caveat" id="labCaveat">The preprint is anonymous and hasn't been peer reviewed, and its physical claims are unverified; the shapes show a mathematical field, not atoms. It's here as an example of the direction we're heading, not as settled science.</p>
+<blockquote class="words"><p class="k">In its own words</p><p class="said" id="labWords">Explore 118 elements, the Standard Model and three interactive experiments on quantum gravity, dark matter and dark energy.</p></blockquote>
+<p id="labPaper">The preprint: <a href="https://zenodo.org/records/24616012" target="_blank" rel="noopener">The Intrinsic Geometry of Electromagnetism is the Poincaré Homology Sphere &#8599;</a>, Anonymous, on Zenodo, 28 November 2026 (CC BY 4.0).</p>
+</div>
+</div>
+</div>
+<div class="ways">
+<a class="way" href="./#/solved"><span class="k">Problems solved</span><span class="t" id="solvedT">The great problems</span><span class="s" id="solvedS">Every problem on the famous lists of maths and physics, and how many are solved so far.</span></a>
+<a class="way" href="./#/solved/millennium"><span class="k">The Millennium Prize</span><span class="t" id="milT">Seven problems</span><span class="s" id="milS">The hardest open problems in mathematics, and the AI-made proofs now being checked.</span></a>
+<a class="way" href="./#/solved/ai"><span class="k">AI's discoveries</span><span class="t" id="aiT">Month by month</span><span class="s" id="aiS">The mathematics AI has started to discover, as Wikipedia lists it.</span></a>
+<a class="way" href="./#/today"><span class="k">Every morning, 3 minutes</span><span class="t">Today's episode</span><span class="s">The last 24 hours in superintelligence, mapped to the Guide's forecasts.</span></a>
 </div>
 </section>
-<section class="sharebox" id="share">
+<section>
+<h2>The other labs</h2>
+<div class="pics">
+<a class="pic" href="chiral-lattice"><img src="daily/labs/chiral-lattice.webp" width="1280" height="800" alt="" loading="lazy"><b>Chiral Lattice Lab</b><span>The Standard Model on a grid</span></a>
+<a class="pic" href="de-sitter-lab"><img src="daily/labs/de-sitter-lab.webp" width="1280" height="800" alt="" loading="lazy"><b>de Sitter Lab</b><span>An accelerating universe in M‑theory</span></a>
+</div>
+<p class="also">Also from the show: <a href="play">play out the possible futures of AI in <b>Singularity</b>, the game</a></p>
+</section>
+<section id="share">
 <h2>Share Light Geometry</h2>
-<p>Know someone who'd love to explore it? Send them to <b>peterxing.com/light-geometry</b>.</p>
+<div class="two">
+<p class="kicker">Know someone who'd love to explore it?</p>
+<div>
+<p style="margin-bottom:18px">Send them to <b>peterxing.com/light-geometry</b>.</p>
 <div class="cta">
+<button class="btn solid" type="button" id="shareBtn" data-title="Light Geometry" data-text="Explore Light Geometry, a periodic table of Hopf fields, beside the great problems AI is solving now." hidden>Copy link</button>
 <a class="btn" href="https://x.com/intent/post?text=Explore%20Light%20Geometry%2C%20a%20periodic%20table%20of%20Hopf%20fields%2C%20beside%20the%20great%20problems%20AI%20is%20solving%20now%2C%20via%20%40peterxing&amp;url=https%3A%2F%2Fpeterxing.com%2Flight-geometry" target="_blank" rel="noopener">Post on X &#8599;</a>
 <a class="btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fpeterxing.com%2Flight-geometry" target="_blank" rel="noopener">LinkedIn &#8599;</a>
 <a class="btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpeterxing.com%2Flight-geometry" target="_blank" rel="noopener">Facebook &#8599;</a>
-<button class="btn solid" type="button" id="shareBtn" hidden>Copy link</button>
 </div>
 <span class="status" id="shareMsg" role="status"></span>
+</div>
+</div>
 </section>
-<section class="more">
+<div class="fine">
+<p>Light Geometry runs from light-geometry.peterxing.chatgpt.site; if it doesn't load here, <a href="https://light-geometry.peterxing.chatgpt.site/" target="_blank" rel="noopener">open it in its own tab &#8599;</a>. Its shapes visualise a mathematical field from an anonymous preprint; they aren't electron orbitals or predictions of colour, and its physical claims haven't been verified. Showing it here isn't an endorsement of them.</p>
 <p>The book: <a href="https://www.amazon.com.au/dp/B0HRRCXLRY" target="_blank" rel="noopener"><em>The Hitchhiker's Guide to the Singularity</em>, out now on Kindle &#8599;</a></p>
-<p>Also from the show: <a href="play">play out the possible futures of AI in <em>Singularity</em>, the game</a> &middot; <a href="speaking">book Peter to speak</a> &middot; <a href="support">support the show</a></p>
-<p class="fine">Light Geometry runs from light-geometry.peterxing.chatgpt.site; if it doesn't load here, <a id="lgOpen" href="https://light-geometry.peterxing.chatgpt.site/" target="_blank" rel="noopener">open it in its own tab &#8599;</a>. Its shapes visualise a mathematical field from an anonymous preprint; they aren't electron orbitals or predictions of colour, and its physical claims haven't been verified. Showing it here isn't an endorsement of them.</p>
-</section>
+</div>
 </div>
 </main>
-<footer><div class="in"><a href="./">&larr; Today's episode</a> &middot; <a href="./#/solved">Problems solved</a> &middot; <a href="./#/guide">The Guide</a> &middot; <a href="support">Support the show</a></div></footer>
+<footer class="foot"><div class="wrap"><a class="brand" href="./"><span class="brand-the">The</span> Singularity Daily<span class="brand-dot" aria-hidden="true"></span></a><p><a href="./#/solved">Problems solved</a> · <a href="./#/guide">The Guide</a> · <a href="play">Play the game</a> · <a href="support">Support the show</a> · <a href="speaking">Book Peter to speak</a></p></div></footer>
 </body>
 </html>
