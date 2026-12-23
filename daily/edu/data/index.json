@@ -1,13 +1,37 @@
 {
  "show": "Microsoft for Education Daily",
- "updated": "2026-12-22T04:35:37+00:00",
- "latest": "2026-12-22",
+ "updated": "2026-12-23T01:08:04+00:00",
+ "latest": "2026-12-23",
  "site": "https://peterxing.com/",
  "section": "https://peterxing.com/#/education",
  "share": "https://peterxing.com/daily/education",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2026-12-23",
+   "ep": 58,
+   "hook": "YOU CAN DO THIS.",
+   "day": "Wednesday 23 December 2026",
+   "name": "Microsoft for Education Daily",
+   "stories": 15,
+   "edu": 5,
+   "titles": [
+    "An English lecturer came fifth at the Microsoft Excel World Championship",
+    "California school teams design parks and cooling centres in Minecraft Education",
+    "College students in Goa take a Power BI workshop and present tourism research"
+   ],
+   "cover": "daily/edu/media/2026-12-23/cover.webp",
+   "thumb": "daily/edu/media/2026-12-23/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/edu/media/2026-12-23/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-23/Microsoft-for-Education-Daily_2026-12-23.mp4",
+    "mb": 50.1,
+    "bytes": 50095846,
+    "seconds": 180.01
+   }
+  },
   {
    "date": "2026-12-22",
    "ep": 57,
@@ -72,7 +96,7 @@
    "cover": "daily/edu/media/2026-12-20/cover.webp",
    "thumb": "daily/edu/media/2026-12-20/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/edu/media/2026-12-20/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-20/Microsoft-for-Education-Daily_2026-12-20.mp4",
     "mb": 55.2,

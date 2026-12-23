@@ -1,0 +1,506 @@
+{
+ "show": "Microsoft for Education Daily",
+ "name": "Microsoft for Education Daily",
+ "date": "2026-12-23",
+ "ep": 58,
+ "hook": "YOU CAN DO THIS.",
+ "day": "Wednesday 23 December 2026",
+ "note": "FOR EDUCATION · WEDNESDAY 23 DECEMBER 2026",
+ "tldr": "An English lecturer came fifth at the Excel World Championship, California school teams designed parks in Minecraft Education, and volume buyers of Microsoft 365 A2 should wait until January.",
+ "chapters": [
+  "YOU CAN DO THIS",
+  "THE CLASSROOM",
+  "CAMPUS IT",
+  "RESEARCH & DATA",
+  "THE FINE PRINT",
+  "AFTER HOURS"
+ ],
+ "window": "Window: the 24 hours to 10:30 AEDT, Wed 23 Dec 2026 (Tuesday 22 Dec in the US).",
+ "notes": [
+  "This week: Goa's Power BI workshop, LinkedIn Influences, Microsoft's Entra how-to and the AI agents preprint (all 21 Dec, US time), and the Microsoft 365 A2 notice (18 Dec).",
+  "Status: the agents paper isn't peer reviewed, its contest result is the authors' own test and its code isn't out yet. Qubot is GitHub's in-house tool. Copilot Credits prices are commercial list prices in US dollars. Thanking a teacher, campus IT teams and computing classes are our examples.",
+  "Screenshots are the publishers' public pages as captured on 23 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "YOU CAN DO THIS. 💬\n\nThe last 24h at Microsoft for education:\n- An English lecturer comes 5th at the Excel World Championship\n- School teams design parks in Minecraft Education\n- LinkedIn profiles can credit a teacher\n- Microsoft 365 A2: volume buyers, wait until January",
+  "alt": "A 3-minute motion-graphics showreel of Microsoft updates for education (23 Dec 2026): an English lecturer's fifth place at the Microsoft Excel World Championship, California school teams in a Minecraft Education contest, a Power BI workshop at a college in Goa, LinkedIn's new Influences section, the Demon Cookies phishing kit, Marquette University's phishing advice, Microsoft's passkey how-to for replacing a VPN, GitHub's public leak alerts, self-managing AI agent teams from Microsoft Research Asia and two universities, GitHub's Qubot, a Microsoft 365 A2 price mix-up, Copilot Credits prices, the Copilot sign-in deadline, player creations in Flight Simulator and Minecraft and Xbox's recovery from an outage, with captions, sources and article screenshots."
+ },
+ "ticker": [
+  "BEN GUTSCHER MADE THE EXCEL FINAL FOR THE FIRST TIME, IN HIS FIFTH YEAR OF COMPETING",
+  "THIS YEAR'S EXCEL FINAL: RECREATE THE WORKINGS OF AN OLD VIDEO GAME CONSOLE",
+  "OC BATTLE: THE MIDDLE SCHOOL FINAL PITTED A TEACHER'S TEAM AGAINST HIS MOTHER'S, AND HERS WON",
+  "THE MINECRAFT STATE FINALS ARE ON 9 JANUARY AT THE NIXON LIBRARY, WITH CALIFORNIA'S CHIEF JUSTICE AS A JUDGE",
+  "LEARNING ZONE IS RETIRING: TEACHERS CAN EXPORT THEIR LESSONS UNTIL 15 JANUARY",
+  "TEXT AND VOICE SIGN-IN CODES RETIRE FOR WORK AND SCHOOL ACCOUNTS FROM 1 FEBRUARY",
+  "LINKEDIN INFLUENCES: UP TO 15 PEOPLE IN EACH CATEGORY, PLUS FOUR BOOKS AND FOUR PODCASTS",
+  "LINKEDIN INFLUENCES: YOU CAN NAME SOMEONE WHO ISN'T ON LINKEDIN",
+  "DEMPO COLLEGE STUDENTS PRESENTED SURVEYS ON GOA, ADVENTURE TRAVEL AND ECO-TOURISM",
+  "MARQUETTE: PHISHING NOW ARRIVES BY EMAIL, TEAMS, TEXT MESSAGE AND CALENDAR INVITATION",
+  "MICROSOFT ELEVATE AND SBI FOUNDATION MET IN MUMBAI ON AI SKILLS FOR GRADUATES HEADING INTO BANKING",
+  "MICROSOFT 365 A2: THE CORRECT PRICES ARE ABOUT $3 A YEAR FOR STUDENTS AND $45 FOR FACULTY",
+  "MICROSOFT PERCEPTION'S $6,000 TRIAL CREDIT: EDUCATION TENANTS AREN'T ELIGIBLE",
+  "COPILOT CREDITS: UNUSED CREDITS EXPIRE AT THE END OF EACH MONTH",
+  "COPILOT CREDITS: AT $250 A PACK, PREPAYING COSTS THE SAME PER CREDIT AS PAY-AS-YOU-GO",
+  "COPILOT ON A PHONE: PERSONAL USERS NEED TO DOWNLOAD THE UPDATED APP",
+  "ENTRA PRIVATE ACCESS, IN PREVIEW: YOUR HOME PRINTER STAYS REACHABLE WHILE YOU'RE CONNECTED",
+  "GITHUB SECRET SCANNING NOW BLOCKS COMMITS THAT CONTAIN CONFLUENT CLOUD API SECRETS",
+  "GITHUB PUBLIC MONITORING: EXPECT MORE ALERTS, INCLUDING SOME FOR OLD LEAKS",
+  "QUBOT ALSO REVIEWS ITS OWN LOGS EVERY WEEK AND PROPOSES FIXES",
+  "SMAT, THE SELF-MANAGING AGENT TEAM, GREW FROM ONE AGENT TO A PEAK OF 147",
+  "ELIGIBLE VISUAL STUDIO ENTERPRISE SUBSCRIBERS GET FOUR SUPPORT INCIDENTS; PROFESSIONAL GET TWO",
+  "HALO'S INFECTION MODE BEGAN AS A PLAYER-MADE GAME CALLED ZOMBIES",
+  "A SEA OF THIEVES PLAYER BUILT DODGEBALL WITH ITS CUSTOM SEAS MODE"
+ ],
+ "sources": [
+  "Duke Kunshan University",
+  "OCDE Newsroom",
+  "Richard Nixon Foundation",
+  "The Goan",
+  "LinkedIn Pressroom",
+  "TechRadar",
+  "The Hacker News",
+  "ZeroBEC",
+  "Marquette Today",
+  "Microsoft Entra Blog",
+  "GitHub Changelog",
+  "GitHub Blog",
+  "arXiv",
+  "Microsoft Partner Center",
+  "TechTarget",
+  "Microsoft Support",
+  "ZDNET",
+  "Xbox Wire",
+  "CBS News",
+  "USA Today",
+  "YourStory",
+  "Visual Studio Blog"
+ ],
+ "scanned": 2125,
+ "stories": [
+  {
+   "id": "excel-fifth-place",
+   "title": "An English lecturer came fifth at the Microsoft Excel World Championship",
+   "summary": "Ben Gutscher teaches academic English at Duke Kunshan University in China and reached his first final in his fifth year of competing. He uses Excel to assign students to class sections and shuffle the order of presentations, and this spring he'll teach a mini-term course, Competitive Microsoft Excel.",
+   "for": "Lecturers, teachers and students",
+   "status": "Final held 2 December",
+   "edu": true,
+   "chapter": "YOU CAN DO THIS",
+   "badge": null,
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "Duke Kunshan University",
+     "url": "https://news.dukekunshan.edu.cn/campus-news/duke-kunshan-english-lecturer-places-fifth-at-microsoft-excel-world-championship/"
+    }
+   ]
+  },
+  {
+   "id": "oc-battle-minecraft",
+   "title": "California school teams design parks and cooling centres in Minecraft Education",
+   "summary": "At the Orange County Department of Education's first OC Battle, on 5 December, elementary, middle and high school teams of up to four worked against the clock. In the final, the park designers had to plan for someone who uses a wheelchair. Three winning teams go to the state finals on 9 January.",
+   "for": "School teachers and students",
+   "status": "State finals 9 January 2027",
+   "edu": true,
+   "chapter": "THE CLASSROOM",
+   "badge": null,
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "OCDE Newsroom",
+     "url": "https://newsroom.ocde.us/watch-oc-students-tackle-real-world-community-challenges-through-minecraft-competition/"
+    },
+    {
+     "outlet": "Richard Nixon Foundation",
+     "url": "https://www.nixonfoundation.org/event/civics-minecraft-day-battle-of-the-counties-state-finals/"
+    }
+   ]
+  },
+  {
+   "id": "goa-power-bi",
+   "title": "College students in Goa take a Power BI workshop and present tourism research",
+   "summary": "Dempo College's Power BI workshop introduced students to practical data visualisation. At a student-led showcase, Destination Insight 2026, students presented survey findings on tourism in Goa, adventure tourism, international travel and eco-tourism.",
+   "for": "College students and lecturers",
+   "status": "Workshop held",
+   "edu": true,
+   "chapter": "THE CLASSROOM",
+   "badge": "THIS WEEK",
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "The Goan",
+     "url": "https://www.thegoan.net/campus/dempo-college-students-explore-data-skills-and-tourism-research/159075.html"
+    }
+   ]
+  },
+  {
+   "id": "linkedin-influences",
+   "title": "LinkedIn's new Influences section credits the people who shaped you",
+   "summary": "Add up to 15 people in each of three groups, including people who've shaped how you think, plus four books and four podcasts from Spotify's catalogue. You can name someone who isn't on LinkedIn. Crediting a teacher is our example.",
+   "for": "Students, graduates and staff",
+   "status": "Available to members globally",
+   "edu": false,
+   "chapter": "THE CLASSROOM",
+   "badge": "THIS WEEK",
+   "date": "2026-12-21",
+   "sources": [
+    {
+     "outlet": "LinkedIn Pressroom",
+     "url": "https://news.linkedin.com/2026/introducing-influences-add-the-people-books-and-podcasts-that-have-influenced-you-to-your-profile"
+    },
+    {
+     "outlet": "TechRadar (via Yahoo)",
+     "url": "https://tech.yahoo.com/social-media/articles/linkedin-now-let-users-show-120000504.html"
+    }
+   ]
+  },
+  {
+   "id": "demon-cookies-phishing",
+   "title": "The Demon Cookies phishing kit gets into Microsoft 365 accounts despite MFA",
+   "summary": "Email security firm ZeroBEC found it in a campaign that began on 11 December. A fake Adobe Sign request, with a PDF and a calendar invitation, leads to a Microsoft 365 lookalike sign-in page, and it works even with multi-factor authentication on. Neither report says schools are singled out.",
+   "for": "School and campus IT",
+   "status": "Security warning",
+   "edu": false,
+   "chapter": "CAMPUS IT",
+   "badge": null,
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
+    },
+    {
+     "outlet": "ZeroBEC",
+     "url": "https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit"
+    }
+   ]
+  },
+  {
+   "id": "marquette-phishing-advice",
+   "title": "Marquette University asks everyone never to approve a sign-in they didn't start",
+   "summary": "With AI-powered threats increasing, the university's IT Services has five tips for staff and students. They include never approving a sign-in request you didn't start, and reporting suspicious emails with Report Phishing in Outlook. Outlook's report options can differ between institutions.",
+   "for": "University staff and students",
+   "status": "Advice to campus",
+   "edu": true,
+   "chapter": "CAMPUS IT",
+   "badge": null,
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "Marquette Today",
+     "url": "https://today.marquette.edu/2026/12/as-ai-powered-cybersecurity-threats-increase-it-services-encourages-campus-vigilance/"
+    }
+   ]
+  },
+  {
+   "id": "entra-vpn-how-to",
+   "title": "Microsoft's how-to replaces the VPN with passkey sign-ins to one app at a time",
+   "summary": "Part 2 of the Entra team's holiday how-to publishes an on-premises app with Entra Private Access, so people open that one app from home with a passkey, not the whole network. It needs Microsoft Entra Suite (there's a trial) or Private Access licences. Staff on campus are our example.",
+   "for": "Campus IT",
+   "status": "How-to",
+   "edu": false,
+   "chapter": "CAMPUS IT",
+   "badge": "THIS WEEK",
+   "date": "2026-12-21",
+   "sources": [
+    {
+     "outlet": "Microsoft Entra Blog",
+     "url": "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/holiday-how-to-part-2-swap-your-vpn-for-zero-trust-access-with-microsoft-entra-s/4583091"
+    }
+   ]
+  },
+  {
+   "id": "github-public-monitoring",
+   "title": "GitHub's public monitoring now flags leaked private keys and database logins",
+   "summary": "Enterprises now see alerts for leaked secrets that aren't tied to a particular provider, such as private keys and database connection strings, including some old leaks. It's included for GitHub Enterprise Cloud customers with Secret Protection or Advanced Security. Universities are our example.",
+   "for": "University developers and campus IT",
+   "status": "Available now",
+   "edu": false,
+   "chapter": "CAMPUS IT",
+   "badge": null,
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "GitHub Changelog",
+     "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/"
+    }
+   ]
+  },
+  {
+   "id": "self-managing-agents",
+   "title": "Microsoft Research Asia and two universities let AI agents run their own team",
+   "summary": "In this preprint, any agent can recruit, pause or leave, and the team grew to a peak of 147. In the authors' own tests, it built a logic solver in three hours that outscored this year's contest winners. It isn't peer reviewed, and the code is still to be released.",
+   "for": "University AI researchers",
+   "status": "Research preprint, code to come",
+   "edu": false,
+   "chapter": "RESEARCH & DATA",
+   "badge": "THIS WEEK",
+   "date": "2026-12-21",
+   "sources": [
+    {
+     "outlet": "arXiv",
+     "url": "https://arxiv.org/abs/2612.34628"
+    },
+    {
+     "outlet": "arXiv (full text)",
+     "url": "https://arxiv.org/html/2612.34628v1"
+    }
+   ]
+  },
+  {
+   "id": "github-qubot",
+   "title": "GitHub's in-house data agent now learns from past queries every night",
+   "summary": "Overnight, Qubot builds a library from queries GitHub staff have already run. Accuracy on hard questions rose by about 20 percentage points in GitHub's own evaluation. It's an internal tool, not a product: an idea for university data teams to borrow (our example).",
+   "for": "University data teams",
+   "status": "Internal tool, how it works",
+   "edu": false,
+   "chapter": "RESEARCH & DATA",
+   "badge": null,
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "GitHub Blog",
+     "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"
+    }
+   ]
+  },
+  {
+   "id": "m365-a2-price-swap",
+   "title": "Microsoft 365 A2's staff and student prices were swapped in volume licensing",
+   "summary": "Microsoft tells partners not to use its volume licensing A2 offers until 1 January 2027, when the prices are fixed: about US$3 per user a year for students and US$45 for faculty, with Teams. In the meantime it points to cloud partner (CSP) or direct offers.",
+   "for": "School and university buyers",
+   "status": "Fix due 1 January 2027",
+   "edu": true,
+   "chapter": "THE FINE PRINT",
+   "badge": "THIS WEEK",
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Microsoft Partner Center",
+     "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december"
+    }
+   ]
+  },
+  {
+   "id": "copilot-credits-price",
+   "title": "Copilot Credits packs go from $200 to $250 on 1 January",
+   "summary": "That's the monthly commercial list price, in US dollars, for 25,000 credits, which Copilot agents spend as they work, on new purchases and renewals. At that price a credit costs the same as pay-as-you-go, and unused credits expire each month, TechTarget notes. The sources don't give an education price.",
+   "for": "IT leaders budgeting for Copilot agents",
+   "status": "From 1 January 2027",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": null,
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "TechTarget",
+     "url": "https://www.techtarget.com/news/microsofts-25-price-hike-weakens-case-for-prepaid-copilot-credits/886632/"
+    },
+    {
+     "outlet": "Microsoft Partner Center",
+     "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december"
+    }
+   ]
+  },
+  {
+   "id": "copilot-app-sign-in",
+   "title": "Sign in to the updated Copilot app by 31 December to keep personal chats",
+   "summary": "If you used Copilot with a personal Microsoft, Google or Apple account, sign in to the updated app by then: anything not moved can't be moved later. On a phone you'll need to download the updated app. Work and school accounts see only minor changes.",
+   "for": "Students and staff with personal accounts",
+   "status": "Deadline 31 December 2026",
+   "edu": false,
+   "chapter": "THE FINE PRINT",
+   "badge": null,
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "Microsoft Support",
+     "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/learning/changes-microsoft-copilot-app"
+    },
+    {
+     "outlet": "ZDNET",
+     "url": "https://www.zdnet.com/innovation/copilot-users-new-app-deadline-microsoft/"
+    }
+   ]
+  },
+  {
+   "id": "player-creations",
+   "title": "An airliner and a computer, built by players in Flight Simulator and Minecraft",
+   "summary": "Xbox Wire celebrates player creations: an A220 airliner by Synaptic, a group fresh out of high school when the project began, and a working computer made of Minecraft's redstone blocks that plays Minecraft. Both are existing creations, and the airliner is a paid add-on; computing classes are our example.",
+   "for": "Students and computing classes",
+   "status": "Existing player creations",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/22/simple-tools-impossible-creations/"
+    }
+   ]
+  },
+  {
+   "id": "xbox-outage-resolved",
+   "title": "Xbox sign-ins are back after Tuesday's outage",
+   "summary": "Xbox says a syncing error in its servers caused the outage, which began at 5:30 a.m. US Eastern time on 22 December and was resolved around noon. Sign-in and other online services have recovered.",
+   "for": "Students, after hours",
+   "status": "Resolved 22 December",
+   "edu": false,
+   "chapter": "AFTER HOURS",
+   "badge": null,
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "CBS News",
+     "url": "https://www.cbsnews.com/news/xbox-outage-is-xbox-down-live-server-status-microsoft/"
+    },
+    {
+     "outlet": "USA Today",
+     "url": "https://www.usatoday.com/story/tech/2026/12/22/xbox-live-down-outage/93344707007/"
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "This is the Microsoft for Education Daily, for Wednesday."
+  },
+  {
+   "s": 6.56,
+   "t": "Let's catch you up on everything new from Microsoft."
+  },
+  {
+   "s": 15.0,
+   "t": "You can do this. An English lecturer in China thought so, and came fifth at the Excel World Championship."
+  },
+  {
+   "s": 22.5,
+   "t": "For his classes, he uses Excel to group students and shuffle who presents first."
+  },
+  {
+   "s": 31.88,
+   "t": "In California, school teams used Minecraft Education to design parks and cooling centres, against the clock."
+  },
+  {
+   "s": 39.38,
+   "t": "Then a twist: make it wheelchair accessible."
+  },
+  {
+   "s": 42.2,
+   "t": "Three winning teams go to January's state finals."
+  },
+  {
+   "s": 45.94,
+   "t": "In Goa, college students took a Power BI workshop, and presented their own tourism research."
+  },
+  {
+   "s": 52.97,
+   "t": "And LinkedIn profiles can now credit the people who shaped how you think."
+  },
+  {
+   "s": 57.09,
+   "t": "A favourite teacher, maybe?"
+  },
+  {
+   "s": 60.0,
+   "t": "School IT, watch for Demon Cookies, a phishing kit that gets past two-step sign-in on Microsoft 365."
+  },
+  {
+   "s": 67.5,
+   "t": "Marquette University's asking everyone never to approve a sign-in they didn't start, and to report phishing in Outlook."
+  },
+  {
+   "s": 75.0,
+   "t": "Microsoft's holiday how-to drops the VPN, so staff sign in with a passkey and reach just one app."
+  },
+  {
+   "s": 82.5,
+   "t": "University on GitHub Enterprise?"
+  },
+  {
+   "s": 84.6,
+   "t": "Public monitoring now flags leaked private keys and database logins, too."
+  },
+  {
+   "s": 90.0,
+   "t": "In research, Microsoft and two Chinese universities let AI agents run their own team."
+  },
+  {
+   "s": 95.08,
+   "t": "The code's headed for GitHub."
+  },
+  {
+   "s": 97.5,
+   "t": "GitHub's in-house data helper now studies past queries every night, and gets more of the hard questions right."
+  },
+  {
+   "s": 105.0,
+   "t": "The fine print? The A2 plan had staff and student prices swapped."
+  },
+  {
+   "s": 109.97,
+   "t": "Volume buyers, wait for January."
+  },
+  {
+   "s": 112.5,
+   "t": "Copilot Credits packs cost a quarter more from January."
+  },
+  {
+   "s": 116.25,
+   "t": "And move your personal Copilot chats by the 31st."
+  },
+  {
+   "s": 121.88,
+   "t": "After hours, there's a Flight Simulator airliner whose makers were fresh out of high school when they started."
+  },
+  {
+   "s": 128.91,
+   "t": "And someone built a working computer inside Minecraft."
+  },
+  {
+   "s": 132.83,
+   "t": "What does it play? Minecraft."
+  },
+  {
+   "s": 135.94,
+   "t": "Xbox is back, too. Tuesday's outage was a syncing error, and sign-ins have recovered."
+  },
+  {
+   "s": 142.5,
+   "t": "Spreadsheets, city parks, whole airliners."
+  },
+  {
+   "s": 145.03,
+   "t": "Whatever you're dreaming up for next year, you can do this."
+  },
+  {
+   "s": 150.0,
+   "t": "Day after day, the updates keep stacking up."
+  },
+  {
+   "s": 153.75,
+   "t": "Check the board: shipped today, and more on the way."
+  },
+  {
+   "s": 157.5,
+   "t": "All of that, in one day. And it keeps on shipping."
+  },
+  {
+   "s": 165.0,
+   "t": "This has been the Microsoft for Education Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Go build something. See you tomorrow."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-23/Microsoft-for-Education-Daily_2026-12-23.mp4",
+  "mb": 50.1,
+  "bytes": 50095846,
+  "seconds": 180.01
+ },
+ "links": {}
+}
