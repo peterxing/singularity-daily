@@ -16,18 +16,34 @@
 <meta property="og:image" content="https://peterxing.github.io/singularity-daily/daily/play/clash-og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Singularity: Clash of Futures. Eight heroes, seven robots and a human, stand on a lit stage before a ring of light on the horizon.">
+<meta property="og:image:alt" content="Singularity: Clash of Futures. Eight heroes, seven robots and a human, leap and square up in front of a glowing black hole.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="daily/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="daily/fonts/Anton-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="daily/base.css?v=20261223a">
-<link rel="stylesheet" href="daily/page.css?v=20261223a">
-<link rel="stylesheet" href="daily/play/clash/clash.css?v=20261223a">
+<link rel="stylesheet" href="daily/base.css?v=20261223b">
+<link rel="stylesheet" href="daily/page.css?v=20261223b">
+<link rel="stylesheet" href="daily/play/clash/clash.css?v=20261223b">
+<link rel="modulepreload" href="daily/play/clash/main.js">
+<link rel="modulepreload" href="daily/play/clash/data.js">
+<link rel="modulepreload" href="daily/play/clash/odds-fallback.js">
+<link rel="modulepreload" href="daily/play/clash/input.js">
+<link rel="modulepreload" href="daily/play/clash/ui/save.js">
+<link rel="modulepreload" href="daily/play/clash/ui/dom.js">
+<link rel="modulepreload" href="daily/play/clash/ui/title.js">
+<link rel="modulepreload" href="daily/play/clash/ui/flap.js">
+<link rel="modulepreload" href="daily/play/clash/ui/icons.js">
+<link rel="preload" href="daily/play/clash/ui/menus.css" as="style">
+<link rel="preload" href="daily/play/clash/ui/screens.css" as="style">
+<link rel="preload" href="daily/play/clash/ui/phone.css" as="style">
+<link rel="modulepreload" href="daily/play/clash/view/view.js" fetchpriority="low">
+<link rel="modulepreload" href="daily/play/clash/view/scenes.js" fetchpriority="low">
+<link rel="modulepreload" href="daily/play/clash/view/vendor/three.min.js" fetchpriority="low">
+<link rel="modulepreload" href="daily/play/clash/sim/index.js" fetchpriority="low">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Singularity: Clash of Futures","url":"https://peterxing.com/play","description":"A free browser game from The Singularity Daily: a platform fighter crossed with a lane battler and an age-building strategy game, where every power, breakthrough and world event is a dated forecast about AI rolled at its real odds.","image":"https://peterxing.github.io/singularity-daily/daily/play/clash-og.jpg","author":{"@type":"Person","name":"Peter Xing","url":"https://peterxing.com/"},"publisher":{"@type":"Organization","name":"The Singularity Daily","url":"https://peterxing.com/"},"gamePlatform":"Web browser","applicationCategory":"Game","genre":["Fighting","Strategy"],"playMode":["SinglePlayer","MultiPlayer","CoOp"],"numberOfPlayers":{"@type":"QuantitativeValue","minValue":1,"maxValue":8},"inLanguage":"en","isAccessibleForFree":true}</script>
-<script src="daily/look.js?v=20261223a"></script>
-<script src="daily/page.js?v=20261223a" defer></script>
-<script type="module" src="daily/play/clash/boot.js?v=20261223a"></script>
-<script type="module" src="daily/play/cast.js?v=20261223a"></script>
+<script src="daily/look.js?v=20261223b"></script>
+<script src="daily/page.js?v=20261223b" defer></script>
+<script type="module" src="daily/play/clash/boot.js?v=20261223b"></script>
+<script type="module" src="daily/play/cast.js?v=20261223b"></script>
 </head>
 <body class="playing-page">
 <a class="skip" href="#real">Skip past the game</a>
@@ -53,7 +69,7 @@
 <a class="strip" href="#real"><span class="long">The game is fiction. <b>The forecasts behind it are real</b>: see what each one says</span><span class="short">The game is fiction. <b>The forecasts are real</b></span> &darr;</a>
 <div class="pg wrap">
 <section id="real">
-<h1>Singularity: Clash of Futures</h1>
+<h1>Singularity: Clash&nbsp;of Futures</h1>
 <div class="two">
 <p class="kicker">A free game from The Singularity Daily</p>
 <div>
@@ -69,7 +85,7 @@
 </section>
 
 <section>
-<h2>Eight heroes, thirty-two forecasts</h2>
+<h2>Eight heroes, <span style="white-space:nowrap">thirty-two</span> forecasts</h2>
 <p class="say">Every power always works. When its forecast comes true, it does more. The number is the Guide's odds, as of <span id="asOf">today</span>, and it's the chance in the game too. Once a forecast is judged, the game takes the verdict: right always comes true, and wrong never does.</p>
 <div class="cast" id="cast"></div>
 </section>
@@ -81,7 +97,7 @@
 </section>
 
 <section>
-<h2>Thirty-five breakthroughs</h2>
+<h2><span style="white-space:nowrap">Thirty-five</span> breakthroughs</h2>
 <p class="say">Reach a new age and take one of three. The longer the odds, the stronger the card.</p>
 <details class="fold" open><summary>See all thirty-five</summary><div class="bcards" id="cards"></div></details>
 </section>

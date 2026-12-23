@@ -131,7 +131,9 @@ connects that the people you play with could see your IP address. Nothing about 
 It all runs in the browser from `daily/play/clash/`, with no build step: `data.js` is the design (heroes, abilities, cards, events,
 maps, words; **change its words and forecasts only with Peter**), `sim/` the match (the same seed and inputs always give the same
 match), `net/` rooms and prediction, `view/` the 3D picture (three.js), `audio/` the sound (synthesised, no audio files), `ui/` the
-screens, `main.js` and `boot.js` the way in. `odds-fallback.js` is a snapshot of the odds for when the live file can't be read.
+screens, `main.js` and `boot.js` the way in. `play.html` asks for the files the title and the 3D view start from all at once (the
+`modulepreload` lines), which about halves the wait for the title on 4G; rename one and its line there has to follow. `odds-fallback.js`
+is a snapshot of the odds for when the live file can't be read.
 `play.html#shot=title` (or `#shot=<hero>`, `#shot=<year>`) poses the world with nothing over it, for pictures: the share card
 `daily/play/clash-og.jpg` and the front page's `daily/play/clash-key.webp` were made that way. Under the game, `daily/play/cast.js`
 lists every hero, power, event and card with its forecast and today's odds, from the same data. The show's morning automation runs

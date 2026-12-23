@@ -45,7 +45,7 @@ const levelOf = w => LEVELS[w.war ? 'war' : 'brawl'][clamp(w.level | 0, 0, 2)];
 // they're doing.
 export const KNACK = [
   { overtime: 0.98, fork: 0.68, lace: 1.18, docket: 1.1, divi: 0.94, helia: 0.605, placebo: 1.52, clickbait: 1.32 },
-  { overtime: 1.04, fork: 0.63, lace: 1.32, docket: 1.14, divi: 0.855, helia: 0.65, placebo: 1.47, clickbait: 1.23 },
+  { overtime: 1.04, fork: 0.57, lace: 1.32, docket: 1.14, divi: 0.855, helia: 0.65, placebo: 1.47, clickbait: 1.23 },
 ];
 function skillOf(w, h) {
   const L = levelOf(w), k = !w.war && KNACK[w.level] ? KNACK[w.level][h.hero] : 1;
