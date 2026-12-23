@@ -172,11 +172,17 @@ window.SDFront = x => {
       h('p', { class: 'top' }, h('b', { text: `${chance(o.p)}%` }), h('span', null, when(o.p), h('small', { text: o.p.win ? `window ${windowText(o.p)}` : domainName(o.p.d) }))),
       h('p', { class: 't', text: o.p.t }),
       isDue(o.p) ? h('p', { class: 'e' }, verdictPill(verdictOf(o.p))) : h('p', { class: 'e', text: r ? `${plural(r.items.length, 'story', 'stories')} so far: ${said}` : 'No story in the shows has touched it yet' }),
-      touch ? h('a', { class: 'btn', href: forecastHref(o.p), text: 'Open this forecast' }) : null);
-    const cw = Math.min(330, g.w - 28), lx = Math.max(14, Math.min(g.w - cw - 14, o.cx - cw / 2)), ch = card.offsetHeight;
+      ...(touch ? [h('a', { class: 'btn', href: forecastHref(o.p), text: 'Open this forecast' })] : []));
+    const cw = Math.min(330, g.w - 28), gap = o.size + 14;
     card.style.width = `${cw}px`;
-    card.style.left = `${lx}px`;
-    card.style.top = `${o.cy - o.size - 14 - ch > 4 ? o.cy - o.size - 14 - ch : Math.min(g.hgt - ch - 4, o.cy + o.size + 14)}px`;
+    const ch = card.offsetHeight, above = o.cy - gap - ch, below = o.cy + gap;
+    let x = Math.max(14, Math.min(g.w - cw - 14, o.cx - cw / 2)), y = above > 4 ? above : Math.min(g.hgt - ch - 4, below);
+    if (above <= 4 && below + ch > g.hgt - 4) { // no room over it or under it: beside it, so the card never hides the dot it's about
+      const side = o.cx + gap + cw < g.w - 14 ? o.cx + gap : o.cx - gap - cw > 14 ? o.cx - gap - cw : null;
+      if (side != null) { x = side; y = Math.max(4, Math.min(g.hgt - ch - 4, o.cy - ch / 2)); }
+    }
+    card.style.left = `${x}px`;
+    card.style.top = `${y}px`;
   }
   function wireHorizon() {
     const stage = $('hzStage');
