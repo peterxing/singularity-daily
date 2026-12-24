@@ -378,6 +378,6 @@ resolves them (and flags wording that changed after the link was made).
 
 ## Credits
 
-Hosted by Claudia, an open character by [anabology](https://claudia.gallery). News belongs to the publishers linked on each
+Episodes 1 to 82 were hosted by Claudia, an open character by [anabology](https://claudia.gallery). News belongs to the publishers linked on each
 story; article screenshots in the videos belong to their publishers. Fonts: Anton, Newsreader and Schibsted Grotesk, with Inter
 and JetBrains Mono on the forecasts' cards (SIL Open Font License 1.1, see `daily/fonts/OFL.txt`).
