@@ -776,8 +776,9 @@
   // price and system card; and each benchmark's state of the art over time, across every model the sources score. A score a source
   // has stopped publishing (Artificial Analysis takes deprecated models off its leaderboard) is the last one it published, with that
   // date ("kept"; since 12 Dec 2026), and a model it no longer lists keeps the context window and price it last listed ("aa_seen").
+  // Dune Bench (since 24 Dec 2026, a community benchmark) has run few of these models, so its card has its whole ranking beside it.
   const bench = { col: 'aa-index', dir: -1 };
-  const SRC_NAME = { aa: 'Artificial Analysis', epoch: 'Epoch AI' };
+  const SRC_NAME = { aa: 'Artificial Analysis', epoch: 'Epoch AI', dune: 'DuneCity' };
   const EFFORT = { max: 'max', xhigh: 'extra-high', high: 'high', medium: 'medium', low: 'low', minimal: 'minimal' };
   function bfmt(b, v) {
     if (v == null) return '\u2014';
@@ -829,10 +830,29 @@
       h('p', { class: 'desc', text: b.desc }),
       h('p', { class: 'src' }, `${SRC_NAME[b.src]} \u00b7 `, outLink(b.url, 'About it \u2197')));
   }
+  // a benchmark's whole ranking: each track is all its games, each bar the share won, and the line what the game's own AI wins
+  function sotaRank(b, onBoard) {
+    const R = b.ranking, own = { name: 'The game\u2019s own AI', v: R.own[0], won: R.own[1], own: true };
+    const rows = [...R.models.map(([name, v, won]) => ({ name, v, won })), own].sort((x, y) => y.v - x.v);
+    const fig = h('figure', { class: 'sota-rank' },
+      h('figcaption', { text: `The share of ${R.games} games each model won${R.set ? `, all at ${EFFORT[R.set] || R.set} reasoning effort` : ''}. The line marks what the game\u2019s own AI wins when it makes those choices itself.` }),
+      h('ol', null, rows.map(r => {
+        const m = onBoard.get(r.name), bar = h('i');
+        bar.style.width = `${r.v * 100}%`;
+        return h('li', { class: r.own ? 'own' : null, title: `${r.name} won ${r.won} of ${R.games} games` },
+          h('span', { class: 'n' }, m ? h('a', { href: `#/benchmarks/${m.id}`, text: r.name }) : r.name),
+          h('span', { class: 'g', 'aria-hidden': 'true' }, bar),
+          h('span', { class: 'v', text: bfmt(b, r.v) }));
+      })));
+    fig.style.setProperty('--own', `${own.v * 100}%`);
+    return fig;
+  }
   function benchCol(b) {
-    // a header may break between the words run together in a benchmark's name ("Frontier|Math 1-3", "Simple|QA"); an index score
-    // from an earlier version of Artificial Analysis's index ("old") is shown but never sorted or ranked against today's
-    return { id: b.id, label: b.short.replace(/^(Frontier|Simple)(?=[A-Z])/, '$1\u200b'), title: b.name, val: m => { const s = m.scores[b.id]; return s && !s.old ? s.v : null; }, b };
+    // a header may break between the words run together in a benchmark's name ("Frontier|Math 1-3", "Simple|QA"), never inside
+    // "Math 1-3"; an index score from an earlier version of Artificial Analysis's index ("old") is shown but never sorted or ranked
+    // against today's
+    const label = b.short.replace(/^(Frontier|Simple)(?=[A-Z])/, '$1\u200b').replace(/ (\d+)-(\d+)$/, '\u00a0$1\u2060-\u2060$2');
+    return { id: b.id, label, title: b.name, val: m => { const s = m.scores[b.id]; return s && !s.old ? s.v : null; }, b };
   }
   function renderBenchmarks() {
     const sec = $('benchmarks'), B = state.bench;
@@ -840,7 +860,7 @@
     sec.hidden = !B;
     if (!B) return;
     const onBoard = new Map(B.models.map(m => [m.name, m]));
-    $('benchSota').replaceChildren(...B.benchmarks.map(b => sotaCard(b, onBoard)));
+    $('benchSota').replaceChildren(...B.benchmarks.map(b => (b.ranking ? h('div', { class: 'sota-wide' }, sotaCard(b, onBoard), sotaRank(b, onBoard)) : sotaCard(b, onBoard))));
     const groups = [];
     B.benchmarks.forEach(b => { const g = groups[groups.length - 1]; if (g && g.name === b.group) g.n += 1; else groups.push({ name: b.group, n: 1 }); });
     const cols = [...B.benchmarks.map(benchCol),
@@ -887,7 +907,7 @@
       if (c.id === 'price') return h('td', { class: cls, title: `US dollars per million input / output tokens (Artificial Analysis${m.aa_seen && m.price ? `, as it last listed them on ${dayMonthYear(m.aa_seen)}` : ''})` }, h('span', { class: 'num', text: bprice(m.price) }));
       const s = m.scores[c.id], b = c.b;
       if (!s) return h('td', { class: cls, title: `Not yet scored by ${SRC_NAME[b.src]}` }, h('span', { class: 'num', text: '\u2014' }));
-      const tip = [`${m.name}: ${bfmt(b, s.v)} on ${b.name}${s.old ? ` v${s.ver}` : ''}`, s.set ? `at ${EFFORT[s.set] || s.set} reasoning effort` : '',
+      const tip = [`${m.name}: ${bfmt(b, s.v)} on ${b.name}${s.old ? ` v${s.ver}` : ''}`, s.won ? `won ${s.won[0]} of ${s.won[1]} games` : '', s.set ? `at ${EFFORT[s.set] || s.set} reasoning effort` : '',
         s.kept ? `${SRC_NAME[b.src]}, as of ${dayMonthYear(s.kept)}: the last score it listed for this model` : SRC_NAME[b.src],
         s.old ? `The index is now ${b.version ? `v${b.version}` : 'on a newer version'}, which rescored every model, so this score isn\u2019t ranked against the others` : '',
         s.ci ? `90% interval ${s.ci[0].toFixed(1)}\u2013${s.ci[1].toFixed(1)}` : ''].filter(Boolean).join(' \u00b7 ');
@@ -904,12 +924,14 @@
       cols.map(c => cell(c, m))));
     $('benchTable').replaceChildren(head, h('tbody', null, rows));
     const f = B.fetched || {};
-    const pulled = ['aa', 'epoch', 'la'].map(k => (f[k] ? `${B.sources[k].name} ${dayMonthYear(f[k].slice(0, 10))}` : null)).filter(Boolean).join(' \u00b7 ');
+    const pulled = Object.keys(B.sources).map(k => (f[k] ? `${B.sources[k].name} ${dayMonthYear(f[k].slice(0, 10))}` : null)).filter(Boolean).join(' \u00b7 ');
     $('benchCount').textContent = `${B.models.length} models \u00b7 ${B.benchmarks.length} benchmarks \u00b7 sorted by ${col.title}${bench.dir === 1 ? ' (lowest first)' : ''} \u00b7 tap a heading to sort`;
     $('benchNotes').replaceChildren(
       'Each score is the model\u2019s best across its reasoning-effort settings; hover over it for which one and where it\u2019s from. ',
       outLink(B.sources.aa.url, 'Artificial Analysis'), ' runs its evaluations the same way on every model, and ',
-      outLink(B.sources.epoch.url, 'Epoch AI'), ' runs or compiles the rest (its data is shared under CC BY 4.0); a dash means that source hasn\u2019t scored the model yet. ',
+      outLink(B.sources.epoch.url, 'Epoch AI'), ' runs or compiles the rest (its data is shared under CC BY 4.0)',
+      ...(B.benchmarks.some(b => b.src === 'dune') ? [', except ', outLink(B.sources.dune.url, 'Dune Bench'), ', which the makers of the game it\u2019s played on run and report themselves'] : []),
+      '; a dash means that source hasn\u2019t scored the model yet. ',
       'A date under a score means its source has stopped publishing it (Artificial Analysis takes models off its leaderboard once they\u2019re deprecated), so the board keeps the last score it published. ',
       ...(() => {
         const ii = B.benchmarks.find(b => b.id === 'aa-index');

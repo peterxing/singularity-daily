@@ -633,6 +633,19 @@ a.fp-col:hover .t { color: var(--orange); }
 .sota-card .ago, .sota-card .src { margin: 0; font-size: 14px; color: var(--faint); }
 .sota-card .desc { margin: 0; font-size: 15px; line-height: 1.45; color: var(--dim); }
 .sota-card .src { margin-top: auto; padding-top: 6px; }
+.sota-wide { grid-column: 1 / -1; display: grid; grid-template-columns: subgrid; }
+.sota-rank { grid-column: 1 / -1; margin: 0; padding-bottom: 24px; }
+@media (min-width: 621px) { .sota-rank { grid-column: 2 / -1; padding-top: 20px; border-top: 1px solid var(--line); } } /* from here up there's a second column to put it in */
+.sota-rank figcaption { max-width: 62ch; font-size: 14px; color: var(--faint); text-wrap: pretty; }
+.sota-rank ol { margin: 14px 0 0; padding: 0; list-style: none; }
+.sota-rank li { display: grid; grid-template-columns: 142px minmax(0, 1fr) 50px; gap: 0 14px; align-items: center; min-height: 28px; font-weight: 600; font-size: 15px; line-height: 1.2; color: var(--white); }
+.sota-rank .g { align-self: stretch; position: relative; display: flex; align-items: center; background: linear-gradient(var(--tint-2), var(--tint-2)) center / 100% 6px no-repeat; }
+.sota-rank .g i { height: 6px; background: var(--bone); }
+.sota-rank li:first-child .g i { background: var(--fill); }
+.sota-rank .g::after { content: ''; position: absolute; inset: 0 auto 0 var(--own); width: 1px; background: var(--faint); }
+.sota-rank .v { text-align: right; color: var(--dim); }
+.sota-rank .own { color: var(--dim); }
+.sota-rank .own .g i { background: var(--faint); }
 .btable-wrap { overflow-x: auto; margin-top: 8px; border-top: 3px solid var(--white); }
 .btable { width: 100%; min-width: 1120px; border-collapse: separate; border-spacing: 0; font-size: 14.5px; }
 .btable th, .btable td { padding: 12px 5px; border-bottom: 1px solid var(--line); text-align: right; vertical-align: top; white-space: nowrap; }
@@ -659,6 +672,11 @@ a.fp-col:hover .t { color: var(--orange); }
 .btable .by { margin-left: 4px; font-size: 12.5px; }
 .btable .by a { color: var(--faint); }
 .btable .grp-start { padding-left: 13px; }
+@media (min-width: 1181px) and (max-width: 1365px) { /* every column fits a laptop, from about 1270px */
+  .btable { font-size: 14px; }
+  .btable th, .btable td { padding-inline: 3.5px; }
+  .btable .grp-start { padding-left: 9px; }
+}
 
 /* ================================================================== problems solved */
 .pr-hero { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 4fr) minmax(0, 3fr); border-top: 3px solid var(--white); }
