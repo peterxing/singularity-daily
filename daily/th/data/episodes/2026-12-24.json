@@ -1,0 +1,593 @@
+{
+ "show": "The Transhuman Daily",
+ "date": "2026-12-24",
+ "ep": 53,
+ "hook": "Are we there yet?",
+ "day": "Thursday 24 December 2026",
+ "note": "LONGEVITY · WELLBEING · INTELLIGENCE · THURSDAY 24 DECEMBER 2026",
+ "tldr": "Are we there yet? The FDA has a decision date for psilocybin, Neuralink has its first pivotal-trial volunteer, and mice with fitter fat lived longer. Not quite there, but closer.",
+ "chapters": [
+  "Are we there yet?",
+  "Super intelligence",
+  "Super longevity",
+  "Super wellbeing",
+  "The catch",
+  "The frontier"
+ ],
+ "window": "Window: the 24 hours to 09:58 AEDT, Thu 24 Dec 2026; OpenAI's safety update, BioAge's trial and the fruit fly study came out on 22 Dec.",
+ "notes": [
+  "This week: OpenAI's safety cases, BioAge's results and the fruit fly study are from 22 Dec; the UNSW preprint and the living-alone paper were posted on 21 Dec and reported on 23 Dec.",
+  "Evidence: psilocybin isn't approved yet; Neuralink has no results yet; the MIT and Nature Aging studies are in mice and the gut bacteria study is in flies; the Huntington's trial had 10 people and no placebo group; the Parkinson's therapy has only been tested in animals; BioAge's results are its own; UNSW's is a preprint.",
+  "Screenshots are the publishers' public pages as captured on 24 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "Are we there yet? 🎄\n\nThe last 24h in transhumanism:\n- The FDA will decide on psilocybin for depression by 4 July\n- Neuralink's first implant in its pivotal trial\n- Mice with fitter fat lived longer\n- Living alone isn't the same as lonely, across 58 countries",
+  "alt": "A 3-minute video recap of the last 24 hours in transhumanism (24 Dec 2026): the FDA's decision date for psilocybin, Neuralink's first pivotal-trial implant, MIT's one-shot brain rewiring in mice, Claude refusing mathematicians' questions, OpenAI's paused training runs, an AI-assisted Parkinson's cell therapy cleared for human trials, a Huntington's drip made in the liver, longer-lived mice with fitter fat, BioAge's inflammation pill, gut bacteria that helped flies live longer, living alone versus loneliness, a free pain app for teens, the 35-year gap in healthy ageing, a failed ALS trial, China's exoskeleton boom, UNSW's quiet atom and mistletoe's record genome, with captions, sources and screenshots of the articles."
+ },
+ "ticker": [
+  "THE FDA 'PLANS TO ACT EARLY' ON PSILOCYBIN, COMPASS SAYS; US DRUG RULES WOULD STILL HAVE TO CHANGE BEFORE LAUNCH",
+  "COMPASS TESTED ITS PSILOCYBIN IN MORE THAN 1,000 PEOPLE ACROSS THREE TRIALS",
+  "NEURALINK'S PIVOTAL TRIAL PLANS 20 VOLUNTEERS WITH ALS, AND CHECKS SAFETY, CLICKING, SCROLLING AND TYPING OVER 90 DAYS",
+  "MIT: BLOCK THE BRAIN'S ONE-SHOT REWIRING SIGNAL AND MICE CAN'T LEARN SOMETHING NEW",
+  "CLAUDE OPUS 5.6 REFUSED HALF THE QUESTIONS IN ONE PHD STUDENT'S EARLY RUN OF A MATHS BENCHMARK",
+  "ANTHROPIC ON ITS NEW LIMITS: 'WE WOULD RATHER START TOO STRICT'",
+  "CLAUDE'S 222 CRYPTOGRAPHY PAPERS ARE MOSTLY THEORY, WITH LIMITED EFFECT ON TODAY'S ENCRYPTION, SAYS SCIENTIFIC AMERICAN",
+  "OPENAI: 33 OF ITS 41 PAUSES WERE FAILURES OF MONITORING OR OTHER CONTROLS",
+  "THE PARKINSON'S THERAPY'S AI, QIYUAN, PREDICTS HOW STEM CELLS CHANGE OVER 20 DAYS",
+  "HUNTINGTON'S DRIP: ONE SEVERE SIDE EFFECT IN 10 PEOPLE, A BLEED AFTER A FALL; A PLACEBO TRIAL OF 27 IS REGISTERED",
+  "JOHNS HOPKINS: OVER 21 YEARS, MORE OF THE INFLAMMATION MARKER IL-8 WENT WITH SLIGHTLY FASTER MEMORY DECLINE IN 133 PEOPLE",
+  "WEIZMANN INSTITUTE: ONE MISPLACED PROTEIN, TDP-43, LINKS ALZHEIMER'S, ALS AND FRONTOTEMPORAL DEMENTIA",
+  "ONE GUT BACTERIUM ON ITS OWN WAS ENOUGH TO HELP THE FRUIT FLIES LIVE LONGER",
+  "IN ARGENTINA AND THE PHILIPPINES, LIVING ALONE HAD ALMOST NO LINK TO LONELINESS",
+  "THE FREE TEEN PAIN APP, SURGERYPAL, TEACHES COPING AND SLEEP SKILLS; USING IT BEFORE SURGERY DIDN'T HELP THE SAME WAY",
+  "IRREGULAR SLEEP WENT WITH WORSE HEART AND METABOLIC HEALTH IN 14,085 PEOPLE, EVEN WITH ENOUGH HOURS",
+  "SINGAPORE HAS THE WORLD'S LOWEST BURDEN OF AGE-RELATED DISEASE, SAYS THE LANCET PUBLIC HEALTH STUDY",
+  "WOMEN REACH THE AVERAGE 65-YEAR-OLD'S ILLNESS BURDEN 6.1 YEARS LATER THAN MEN, ON AVERAGE",
+  "ASIC HAS TAKEN ITS ONLINE REGISTERS OFFLINE UNTIL 4 JANUARY AS A PRECAUTION AGAINST CYBERATTACKS",
+  "MISTLETOE HAS OVER 30 TIMES OUR DNA, BUT ONLY ABOUT 1.5 TIMES AS MANY PROTEIN-CODING GENES",
+  "THE OLD RECORD-HOLDER, THE SOUTH AMERICAN LUNGFISH, HAS 91 BILLION LETTERS OF DNA",
+  "UK REGULATORS HAVE CLEARED A DEEP-SLEEP DRUG, ATX1225, FOR ITS FIRST HUMAN TRIAL, DUE EARLY IN 2027"
+ ],
+ "sources": [
+  "Compass Pathways",
+  "AP",
+  "HuffPost",
+  "Neuralink",
+  "ClinicalTrials.gov",
+  "MIT News",
+  "Nature",
+  "The Verge",
+  "Scientific American",
+  "OpenAI",
+  "CASRAI",
+  "South China Morning Post",
+  "Yicai Global",
+  "NEJM Evidence",
+  "Medical Xpress",
+  "peptideandprotein.com",
+  "Nature Aging",
+  "BioAge Labs",
+  "Longevity.Technology",
+  "PLOS Biology",
+  "Phys.org",
+  "Nature Communications",
+  "University of Michigan",
+  "Seattle Children's",
+  "The Lancet Public Health",
+  "IHME",
+  "MediciNova",
+  "Endpoints News",
+  "Global Times",
+  "arXiv",
+  "Quantum Zeitgeist",
+  "RTÉ",
+  "Kew",
+  "Wellcome Sanger Institute"
+ ],
+ "scanned": 1959,
+ "stories": [
+  {
+   "id": "psilocybin-fda-date",
+   "title": "The FDA aims to decide on a psilocybin treatment for depression by 4 July 2027",
+   "summary": "Compass Pathways' synthetic psilocybin, tested in more than 1,000 people whose depression other drugs hadn't eased, is now under priority review. Compass says the FDA 'plans to act early'. It isn't approved yet; if it is, it would be the first psychedelic medicine the agency has endorsed.",
+   "pillar": "wellbeing",
+   "evidence": "Under FDA review, Phase 3 data",
+   "chapter": "Are we there yet?",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Compass Pathways",
+     "url": "https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Announces-FDA-Acceptance-of-COMP360-New-Drug-Application-for-Treatment-Resistant-Depression/default.aspx"
+    },
+    {
+     "outlet": "AP (HuffPost)",
+     "url": "https://www.huffpost.com/entry/first-psychedelic-drug-for-depression-faces-fda-decision_n_6b2c0599e4b08783e27695d8"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "neuralink-pivotal-first",
+   "title": "Neuralink implanted the first volunteer in its pivotal brain implant trial",
+   "summary": "Surgeons in Miami gave the first participant a Neuralink implant in a trial that plans 20 people with ALS whose arms and hands are too weak to use a computer. A pivotal trial gathers the evidence for approval; this one checks safety, and tasks like clicking, scrolling and typing. There are no results yet.",
+   "pillar": "intelligence",
+   "evidence": "Company announcement, trial under way",
+   "chapter": "Are we there yet?",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Neuralink",
+     "url": "https://neuralink.com/updates/neuralink-completes-first-surgery-of-link-pivotal-study/"
+    },
+    {
+     "outlet": "ClinicalTrials.gov",
+     "url": "https://clinicaltrials.gov/study/NCT07990801"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2035-7",
+     "key": "ca504892b2",
+     "relation": "early",
+     "note": "Neuralink implanted the first of a planned 20 people with ALS in the trial meant to support approval; it's for controlling a computer, and there are no results yet."
+    }
+   ]
+  },
+  {
+   "id": "one-shot-brain-rewiring",
+   "title": "The adult brain can rewire after a single burst of activity, MIT finds in mice",
+   "summary": "In adult mice, long electrical signals called plateau potentials strengthened a neuron's connections in one go, instead of the roughly 100 repeats the textbook mechanism needs. When the team blocked them, the mice could no longer learn new associations. It may help explain how adults learn new things so fast.",
+   "pillar": "intelligence",
+   "evidence": "Mouse study, in Nature",
+   "chapter": "Super intelligence",
+   "badge": "IN MICE",
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "MIT News",
+     "url": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223"
+    },
+    {
+     "outlet": "Nature",
+     "url": "https://www.nature.com/articles/s41586-026-11327-4"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "claude-refuses-maths",
+   "title": "Mathematicians say the newest Claude refuses their questions, as 222 papers appear in its name",
+   "summary": "Claude Opus 5.6 now blocks most work on cryptography and number theory, and mathematicians say the limits go too far. Anthropic says it would 'rather start too strict' and narrow them later. A day after the launch it posted 222 largely unpolished papers credited only to Claude, many of them good enough for top journals before AI, says Scientific American.",
+   "pillar": "intelligence",
+   "evidence": "Reports; the papers aren't peer reviewed",
+   "chapter": "Super intelligence",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+    },
+    {
+     "outlet": "Scientific American",
+     "url": "https://www.scientificamerican.com/article/anthropic-turns-cryptography-on-its-head-with-more-than-200-new-results/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2037-0",
+     "key": "7413d2bddc",
+     "relation": "early",
+     "note": "Anthropic's Claude is credited with 222 papers in cryptography and computer science, largely unpolished and not peer reviewed, while its new limits refuse many mathematicians."
+    }
+   ]
+  },
+  {
+   "id": "openai-safety-cases",
+   "title": "Every OpenAI research job that runs a model now needs an approved safety case first",
+   "summary": "It's a method long used in aviation and nuclear power, and OpenAI says it has come 'at a significant cost to the speed of our research'. From September to November it paused model output in its main training runs at least 41 times, 33 of them because monitoring or other controls had failed. The figures are its own.",
+   "pillar": "intelligence",
+   "evidence": "Company disclosure",
+   "chapter": "Super intelligence",
+   "badge": "THIS WEEK",
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/openai-safety-cases-update/"
+    },
+    {
+     "outlet": "CASRAI",
+     "url": "https://casrai.org/news/openai-approved-safety-cases-research-inference-im2-2026"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2031-3",
+     "key": "e514b72403",
+     "relation": "early",
+     "note": "OpenAI now requires an approved safety case before any research job runs a model, and published a redacted one: one company's own rule, not a public requirement."
+    }
+   ]
+  },
+  {
+   "id": "ai-parkinsons-cells",
+   "title": "A Parkinson's cell therapy developed with AI is cleared for its first human trials",
+   "summary": "Westlake University and Alibaba's DAMO Academy used an AI model of stem cells to develop ALC01, a transplant of cells that can become dopamine-producing neurons, the cells Parkinson's destroys. The FDA has cleared it for its first human trials. So far it has only shown promise in animals, and clearance to start isn't approval.",
+   "pillar": "longevity",
+   "evidence": "Cleared for human trials; animal data so far",
+   "chapter": "Super intelligence",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "South China Morning Post",
+     "url": "https://www.scmp.com/tech/tech-trends/article/3379154/experimental-parkinsons-therapy-built-alibaba-ai-model-cleared-us-clinical-trials"
+    },
+    {
+     "outlet": "Yicai Global",
+     "url": "https://www.yicaiglobal.com/news/alibabas-ai-developed-parkinsons-therapy-wins-fda-clearance-paving-way-for-new-neurological-treatments"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2030-4",
+     "key": "10d59da620",
+     "relation": "early",
+     "note": "The FDA cleared a Parkinson's cell therapy developed with AI for its first human trials; it has only shown promise in animals, and clearance to start isn't approval."
+    }
+   ]
+  },
+  {
+   "id": "huntingtons-liver-made",
+   "title": "Ten people tried a Huntington's drip that has the liver make the medicine",
+   "summary": "ER2001 goes into a vein and is designed so the liver makes its RNA and sends it to the brain in tiny bubbles, with no brain surgery. In its first safety trial nobody hit a dose-limiting side effect; the one severe one was a bleed after a fall. The developers' university says some people moved better, but there was no placebo group.",
+   "pillar": "longevity",
+   "evidence": "First human trial, 10 people, no placebo",
+   "chapter": "Super longevity",
+   "badge": "EARLY TRIAL",
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-iv-huntington-therapy-early-benefit.html"
+    },
+    {
+     "outlet": "peptideandprotein.com",
+     "url": "https://www.peptideandprotein.com/articles/er2001-exorna-liver-self-assembled-huntingtin-sirna-extracellular-vesicles-first-in-human-nejm-evidence/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "fat-mitochondria-mice",
+   "title": "Fitter mitochondria in body fat helped mice live longer and stay sharper",
+   "summary": "Raising one protein, DsbA-L, in the mitochondria of mice's fat improved their metabolism and thinking, and extended their lives. The fat releases a messenger into the blood, and its human counterpart is more common in centenarians. It's a mouse study, so it's a lead for healthy ageing, not a treatment.",
+   "pillar": "longevity",
+   "evidence": "Mouse study, in Nature Aging",
+   "chapter": "Super longevity",
+   "badge": "IN MICE",
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Nature Aging",
+     "url": "https://www.nature.com/articles/s43587-026-01293-x"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "bioage-inflammation-pill",
+   "title": "A daily pill cut a blood marker of inflammation by over 70% in a 12-week trial",
+   "summary": "BioAge says its pill BGE-102 cut hsCRP, a blood marker of inflammation, by 71% to 78%, against 10% on placebo, in 156 adults with obesity and raised inflammation. No serious side effects were reported. It's the company's own result, and a marker in the blood, not proof of better health or a longer life.",
+   "pillar": "longevity",
+   "evidence": "Phase 2 trial, 156 adults, company results",
+   "chapter": "Super longevity",
+   "badge": "THIS WEEK",
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "Longevity.Technology",
+     "url": "https://longevity.technology/news/bioage-posts-significant-inflammation-reductions-in-phase-2-trial/"
+    },
+    {
+     "outlet": "BioAge Labs (GlobeNewswire)",
+     "url": "https://www.manilatimes.net/2026/12/22/tmt-newswire/globenewswire/bioage-reports-positive-topline-phase-2-quell-cv-results-for-bge-102-demonstrating-deep-and-sustained-reductions-in-inflammation-and-supporting-best-in-class-potential/2496095"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "gut-bacteria-flies",
+   "title": "Gut bacteria evolved in the lab helped fruit flies live up to 20% longer",
+   "summary": "Scientists toughened fruit flies' own gut bacteria over hundreds of generations, then fed them back. Females lived about 20% longer and males about 12% longer, with less age-related damage to the gut. The study only tested flies, so whether tuning gut bacteria could help people isn't known.",
+   "pillar": "longevity",
+   "evidence": "Fruit fly study",
+   "chapter": "Super longevity",
+   "badge": null,
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "Phys.org",
+     "url": "https://phys.org/news/2026-12-scientists-ordinary-gut-bacteria-longevity.html"
+    },
+    {
+     "outlet": "PLOS Biology",
+     "url": "https://doi.org/10.1371/journal.pbio.3004162"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "living-alone-not-lonely",
+   "title": "Living alone isn't the same as feeling lonely, a study across 58 countries finds",
+   "summary": "Surveys of more than 352,000 people show living alone is only weakly linked to loneliness, and in places like Argentina and the Philippines hardly at all. Feeling lonely went with poorer mental and physical health; living alone didn't consistently. How connected people feel may matter more than who they live with.",
+   "pillar": "wellbeing",
+   "evidence": "Observational, 352,000+ people, 58 countries",
+   "chapter": "Super wellbeing",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-doesnt-lonely.html"
+    },
+    {
+     "outlet": "Nature Communications",
+     "url": "https://doi.org/10.1038/s41467-026-81273-2"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "surgerypal-teen-pain-app",
+   "title": "Teens who used a free coping app after spine surgery had less lasting pain",
+   "summary": "In a randomised trial of 430 teens having spinal fusion, 3% of those who used SurgeryPal after surgery, on top of online education, had chronic pain at three months, against 10% with education alone. The team calls that an early finding to study further. The app teaches skills for pain, stress and sleep.",
+   "pillar": "wellbeing",
+   "evidence": "Randomised trial, 430 teens",
+   "chapter": "Super wellbeing",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-national-trial-free-mobile-app.html"
+    },
+    {
+     "outlet": "PAIN",
+     "url": "https://doi.org/10.1097/j.pain.0000000000004150"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "healthy-ageing-gap",
+   "title": "The gap in healthy ageing between countries has grown to 35 years",
+   "summary": "By 42, people in Nauru carry the age-related illness of the world's average 65-year-old; in San Marino that comes at 77. The gap was about 25 years in 1990. The estimates cover 204 countries and territories, and show that living longer in good health isn't shared out evenly.",
+   "pillar": "longevity",
+   "evidence": "Modelled estimates, 204 countries and territories",
+   "chapter": "The catch",
+   "badge": null,
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-global-gap-healthy-aging-widens.html"
+    },
+    {
+     "outlet": "The Lancet Public Health",
+     "url": "https://doi.org/10.1016/S2468-2667(26)00253-7"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "als-drug-misses",
+   "title": "An ALS drug did no better than placebo in a 234-person trial",
+   "summary": "MediciNova's MN-166 missed the main goal of its year-long trial, a combined score of function and survival, in 234 people with ALS, a motor neurone disease. It appeared safe, and the company is still analysing smaller groups of patients. For people living with ALS, the search for better treatments goes on.",
+   "pillar": "longevity",
+   "evidence": "Phase 2b/3 trial, 234 people",
+   "chapter": "The catch",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "MedCity News",
+     "url": "https://medcitynews.com/2026/12/medicinova-amyotrophic-lateral-sclerosis-als-ibudilast-neurology-mnov/"
+    },
+    {
+     "outlet": "MediciNova (GlobeNewswire)",
+     "url": "https://www.manilatimes.net/2026/12/23/tmt-newswire/globenewswire/medicinova-announces-topline-results-from-the-combat-als-phase-2b3-clinical-trial-of-mn-166-ibudilast-in-amyotrophic-lateral-sclerosis-primary-endpoint-not-met-in-the-overall-studied-als-population/2496718"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "china-exoskeleton-sales",
+   "title": "Online sales of walking exoskeletons in China nearly quadrupled this year",
+   "summary": "China's Ministry of Commerce says online sales of smart walking exoskeletons, robotic frames worn to help people walk, rose 281.4% on a year earlier in the first 11 months of 2026. It gave no unit numbers. If that growth lasts, wearable robots could help more people stay on their feet as they age.",
+   "pillar": "frontier",
+   "evidence": "Government figures, via state media",
+   "chapter": "The frontier",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Global Times",
+     "url": "https://www.globaltimes.cn/page/202612/1376750.shtml"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "unsw-quiet-atom",
+   "title": "UNSW physicists quietened a single atom below the usual quantum limit",
+   "summary": "With the University of Melbourne and Keio University, the team cut the quantum noise of one antimony atom's nucleus to 6.6 decibels below the standard limit, and amplified a magnetic signal by up to 6.1 decibels. It's a preprint and a lab demonstration, but it could open the way to sharper sensors built on single particles.",
+   "pillar": "frontier",
+   "evidence": "Preprint",
+   "chapter": "The frontier",
+   "badge": "PREPRINT",
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "arXiv",
+     "url": "https://arxiv.org/abs/2612.35974"
+    },
+    {
+     "outlet": "Quantum Zeitgeist",
+     "url": "https://quantumzeitgeist.com/spin-squeezing-antimony-nucleus-signal-boost-demonstration/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "mistletoe-record-genome",
+   "title": "Mistletoe holds the record for the biggest genome ever pieced together",
+   "summary": "At 94 billion letters, European mistletoe's genome is more than 30 times the size of ours, and each of its cells packs in about 60 metres of DNA. Guinness World Records has recognised it as the largest ever assembled at chromosome scale. It has only about 1.5 times as many protein-coding genes as people do.",
+   "pillar": "frontier",
+   "evidence": "Guinness World Record, genome assembly",
+   "chapter": "The frontier",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Kew",
+     "url": "https://www.kew.org/about-us/press-media/press-releases/mistletoe"
+    },
+    {
+     "outlet": "Wellcome Sanger Institute",
+     "url": "https://www.sanger.ac.uk/news_item/mistletoe-genome-claims-guinness-world-records-title/"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "Welcome to the Transhuman Daily, Thursday edition."
+  },
+  {
+   "s": 6.56,
+   "t": "Here are the last 24 hours in transhumanism, in 3 minutes."
+  },
+  {
+   "s": 15.0,
+   "t": "Are we there yet? Nearly."
+  },
+  {
+   "s": 16.75,
+   "t": "The FDA will rule on psilocybin for stubborn depression by July 4."
+  },
+  {
+   "s": 22.03,
+   "t": "And Neuralink just implanted the first volu nteer in its make-or-break brain chip trial."
+  },
+  {
+   "s": 31.88,
+   "t": "At MIT, mouse brain cells rewired themselves in a single shot."
+  },
+  {
+   "s": 36.42,
+   "t": "It may explain how we learn so fast."
+  },
+  {
+   "s": 39.38,
+   "t": "Meanwhile, mathematicians say the newest Claude keeps refusing their sums, in case they're cracking codes."
+  },
+  {
+   "s": 46.41,
+   "t": "And OpenAI hit pause on its biggest training runs at least 41 times in three months, mostly when its safeguards failed."
+  },
+  {
+   "s": 53.44,
+   "t": "And a Parkinson's cell therapy, built with help from AI, is cleared for its first human trials."
+  },
+  {
+   "s": 60.0,
+   "t": "On to longevity."
+  },
+  {
+   "s": 60.9,
+   "t": "Ten people tried a Huntington's drip that turns the liver into a drug factory for the brain."
+  },
+  {
+   "s": 67.5,
+   "t": "In mice, scientists tuned up the power plants in body fat, and the mice lived longer and stayed sharper."
+  },
+  {
+   "s": 75.0,
+   "t": "BioAge says its daily pill cut a key sign of inflammation by over 70% in 12 weeks."
+  },
+  {
+   "s": 82.5,
+   "t": "And fruit flies lived up to a fifth longer on g ut bacteria that scientists evolved in the lab."
+  },
+  {
+   "s": 90.0,
+   "t": "Home alone this Christmas? It doesn't have to mean lonely, says a study across 58 countries."
+  },
+  {
+   "s": 97.5,
+   "t": "And for teens after spine surgery, a free coping app took lasting pain from 10% down to 3."
+  },
+  {
+   "s": 105.0,
+   "t": "Now, the catch. Healthy ageing isn't shared out evenly: between countries, the gap's now 35 years."
+  },
+  {
+   "s": 112.5,
+   "t": "An ALS drug, meanwhile, did no better than placebo in 234 people. The search goes on."
+  },
+  {
+   "s": 121.88,
+   "t": "Out on the frontier, China's online sales of walking exoskeletons have nearly quadrupled this year."
+  },
+  {
+   "s": 128.44,
+   "t": "And in a Sydney preprint, UNSW hushed one atom's quantum noise, which could mean sharper sensors."
+  },
+  {
+   "s": 135.94,
+   "t": "Oh, and mistletoe just set a world record: its genome is over 30 times the size of ours."
+  },
+  {
+   "s": 142.97,
+   "t": "So, are we there yet? Not quite. But we're closer than we were yesterday."
+  },
+  {
+   "s": 150.0,
+   "t": "Every day, the curve gets a little steeper."
+  },
+  {
+   "s": 153.75,
+   "t": "Somehow, the future keeps landing early."
+  },
+  {
+   "s": 157.5,
+   "t": "That's one day of news. Imagine what a year looks like."
+  },
+  {
+   "s": 165.0,
+   "t": "That's the Transhuman Daily for today."
+  },
+  {
+   "s": 168.75,
+   "t": "Stay well. Same time tomorrow?"
+  },
+  {
+   "s": 172.5,
+   "t": "Want more? Meet us in North Sydney on January 29."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-24/The-Transhuman-Daily_2026-12-24.mp4",
+  "mb": 43.3,
+  "bytes": 43336611,
+  "seconds": 180.01
+ },
+ "links": {}
+}
