@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ruliad Lab · every possible rule at once · The Singularity Daily</title>
+<meta name="description" content="Grow a string one step at a time, watch its histories split and merge, look over 256 sets of rules and see what a limited observer can tell apart: a hands-on introduction to the ruliad, Stephen Wolfram's idea of every possible rule running at once.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'self'; frame-src https://ruliad-lab.peterxing.chatgpt.site; base-uri 'self'; form-action 'none'; object-src 'none'">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="canonical" href="https://peterxing.com/ruliad-lab">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Singularity Daily">
+<meta property="og:title" content="Ruliad Lab: every possible rule at once">
+<meta property="og:description" content="A hands-on introduction to Stephen Wolfram's ruliad: an idea about physics, not an established theory. Grow a string, watch its histories split and merge, and see what a limited observer misses, in your browser.">
+<meta property="og:url" content="https://peterxing.com/ruliad-lab">
+<meta property="og:image" content="https://peterxing.github.io/singularity-daily/daily/labs/ruliad-lab-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ruliad Lab: a glowing wheel of strings that branch and merge, beside the words Every possible rule at once.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="daily/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://ruliad-lab.peterxing.chatgpt.site">
+<link rel="stylesheet" href="daily/base.css?v=20261224d">
+<link rel="stylesheet" href="daily/page.css?v=20261224d">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Ruliad Lab","url":"https://peterxing.com/ruliad-lab","description":"An interactive introduction to Stephen Wolfram's idea of the ruliad, shown on The Singularity Daily beside the great problems of maths and physics and how many are solved.","image":"https://peterxing.github.io/singularity-daily/daily/labs/ruliad-lab-og.jpg","isPartOf":{"@type":"WebSite","name":"The Singularity Daily","url":"https://peterxing.com/"},"about":{"@type":"Article","name":"The Concept of the Ruliad","author":{"@type":"Person","name":"Stephen Wolfram"},"url":"https://writings.stephenwolfram.com/2021/11/the-concept-of-the-ruliad/","datePublished":"2021-11-10"},"inLanguage":"en"}</script>
+<script src="daily/look.js?v=20261224d"></script>
+<script src="daily/page.js?v=20261224d" defer></script>
+</head>
+<body data-lab="ruliad-lab">
+<a class="skip" href="#real">Skip past the lab</a>
+<header class="top">
+  <div class="top-in wrap">
+    <a class="brand" href="./" aria-label="The Singularity Daily, front page"><span class="brand-the">The</span> Singularity Daily<span class="brand-dot" aria-hidden="true"></span></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h13v13.5a1.5 1.5 0 0 0 3 0V9h-3M7 9h7M7 12.5h7M7 16h4M4 5v13.5A1.5 1.5 0 0 0 5.5 20h13"/></svg><span>Today</span></a>
+      <a href="./#/forecasts"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18M3 20V4"/><circle cx="8" cy="14" r="1.6"/><circle cx="12.5" cy="9" r="1.6"/><circle cx="18.5" cy="6.5" r="1.6"/><circle cx="16" cy="15" r="1.6"/></svg><span>Forecasts</span></a>
+      <a href="./#/solved" aria-current="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="1.6"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(120 12 12)"/></svg><span>Frontier</span></a>
+      <a href="./#/guide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 4.8 7 4.3 3.5 4.5v13.6c3.5-.2 6.5.3 8.5 1.9 2-1.6 5-2.1 8.5-1.9V4.5C17 4.3 14 4.8 12 6.5Zm0 0V20"/></svg><span>The Guide</span></a>
+      <a href="./#/episodes"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3Z"/></svg><span>Shows</span></a>
+      <a class="nav-play" href="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 8h9a4.5 4.5 0 0 1 4.4 5.4l-.7 3.3a2.4 2.4 0 0 1-4.3.9L14.5 16h-5l-1.4 1.6a2.4 2.4 0 0 1-4.3-.9l-.7-3.3A4.5 4.5 0 0 1 7.5 8ZM8 10.5v3M6.5 12h3M15.5 11h.01M17.5 13h.01"/></svg><span>Play</span></a>
+    </nav>
+    <div class="top-side">
+      <a href="#share">Share the lab</a>
+      <button type="button" class="edition" id="editionBtn" aria-pressed="false" aria-label="Day edition: a light page for reading" title="Day edition"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="half" d="M12 4a8 8 0 0 1 0 16Z"/></svg></button>
+    </div>
+  </div>
+</header>
+<main>
+<section class="stage" aria-label="Ruliad Lab" style="background-image:url(daily/labs/ruliad-lab.webp)">
+<iframe id="labFrame" src="https://ruliad-lab.peterxing.chatgpt.site/" title="Ruliad Lab: every possible rule at once" allow="fullscreen; clipboard-write"></iframe>
+</section>
+<a class="strip" href="#real"><span class="long">A hands-on introduction to a big idea about physics, not an established theory. <span class="way-down"><b>What it shows, and what it doesn't</b> &darr;</span></span><span class="short">An idea, not an established theory. <span class="way-down"><b>What it shows</b> &darr;</span></span></a>
+<div class="pg wrap">
+<section id="real">
+<h1>Ruliad Lab</h1>
+<div class="two">
+<p class="kicker">Every possible rule at once</p>
+<div>
+<p class="lede" id="labLede">What if the universe runs every possible rule at once? Stephen Wolfram calls the result, every computation followed in every possible way, the ruliad, and argues that the laws of physics are what observers like us are bound to see in our small part of it. This lab shrinks the idea to two letters and eight rules. Grow a string one step at a time, watch its histories split and merge again, look over all 256 sets of rules, and see how much an observer who notices only one thing can miss.</p>
+<div class="aside">
+<p class="caveat" id="labCaveat">Wolfram set the idea out in an essay on his own website, which hasn't been peer reviewed, and it isn't an established theory of physics. The lab follows one starting string through at most seven steps. It shows how computations can branch, merge and look to a limited observer; it can't simulate the whole ruliad, or show that the universe works this way.</p>
+<blockquote class="words"><p class="k">In its own words</p><p class="said" id="labWords">A hands-on introduction to Stephen Wolfram's Ruliad. Follow strings as they branch and merge, compare 256 rule sets and see what a limited observer can distinguish.</p></blockquote>
+<p id="labPaper">The essay: <a href="https://writings.stephenwolfram.com/2021/11/the-concept-of-the-ruliad/" target="_blank" rel="noopener">The Concept of the Ruliad &#8599;</a>, Stephen Wolfram, writings.stephenwolfram.com, 10 November 2021.</p>
+</div>
+</div>
+</div>
+<div class="ways">
+<a class="way" href="./#/solved"><span class="k">Problems solved</span><span class="t" id="solvedT">The great problems</span><span class="s" id="solvedS">Every problem on the famous lists of maths and physics, and how many are solved so far.</span></a>
+<a class="way" href="./#/solved/millennium"><span class="k">The Millennium Prize</span><span class="t" id="milT">Seven problems</span><span class="s" id="milS">The hardest open problems in mathematics, and the AI-made proofs now being checked.</span></a>
+<a class="way" href="./#/solved/ai"><span class="k">AI's discoveries</span><span class="t" id="aiT">Month by month</span><span class="s" id="aiS">The mathematics AI has started to discover, as Wikipedia lists it.</span></a>
+<a class="way" href="./#/today"><span class="k">Every morning, 3 minutes</span><span class="t">Today's episode</span><span class="s">The last 24 hours in superintelligence, mapped to the Guide's forecasts.</span></a>
+</div>
+</section>
+<section>
+<h2>The other labs</h2>
+<div class="pics">
+<a class="pic" href="chiral-lattice"><img src="daily/labs/chiral-lattice.webp" width="1280" height="800" alt="" loading="lazy"><b>Chiral Lattice Lab</b><span>The Standard Model on a grid</span></a>
+<a class="pic" href="de-sitter-lab"><img src="daily/labs/de-sitter-lab.webp" width="1280" height="800" alt="" loading="lazy"><b>de Sitter Lab</b><span>An accelerating universe in M‑theory</span></a>
+<a class="pic" href="light-geometry"><img src="daily/light/poster.webp" width="1280" height="800" alt="" loading="lazy"><b>Light Geometry</b><span>A periodic table of Hopf fields</span></a>
+</div>
+</section>
+<section id="share">
+<h2>Share the lab</h2>
+<div class="two">
+<p class="kicker">Know someone who'd love to explore it?</p>
+<div>
+<p style="margin-bottom:18px">Send them to <b>peterxing.com/ruliad-lab</b>.</p>
+<div class="cta">
+<button class="btn solid" type="button" id="shareBtn" data-title="Ruliad Lab" data-text="Every possible rule at once: a hands-on introduction to Stephen Wolfram's ruliad." hidden>Copy link</button>
+<a class="btn" href="https://x.com/intent/post?text=Every%20possible%20rule%20at%20once%3A%20a%20hands-on%20introduction%20to%20Stephen%20Wolfram%27s%20ruliad%2C%20via%20%40peterxing&amp;url=https%3A%2F%2Fpeterxing.com%2Fruliad-lab" target="_blank" rel="noopener">Post on X &#8599;</a>
+<a class="btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fpeterxing.com%2Fruliad-lab" target="_blank" rel="noopener">LinkedIn &#8599;</a>
+<a class="btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpeterxing.com%2Fruliad-lab" target="_blank" rel="noopener">Facebook &#8599;</a>
+</div>
+<span class="status" id="shareMsg" role="status"></span>
+</div>
+</div>
+</section>
+<div class="fine">
+<p>The lab runs from ruliad-lab.peterxing.chatgpt.site; if it doesn't load here, <a href="https://ruliad-lab.peterxing.chatgpt.site/" target="_blank" rel="noopener">open it in its own tab &#8599;</a>. It's an independent illustration of Wolfram's idea, here as an example of where physics might be heading, not as a solved problem, and showing it isn't an endorsement of the idea's claims.</p>
+</div>
+</div>
+</main>
+<footer class="foot"><div class="wrap"><a class="brand" href="./"><span class="brand-the">The</span> Singularity Daily<span class="brand-dot" aria-hidden="true"></span></a><p><a href="./#/solved">Problems solved</a> · <a href="./#/guide">The Guide</a> · <a href="play">Play the game</a> · <a href="support">Support the show</a> · <a href="speaking">Book Peter to speak</a></p></div></footer>
+</body>
+</html>

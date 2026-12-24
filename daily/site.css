@@ -262,11 +262,11 @@ a.fp-col:hover .t { color: var(--orange); }
 .fp-bars .g i { display: block; height: 100%; background: var(--bone); }
 .fp-bars li:first-child .g i, .fp-bars a:hover .g i { background: var(--fill); }
 #fpSolvedBar { width: 100%; margin-top: 18px; }
-.fp-labs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; width: 100%; margin-top: 20px; }
+.fp-labs { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 14px; width: 100%; margin-top: 20px; } /* side by side, however many there are */
 .fp-lab { color: var(--white); text-decoration: none; font-size: 15px; line-height: 1.25; }
 .fp-lab img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; margin-bottom: 9px; border-radius: 4px; box-shadow: 0 0 0 1px var(--line); transition: box-shadow 0.12s; }
 .fp-lab:hover img { box-shadow: 0 0 0 2px var(--fill); }
-.fp-lab small { display: block; margin-top: 2px; font-size: 13.5px; color: var(--dim); }
+.fp-lab small { display: block; margin-top: 2px; font-size: 13.5px; text-wrap: balance; color: var(--dim); }
 .fp-game { position: relative; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; min-height: clamp(400px, 45vw, 620px); margin-top: clamp(48px, 6vw, 88px); padding: clamp(20px, 3vw, 44px); border-radius: var(--radius); overflow: hidden; background: linear-gradient(90deg, rgba(7, 7, 8, 0.95) 0, rgba(7, 7, 8, 0.87) 28%, rgba(7, 7, 8, 0.42) 41%, rgba(7, 7, 8, 0) 51%), url(play/clash-key.webp) 100% 50% / cover no-repeat, var(--screen); color: #f6f3ec; text-decoration: none; }
 .fp-game .k { margin-bottom: 12px; color: #ff8a5c; }
 .fp-game .t { font: 400 clamp(38px, 6.5vw, 96px)/0.93 var(--display); text-transform: uppercase; max-width: 7ch; text-wrap: initial; }
@@ -701,8 +701,8 @@ a.pr-tile:hover p { color: var(--white); }
 .labs-tabs button { display: grid; gap: 4px; padding: 16px 0 17px 16px; border: 0; border-top: 1px solid var(--line); border-left: 3px solid transparent; background: none; font: inherit; text-align: left; color: var(--dim); cursor: pointer; }
 .labs-tabs button:last-child { border-bottom: 1px solid var(--line); }
 .labs-tabs .nm { font: 400 25px/1 var(--display); text-transform: uppercase; }
-.labs-tabs .kk { font: 400 17px/1.3 var(--serif); }
-.labs-tabs .tg { font-size: 13px; color: var(--faint); }
+.labs-tabs .kk { font: 400 17px/1.3 var(--serif); text-wrap: balance; }
+.labs-tabs .tg { font-size: 13px; text-wrap: balance; color: var(--faint); }
 .labs-tabs button:hover { color: var(--white); }
 .labs-tabs button[aria-selected="true"] { border-left-color: var(--fill); color: var(--white); }
 .pr-frame { position: relative; aspect-ratio: 16 / 10; max-height: 82vh; width: 100%; background: #080914; border-radius: var(--radius); overflow: hidden; box-shadow: 0 0 0 1px var(--line-2); }
@@ -890,7 +890,7 @@ html.reading { overflow: hidden; }
   .ysum { padding-left: 0; }
   .yr > summary { grid-template-columns: 160px minmax(0, 1fr) auto; }
   .labs-grid { grid-template-columns: minmax(0, 1fr); gap: 20px; }
-  .labs-tabs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .labs-tabs { grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); }
   .labs-tabs button { border-left: 0; border-top: 3px solid var(--line); padding: 13px 14px 12px 0; align-content: start; }
   .labs-tabs button:last-child { border-bottom: 0; }
   .labs-tabs button[aria-selected="true"] { border-top-color: var(--fill); }
@@ -958,7 +958,7 @@ html.reading { overflow: hidden; }
   .fp-game { justify-content: flex-end; margin-inline: calc(var(--gut) * -1); border-radius: 0; min-height: 0; padding-top: 80vw; background: linear-gradient(180deg, rgba(7, 7, 8, 0) 58vw, #070708 84vw), url(play/clash-key.webp) 76% 0 / auto 86vw no-repeat, #070708; }
   .fp-game .t { font-size: 15.5vw; max-width: none; }
   .fp-game .s { max-width: none; }
-  .fp-labs { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .fp-labs { grid-auto-flow: row; gap: 0; }
   .fp-lab { display: grid; grid-template-columns: 116px minmax(0, 1fr); gap: 0 14px; align-content: center; padding: 10px 0; border-top: 1px solid var(--line); }
   .fp-lab img { grid-row: 1 / span 2; margin: 0; }
   .fp-lab b { align-self: end; }

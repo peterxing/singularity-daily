@@ -1,9 +1,9 @@
-/* The standalone pages' small jobs, after look.js. On a lab's page (body[data-lab]: "light", "chiral-lattice" or "de-sitter-lab") it
-   fills in the lab's words, its paper and the "Solved" section's numbers from daily/data/problems.json, which the daily site sync
-   refreshes (engine\build\problems.py in the production project); the words in the page are the fallback. Light Geometry also opens
-   at one of its sections with ?view=<section>, the others at #<view>. Singularity: Navigate the Future's page quotes the game's own
-   words from daily/data/game.json, which the show's daily game check (engine\build\game.py) refreshes from the live game. The share
-   button opens the browser's share sheet, or copies the page's address. */
+/* The standalone pages' small jobs, after look.js. On a lab's page (body[data-lab]: "light", "chiral-lattice", "de-sitter-lab" or
+   "ruliad-lab") it fills in the lab's words, its paper (or essay) and the "Solved" section's numbers from daily/data/problems.json,
+   which the daily site sync refreshes (engine\build\problems.py in the production project); the words in the page are the fallback.
+   Light Geometry also opens at one of its sections with ?view=<section>, the others at #<view>. Singularity: Navigate the Future's
+   page quotes the game's own words from daily/data/game.json, which the show's daily game check (engine\build\game.py) refreshes
+   from the live game. The share button opens the browser's share sheet, or copies the page's address. */
 (function () {
   var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   var $ = function (id) { return document.getElementById(id); };
@@ -37,7 +37,7 @@
         }
         var p = L.paper, box = $('labPaper');
         if (p && p.url && p.title && box) {
-          box.replaceChildren('The paper: ', link(p.url, p.title + ' \u2197'),
+          box.replaceChildren('The ' + (p.kind || 'paper') + ': ', link(p.url, p.title + ' \u2197'),
             ', ' + (p.by || (p.creators || []).join(', ') || 'Anonymous') + ', ' + (p.where || 'Zenodo') + ', ' + day(p.date) + (p.license === 'cc-by-4.0' ? ' (CC BY 4.0)' : '') + '.');
           if (p.latest && p.latest.url) box.append(' A newer version is out: ', link(p.latest.url, 'read it \u2197'), '.');
           else if (p.version > 1) box.append(' Revised ' + day(p.revised) + ' (version ' + p.version + ').');

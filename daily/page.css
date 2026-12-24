@@ -1,4 +1,4 @@
-/* The standalone pages (play, navigate, light-geometry, chiral-lattice, de-sitter-lab, speaking, support), on top of base.css. */
+/* The standalone pages (play, navigate, light-geometry, chiral-lattice, de-sitter-lab, ruliad-lab, speaking, support), on top of base.css. */
 
 /* ================================================================== an app that fills the first screen, and the way down from it */
 .stage { position: relative; height: calc(100vh - 60px - 48px); height: calc(100svh - 60px - 48px); min-height: 440px; background: var(--screen) center / cover no-repeat; }

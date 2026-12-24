@@ -985,8 +985,9 @@
         h('p', { text: `mathematical discoveries made with AI since July 2026, ${A.added ? `on Wikipedia\u2019s list and the famous lists below` : 'as Wikipedia lists them'}${cur ? `, ${cur.count} of them so far in ${LONG_MONTHS[Number(cur.month.slice(5, 7)) - 1]}` : ''}.` })) : null];
   }
   // The labs: interactive models of new physics papers, a glimpse of where physics is heading (Light Geometry since 13 Dec 2026; the
-  // Chiral Lattice Lab and the de Sitter Lab since 22 Dec 2026). Each runs from its own address and loads in place only when a reader
-  // asks for it; each has a full-screen page here too. #/solved/<id> opens one ('light' is Light Geometry).
+  // Chiral Lattice Lab and the de Sitter Lab since 22 Dec 2026), and of a big idea about physics (the Ruliad Lab since 24 Dec 2026).
+  // Each runs from its own address and loads in place only when a reader asks for it; each has a full-screen page here too.
+  // #/solved/<id> opens one ('light' is Light Geometry).
   function labList() {
     const P = state.pr;
     if (!P) return [];
@@ -1013,15 +1014,22 @@
       tabs[n].focus();
       show(labs[n].id, true);
     } }, tabs);
+    // on a phone the tabs slide sideways: the open one comes to the front, once the row is on the screen (a link opens it before that)
+    const slide = () => {
+      const t = tabs.find(x => x.getAttribute('aria-selected') === 'true');
+      if (t && bar.scrollWidth > bar.clientWidth) bar.scrollLeft += t.getBoundingClientRect().left - bar.getBoundingClientRect().left - parseFloat(getComputedStyle(bar).paddingLeft);
+    };
+    if (typeof ResizeObserver === 'function') new ResizeObserver(slide).observe(bar);
     function show(id, byClick) {
       const L = labs.find(x => x.id === id);
       if (!L) return;
       labs.forEach((x, i) => { const on = x === L; tabs[i].setAttribute('aria-selected', String(on)); tabs[i].tabIndex = on ? 0 : -1; });
+      slide();
       panel.setAttribute('aria-labelledby', `lab-${L.id}`);
       const frame = h('div', { class: 'pr-frame' });
       const load = src => {
         if (!L.frameable) { window.open(src, '_blank', 'noopener'); return; }
-        frame.replaceChildren(h('iframe', { src, title: `${L.name}: ${L.kicker}`, allow: 'fullscreen' }));
+        frame.replaceChildren(h('iframe', { src, title: `${L.name}: ${L.kicker}`, allow: 'fullscreen; clipboard-write' }));
         frame.scrollIntoView({ block: 'nearest', behavior: calm() ? 'auto' : 'smooth' });
       };
       frame.append(h('button', { type: 'button', class: 'pr-poster', 'aria-label': `Explore the ${L.name} here`.replace('the Light', 'Light'), onclick: () => load(L.url) },
@@ -1035,7 +1043,7 @@
         h('div', { class: 'lab-b' },
           L.views.length > 1 ? h('div', { class: 'pr-views', role: 'group', 'aria-label': `Open ${L.name} at` }, L.views.map(v => h('button', { type: 'button', onclick: () => load(v.src), text: v.label }))) : null,
           L.quote ? h('blockquote', { class: 'pr-words' }, h('span', { class: 'k', text: 'In its own words' }), h('span', { text: L.quote })) : null,
-          p ? h('p', { class: 'lab-paper' }, 'The paper: ', outLink(p.url, `${p.title} \u2197`), `, ${p.by}, ${p.where}, ${dayMonthYear(p.date)}.`) : null,
+          p ? h('p', { class: 'lab-paper' }, `The ${p.kind || 'paper'}: `, outLink(p.url, `${p.title} \u2197`), `, ${p.by}, ${p.where}, ${dayMonthYear(p.date)}.`) : null,
           h('div', { class: 'cta' }, h('a', { class: 'btn btn-primary', href: L.page, text: 'Explore it full screen \u25b6' })))));
       if (byClick && location.hash !== `#/solved/${id}`) history.replaceState(null, '', `#/solved/${id}`);
     }
@@ -1043,7 +1051,7 @@
     state.labShow = show;
     show(labs[0].id);
     return [h('div', { class: 'labs-head' }, h('h3', { class: 'sub-h', text: 'Labs: where physics is heading' }),
-      h('p', { class: 'section-sub', text: 'In 2026 AI began cracking famous problems in mathematics, and physics is next in line. Each lab is a new physics paper you can take apart by hand. None of them is a solved problem yet: each says what its paper hasn\u2019t shown.' })),
+      h('p', { class: 'section-sub', text: 'In 2026 AI began cracking famous problems in mathematics, and physics is next in line. Each lab is a new physics paper, or a big idea about physics, that you can take apart by hand. None of them is a solved problem yet: each says what hasn\u2019t been shown.' })),
       h('div', { class: 'labs-grid' }, bar, panel)];
   }
   function prProblem(l, p) {
@@ -1202,7 +1210,7 @@
       `A problem on two lists counts on each (the Riemann hypothesis is on three), and ${prNum((P.lists.find(l => l.erdos) || {}).count || 0)} of the ${prNum(t.problems)} are Erdős problems. `,
       'Statuses are checked every day against Wikipedia, whose text is shared under CC BY-SA 4.0; the Erdős counts come from its database on GitHub (Apache-2.0). ',
       'Each science\u2019s open problems are the top-level entries on Wikipedia\u2019s list of unsolved problems in that field, some of which group several questions, so the counts are a guide, not a census. ',
-      'The labs are interactive models of new physics papers that haven\u2019t been peer reviewed (Light Geometry\u2019s is anonymous, and its physics unverified): they\u2019re here as an example of where things are heading, not as solved problems. ',
+      'The labs are interactive models of new physics papers that haven\u2019t been peer reviewed (Light Geometry\u2019s is anonymous, and its physics unverified) and, in the Ruliad Lab, of an idea from an essay that hasn\u2019t been either: they\u2019re here as an example of where things are heading, not as solved problems. ',
       `Pulled ${[f.wikipedia, f.erdos].filter(Boolean).map(x => dayMonthYear(x.slice(0, 10)))[0] || 'daily'}.`);
   }
 
