@@ -42,7 +42,7 @@
   }
   const pad3 = n => String(n).padStart(3, '0');
   const utc = iso => new Date(`${iso}T00:00:00Z`);
-  const fmt = (iso, opts) => new Intl.DateTimeFormat('en-AU', { timeZone: 'UTC', ...opts }).format(utc(iso));
+  const fmt = (iso, opts) => new Intl.DateTimeFormat('en-AU', { timeZone: 'UTC', ...opts }).format(utc(iso)).replace(/(\d) (?=[A-Z])/, '$1\u00a0'); // a day stays with its month
   const short = iso => fmt(iso, { day: 'numeric', month: 'short' });
   const longDay = iso => fmt(iso, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
   const shortDay = iso => fmt(iso, { weekday: 'short', day: 'numeric', month: 'short' });

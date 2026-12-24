@@ -225,7 +225,7 @@ labels take whichever spot hides the fewest dots, or go unsaid.
 | `index.html` | the Daily's sections in order; `data-in` says which views each belongs to |
 | `daily/base.css` | what every page shares: fonts, colours, the bar, buttons, the footer |
 | `daily/site.css`, `daily/page.css` | the Daily's own styles; the standalone pages' (play, the labs, speaking, support) |
-| `daily/look.js` | in every page's head: the reader's edition, and typographic quotes (the data keeps plain ones) |
+| `daily/look.js` | in every page's head: the reader's edition, typographic quotes, and what a line never splits (a day and its month, an initial and its name, a short sum such as n² + 1); the data keeps plain quotes and spaces |
 | `daily/route.js` | before anything is drawn: which view an address opens, and where links to the old layouts go |
 | `daily/app.js` | loads the data and draws every view; `daily/front.js` the front page, `daily/th.js` and `daily/edu.js` the other shows, `daily/members.js` the members' part |
 | `daily/page.js` | the standalone pages: the labs' and the game's words, the share buttons |

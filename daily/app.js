@@ -51,7 +51,7 @@
   }
   const pad3 = n => String(n).padStart(3, '0');
   const utc = iso => new Date(`${iso}T00:00:00Z`);
-  const fmt = (iso, opts) => new Intl.DateTimeFormat('en-AU', { timeZone: 'UTC', ...opts }).format(utc(iso));
+  const fmt = (iso, opts) => new Intl.DateTimeFormat('en-AU', { timeZone: 'UTC', ...opts }).format(utc(iso)).replace(/(\d) (?=[A-Z])/, '$1\u00a0'); // a day stays with its month
   const short = iso => fmt(iso, { day: 'numeric', month: 'short' });
   const longDay = iso => fmt(iso, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
   const shortDay = iso => fmt(iso, { weekday: 'short', day: 'numeric', month: 'short' });
@@ -866,14 +866,15 @@
     const grpStart = new Set();
     let at = 0;
     groups.forEach(g => { grpStart.add(B.benchmarks[at].id); at += g.n; });
+    const startOf = c => (c.id === 'params' ? 'grp-start params' : grpStart.has(c.id) ? 'grp-start' : '');
     const head = h('thead', null,
       h('tr', { class: 'grp' }, h('th', { class: 'm', rowspan: '2', scope: 'col' }, h('span', { text: 'Model' })),
         groups.map(g => h('th', { colspan: String(g.n), scope: 'colgroup', text: g.name })),
         h('th', { colspan: '3', scope: 'colgroup', text: 'Size and cost' })),
-      h('tr', null, cols.map(c => h('th', { scope: 'col', class: grpStart.has(c.id) || c.id === 'params' ? 'grp-start' : '' }, sortBtn(c)))));
+      h('tr', null, cols.map(c => h('th', { scope: 'col', class: startOf(c) }, sortBtn(c)))));
     const cell = (c, m) => {
       const v = c.val(m), top = !c.plain && v != null && v === best.get(c.id) && B.models.filter(x => c.val(x) != null).length > 1;
-      const cls = [v == null ? 'na' : '', top ? 'best' : '', grpStart.has(c.id) || c.id === 'params' ? 'grp-start' : ''].filter(Boolean).join(' ');
+      const cls = [v == null ? 'na' : '', top ? 'best' : '', startOf(c)].filter(Boolean).join(' ');
       if (c.id === 'params') {
         const p = m.params;
         if (!p) return h('td', { class: cls, title: 'Not disclosed by the lab, and no published estimate' }, h('span', { class: 'num', text: '\u2014' }), h('span', { class: 'sub', text: 'undisclosed' }));
@@ -891,13 +892,13 @@
         s.old ? `The index is now ${b.version ? `v${b.version}` : 'on a newer version'}, which rescored every model, so this score isn\u2019t ranked against the others` : '',
         s.ci ? `90% interval ${s.ci[0].toFixed(1)}\u2013${s.ci[1].toFixed(1)}` : ''].filter(Boolean).join(' \u00b7 ');
       return h('td', { class: cls, title: tip }, h('span', { class: 'num', text: bfmt(b, s.v) }),
-        s.kept ? h('span', { class: 'sub', text: s.old ? `v${s.ver} \u00b7 ${short(s.kept)}` : `as of ${short(s.kept)}` }) : null);
+        s.kept ? h('span', { class: 'sub' }, s.old ? [`v${s.ver}`, h('br'), short(s.kept)] : `as of ${short(s.kept)}`) : null);
     };
     const rows = models.map(m => h('tr', { id: `bm-${m.id}` },
       h('th', { class: 'm', scope: 'row' },
         h('span', { class: 'mname', text: m.name }), m.open ? h('span', { class: 'chip', text: 'Open weights' }) : null,
-        h('span', { class: 'mmeta' }, [m.lab, bmonth(m.released)].filter(Boolean).join(' \u00b7 '), m.card ? ' \u00b7 ' : '',
-          m.card ? h('a', { href: m.card.url, target: '_blank', rel: 'noopener', title: m.card.title, text: /model card/i.test(m.card.title) ? 'Model card \u2197' : /system card/i.test(m.card.title) ? 'System card \u2197' : 'Announcement \u2197' }) : null),
+        h('span', { class: 'mmeta facts' }, [m.lab, bmonth(m.released)].filter(Boolean).map(t => h('span', { text: t })),
+          m.card ? h('span', null, h('a', { href: m.card.url, target: '_blank', rel: 'noopener', title: m.card.title, text: /model card/i.test(m.card.title) ? 'Model card \u2197' : /system card/i.test(m.card.title) ? 'System card \u2197' : 'Announcement \u2197' })) : null),
         m.note ? h('span', { class: 'mnote', text: m.note }) : null,
         m.aa_seen ? h('span', { class: 'mnote', text: `Off Artificial Analysis\u2019s leaderboard since ${short(m.aa_seen)}` }) : null),
       cols.map(c => cell(c, m))));
@@ -1040,12 +1041,14 @@
   }
   function prList(l) {
     const field = (state.pr.fields || {})[l.field] || l.field;
+    const said = PR_ORDER.filter(s => l.tally[s]).map(s => `${prNum(l.tally[s])} ${PR_SHORT[s]}`);
+    said.push(`${said.pop()} \u00b7 of ${prNum(l.count)}`); // the total never sits on a line of its own
     const card = h('article', { class: `pr-list ${l.field}${l.erdos ? ' erdos' : ''}`, id: `sl-${l.id}` },
       h('p', { class: 'k', text: [field, l.posed, l.by ? `set by ${l.by}` : ''].filter(Boolean).join(' \u00b7 ') }),
       h('h4', null, h('a', { href: `#/solved/${l.id}`, text: l.name })),
       h('p', { class: 'about', text: l.about }),
       prBar(l.tally),
-      h('p', { class: 'pr-count mono', text: `${prTally(l.tally)} \u00b7 of ${prNum(l.count)}` }));
+      h('p', { class: 'pr-count mono facts' }, said.map(t => h('span', { text: t }))));
     if (l.problems) {
       const items = h('ol', { class: 'pr-probs' }, l.problems.map(p => prProblem(l, p)));
       card.append(l.problems.length <= 7 ? items : h('details', { class: 'pr-more' }, h('summary', { text: `All ${l.problems.length} problems` }), items));
@@ -2198,7 +2201,7 @@
 
   function footer() {
     const u = state.index && state.index.updated;
-    $('footUpdated').textContent = u ? `Last published ${new Intl.DateTimeFormat('en-AU', { timeZone: 'Australia/Sydney', dateStyle: 'medium', timeStyle: 'short' }).format(new Date(u))} Sydney time · forecasts from the Guide, updated ${state.preds.updated ? fmt(state.preds.updated.slice(0, 10), { day: 'numeric', month: 'short', year: 'numeric' }) : 'n/a'}` : '';
+    $('footUpdated').textContent = u ? curl(`Last published ${new Intl.DateTimeFormat('en-AU', { timeZone: 'Australia/Sydney', dateStyle: 'medium', timeStyle: 'short' }).format(new Date(u))} Sydney time · forecasts from the Guide, updated ${state.preds.updated ? fmt(state.preds.updated.slice(0, 10), { day: 'numeric', month: 'short', year: 'numeric' }) : 'n/a'}`) : '';
   }
 
   // The header's height, which section links land below (html's scroll-padding-top): it wraps its tabs onto more lines as the

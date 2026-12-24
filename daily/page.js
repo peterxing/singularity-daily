@@ -8,7 +8,7 @@
   var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   var $ = function (id) { return document.getElementById(id); };
   var n = function (x) { return Number(x || 0).toLocaleString('en-AU'); };
-  var day = function (iso) { return /^\d{4}-\d{2}-\d{2}$/.test(iso || '') ? Number(iso.slice(8)) + ' ' + MONTHS[Number(iso.slice(5, 7)) - 1] + ' ' + iso.slice(0, 4) : ''; };
+  var day = function (iso) { return /^\d{4}-\d{2}-\d{2}$/.test(iso || '') ? Number(iso.slice(8)) + '\u00a0' + MONTHS[Number(iso.slice(5, 7)) - 1] + ' ' + iso.slice(0, 4) : ''; };
   var link = function (href, text) {
     var a = document.createElement('a');
     a.href = href; a.target = '_blank'; a.rel = 'noopener'; a.textContent = text;

@@ -51,7 +51,12 @@ html[data-group="guide"] .subnav [data-group="guide"], html[data-group="shows"] 
 .who-pill.mk { color: var(--amber); }
 .badge { font-weight: 650; font-size: 13px; line-height: 1; color: var(--cool); }
 .badge.reported { color: var(--rose); }
-.ai-tag { display: inline-block; margin-left: 7px; padding: 2px 4px; border-radius: 2px; background: var(--fill); color: var(--on-fill); font: 800 10px/1 var(--sans); vertical-align: 2px; }
+.ai-tag { margin-left: 7px; padding: 1px 4px; border-radius: 2px; background: var(--fill); color: var(--on-fill); font: 800 10px/1 var(--sans); vertical-align: 2px; } /* inline, so it never leaves its word */
+/* short facts in a row, a dot between each: the dot that would start a line is clipped away, so none is left hanging */
+.facts { display: flex; flex-wrap: wrap; margin-left: -0.8em; clip-path: inset(-6px -6px -6px 0.55em); }
+.facts a { outline-offset: 1px; } /* a focus ring that fits inside that */
+.facts > * { position: relative; padding-left: 0.8em; }
+.facts > ::before { content: '·'; position: absolute; left: 0.28em; }
 .dot { display: inline-block; flex: none; width: 10px; height: 10px; border-radius: 50%; }
 .dot.solved, .seg.solved { background: var(--green); }
 .dot.claimed, .seg.claimed { background: var(--amber); }
@@ -635,19 +640,22 @@ a.fp-col:hover .t { color: var(--orange); }
 .btable thead tr.grp th { max-width: none; padding-bottom: 6px; border-bottom: 0; text-align: left; font-weight: 650; color: var(--white); }
 .btable th button { padding: 0; border: 0; background: none; font: inherit; color: inherit; text-align: inherit; cursor: pointer; }
 .btable th button:hover, .btable th button[aria-pressed="true"] { color: var(--orange); }
-.btable th button[aria-pressed="true"]::after { content: ' ↓'; }
+.btable th button[aria-pressed="true"]::after { content: ' ↓'; white-space: nowrap; }
 .btable th button[aria-pressed="true"].asc::after { content: ' ↑'; }
 .btable .m { position: sticky; left: 0; z-index: 1; min-width: 206px; max-width: 240px; padding-left: 0; padding-right: 10px; text-align: left; white-space: normal; background: var(--ink); }
 .btable tbody tr:hover td, .btable tbody tr:hover .m { background: var(--ink-2); }
 .btable tbody tr.flash td, .btable tbody tr.flash .m { background: var(--ink-3); }
 .btable .mname { font-weight: 700; font-size: 16px; color: var(--white); }
-.btable .chip { display: inline; margin-left: 8px; font-size: 13px; color: var(--green); }
-.btable .mmeta { display: block; margin-top: 3px; font-weight: 450; }
+.btable .mname:has(+ .chip) { margin-right: 8px; }
+.btable .chip { display: inline-block; font-size: 13px; color: var(--green); }
+.btable .mmeta { margin-top: 3px; font-weight: 450; }
 .btable .mmeta a { white-space: nowrap; }
 .btable .mnote { display: block; margin-top: 3px; font-weight: 450; font-size: 13.5px; }
 .btable td.best .num { font-weight: 800; color: var(--orange); }
 .btable td.na .num { color: var(--faint); }
 .btable td .sub { display: block; max-width: 62px; margin: 2px 0 0 auto; font-size: 12.5px; line-height: 1.3; white-space: normal; color: var(--faint); }
+.btable .params { max-width: none; }
+.btable .params .sub { max-width: none; white-space: nowrap; }
 .btable .by { margin-left: 4px; font-size: 12.5px; }
 .btable .by a { color: var(--faint); }
 .btable .grp-start { padding-left: 13px; }
@@ -710,7 +718,7 @@ a.pr-tile:hover p { color: var(--white); }
 .pr-list h4 { margin: 0; font: 400 32px/1 var(--display); text-transform: uppercase; }
 .pr-list h4 a { text-decoration: none; }
 .pr-list .about { margin: 0; font-size: 15.5px; }
-.pr-count { margin: 0; font-size: 14.5px; color: var(--dim); }
+.pr-count { margin-block: 0; font-size: 14.5px; color: var(--dim); }
 .pr-probs { margin: 4px 0 0; padding: 0; list-style: none; }
 .pr-p + .pr-p { border-top: 1px solid var(--line); }
 .pr-p-row { display: grid; grid-template-columns: 10px 20px minmax(0, 1fr) auto; gap: 10px; align-items: baseline; width: 100%; padding: 10px 0; border: 0; background: none; font: 500 16px/1.32 var(--sans); text-align: left; color: var(--bone); }
@@ -995,7 +1003,9 @@ html.reading { overflow: hidden; }
   .pr-cats .opn::after { content: ' open'; font-weight: 450; color: var(--faint); }
   .pr-cats .num:not(.opn), .pr-cats .latest { grid-column: 1 / -1; white-space: normal; }
   .pr-cats .none { display: none; }
-  .btable .m { min-width: 148px; max-width: 148px; }
+  .btable .m { min-width: 148px; max-width: 148px; padding-right: 6px; }
+  .btable th button[aria-pressed="true"]::after { content: '↓'; margin: 0 -5px 0 1px; } /* in the gap beside it, so its column gets no wider */
+  .btable th button[aria-pressed="true"].asc::after { content: '↑'; }
   .btable .mname { font-size: 15px; }
   .episodes { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 14px; }
   .epcard .hk { font-size: 22px; }
