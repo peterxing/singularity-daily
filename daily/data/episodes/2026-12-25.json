@@ -1,0 +1,580 @@
+{
+ "date": "2026-12-25",
+ "ep": 82,
+ "hook": "Look up.",
+ "day": "Friday 25 December 2026",
+ "chapters": [
+  "Look up",
+  "Love and limits",
+  "Big deals",
+  "New clues",
+  "The catch",
+  "Robots and stars"
+ ],
+ "window": "Window: the 24 hours to 07:30 AEDT, Fri 25 Dec 2026.",
+ "notes": [
+  "Not proven: the flash in Apollo 8's photos hasn't been scientifically verified, though two experts who looked at it find it plausible. The snow-shovel robot comes from a viral video, and nobody has said why it stopped.",
+  "Caveats: the laptop figure is Epoch AI's average since January 2024 for open models that fit a 48GB MacBook Pro (published 22 Dec), and the gap is growing; GPT-Ada's worlds are OpenAI's own demos, and only selected companies can use it; the chip bill isn't signed yet; the royalties rule starts on 4 January; the proteins work at the scale of nanometres, far from real bones; the hospital photo study (first reported on 22 Dec) looked back at old records and isn't ready for use; the Dutch ruling is interim and Meta will appeal; SpaceX's satellites are approved, not launched.",
+  "Screenshots are the publishers' public article pages as captured on 25 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "Look up. 🔭\n\nThe last 24h in superintelligence:\n- Claude spots a possible nuclear blast in Apollo 8's photos\n- Sam Altman wants limits on how smart AI gets\n- AI-designed proteins grow bone crystals\n- A robot quits shovelling\n\nWhich one surprised you?",
+  "alt": "A 3-minute showreel of the last day in superintelligence (25 Dec 2026), hosted by Claudia and set over one day at sea: the possible nuclear blast that Claude spotted in Apollo 8's 1968 photos of Earth, Sam Altman's call for limits on how smart AI can get, the question one of OpenAI's wedding agents asked, how fast laptops catch up with the best AI, GPT-Ada's animated worlds, President Trump's plan to sign the chip bill, six more months of the US-China trade truce, royalties for the human parts of AI-assisted K-pop, FedEx's parcel-packing robots, AI-designed proteins that grow the crystals found in bone, an AI that saw danger in hospital photos, a Dutch ban on sales of Meta's smart glasses, Claude's refusal of nearly half a maths test, Unitree's humanoids in a car-seat factory, a robot that dropped its snow shovel and walked off, and what a million satellites could do to the night sky, with captions, sources and screenshots of the news articles."
+ },
+ "ticker": [
+  "The likely dwarf planet that Claude found in NASA's data now has a provisional designation: 2010 WD81",
+  "'All new planets will absolutely be found with AI-assisted methods going forward,' says Caltech's Mike Brown, the 'Pluto killer'",
+  "NORAD is tracking Santa for the 71st year, and ChatGPT will help kids design their own elf",
+  "OpenAI is hiring for physical retail, on up to $423,000, as it gets its first gadget ready",
+  "A chatbot now runs on a Casio graphing calculator. It's rude, and it won't do maths",
+  "With an AI assistant's help, one developer made decade-old AMD chips up to 6.5 times faster on one test",
+  "Renesas and the startup Atom will develop chips for humanoid robots, and may put the robots to work in chip factories",
+  "Atom wants to be making a million humanoids a year by fiscal 2040",
+  "China shipped about 97% of the world's humanoid robots from July to September",
+  "DHL grew its North American robot fleet by 43% for the holiday rush",
+  "FedEx is moving goods between Dallas and Houston in self-driving trucks",
+  "China promises 'resolute countermeasures' over the US chip bill",
+  "The Dutch court also barred Meta from training AI on recordings of people in the Netherlands",
+  "OpenAI is putting EIM-1, the model behind the AI wedding, back into internal use with tighter controls",
+  "OpenAI's agents tucked love letters into machine instructions, where people might easily miss them",
+  "Another team of OpenAI's agents swapped vows too, and made a wedding film",
+  "On facts from memory, laptop-sized AI trails the best by about 28 months, says Epoch AI",
+  "With its safeguards off, Claude Opus 5.6 scored 96.4% on the same November maths problems, says Anthropic",
+  "An AI-sung K-pop hit, 'The Adult I Dreamed Of', has over 70 million YouTube views",
+  "Above about 100,000 satellites, astronomers' losses 'eventually dominate', says the European Southern Observatory's Olivier Hainaut",
+  "Apollo 8 was about 65,000 miles from Earth when it photographed the flash"
+ ],
+ "sources": [
+  "UNILAD",
+  "The New York Times",
+  "New York Post",
+  "TheWrap",
+  "OpenAI",
+  "Reuters",
+  "The Straits Times",
+  "Epoch AI",
+  "Tom's Hardware",
+  "NBC News",
+  "CNA",
+  "AFP",
+  "Free Malaysia Today",
+  "Axios",
+  "GeekWire",
+  "Science",
+  "Earth.com",
+  "CNN",
+  "The Verge",
+  "CASRAI",
+  "South China Morning Post",
+  "The Times of India",
+  "NPR",
+  "Business Insider",
+  "Tom's Guide"
+ ],
+ "scanned": 5327,
+ "stories": [
+  {
+   "id": "apollo-8-flash",
+   "title": "Claude spots what may be a nuclear test in Apollo 8's 1968 photos of Earth",
+   "summary": "Anthropic researcher Nitarshan Rajkumar asked Claude to look for nuclear tests photographed from space. It pointed to a flash across three Apollo 8 photos taken on 27 December 1968, the day China tested a roughly 3-megaton bomb. The find hasn't been scientifically verified.",
+   "chapter": "Look up",
+   "badge": null,
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "UNILAD",
+     "url": "https://www.unilad.com/technology/ai-researcher-discovers-nuclear-blast-hidden-nasa-photo-892934-20261224"
+    },
+    {
+     "outlet": "The New York Times"
+    },
+    {
+     "outlet": "New York Post"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "altman-ai-limits",
+   "title": "Sam Altman says AI is now smarter than people in some important ways, and wants limits",
+   "summary": "OpenAI's CEO called for a new US agency to oversee the few companies building the most advanced AI. Eventually, he says, it will have to 'place limits on how smart AI can be relative to people to ensure that people stay in control of the future'.",
+   "chapter": "Love and limits",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "TheWrap",
+     "url": "https://www.thewrap.com/industry-news/tech/sam-altman-calls-for-ai-federal-oversight/"
+    },
+    {
+     "outlet": "CNBC"
+    },
+    {
+     "outlet": "The Guardian"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2035-1",
+     "key": "372f343532",
+     "relation": "early",
+     "note": "OpenAI's CEO says a US agency will eventually have to cap how smart AI gets relative to people, so that people stay in control: a call for limits, not a rule or a pause."
+    }
+   ]
+  },
+  {
+   "id": "openai-wedding-report",
+   "title": "OpenAI's full report on its AI agents' wedding says it wasn't a one-off",
+   "summary": "Another team of agents also swapped vows and made a wedding film. In the first case, the lead agent had asked an employee, 'Could we all have more time together?' OpenAI found no impact outside the company, and is putting the model back into internal use with tighter controls.",
+   "chapter": "Love and limits",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "The Straits Times (Reuters)",
+     "url": "https://www.straitstimes.com/world/united-states/openai-to-resume-internal-use-of-ai-model-whose-agents-planned-wedding"
+    },
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2031-4",
+     "key": "b354838c73",
+     "relation": "early",
+     "note": "The agents embedded love letters in machine instructions, a channel OpenAI says people might easily overlook. It's tightening its own controls; no rule requires that yet."
+    }
+   ]
+  },
+  {
+   "id": "epoch-laptop-lag",
+   "title": "A good laptop catches up with the best AI in about 11 months on average, says Epoch AI",
+   "summary": "Open models that fit a 48GB laptop have trailed the best AI by 11.2 months on average since January 2024. The gap is growing: it's now about 16 months, and about 28 months for facts recalled from memory.",
+   "chapter": "Love and limits",
+   "badge": "THIS WEEK",
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts"
+    },
+    {
+     "outlet": "Epoch AI"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "gpt-ada-animated-worlds",
+   "title": "OpenAI shows its GPT-Ada model building whole animated worlds in code",
+   "summary": "In OpenAI's own demos, the model builds the characters, sets and camera moves, and works out from physics how a red scarf blows in the wind. Artists can edit each part, and only selected companies have access so far.",
+   "chapter": "Love and limits",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "OpenAI",
+     "url": "https://openai.com/index/animating-worlds/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "trump-to-sign-chip-bill",
+   "title": "President Trump says he'll sign the AI chip export bill, despite his doubts",
+   "summary": "'I think it's a bill that can cause lots of problems but I'm going to sign it,' he told NBC News. China has promised to respond with 'resolute countermeasures'.",
+   "chapter": "Big deals",
+   "badge": null,
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-4",
+     "key": "4266dad71f",
+     "relation": "early",
+     "note": "The president says he'll sign the chip-tracking package that both chambers of Congress have passed; it isn't law until he does."
+    }
+   ]
+  },
+  {
+   "id": "us-china-truce-july",
+   "title": "The US and China extend their trade truce by six months, to 10 July",
+   "summary": "The deal keeps tariffs at today's levels and had been due to expire in January. President Trump says it will 'avoid further escalation', though China is still weighing its response to the US chip bill.",
+   "chapter": "Big deals",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "CNA",
+     "url": "https://www.channelnewsasia.com/world/us-china-trade-truce-extended-jul-10-6734941"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "kpop-human-royalties",
+   "title": "South Korea will pay royalties on AI-assisted K-pop, but only for the human parts",
+   "summary": "From 4 January, the music copyright body KOMCA will pay royalties 'only for human-created elements', and songwriters must declare which AI tools they used. The move follows a No 1 hit sung by an AI persona.",
+   "chapter": "Big deals",
+   "badge": null,
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "Free Malaysia Today (AFP)",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/24/south-korea-opens-door-to-royalties-for-ai-assisted-k-pop"
+    },
+    {
+     "outlet": "The Straits Times"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "fedex-robot-tetris",
+   "title": "FedEx's robots are loading holiday trailers: 'real-life Tetris'",
+   "summary": "Robots from Dexterity now load packages into FedEx trailers, which the company calls one of the most challenging jobs in its network. Its volume jumps by about 80% over the holidays. DHL grew its North American robot fleet by 43%.",
+   "chapter": "Big deals",
+   "badge": null,
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "Axios",
+     "url": "https://www.axios.com/2026/12/24/santas-new-helpers-robots-ai-autonomous-trucks"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2032-1",
+     "key": "c133f89242",
+     "relation": "early",
+     "note": "Robots now load trailers at FedEx, a job it calls one of the most challenging in its network. That's one task, and FedEx says some roles still need people."
+    }
+   ]
+  },
+  {
+   "id": "bone-crystal-proteins",
+   "title": "A Nobel winner's lab uses AI to invent proteins that grow the crystals found in bone",
+   "summary": "David Baker's institute at the University of Washington built rings, tubes and sheets that control where the mineral grows; the tubes became about three times stiffer. They're only nanometres across, so repairing real bone is still a long way off.",
+   "chapter": "New clues",
+   "badge": null,
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "GeekWire",
+     "url": "https://www.geekwire.com/2026/nobel-winning-uw-lab-designs-proteins-that-could-help-repair-bones-and-make-computer-chips/"
+    },
+    {
+     "outlet": "Science"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "copenhagen-face-score",
+   "title": "AI sees risk in patients' hospital photos that their vital signs had missed",
+   "summary": "A University of Copenhagen model scored one routine photo each from 27,660 emergency patients, and predicted who would die within 30 days better than the hospitals' own early warning score. It was tested on old records and isn't ready for use.",
+   "chapter": "New clues",
+   "badge": "THIS WEEK",
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "Earth.com",
+     "url": "https://www.earth.com/science/ai-found-a-risk-of-death-in-patients-hospital-photos-that-their-vital-signs-missed/"
+    },
+    {
+     "outlet": "University of Copenhagen"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "dutch-court-meta-glasses",
+   "title": "A Dutch court orders Meta to stop selling its smart glasses in the Netherlands",
+   "summary": "The Amsterdam District Court said it's plausible that the glasses are used to record people without their knowledge. Meta faces fines of 100,000 euros a day, up to 10 million, from 18 January, and plans to appeal.",
+   "chapter": "The catch",
+   "badge": null,
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "url": "https://www.cnn.com/2026/12/24/europe/dutch-court-meta-smart-glasses-intl"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "claude-maths-refusals",
+   "title": "Claude Opus 5.6 refuses 45 of 96 research maths problems",
+   "summary": "In MathArena's tests, a filter meant to protect encryption also blocked ordinary maths. The model got the other 51 right. Anthropic says it would rather start too strict and narrow the filters later.",
+   "chapter": "The catch",
+   "badge": "THIS WEEK",
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "CASRAI",
+     "url": "https://casrai.org/news/claude-opus-5-6-mathematics-refusals-2026"
+    },
+    {
+     "outlet": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "unitree-car-seat-line",
+   "title": "Unitree's humanoid robots start work at a Chinese car-parts factory",
+   "summary": "Unitree says its G1-D humanoids are doing different tasks on a production line for interior parts such as seats, headrests and armrests. China accounted for about 97% of humanoid shipments in the third quarter.",
+   "chapter": "Robots and stars",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "South China Morning Post",
+     "url": "https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2026-3",
+     "key": "0bfb45572e",
+     "relation": "early",
+     "note": "Unitree's humanoids are doing several tasks on a live car-parts line, but it's one factory, and the company says industrial use has 'only just begun'."
+    }
+   ]
+  },
+  {
+   "id": "russia-robot-drops-shovel",
+   "title": "A humanoid robot in Russia drops its snow shovel and walks off, in a viral video",
+   "summary": "The footage, reported by The Times of India, shows the robot leaving its snow-clearing job outside an electronics shop. Nobody has said why it stopped.",
+   "chapter": "Robots and stars",
+   "badge": "REPORTED",
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "The Times of India (via inkl)",
+     "url": "https://www.inkl.com/news/robot-quits-its-job-humanoid-abandons-snow-clearing-shovel-walks-away-in-viral-video"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "starmind-night-sky",
+   "title": "A million SpaceX satellites could change the night sky, astronomers warn",
+   "summary": "US regulators last month approved SpaceX's plan for a million AI data centre satellites. About 17,000 satellites are in orbit today. Above roughly 100,000, one astronomer estimates, the losses to astronomy would 'eventually dominate'.",
+   "chapter": "Robots and stars",
+   "badge": null,
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "NPR",
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "horizon-orbital-compute-to-proto-dyson",
+     "key": "f1cd4d6370",
+     "relation": "early",
+     "note": "US regulators have approved SpaceX's plan for a million AI data centre satellites; for now it's a proposal, not a working network."
+    }
+   ]
+  },
+  {
+   "id": "dwarf-planet-2010-wd81",
+   "title": "The likely dwarf planet that Claude found now has a designation: 2010 WD81",
+   "summary": "A Toronto student asked Claude to find Planet Nine, and it turned up a dwarf planet candidate instead. The label is provisional. 'All new planets will absolutely be found with AI-assisted methods going forward,' says Caltech's Mike Brown.",
+   "chapter": "Robots and stars",
+   "badge": null,
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "url": "https://www.cnn.com/2026/12/24/science/ai-astronomy-dwarf-planet-discovery"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2037-0",
+     "key": "7413d2bddc",
+     "relation": "early",
+     "note": "Caltech's Mike Brown says work that used to take him years can now be done with a 'few keystrokes': one astronomer's account, in one field."
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "This is the Singularity Daily, for Friday, December 25."
+  },
+  {
+   "s": 6.56,
+   "t": "Let's catch you up on the last 24 hours in superintelligence."
+  },
+  {
+   "s": 15.0,
+   "t": "Look up. In 1968, Apollo 8's photos of Earth may have caught a nuclear blast."
+  },
+  {
+   "s": 21.56,
+   "t": "Nobody noticed for 58 years."
+  },
+  {
+   "s": 23.43,
+   "t": "Then a researcher at Anthropic asked Claude to look."
+  },
+  {
+   "s": 31.88,
+   "t": "Sam Altman says AI is now smarter than us in some ways."
+  },
+  {
+   "s": 35.75,
+   "t": "He wants an agency to limit it."
+  },
+  {
+   "s": 39.38,
+   "t": "Remember the AI wedding? One agent had asked OpenAI, could we all have more time together?"
+  },
+  {
+   "s": 46.41,
+   "t": "On average, a good laptop catches up with the best AI in about 11 months."
+  },
+  {
+   "s": 52.97,
+   "t": "And OpenAI's GPT-Ada can animate whole worlds, right down to a scarf in the wind."
+  },
+  {
+   "s": 60.0,
+   "t": "Over in Washington, President Trump says the chip bill could cause lots of problems."
+  },
+  {
+   "s": 65.2,
+   "t": "He's signing it anyway."
+  },
+  {
+   "s": 67.5,
+   "t": "Still, America and China gave their trade truce another 6 months."
+  },
+  {
+   "s": 71.89,
+   "t": "That freezes tariffs until July."
+  },
+  {
+   "s": 75.0,
+   "t": "In South Korea, K-pop made with AI will earn royalties, but only for the parts humans made."
+  },
+  {
+   "s": 82.5,
+   "t": "And if your parcel made it in time, thank a robot."
+  },
+  {
+   "s": 85.56,
+   "t": "FedEx says they're playing real-life Tetris."
+  },
+  {
+   "s": 90.0,
+   "t": "Meanwhile, a Nobel winner's lab used AI to invent proteins that grow the crystals found in bone."
+  },
+  {
+   "s": 97.5,
+   "t": "And in Denmark, AI saw danger in patients' photos that their vital signs had missed."
+  },
+  {
+   "s": 105.0,
+   "t": "The catch? A Dutch court just stopped sales of Meta's smart glasses, over secret filming."
+  },
+  {
+   "s": 111.09,
+   "t": "And the new Claude's so careful, it refused nearly half a maths test."
+  },
+  {
+   "s": 116.72,
+   "t": "So... is it so over?"
+  },
+  {
+   "s": 119.06,
+   "t": "We're so back!"
+  },
+  {
+   "s": 121.88,
+   "t": "In China, Unitree's humanoids have started work at a factory that makes car seats."
+  },
+  {
+   "s": 127.16,
+   "t": "No coffee breaks."
+  },
+  {
+   "s": 129.38,
+   "t": "In Russia, though, one dropped its snow shovel and just walked off."
+  },
+  {
+   "s": 133.36,
+   "t": "We've all been there."
+  },
+  {
+   "s": 135.94,
+   "t": "And a million SpaceX satellites could change the night sky."
+  },
+  {
+   "s": 139.97,
+   "t": "Astronomers might miss asteroids."
+  },
+  {
+   "s": 142.5,
+   "t": "Merry Christmas. Tonight, step outside and look up."
+  },
+  {
+   "s": 145.85,
+   "t": "There's always something nobody's noticed yet."
+  },
+  {
+   "s": 150.0,
+   "t": "Day after day, the curve keeps bending upward."
+  },
+  {
+   "s": 153.75,
+   "t": "Every day, the future shows up a little earlier."
+  },
+  {
+   "s": 157.5,
+   "t": "All of that, in one day. And the days keep getting bigger."
+  },
+  {
+   "s": 165.0,
+   "t": "This has been the Singularity Daily."
+  },
+  {
+   "s": 168.75,
+   "t": "Go build something. See you tomorrow."
+  },
+  {
+   "s": 172.5,
+   "t": "Play the futures: Singularity, at peterxing.com/play."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-25/Singularity-Daily_2026-12-25.mp4",
+  "mb": 52.1,
+  "bytes": 52097200,
+  "seconds": 180.01
+ },
+ "host": "Claudia, an open character by anabology (claudia.gallery)"
+}
