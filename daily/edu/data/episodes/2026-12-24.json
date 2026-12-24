@@ -1,0 +1,543 @@
+{
+ "show": "Microsoft for Education Daily",
+ "name": "Microsoft for Education Daily",
+ "date": "2026-12-24",
+ "ep": 59,
+ "hook": "Check it twice.",
+ "day": "Thursday 24 December 2026",
+ "note": "FOR EDUCATION · THURSDAY 24 DECEMBER 2026",
+ "tldr": "A class at Indiana University picked apart a lesson written by Copilot, Teams breakout rooms reached Android room systems, and UK schools can order on today's Microsoft terms until 31 March.",
+ "chapters": [
+  "Check it twice",
+  "The classroom",
+  "Campus IT",
+  "Take two",
+  "The fine print",
+  "After hours"
+ ],
+ "window": "Window: since our last edition, from 10:30 AEDT on Wed 23 Dec to 12:00 AEDT on Thu 24 Dec 2026.",
+ "notes": [
+  "This week: the Arkansas student's Excel exam (21 Dec), Microsoft's Photos write-up, the UK licensing extension and PowerToys 0.103 (all 22 Dec), and the Malaysian school's awards (18 Dec).",
+  "Status: Edge's warnings, SharePoint's AI steps and Planner's undo are in development, due in January. Outlook's mislabelled mail is what users report. The Indiana study is one class of 12 and didn't measure learning. Hybrid classes, lab PCs, school forms and term plans are our examples.",
+  "Screenshots are the publishers' public pages as captured on 24 Dec 2026; copyright remains with the publishers."
+ ],
+ "post": {
+  "text": "Check it twice. 🎄\n\nThe last 24h at Microsoft for education:\n- Indiana University: Copilot wrote a lesson, and PhD students picked it apart\n- Teams breakout rooms reach Android room systems\n- Office sign-in loop? Update it\n- UK: order on today's terms until 31 March",
+  "alt": "A 3-minute film of Microsoft updates for education (24 Dec 2026), told as one day over the sea: a lesson written by Copilot and picked apart by PhD students at Indiana University, Teams breakout rooms on Android room systems, Edge's coming warning on shared PCs, a Power BI course at Coleg Cambria in Wales, an Arkansas student's Excel Expert pass, the Office sign-in fix, Outlook's Promotions label, an iOS 27 setting that affects Microsoft Defender, AI steps in SharePoint workflows, how AI agents rebuilt Microsoft Photos, undo in Planner, two weeks of attacks on a web server flaw, UK education licensing terms to 31 March, PowerToys' Paste as JPG, a rural Malaysian school's Minecraft Education award and an Xbox quiz achievement for Christmas Day, with captions, sources and article screenshots."
+ },
+ "ticker": [
+  "INDIANA UNIVERSITY: EVERY AI-MADE HANDOUT SAID IT WAS FICTITIOUS AND MADE WITH MICROSOFT COPILOT",
+  "INDIANA UNIVERSITY: HALF OF THE STUDENTS WHO GAVE FEEDBACK ALSO SUGGESTED HOW TO IMPROVE THE LESSON",
+  "COLEG CAMBRIA: GENERATIVE AI ESSENTIALS FOLLOWS ON 21 JANUARY",
+  "JAPAN'S MINECRAFT CUP: 28 OF 700 ENTRIES ARE THROUGH TO THE FINAL AT THE UNIVERSITY OF TOKYO ON 14 FEBRUARY",
+  "UK: A CONSULTATION ON THE NEXT MICROSOFT EDUCATION AGREEMENT STARTS IN JANUARY, SAYS JISC",
+  "LEARNING ZONE IS RETIRING: TEACHERS CAN EXPORT THEIR LESSONS UNTIL 15 JANUARY",
+  "IMAGINE CUP 2027: APPLICATIONS CLOSE ON 28 FEBRUARY, WITH $25,000 FOR THE TOP STUDENT STARTUP",
+  "TEAMS: ORGANISERS CAN NOW SET A MEETING TO RECORD BY ITSELF, WITHOUT A TRANSCRIPT",
+  "TEAMS: ADMINS CAN NOW CHOOSE WHICH FILE TYPES TO BLOCK",
+  "TEAMS: FROM FEBRUARY, YOU SHOULD BE ABLE TO RENAME THE FOLDER THAT HOLDS YOUR CHAT FILES",
+  "PLANNER: UNDO COVERS CHANGED, MOVED AND DELETED TASKS, AND REDO COMES WITH IT",
+  "SHAREPOINT: AI STEPS IN WORKFLOWS WILL USE COPILOT CREDITS",
+  "OFFICE SIGN-IN FIX: VERSIONS 2610 AND 2609 NEED A MANUAL UPDATE",
+  "OUTLOOK: MOVING MAIL OUT OF THE PROMOTIONS FOLDER TEACHES IT WHAT YOU WANT TO KEEP",
+  "NEMESIIS: NO FIX IS LISTED FOR WINDOWS SERVER 2012 OR 2012 R2",
+  "GITHUB SECRET SCANNING NOW SPOTS CROWDSTRIKE AND GODADDY SECRETS",
+  "WINDOWS APPS: A MEMORY LEAK FIX IS MERGED, NOT RELEASED; IN MICROSOFT'S TEST, 138.7 MB OF GROWTH FELL TO ABOUT 12 MB",
+  "MICROSOFT PHOTOS: THE TEAM BUILT THREE WORKING DESIGNS AND TESTED THEM INSTEAD OF DEBATING MOCKUPS",
+  "POWERTOYS 0.103: MORE THAN TWO DOZEN CRASHES AND HANGS FIXED",
+  "POWERTOYS 0.103: SETTINGS WORK BETTER WITH THE KEYBOARD AND SCREEN READERS",
+  "POWER AUTOMATE SHOULD RECOVER UNSAVED DESKTOP FLOWS FROM MARCH",
+  "EDGE'S ERROR PAGES ARE DUE A NEW LOOK IN FEBRUARY"
+ ],
+ "sources": [
+  "Frontiers in Computer Science",
+  "Microsoft 365 Roadmap",
+  "Coleg Cambria",
+  "Herald.Wales",
+  "NEA Town Courier",
+  "Microsoft Support",
+  "Neowin",
+  "Microsoft Learn",
+  "Microsoft 365 Message Center",
+  "How-To Geek",
+  "Microsoft Command Line",
+  "Shadowserver",
+  "Microsoft Security Blog",
+  "Jisc",
+  "Channel Insider",
+  "Windows Command Line",
+  "The Star",
+  "TrueAchievements",
+  "GitHub Changelog",
+  "Straight Press"
+ ],
+ "scanned": 2047,
+ "stories": [
+  {
+   "id": "copilot-lesson-indiana",
+   "title": "Copilot wrote a lesson, a job ad and a made-up résumé, and PhD students picked them apart",
+   "summary": "At Indiana University School of Medicine, an instructor used Microsoft Copilot to make materials for a class on résumés. Seven of the ten students who gave feedback liked the activity. It's a peer-reviewed report on one class of 12, and it didn't measure learning.",
+   "for": "Lecturers and teachers",
+   "status": "Research",
+   "edu": true,
+   "chapter": "Check it twice",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Frontiers in Computer Science",
+     "url": "https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2026.2008449/full"
+    },
+    {
+     "outlet": "BIOENGINEER.org",
+     "url": "https://bioengineer.org/pharmacology-trainees-engaged-by-an-ai-built-resume-lesson/"
+    }
+   ]
+  },
+  {
+   "id": "teams-rooms-android-breakout",
+   "title": "Teams breakout rooms now work with Android room systems",
+   "summary": "A meeting organiser can add a Teams Rooms on Android device to a breakout room, then move it back to the main meeting. Hybrid classes and tutorials are our example: the people in the room can join a breakout together.",
+   "for": "Teachers, lecturers and campus AV teams",
+   "status": "Generally available",
+   "edu": false,
+   "chapter": "The classroom",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=569447"
+    },
+    {
+     "outlet": "Microsoft 365 Message Center (archive)",
+     "url": "https://mc.merill.net/message/MC1488847"
+    }
+   ]
+  },
+  {
+   "id": "edge-clear-on-exit",
+   "title": "Edge will warn people before a shared PC wipes their browsing data",
+   "summary": "Where an organisation clears browsing data on exit, Edge should show a warning when it closes, a notice when you save a password and a banner in Passwords settings. Admins can turn the messages on or off. Shared classroom and lab PCs are our example.",
+   "for": "Students and staff on shared PCs, and school IT",
+   "status": "Due January 2027",
+   "edu": false,
+   "chapter": "The classroom",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583416"
+    }
+   ]
+  },
+  {
+   "id": "coleg-cambria-power-bi",
+   "title": "Coleg Cambria in north Wales starts Power BI Essentials on 7 January",
+   "summary": "The college's January list also has Generative AI Essentials, from 21 January, among more than 35 part-time courses. They're the college's own courses, and an idea for others planning short data and AI classes.",
+   "for": "Adult learners and college course teams",
+   "status": "Starts 7 January 2027",
+   "edu": true,
+   "chapter": "The classroom",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Coleg Cambria",
+     "url": "https://cambria.ac.uk/campaigns/part-time-january-start-courses/"
+    },
+    {
+     "outlet": "Herald.Wales",
+     "url": "https://herald.wales/north-wales/coleg-cambria-offers-more-than-35-part-time-courses-to-help-learners-develop-new-skills-in-2027/"
+    }
+   ]
+  },
+  {
+   "id": "arkansas-excel-expert",
+   "title": "An Arkansas college student passed the Excel Expert certification first time",
+   "summary": "It's a first for Arkansas Northeastern College's Office Management programme, the NEA Town Courier reports. The certification is part of the Microsoft Office Specialist programme.",
+   "for": "College students and business teachers",
+   "status": "Certification earned",
+   "edu": true,
+   "chapter": "The classroom",
+   "badge": "THIS WEEK",
+   "date": "2026-12-21",
+   "sources": [
+    {
+     "outlet": "NEA Town Courier",
+     "url": "https://www.neatowncourier.com/news/arkansas-northeastern-college-student-earns-mos-excel-expert-certification-8f528cc4"
+    }
+   ]
+  },
+  {
+   "id": "office-sign-in-fix",
+   "title": "Office keeps asking you to sign in? An updated fix is out",
+   "summary": "Microsoft 365 apps and Office 2024 on Windows could ask for a sign-in every time they restarted, and a first fix didn't work for everyone. Update Office, then sign in once more. Versions 2610 and 2609 need a manual update.",
+   "for": "School and campus IT",
+   "status": "Fix available",
+   "edu": false,
+   "chapter": "Campus IT",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Microsoft Support",
+     "url": "https://support.microsoft.com/en-us/support/known-issues/users-may-be-prompted-to-sign-in-each-time-microsoft-office-apps-are-restarted"
+    },
+    {
+     "outlet": "Neowin",
+     "url": "https://www.neowin.net/news/microsoft-finally-fixes-annoying-office-bug-that-kept-logging-users-out/"
+    }
+   ]
+  },
+  {
+   "id": "outlook-promotions-label",
+   "title": "Outlook's Promotions label is catching real mail, users report",
+   "summary": "Since July, Microsoft 365 has tagged promotional bulk mail automatically, with the rollout due to finish in February. Users tell Microsoft that invoices, and even a colleague's Christmas wishes, got the tag, Neowin reports. It's worth a look before the break.",
+   "for": "Everyone with a school or university inbox",
+   "status": "Reported by users",
+   "edu": false,
+   "chapter": "Campus IT",
+   "badge": "REPORTED",
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Neowin",
+     "url": "https://www.neowin.net/reports/outlook-users-are-furious-that-microsoft-is-labeling-important-emails-as-promotions/"
+    },
+    {
+     "outlet": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/defender-office-365/anti-spam-bulk-complaint-level-bcl-about"
+    }
+   ]
+  },
+  {
+   "id": "ios27-connectivity-assist",
+   "title": "On iOS 27, turn off Connectivity Assist if Microsoft Defender protects the iPhone",
+   "summary": "Apple's feature can move a website request from Wi-Fi to mobile data, which can open sites that Defender's Web Protection blocks. Turn it off in Settings, Wi-Fi, for the phone and for each network. Apple is working on a fix, with no date yet.",
+   "for": "School IT, and staff with managed iPhones",
+   "status": "Security advisory",
+   "edu": false,
+   "chapter": "Campus IT",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Message Center (archive)",
+     "url": "https://mc.merill.net/message/MC1603750"
+    },
+    {
+     "outlet": "How-To Geek",
+     "url": "https://www.howtogeek.com/microsoft-warns-of-an-ios-27-bug-that-lets-websites-bypass-your-defenses/"
+    }
+   ]
+  },
+  {
+   "id": "sharepoint-ai-workflows",
+   "title": "SharePoint workflows are getting AI steps that can check a document",
+   "summary": "You'll be able to describe a workflow in plain language. When a document is uploaded, it could review it against your requirements, flag problems and notify the right people. The AI steps use Copilot Credits. Checking school forms is our example.",
+   "for": "School offices and campus IT",
+   "status": "Due January 2027",
+   "edu": false,
+   "chapter": "Campus IT",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583886"
+    },
+    {
+     "outlet": "Neowin",
+     "url": "https://www.neowin.net/news/sharepoint-receiving-a-major-ai-injection-in-2027-with-copilot-powered-workflows/"
+    }
+   ]
+  },
+  {
+   "id": "photos-built-with-agents",
+   "title": "AI agents wrote most of the new Windows Photos gallery, and checking it was the limit",
+   "summary": "Microsoft's team explains how it worked: three working designs tested instead of debated, checks on what the app really shows, and people giving final approval. It could make a good case study for computing classes, which is our idea.",
+   "for": "Computing teachers and students",
+   "status": "How it was built",
+   "edu": false,
+   "chapter": "Take two",
+   "badge": "THIS WEEK",
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "Microsoft Command Line",
+     "url": "https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/"
+    }
+   ]
+  },
+  {
+   "id": "planner-undo-redo",
+   "title": "Planner is getting undo and redo",
+   "summary": "In unified plans, you'll be able to reverse a mistake, such as a changed, moved or deleted task, and redo it if you change your mind. It's planned for desktop and web. Planning a term is our example.",
+   "for": "Teachers and school staff",
+   "status": "Due January 2027",
+   "edu": false,
+   "chapter": "Take two",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583108"
+    }
+   ]
+  },
+  {
+   "id": "nemesiis-two-weeks",
+   "title": "Attackers tried the NemesIIS web server flaw 406,697 times in 12 days",
+   "summary": "That's what Shadowserver's sensors counted up to 20 December: attempts, not break-ins. Microsoft's fix for ASP.NET on .NET Framework has been out since 8 December, so check that every web server has it. No fix is listed for Windows Server 2012 or 2012 R2.",
+   "for": "University and school IT",
+   "status": "Fix out since 8 December",
+   "edu": false,
+   "chapter": "The fine print",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Shadowserver",
+     "url": "https://www.shadowserver.org/news/nemesiis-cve-2026-142748-nearly-2-weeks-on-a-look-back-at-the-data/"
+    },
+    {
+     "outlet": "Microsoft Security Blog",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+    }
+   ]
+  },
+  {
+   "id": "uk-education-licensing",
+   "title": "UK schools and universities can order on today's Microsoft terms until 31 March",
+   "summary": "Jisc and Microsoft have extended the current education agreement, and Chest's ordering route runs to 31 March 2027. Eligible institutions need at least 100 education qualified users. A consultation on the next agreement starts in January; confirm the details with Jisc or Chest.",
+   "for": "UK school, college and university buyers",
+   "status": "Order by 31 March 2027",
+   "edu": true,
+   "chapter": "The fine print",
+   "badge": "THIS WEEK",
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "Jisc",
+     "url": "https://www.jisc.ac.uk/events/microsoft-ees-agreement-sector-update"
+    },
+    {
+     "outlet": "Channel Insider",
+     "url": "https://www.channelinsider.com/channel-business/news-chest-microsoft-ees-extension-uk-emea/"
+    }
+   ]
+  },
+  {
+   "id": "powertoys-paste-as-jpg",
+   "title": "PowerToys can now paste a giant photo as a small JPG",
+   "summary": "In one contributor's test, a 4000 × 3000 photo went from 13 MB to under 1 MB. Version 0.103 of Microsoft's free Windows utilities also loads only the tools you've turned on, and fixes more than two dozen crashes and hangs. On a school PC, IT may need to install it.",
+   "for": "Teachers and students making slides",
+   "status": "Available now",
+   "edu": false,
+   "chapter": "After hours",
+   "badge": "THIS WEEK",
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "Windows Command Line",
+     "url": "https://devblogs.microsoft.com/commandline/powertoys-0-103-is-here-a-big-reliability-push-a-command-palette-tray-menu-and-paste-as-jpg/"
+    }
+   ]
+  },
+  {
+   "id": "malaysia-minecraft-education",
+   "title": "A pupil at a tiny rural school came third in a Minecraft Education challenge",
+   "summary": "SJK(T) Ladang Lambak in Kluang, Malaysia, has fewer than 100 pupils. A Year Six pupil's third place earned a digital education award from the district education office, and a teacher there won in the reading improvement technology category.",
+   "for": "Primary teachers and pupils",
+   "status": "Award won",
+   "edu": true,
+   "chapter": "After hours",
+   "badge": "THIS WEEK",
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "The Star",
+     "url": "https://www.thestar.com.my/news/nation/2026/12/18/rural-school-bags-several-technology-awards"
+    }
+   ]
+  },
+  {
+   "id": "merry-quizmas",
+   "title": "Merry Quizmas: an Xbox achievement you can only unlock on Christmas Day",
+   "summary": "Play the trivia game It's Quiz Time on 25 December and the achievement is yours, worth 20 Gamerscore. It's one of 20 date-specific achievements in TrueAchievements' holiday round-up. You'll need the game.",
+   "for": "Students and staff, after hours",
+   "status": "25 December only",
+   "edu": false,
+   "chapter": "After hours",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "TrueAchievements",
+     "url": "https://www.trueachievements.com/news/date-specific-xbox-achievements-holidays-2026"
+    },
+    {
+     "outlet": "XboxAchievements.com",
+     "url": "https://www.xboxachievements.com/game/its-quiz-time-guinness-world-records-edition/achievement/merry-quizmas.html"
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 1.88,
+   "t": "Welcome to the Microsoft for Education Daily, Thursday edition."
+  },
+  {
+   "s": 6.56,
+   "t": "Here's your day in Microsoft updates, in 3 minutes flat."
+  },
+  {
+   "s": 15.0,
+   "t": "Check it twice. At Indiana University, Copilot wrote a lesson, a job ad and a made-up résumé."
+  },
+  {
+   "s": 22.5,
+   "t": "Then PhD students picked them apart."
+  },
+  {
+   "s": 24.79,
+   "t": "Seven of the ten who gave feedback liked it."
+  },
+  {
+   "s": 31.88,
+   "t": "Teaching half in the room, half online?"
+  },
+  {
+   "s": 34.17,
+   "t": "Teams breakout rooms now work with Android room systems."
+  },
+  {
+   "s": 38.91,
+   "t": "On shared PCs, closing Edge can wipe your browsing data."
+  },
+  {
+   "s": 42.55,
+   "t": "From January, it should warn you first."
+  },
+  {
+   "s": 45.94,
+   "t": "New year, new skill? In Wales, Coleg Cambria's Power BI course starts on January the 7th."
+  },
+  {
+   "s": 52.97,
+   "t": "And an Arkansas student passed the Excel Expert exam first time, a first for her college programme."
+  },
+  {
+   "s": 60.0,
+   "t": "Does Office keep asking people to sign in?"
+  },
+  {
+   "s": 62.66,
+   "t": "Update it. The first fix didn't work for everyone."
+  },
+  {
+   "s": 67.5,
+   "t": "Before you log off, check Outlook's new Promotions label."
+  },
+  {
+   "s": 70.81,
+   "t": "People say it's even tagged a colleague's Christmas wishes."
+  },
+  {
+   "s": 75.0,
+   "t": "If Defender protects your iPhones, turn off Connectivity Assist."
+  },
+  {
+   "s": 79.07,
+   "t": "Until Apple fixes it, blocked sites can still open."
+  },
+  {
+   "s": 82.5,
+   "t": "And in January, SharePoint workflows should be able to check new documents and alert the right person."
+  },
+  {
+   "s": 90.0,
+   "t": "AI agents wrote most of what you see in Windows' new photo gallery."
+  },
+  {
+   "s": 94.37,
+   "t": "The slow part? Checking it."
+  },
+  {
+   "s": 97.5,
+   "t": "And Planner's getting an undo button, due in January."
+  },
+  {
+   "s": 100.69,
+   "t": "Everyone deserves a second go at planning a term."
+  },
+  {
+   "s": 105.0,
+   "t": "The fine print? Attackers have tried one web server flaw 400,000 times."
+  },
+  {
+   "s": 109.83,
+   "t": "Check you've patched it."
+  },
+  {
+   "s": 112.5,
+   "t": "And UK schools and universities can order on t oday's Microsoft terms until the end of March."
+  },
+  {
+   "s": 121.88,
+   "t": "After hours, you can now shrink a giant photo as you paste it, with Microsoft's free PowerToys."
+  },
+  {
+   "s": 128.91,
+   "t": "In Malaysia, a pupil from a tiny rural school came third in a district Minecraft Education challenge."
+  },
+  {
+   "s": 135.94,
+   "t": "Then there's Merry Quizmas."
+  },
+  {
+   "s": 137.71,
+   "t": "It's an Xbox quiz achievement you can only unlock on Christmas Day."
+  },
+  {
+   "s": 142.5,
+   "t": "So let AI write the list. Just check it twice."
+  },
+  {
+   "s": 145.75,
+   "t": "And happy holidays to every teacher, student and IT team."
+  },
+  {
+   "s": 150.0,
+   "t": "Every day, the changelog gets a little longer."
+  },
+  {
+   "s": 153.75,
+   "t": "Some of it's shipped. The rest is on its way."
+  },
+  {
+   "s": 157.5,
+   "t": "One day, all of this. Tomorrow, probably more."
+  },
+  {
+   "s": 165.0,
+   "t": "That's the Microsoft for Education Daily for today."
+  },
+  {
+   "s": 168.75,
+   "t": "See you tomorrow."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-24/Microsoft-for-Education-Daily_2026-12-24.mp4",
+  "mb": 42.4,
+  "bytes": 42411329,
+  "seconds": 180.01
+ },
+ "links": {}
+}
