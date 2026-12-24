@@ -2,21 +2,26 @@
 // are told. Nothing here knows how messages travel (link.js does), so the tests run it over a make-believe network.
 import { CALLSIGNS, EVENTS, HEROES, HERO_KEYS, MAPS, USED_FIDS, buildOdds } from '../data.js';
 import { FALLBACK } from '../odds-fallback.js';
+import { slotOf } from '../sim/index.js';
 import { ClientSession } from './client.js';
 import { HostSession } from './host.js';
 import { PROTO } from './codec.js';
 
 const REJOIN = 60000;                                  // a seat is kept this long for someone who dropped out mid-match
-const FIRST = 20000, SECOND = 12000, READY = 4000;     // a public room starts this long after its first and second player, or being full
+const FIRST = 10000, SECOND = 8000, READY = 4000, AGAIN = 20000;   // a public room starts this long after its first and second player, being full, and its last match
+const SOON = 5000;                                     // somebody has turned up while the host was fighting bots: a new match this soon
+const AWAY = 90000;                                    // a public room nobody else is in closes once its host has touched nothing for this long
 const LINGER = 6;                                      // seconds after the end before the room is a lobby again
 const SILENCE = 5000;                                  // no word from the host for this long means it has gone
 export const SIZES = { war: [2, 4, 6, 8], brawl: [2, 3, 4, 5, 6] };
+/** What's played in a room, in a word: strangers are put together by it. */
+export const kindOf = (mode, size) => mode + size;
 
 const roll = n => Math.floor((crypto.getRandomValues(new Uint32Array(1))[0] / 4294967296) * n);
 const of = list => list[roll(list.length)];
 export const callsign = () => `${of(CALLSIGNS.a)} ${of(CALLSIGNS.b)}`.slice(0, 16);
-export const cleanName = s =>
-  String(s ?? '').slice(0, 60).replace(/[^A-Za-z0-9 .'-]/g, '').replace(/ +/g, ' ').trim().slice(0, 14).trim();
+export const cleanName = (s, most = 14) =>
+  String(s ?? '').slice(0, 60).replace(/[^A-Za-z0-9 .'-]/g, '').replace(/ +/g, ' ').trim().slice(0, most).trim();
 const int = (x, lo, hi) => Number.isInteger(x) && x >= lo && x <= hi;
 const mapsFor = mode => Object.keys(MAPS).filter(k => MAPS[k].mode === mode);
 const goodToken = t => typeof t === 'string' && /^[a-z0-9]{8,24}$/.test(t);
@@ -47,7 +52,7 @@ function parse(data) {
 
 // ---------------------------------------------------------------- the host
 export class HostRoom extends Emitter {
-  constructor({ code, open = false, name, hero, skin = 0, mode = 'war', map, odds, level = 1 }) {
+  constructor({ code, open = false, name, hero, skin = 0, mode = 'war', map, odds, level = 1, size = 0 }) {
     super();
     this.code = code;
     this.isHost = true;
@@ -57,7 +62,7 @@ export class HostRoom extends Emitter {
     this.set0.map = MAPS[map] && MAPS[map].mode === this.set0.mode ? map : of(mapsFor(this.set0.mode));
     this.phase = 'lobby';
     this.seats = [];
-    this.resize(this.set0.mode === 'war' ? 6 : 4);
+    this.resize(SIZES[this.set0.mode].includes(size) ? size : this.set0.mode === 'war' ? 6 : 4);
     Object.assign(this.seats[0], {
       kind: 'host', name: (!open && cleanName(name)) || callsign(), hero: HEROES[hero] ? hero : 'overtime',
       skin: int(skin, 0, 3) ? skin : 0, ready: true,
@@ -66,6 +71,7 @@ export class HostRoom extends Emitter {
     this.banned = new Set();
     this.session = null;
     this.deadline = open ? Date.now() + FIRST : 0;
+    this.touched = Date.now();                         // when the host last pressed anything
     this.dirty = true;
     this.pulse = setInterval(() => this.pump(), 100);
     this.onleave = null;
@@ -111,6 +117,13 @@ export class HostRoom extends Emitter {
   humans() {
     return this.seats.filter(s => s.kind !== 'bot').length;
   }
+  get kind() {
+    return kindOf(this.set0.mode, this.seats.length);
+  }
+  /** The host is there and playing. */
+  awake() {
+    this.touched = Date.now();
+  }
 
   refresh() {
     const s = this.set0, waits = this.phase === 'lobby' && this.deadline;
@@ -132,6 +145,10 @@ export class HostRoom extends Emitter {
   /** Ten times a second: countdowns, the end of a match, and telling everyone what changed. */
   pump() {
     const now = Date.now();
+    if (this.public && now - this.touched > AWAY && this.humans() === 1) {
+      this.emit('closed', 'away');                     // whoever comes looking for a match should find a person
+      return this.leave();
+    }
     if (this.phase === 'lobby' && this.deadline) {
       const left = Math.ceil((this.deadline - now) / 1000);
       if (left !== this.state.startsIn) this.dirty = true;
@@ -188,31 +205,51 @@ export class HostRoom extends Emitter {
 
   hello(link, m) {
     if (m.v !== PROTO) return this.deny(link, 'version');
-    if (!goodToken(m.token) || this.banned.has(m.token)) return this.deny(link, 'gone');
-    if (this.phase === 'playing') {
-      const s = this.seats.find(o => o.missing && o.token === m.token);
-      if (!s) return this.deny(link, 'full');
-      this.seat(s, link);
-      s.missing = 0;
-      s.kind = 'peer';
-      link.send(this.opening(s), true);
-      this.session.attach(s.slot, link);
+    if (!goodToken(m.token)) return this.deny(link, 'gone');
+    if (this.banned.has(m.token)) return this.deny(link, 'kicked');
+    const on = this.phase === 'playing', back = on && this.seats.find(o => o.missing && o.token === m.token);
+    if (back) {
+      this.seat(back, link);
+      back.missing = 0;
+      back.kind = 'peer';
+      link.send(this.opening(back), true);
+      this.session.attach(back.slot, link);
       return;
     }
-    const free = this.seats.filter(s => s.kind === 'bot');
-    if (!free.length) return this.deny(link, 'full');
-    const crowd = s => this.seats.filter(o => o.kind !== 'bot' && this.team(o.slot) === this.team(s.slot)).length;
-    if (this.set0.mode === 'war') free.sort((a, b) => crowd(a) - crowd(b) || a.slot - b.slot);   // the side with fewer people
-    const s = free[0];
-    Object.assign(s, {
-      kind: 'peer', token: m.token, name: (!this.public && cleanName(m.name)) || callsign(), hero: HEROES[m.hero] ? m.hero : of(HERO_KEYS),
-      skin: int(m.skin, 0, 3) ? m.skin : 0, ready: this.public, missing: 0,
-    });
+    if (this.public && m.want && m.want !== this.kind) return this.deny(link, 'other');
+    const alone = this.humans() === 1 && !this.seats.some(o => o.missing);
+    if (on && !alone) return this.stepIn(link, m);
+    const s = this.free();
+    if (!s) return this.deny(link, 'full');
+    if (on) this.phase = 'lobby';                      // the host was only fighting bots: that can stop where it is
+    this.take(s, m);
+    Object.assign(s, { hero: HEROES[m.hero] ? m.hero : of(HERO_KEYS), skin: int(m.skin, 0, 3) ? m.skin : 0 });
     this.seat(s, link);
-    if (this.public) {
-      const now = Date.now(), n = this.humans();
-      this.deadline = n >= this.seats.length ? Math.min(this.deadline, now + READY) : n === 2 ? now + SECOND : this.deadline;
-    }
+    const now = Date.now(), n = this.humans();
+    if (on) {
+      this.deadline = now + SOON;
+      this.emit('challenge', { name: s.name, hero: s.hero, secs: SOON / 1000 });
+    } else if (this.public) this.deadline = n === 2 ? now + SECOND : n >= this.seats.length ? Math.min(this.deadline, now + READY) : this.deadline;
+  }
+  /** A bot's place for somebody new, on the side with fewer people. */
+  free(good = () => true) {
+    const free = this.seats.filter(s => s.kind === 'bot' && !s.missing && good(s)), crowd = s => this.seats.filter(o => o.kind !== 'bot' && this.team(o.slot) === this.team(s.slot)).length;
+    if (this.set0.mode === 'war') free.sort((a, b) => crowd(a) - crowd(b) || a.slot - b.slot);
+    return free[0];
+  }
+  take(s, m) {
+    Object.assign(s, { kind: 'peer', token: m.token, name: (!this.public && cleanName(m.name)) || callsign(), ready: this.public, missing: 0 });
+  }
+  /** Into a match people are already playing, in a bot's place and as whoever the bot was being. */
+  stepIn(link, m) {
+    const w = this.session.world, s = w.phase === 'over' ? null : this.free(o => w.war || slotOf(w, o.slot).stocks > 0);   // in a brawl, not one that's already out
+    if (!s) return this.deny(link, 'full');
+    this.take(s, m);
+    Object.assign(this.match.players.find(p => p.slot === s.slot), { name: s.name, bot: false });
+    slotOf(w, s.slot).name = s.name;
+    this.seat(s, link);
+    link.send(this.opening(s), true);
+    this.session.attach(s.slot, link);
   }
 
   seat(s, link) {
@@ -276,7 +313,7 @@ export class HostRoom extends Emitter {
     if (SIZES[mode] && mode !== s.mode) {
       s.mode = mode;
       s.map = of(mapsFor(mode));
-      this.resize(mode === 'war' ? 6 : 4);
+      this.resize(this.seats.length === 2 ? 2 : mode === 'war' ? 6 : 4);
       if (!SIZES[mode].includes(this.seats.length)) this.resize(mode === 'war' ? 8 : 6);
     }
     if (MAPS[map] && MAPS[map].mode === s.mode) s.map = map;
@@ -299,6 +336,7 @@ export class HostRoom extends Emitter {
   start() {
     if (this.phase === 'playing') return;
     const s = this.set0;
+    if (this.session) this.session.leave();
     this.phase = 'playing';
     this.deadline = 0;
     const who = o => ({ slot: o.slot, name: o.name, hero: o.hero, skin: o.skin, team: this.team(o.slot), bot: o.kind === 'bot' });
@@ -328,7 +366,7 @@ export class HostRoom extends Emitter {
       if (s.kind === 'bot' && s.token) this.seats[s.slot] = this.bot(s.slot);   // whoever left is gone: a new face for the next match
       else if (s.kind === 'peer') s.ready = this.public;
     }
-    this.deadline = this.public ? Date.now() + FIRST : 0;
+    this.deadline = this.public ? Date.now() + AGAIN : 0;
     this.dirty = true;
     this.emit('end');
   }
@@ -369,7 +407,7 @@ export class ClientRoom extends Emitter {
       this.no = no;
     });
     this.entered.catch(() => {});
-    link.send(JSON.stringify({ t: 'hello', v: PROTO, name: cleanName(me.name), hero: me.hero, skin: me.skin | 0, token: me.token }), true);
+    link.send(JSON.stringify({ t: 'hello', v: PROTO, name: cleanName(me.name), hero: me.hero, skin: me.skin | 0, token: me.token, want: me.want || '' }), true);
   }
 
   hear(data, reliable) {
@@ -385,12 +423,16 @@ export class ClientRoom extends Emitter {
       this.public = m.public === true;
       this.ok(this);
     } else if (m.t === 'deny') {
-      this.no(['full', 'gone', 'version'].includes(m.why) ? m.why : 'gone');
+      this.no(['full', 'gone', 'version', 'other', 'kicked'].includes(m.why) ? m.why : 'gone');
       this.shut();
     } else if (m.t === 'room') {
       const s = readRoom(m.room);
       if (!s) return;
       this.state = s;
+      if (this.session && s.phase === 'playing') for (const o of s.slots) {   // somebody may have taken a bot's place
+        const h = this.session.world.heroes.find(q => q.slot === o.slot);
+        if (h) h.name = o.name;
+      }
       this.emit('state', s);
     } else if (m.t === 'start') {
       const s = readStart(m, this.odds);
@@ -436,6 +478,7 @@ export class ClientRoom extends Emitter {
     this.link.send(JSON.stringify({ t: 'set', hero, skin, team, ready }), true);
   }
   hostSet() {}
+  awake() {}
   kick() {}
   start() {}
   leave() {
@@ -456,7 +499,7 @@ export class ClientRoom extends Emitter {
 function readPlayer(p, mode) {
   if (!p || !int(p.slot, 0, 7) || !HEROES[p.hero]) return null;
   const team = mode === 'war' ? (p.team === 1 ? 1 : 0) : p.slot, skin = int(p.skin, 0, 3) ? p.skin : 0;
-  return { slot: p.slot, name: cleanName(p.name) || 'Player', hero: p.hero, skin, team, bot: p.bot === true };
+  return { slot: p.slot, name: cleanName(p.name, 16) || 'Player', hero: p.hero, skin, team, bot: p.bot === true };   // a call sign can be longer than a name people type
 }
 function readRoom(r) {
   if (!r || !SIZES[r.mode] || !MAPS[r.map] || !['lobby', 'playing'].includes(r.phase)) return null;

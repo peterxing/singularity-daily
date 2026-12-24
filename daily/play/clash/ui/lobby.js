@@ -7,7 +7,7 @@ import { Flaps } from './flap.js';
 import { glyph } from './icons.js';
 import { LINK, canShare, copy, listen, share } from './party.js';
 import { dial, skinColours, strip } from './pick.js';
-import { ARENAS, LEVELS, MODES, WARS } from './setup.js';
+import { ARENAS, LEVELS, MODES, WARS, sizeName } from './setup.js';
 
 const SIZES = { war: [2, 4, 6, 8], brawl: [2, 3, 4, 5, 6] };
 
@@ -84,7 +84,7 @@ export class Screen {
       room.hostSet(o);
     };
     const s = room.state, war = () => room.state.mode === 'war', maps = () => (war() ? WARS : ARENAS), people = () => room.state.slots.filter(o => !o.bot).length, sizes = () => SIZES[room.state.mode].filter(n => n >= people());
-    const sizeWords = () => sizes().map(n => (war() ? `${n / 2} a side` : `${n} fighters`));
+    const sizeWords = () => sizes().map(n => sizeName(war(), n));
     this.set = {
       mode: dial('Game', ['Timeline War', 'Brawl'], s.mode === 'war' ? 0 : 1, i => set({ mode: i ? 'brawl' : 'war' })),
       map: dial('Map', maps().map(k => MAPS[k].name), 0, i => set({ map: maps()[i] })),
@@ -97,9 +97,10 @@ export class Screen {
 
   // ---------------------------------------------------------------- what the room says
   show(s) {
-    const war = s.mode === 'war', { room } = this, me = s.slots.find(o => o.you), people = s.slots.filter(o => !o.bot);
+    const war = s.mode === 'war', { room } = this, me = s.slots.find(o => o.you), people = s.slots.filter(o => !o.bot), bots = s.slots.length - people.length;
     this.me = me;
     flag(this.el, 'brawl', !war);
+    flag(this.el, 'duel', s.slots.length === 2);
     while (this.stands.length < s.slots.length) this.stands.push(new Stand({ onkick: i => room.kick(i) }));
     s.slots.forEach((o, i) => {
       const st = this.stands[i], home = this.sides[war ? o.team : 0].list, note = o.bot ? 'bot' : o.host ? (o.you ? 'you, the host' : 'the host') : o.ready ? (o.you ? 'you, ready' : 'ready') : o.you ? 'you' : 'choosing';
@@ -114,7 +115,8 @@ export class Screen {
       this.left = s.startsIn;
       this.secs.set(String(s.startsIn));
     }
-    write(this.here, room.public ? `${plural(people.length, 'person', 'people')} here. Bots take the empty places.` : people.length < 2 ? 'Send the link to a friend. Bots take the empty places.' : '');
+    write(this.here, people.length < 2 ? (room.public ? 'Nobody else is here yet. Fight a bot until somebody turns up.' : 'Send a friend the link. You can fight a bot until they turn up.')
+      : s.slots.length === 2 ? 'Your opponent\'s here.' : `${plural(people.length, 'person', 'people')} here.${bots ? ' Bots take the empty places.' : ''}`);
     if (people.length > (this.were || people.length)) this.game.click('join');
     this.were = people.length;
     if (this.set) {
@@ -125,13 +127,14 @@ export class Screen {
       this.set.size.rename(sizeWords(), Math.max(0, sizes().indexOf(s.slots.length)));
       this.set.level.set(s.level);
     } else {
-      const said = [MODES[s.mode], war ? `${s.slots.length / 2} a side` : MAPS[s.map].name, `${LEVELS[s.level]} bots`].join(', ');
+      const said = [MODES[s.mode], sizeName(war, s.slots.length), war ? '' : MAPS[s.map].name, bots ? `${LEVELS[s.level]} bots` : ''].filter(Boolean).join(', ');
       if (said !== this.said) {
         this.said = said;
         this.terms.replaceChildren(h('p', null, said));
       }
     }
-    this.swap.hidden = !war;
+    this.swap.hidden = !war || !s.slots.some(o => o.bot && me && o.team !== me.team);   // it's a bot you change places with
+    if (me && !this.mine && !room.isHost && me.hero !== this.game.memory.me.hero) room.set({ hero: this.game.memory.me.hero, skin: this.game.memory.me.skin });   // back from standing in for a bot
     if (me && (me.hero !== this.mine || me.skin !== this.skin)) {
       this.mine = me.hero;
       this.skin = me.skin;
@@ -139,10 +142,10 @@ export class Screen {
       this.colours();
     }
     if (!this.go) return;
-    const late = people.filter(o => !o.ready && !o.host).map(o => o.name);
-    write(this.go, room.isHost ? 'Start' : me && me.ready ? 'Not ready after all' : 'I\'m ready');
-    flag(this.go, 'is-quiet', !room.isHost && !!me && me.ready);
-    write(this.wait, room.isHost ? (late.length ? `Waiting for ${listOf(late)}, or start without waiting.` : '') : me && me.ready ? 'The host starts the match.' : '');
+    const late = people.filter(o => !o.ready && !o.host).map(o => o.name), soon = s.startsIn != null && !room.isHost;   // they walked in on the host fighting bots: it starts by itself
+    write(this.go, soon ? `Starting in ${s.startsIn}` : room.isHost ? 'Start' : me && me.ready ? 'Not ready after all' : 'I\'m ready');
+    flag(this.go, 'is-quiet', soon || (!room.isHost && !!me && me.ready));
+    write(this.wait, soon ? '' : room.isHost ? (late.length ? `Waiting for ${listOf(late)}, or start without waiting.` : '') : me && me.ready ? 'The host starts the match.' : '');
   }
 
   // ---------------------------------------------------------------- what you change

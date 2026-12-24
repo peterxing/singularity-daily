@@ -1,6 +1,6 @@
 // Everything laid over the fight: puts the parts together, hands them the world once a frame, and passes on what happens in it.
 import { FFA_COLORS, IN, TEAMS } from '../data.js';
-import { animate, h } from './dom.js';
+import { animate, h, press } from './dom.js';
 import { Coach } from './coach.js';
 import { Draft } from './draft.js';
 import { glyph } from './icons.js';
@@ -31,7 +31,7 @@ export class Hud {
     this.touch = many ? null : new Touch(this);
     const foot = many ? h('div.hud-foot.is-many', null, h('div.yours', { 'data-n': mine.length }, this.you.map((y, i) => h('div.yo-col', null, this.drafts[i].el, y.el))))
       : h('div.hud-foot', null, this.drafts.map(d => d.el), h('div.yours', null, this.you.map(y => y.el)));
-    this.pauseBtn = h('button.hud-pause', { 'aria-label': 'Pause', tabindex: -1, onclick: () => play.pause() }, glyph('pause'));
+    this.pauseBtn = press(h('button.hud-pause', { 'aria-label': 'Pause', tabindex: -1 }, glyph('pause')), () => play.pause());
     this.noteEl = h('p.hud-note', { hidden: true, 'aria-live': 'polite' });
     this.el = h('div.hud' + (war ? '.war' : '.brawl'), null, this.edges.el, this.offers.map(o => o.el), this.coach && this.coach.el, this.sides.el, this.next.el, this.feed.el, foot, this.touch && this.touch.el, this.moments.el, this.noteEl, this.pauseBtn);
     this.next.begin(w);
@@ -54,14 +54,19 @@ export class Hud {
     this.noteEl.textContent = text;
     this.noteEl.hidden = false;
     animate(this.noteEl, [{ transform: 'translate(-50%, -140%)' }, { transform: 'translate(-50%, 0)' }], { duration: 200 });
+    this.resize();
     clearTimeout(this.noteOff);
-    this.noteOff = setTimeout(() => { this.noteEl.hidden = true; }, ms);
+    this.noteOff = setTimeout(() => {
+      this.noteEl.hidden = true;
+      this.resize();
+    }, ms);
   }
   resize() {
     const { u, shape, input } = this.game, [wide, mid] = shape === 'wide' ? [340, 150] : [188, 104];   // the side panels' width, and how far down the board comes with its second line
-    this.room = { wide: wide * u, mid: mid * u, left: 0, right: 0 };
+    const { noteEl } = this, note = noteEl.hidden ? 0 : noteEl.offsetTop + noteEl.offsetHeight;   // what's pinned to the stage keeps clear of a note too
+    this.room = { wide: wide * u, mid: Math.max(mid * u, note), left: 0, right: 0 };
     this.top = (mid + 30) * u;
-    this.thumb = input.device === 'touch' ? 262 * u * (shape === 'wide' ? 1.4 : 1) : 0;   // how much of the right belongs to the right thumb's buttons
+    this.thumb = input.device === 'touch' ? 262 * this.game.thumb : 0;   // how much of the right belongs to the right thumb's buttons
     this.stale = true;
   }
   /** Where the side panels end. They grow when they've something to say, so look again when that changes, not every frame. */
@@ -136,6 +141,7 @@ export class Hud {
     this.play.event(e, w);
   }
   destroy() {
+    clearTimeout(this.noteOff);
     this.next.destroy();
     this.game.input.choosing.clear();
     this.el.remove();

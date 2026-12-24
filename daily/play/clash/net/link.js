@@ -4,6 +4,10 @@ import { Peer } from './vendor/peerjs.min.js';
 
 const FULL = 96 * 1024;                                // more than this waiting to be sent, and new snapshots are dropped
 const RATES = { fast: 260, slow: 40, bytes: 160 * 1024 };   // what one player may send in a second
+const QUIET = 6000;                                    // a page that's awake answers a call well within this; a phone that's looking at something else doesn't
+// Who a browser asks what its address looks like from outside. PeerJS's own list adds two relays, for pairs whose networks won't let them meet, but their names are gone from
+// the internet (24 December 2026), so those pairs are told it's blocked. A relay would go here; every free one needs an account.
+const ICE = { iceServers: [{ urls: ['stun:stun.l.google.com:19302', 'stun:stun.cloudflare.com:3478'] }] };
 
 export const PREFIX = 'pxclash1-';
 
@@ -27,7 +31,7 @@ export function openPeer(id = `${PREFIX}p-${random(14)}`, wait = 12000) {
   return new Promise((ok, no) => {
     let peer;
     try {
-      peer = new Peer(id, { debug: 0 });
+      peer = new Peer(id, { debug: 0, config: ICE });
     } catch {
       no(fail('blocked'));
       return;
@@ -50,20 +54,22 @@ export function openPeer(id = `${PREFIX}p-${random(14)}`, wait = 12000) {
   });
 }
 
-/** Keep a host's name on the signalling server, so people can still join if its connection drops for a while. */
+/** Keep a host's name on the signalling server, so people can still join if its connection drops for a while. A phone drops it whenever its owner looks at something else,
+ *  such as the chat they're sending the link in, so ask for it back the moment they return. */
 export function keepOpen(peer) {
   let wait = 1000;
+  const again = () => { if (!peer.destroyed && peer.disconnected) peer.reconnect(); }, back = () => { if (!document.hidden) again(); };
   peer.on('disconnected', () => {
     if (peer.destroyed) return;
-    setTimeout(() => {
-      if (!peer.destroyed && peer.disconnected) peer.reconnect();
-    }, wait);
+    setTimeout(again, wait);
     wait = Math.min(wait * 2, 20000);
   });
   peer.on('open', () => { wait = 1000; });
+  document.addEventListener('visibilitychange', back);
+  peer.on('close', () => document.removeEventListener('visibilitychange', back));
 }
 
-/** Call a room. Resolves with a Link once both channels are ready. */
+/** Call a room. Resolves with a Link once both channels are ready. Rejects with 'gone' if nobody answers, or 'blocked' if they do and there's still no way through. */
 export function call(peer, id, wait = 12000) {
   return new Promise((ok, no) => {
     const conn = peer.connect(id, { reliable: true, serialization: 'raw', label: 'clash' }), link = new Link(conn);
@@ -73,8 +79,9 @@ export function call(peer, id, wait = 12000) {
       no(fail(code));
     };
     const missing = e => { if (e.type === 'peer-unavailable' && String(e.message).includes(id)) give('gone'); };
-    const timer = setTimeout(() => give('blocked'), wait);   // it's there but no route to it works
+    const quiet = setTimeout(() => { if (!conn.peerConnection || !conn.peerConnection.remoteDescription) give('gone'); }, Math.min(wait, QUIET)), timer = setTimeout(() => give('blocked'), wait);
     const stop = () => {
+      clearTimeout(quiet);
       clearTimeout(timer);
       peer.off('error', missing);
     };

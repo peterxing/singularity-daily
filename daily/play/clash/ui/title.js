@@ -16,8 +16,8 @@ export class Title {
     const row = (label, words, go, cls = '', first = false) => h('button.row' + cls, { onclick: go, 'data-first': first }, h('b', null, label), words && (words.nodeType ? words : h('span', null, words)));
     this.menuEl = h('nav.menu', { 'aria-label': 'Menu' },
       row('Play', '3 a side with bots, about six minutes', () => this.to('pick', { why: 'play' }), '.row-play', true),
+      row('Versus online', 'fight a friend or a stranger', () => this.to('online')),
       row('Today\'s match', this.daily, () => this.to('pick', { why: 'daily' })),
-      row('Online', 'strangers, or friends with a code', () => this.to('online')),
       row('Same screen', '2 to 4 players', () => this.to('seats')),
       row('Practice', 'nobody hits back', () => this.to('pick', { why: 'practice' })),
       row('How to play', '', () => this.to('howto')),

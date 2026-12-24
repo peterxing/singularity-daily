@@ -64,12 +64,13 @@ export class Draft {
   taken(fid, w) {
     const i = this.fids ? this.fids.indexOf(fid) : -1, from = i >= 0 && this.row.children[i];
     if (!from || this.el.hidden || !this.hud.view) return;
-    const o = w.heroes[this.id], a = from.getBoundingClientRect(), root = this.hud.game.root.getBoundingClientRect(), fly = from.cloneNode(true);
+    const o = w.heroes[this.id], from0 = from.getBoundingClientRect(), root = this.hud.game.root.getBoundingClientRect(), k = this.hud.game.w / root.width, fly = from.cloneNode(true);
+    const left = (from0.left - root.left) * k, top = (from0.top - root.top) * k, wide = from0.width * k, tall = from0.height * k;
     this.hud.view.project(o.rx, o.ry + 2.4, 0, AT);
-    Object.assign(fly.style, { position: 'absolute', left: `${a.left - root.left}px`, top: `${a.top - root.top}px`, width: `${a.width}px`, height: `${a.height}px`, margin: 0 });
+    Object.assign(fly.style, { position: 'absolute', left: `${left}px`, top: `${top}px`, width: `${wide}px`, height: `${tall}px`, margin: 0 });
     fly.classList.add('flying');
     this.hud.el.append(fly);
-    const x = AT.x - (a.left - root.left + a.width / 2), y = AT.y - (a.top - root.top + a.height / 2);
+    const x = AT.x - (left + wide / 2), y = AT.y - (top + tall / 2);
     animate(fly, [{ transform: 'none' }, { transform: 'translateY(-14%) rotate(-3deg)', offset: 0.25 }, { transform: `translate(${x}px, ${y}px) rotate(14deg) scale(0.08)` }], { duration: 330, easing: 'cubic-bezier(.5,0,.6,1)', fill: 'forwards' }).then(() => fly.remove());
   }
 }

@@ -37,7 +37,7 @@ export class Play {
     game.layer.replaceChildren();
     game.root.dataset.screen = 'play';
     game.root.classList.add('is-playing');
-    if (game.input.device === 'touch') this.take(true);
+    if (game.input.device === 'touch' && !game.small) this.take(true);
     if (!game.view) {
       this.count = new Flaps(4, { cls: 'wait-year', text: '2026' });
       this.hold = h('div.waiting', null, this.count.el, h('p', null, 'Building the world'));
@@ -48,9 +48,23 @@ export class Play {
   }
   /** On a phone the match gets the whole window, whatever the page around it is doing. */
   take(on) {
-    this.game.root.classList.toggle('is-taking', on);
+    const { game } = this;
+    game.root.classList.toggle('is-taking', on);
     document.documentElement.classList.toggle('clash-lock', on);
-    this.game.resize();
+    game.fit();
+    game.resize();
+  }
+  /** Whether it has the window now, or the browser's own full screen; null if there's nothing to choose. */
+  get wide() {
+    return document.fullscreenElement ? true : this.game.input.device === 'touch' ? this.game.root.classList.contains('is-taking') : null;
+  }
+  /** Give the window back to the page, or take it again. A touch would take it straight back, so remember which was asked for. */
+  widen(on) {
+    this.game.small = !on;
+    if (!on) this.game.surface(true);
+    this.take(on);
+    if (on) this.game.immerse();
+    else this.game.host.scrollIntoView({ block: 'start', behavior: 'instant' });
   }
 
   /** The world is ready: put the match on it. */
@@ -73,6 +87,7 @@ export class Play {
     game.input.clear();
     if (!game.root.contains(document.activeElement)) game.root.focus({ preventScroll: true });
     this.upright();
+    if (this.info.words) this.hud.note(this.info.words, 6500);
     if (this.turn) game.input.live = false;
   }
 
@@ -190,7 +205,7 @@ export class Play {
   pointer(e) {
     if (this.overAt) return this.hurry();
     const { input, canvas } = this.game;
-    if (e.pointerType === 'touch' && !this.game.root.classList.contains('is-taking')) this.take(true);
+    if (e.pointerType === 'touch' && !this.game.small && !this.game.root.classList.contains('is-taking')) this.take(true);
     if (e.pointerType !== 'mouse' || e.button !== 0 || e.target !== canvas || this.seats.length > 1) return;
     input.mouse = 32;
     const up = () => {

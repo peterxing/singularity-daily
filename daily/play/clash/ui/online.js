@@ -1,5 +1,5 @@
-// Going online: a quick match with whoever's here, a room for friends, or five letters somebody sent you. Says what connecting means
-// before anything connects.
+// Going online: fight whoever's here, send a friend a link, or use five letters somebody sent you. Says what connecting means before
+// anything connects.
 import { HEROES } from '../data.js';
 import { createRoom, joinRoom, quickMatch } from '../net/index.js';
 import { animate, calm, flag, h, write } from './dom.js';
@@ -8,18 +8,21 @@ import { Flaps } from './flap.js';
 import { glyph } from './icons.js';
 import { FAILURES, enter } from './party.js';
 import { dial } from './pick.js';
+import { sizeName } from './setup.js';
 
 const LETTERS = 'ABCDEFGHJKLMNPQRSTUVWXYZ';            // no I or O: they look like numbers
-const BUSY = { looking: ['Looking', 'Checking who\'s waiting for a match'], joining: ['Joining', 'Knocking on the door'], waiting: ['Waiting', 'You\'re first here. Others can join now'], opening: ['Opening', 'Getting a code for your room'] };
+const BUSY = { looking: ['Looking', 'Checking who\'s waiting for a fight'], joining: ['Joining', 'Knocking on the door'], waiting: ['Waiting', 'You\'re first here. Others can join now'], opening: ['Opening', 'Getting a link for your room'],
+  knocking: ['Knocking', 'Nobody\'s answered yet. If they\'re busy sending you the link, they\'ll be back in a moment'] };
+const SIZES = { war: [2, 6], brawl: [2, 4] };          // to begin with: a room for friends can be made any size
 const clean = s => [...String(s).toUpperCase().replace(/^.*#JOIN=/, '')].filter(c => LETTERS.includes(c)).join('').slice(0, 5);
 
 export class Screen {
-  /** code: letters from a link. why: what ended the last room, if something did. */
-  constructor(game, { code = '', why = '' } = {}) {
+  /** code: letters from a link (asked: somebody sent it) or typed before. why: what ended the last room, if something did. */
+  constructor(game, { code = '', asked = false, why = '' } = {}) {
     Object.assign(this, { game, name: 'online', stage: 'table', turn: 0 });
     this.code = clean(code);
     const { me, setup } = game.memory;
-    this.mode = setup.mode === 'brawl' ? 'brawl' : 'war';
+    this.mode = (setup.versus || setup.mode) === 'brawl' ? 'brawl' : 'war';
     this.body = h('div.on-body');
     this.who = h('p.on-who');
     this.field = h('input', { type: 'text', maxlength: 14, value: me.name, autocomplete: 'nickname', spellcheck: 'false', placeholder: 'A made-up one', onchange: () => this.rename(), onkeydown: e => this.typing(e) });
@@ -28,16 +31,18 @@ export class Screen {
       h('label.on-name', null, h('span', null, 'Your name, in rooms with friends'), this.field),
       h('p.on-note', null, 'Online matches connect players\' devices directly, so the people you play with could see your IP address. Playing with bots or on the same screen never does.'));
     write(this.who, `You're playing ${HEROES[me.hero].name}`);
-    this.el = h('section.sub.online', { 'aria-label': 'Online' }, h('div.scrim'), h('button.plain.to-back', { onclick: () => this.back() }, glyph('back'), 'Back'),
-      h('div.sub-in', null, h('h2.sub-name', null, 'Online'), this.body), this.card);
+    this.el = h('section.sub.online', { 'aria-label': 'Versus online' }, h('div.scrim'), h('button.plain.to-back', { onclick: () => this.back() }, glyph('back'), 'Back'),
+      h('div.sub-in', null, h('h2.sub-name', null, 'Versus'), this.body), this.card);
     if (why) this.fail(why);
+    else if (asked && this.code.length === 5) this.invited();
     else this.choose();
   }
   enter() {
     this.pose();
     if (this.game.view && this.game.scene === this.game.table) this.game.pose(true);
     animate(this.card, [{ transform: 'translateX(106%)' }, { transform: 'none' }], { duration: 230 });
-    if (this.code && this.joinBtn) this.joinBtn.focus({ preventScroll: true });
+    const first = this.state === 'invited' ? this.body.querySelector('button') : this.code && this.joinBtn;
+    if (first) first.focus({ preventScroll: true });
   }
   /** Your hero stands at the right, over your card. */
   pose() {
@@ -57,9 +62,14 @@ export class Screen {
   // ---------------------------------------------------------------- the three ways in
   choose(first = 'quick') {
     this.state = 'choose';
-    const way = dial('Game', ['Timeline War', 'Brawl'], this.mode === 'war' ? 0 : 1, i => {
-      this.mode = i ? 'brawl' : 'war';
+    const { memory } = this.game, sizes = () => SIZES[this.mode].map(n => sizeName(this.mode === 'war', n)), at = () => (memory.setup.duel ? 0 : 1), keep = o => {
+      memory.put('setup', o);
       this.game.click('move');
+    };
+    const size = dial('Size', sizes(), at(), i => keep({ duel: !i })), way = dial('Game', ['Timeline War', 'Brawl'], this.mode === 'war' ? 0 : 1, i => {
+      this.mode = i ? 'brawl' : 'war';
+      keep({ versus: this.mode });
+      size.rename(sizes(), at());
     });
     this.flaps = new Flaps(5, { cls: 'on-code', label: false, onturn: () => this.game.click('type') });
     this.input = h('input.on-letters', { type: 'text', autocomplete: 'off', autocapitalize: 'characters', spellcheck: 'false', inputmode: 'text', 'aria-label': 'The room\'s five letters', value: this.code,
@@ -68,11 +78,17 @@ export class Screen {
     this.cells = h('div.on-cells', null, this.flaps.el, this.at, this.input);
     this.joinBtn = h('button.go.on-join', { onclick: () => this.join() }, 'Join');
     this.body.replaceChildren(
-      h('div.on-quick', null, h('button.row.row-play', { 'data-first': first === 'quick' && !this.code, onclick: () => this.quick() }, h('b', null, 'Quick match'), h('span', null, 'strangers, starting in seconds')), way.el),
-      h('button.row', { onclick: () => this.create() }, h('b', null, 'Create a room'), h('span', null, 'you get five letters to send to friends')),
+      h('div.on-quick', null, h('button.row.row-play', { 'data-first': first === 'quick' && !this.code, onclick: () => this.quick() }, h('b', null, 'Find an opponent'), h('span', null, 'or a bot until one turns up')), h('div.on-dials', null, way.el, size.el)),
+      h('button.row', { onclick: () => this.create() }, h('b', null, 'Challenge a friend'), h('span', null, 'you get a link to send them')),
       h('div.on-with', null, h('b', null, 'Join a room'), this.cells, this.joinBtn));
     this.letters(true);
     if (first === 'code') this.input.focus({ preventScroll: true });
+  }
+  /** Somebody sent the link that brought them here: one thing to press. */
+  invited() {
+    this.state = 'invited';
+    this.body.replaceChildren(h('div.on-fail', null, h('h3.anton', null, 'You\'ve been challenged'), h('p', null, `Somebody's waiting to fight you in room ${this.code}.`),
+      h('div.on-next', null, h('button.go', { 'data-first': true, onclick: () => this.join() }, 'Take them on'), h('button.plain', { onclick: () => this.choose() }, 'Other ways in'))));
   }
   letters(now = false) {
     const code = this.input.value = clean(this.input.value);
@@ -117,22 +133,26 @@ export class Screen {
     const { me } = this.game.memory;
     return { name: me.name, hero: me.hero, skin: me.skin, odds: this.game.odds };
   }
+  /** What's to be played: { mode, size }. */
+  get what() {
+    return { mode: this.mode, size: SIZES[this.mode][this.game.memory.setup.duel ? 0 : 1] };
+  }
   quick() {
     this.last = () => this.quick();
     this.kind = 'quick';
-    return this.reach('looking', on => quickMatch({ ...this.me(), mode: this.mode, onStatus: on }));
+    return this.reach('looking', on => quickMatch({ ...this.me(), ...this.what, onStatus: on }));
   }
   create() {
     this.last = () => this.create();
     this.kind = 'create';
-    const { setup, level } = this.game.memory, { mode } = this;
-    return this.reach('opening', () => createRoom({ ...this.me(), mode, level, map: mode === 'war' ? setup.map : setup.arena }));
+    const { setup, level } = this.game.memory;
+    return this.reach('opening', () => createRoom({ ...this.me(), ...this.what, level, map: this.mode === 'war' ? setup.map : setup.arena }));
   }
   join() {
     if (this.code.length < 5) return this.input.focus();
     this.last = () => this.join();
     this.kind = 'join';
-    return this.reach('joining', () => joinRoom(this.code, this.me()));
+    return this.reach('joining', (on, stop) => joinRoom(this.code, this.me(), { onStatus: on, stop }));
   }
   async reach(first, go) {
     const { game } = this, turn = ++this.turn;
@@ -148,7 +168,7 @@ export class Screen {
     this.body.querySelector('button').focus({ preventScroll: true });
     say(first);
     try {
-      const room = await go(say);
+      const room = await go(say, () => turn !== this.turn || game.gone);
       if (turn !== this.turn || game.gone) return room.leave();
       game.click('join');
       enter(game, room);
@@ -162,10 +182,10 @@ export class Screen {
     this.state = 'failed';
     this.turn++;
     let [title, words, next] = FAILURES[why];
-    if (why === 'full' && this.kind === 'quick') [title, words, next] = ['Every room is full', 'All the public rooms have matches on. One usually ends within a few minutes.', ['again', 'bots']];
+    if (why === 'full' && this.kind === 'quick') [title, words, next] = ['Every room is full', 'There\'s a match on in all of them. One usually ends within a few minutes.', ['again', 'bots']];
     if (!this.last) next = next.filter(n => n !== 'again');
     const DO = {
-      again: ['Try again', () => this.last()], bots: ['Play with bots', () => this.game.go('pick', { why: 'play' })], create: ['Create a room', () => this.create()], quick: ['Quick match', () => this.quick()],
+      again: ['Try again', () => this.last()], bots: ['Play with bots', () => this.game.go('pick', { why: 'play' })], create: ['Challenge a friend', () => this.create()], quick: ['Find an opponent', () => this.quick()],
       retype: ['Type it again', () => { this.code = ''; this.choose('code'); }], reload: ['Reload the page', () => location.reload()],
     };
     this.game.click('no');
@@ -182,7 +202,7 @@ export class Screen {
     this.game.memory.put('me', { name });
   }
   change() {
-    const { game, code } = this, back = () => game.go('online', { code });
+    const { game, code } = this, asked = this.state === 'invited', back = () => game.go('online', { code, asked });
     game.click('pick');
     game.go('pick', { onpick: back, back });
   }

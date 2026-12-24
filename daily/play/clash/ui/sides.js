@@ -146,7 +146,8 @@ export class Row {
     flag(this.el, 'is-crowd', others.length > 3 || locals.length > 2);
     this.blocks = others.map(o => {
       const b = { id: o.id, pct: -1, out: -1, stocks: -1, num: h('b.bw-pct'), lives: h('span.bw-lives') };
-      b.el = h('div.brawler', { style: { '--side': FFA_COLORS[o.team % FFA_COLORS.length] } }, head(o.hero), h('div.bw-in', null, b.num, h('span.bw-name', null, o.name), b.lives));
+      b.name = h('span.bw-name', null, o.name);
+      b.el = h('div.brawler', { style: { '--side': FFA_COLORS[o.team % FFA_COLORS.length] } }, head(o.hero), h('div.bw-in', null, b.num, b.name, b.lives));
       return b;
     });
     const half = Math.ceil(others.length / 2), els = this.blocks.map(b => b.el);
@@ -160,6 +161,7 @@ export class Row {
   update(w) {
     for (const b of this.blocks) {
       const o = w.heroes[b.id], out = o.out > 0 ? 1 : 0, pct = Math.round(o.pct);
+      write(b.name, o.name);                           // online, somebody can take a bot's place
       if (pct !== b.pct || out !== b.out) {
         b.pct = pct;
         b.out = out;

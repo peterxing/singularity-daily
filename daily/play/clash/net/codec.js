@@ -4,7 +4,7 @@ import { CARDS, EVENTS, USED_FIDS } from '../data.js';
 import { SHOTS } from '../sim/tune.js';
 import { ST_N } from '../sim/world.js';
 
-export const PROTO = 3;                                // both sides must match
+export const PROTO = 4;                                // both sides must match
 export const MSG = { INPUT: 1, SNAP: 2, PING: 3, PONG: 4 };
 export const HISTORY = 12;                             // inputs per packet: a lost packet costs nothing unless a dozen go in a row
 

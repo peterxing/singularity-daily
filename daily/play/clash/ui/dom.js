@@ -45,6 +45,19 @@ export function flag(el, name, on) {
   el.classList.toggle(name, on);
 }
 
+/** Have a button in a match call fn: the moment a finger lands on it, and on a click from anything else. A phone sends no click while another finger is down, and in a match
+ *  the other thumb always is. */
+export function press(el, fn) {
+  let at = -Infinity;
+  el.addEventListener('pointerdown', e => {
+    if (e.pointerType === 'mouse') return;
+    at = e.timeStamp;
+    fn();
+  });
+  el.addEventListener('click', e => { if (e.timeStamp - at > 800) fn(); });   // the same tap can send one as well
+  return el;
+}
+
 // ---------------------------------------------------------------- words and numbers
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 export const monthOf = year => Math.min(11, Math.max(0, Math.floor((year % 1) * 12 + 1e-6)));

@@ -125,8 +125,25 @@ forecasts and rolls its real odds, which the game reads from `daily/data/predict
 changes the game the same day; once a forecast is judged (`daily/data/scorecard.json`), right always comes true, wrong never
 does, and partly is a coin toss. A match clock runs from December 2026 to December 2040, players can call each coming forecast,
 and the end of a match is a front page from the future it made. It's played alone against bots, on one screen, or online:
-players' browsers connect to each other (WebRTC), introduced by PeerJS's public server, so the Online screen says before anyone
+players' browsers connect to each other (WebRTC), introduced by PeerJS's public server, so the Versus screen says before anyone
 connects that the people you play with could see your IP address. Nothing about how anyone plays is collected.
+
+**Versus** (since 24 December 2026, Peter's request: "enable multiplayer mode for other players to verse each other online") is one
+against one unless asked for otherwise. Few people are ever online at once, so everything is arranged for them to meet
+(`net/online.js`, `net/room.js`): *Find an opponent* puts everybody through the same few public rooms, whatever they asked to play, with
+those who asked for the same thing first; whoever is alone fights a bot, and the next person to arrive breaks in on that match ("A
+challenger") and a new one starts between the two of them; somebody left alone in a later room keeps looking in on the earlier ones; and a
+room whose host has touched nothing for 90 seconds closes. *Challenge a friend* gives a link, and whoever opens it before the host's phone
+is back from sending it is kept knocking for a minute. Once people are playing, a newcomer takes a bot's place. There is **no relay**: PeerJS's
+own (`eu-0` and `us-0.turn.peerjs.com`) no longer exist, so two networks that won't let each other in, most often two phones on mobile data,
+can't play each other and are told so. A free account with Metered or Cloudflare would fix that; it would go in `ICE` in `net/link.js`.
+
+**Phones.** A match on a touch screen takes the whole window (`is-taking`), and `guard` and `fit` in `main.js` keep the page still under it:
+Safari takes two busy thumbs for a pinch or a double tap whatever `touch-action` says, so both are refused where they start, and if the page was
+zoomed before the match began the game is drawn to fit what can be seen (Peter's iPhone Duo got stuck zoomed in, 24 December 2026). In a match
+nothing may wait for a `click`, which a phone doesn't send while another finger is down: use `press` from `ui/dom.js`. Pause has *Leave full
+screen*, for playing in the page. The layout comes from the box, not the device: `low` is a phone on its side (`data-tight` when it's a small or
+folded one), `tall` one held upright (`data-short` when there's little height, as there is with Safari's bars showing), `wide` everything else.
 
 It all runs in the browser from `daily/play/clash/`, with no build step: `data.js` is the design (heroes, abilities, cards, events,
 maps, words; **change its words and forecasts only with Peter**), `sim/` the match (the same seed and inputs always give the same

@@ -5,7 +5,7 @@
 .inked { paint-order: stroke fill; -webkit-text-stroke: calc(var(--u) * 7) var(--ink); }
 
 /* ---------------------------------------------------------------- the clock and the next forecast */
-.next { position: absolute; top: calc(var(--u) * 10 + var(--safe-t)); left: 50%; transform: translateX(-50%); display: grid; justify-items: center; gap: calc(var(--u) * 7); width: calc(var(--u) * 740); }
+.next { position: absolute; top: calc(var(--u) * 10 + var(--safe-t)); left: 50%; transform: translateX(-50%); display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; gap: calc(var(--u) * 7); width: calc(var(--u) * 740); }
 .nx-clock { display: flex; gap: calc(var(--u) * 9); font-size: calc(var(--u) * 33); }
 .nx-line { position: relative; width: calc(var(--u) * 470); height: calc(var(--u) * 12); border-bottom: max(2px, calc(var(--u) * 3)) solid var(--ink); }
 .nx-line::after { content: ''; position: absolute; left: 0; right: 0; bottom: calc(max(2px, var(--u) * 3) * -1); height: max(1px, calc(var(--u) * 1)); background: var(--paper); }
@@ -19,7 +19,7 @@
 .nx-tick.no::before, .nx-tick.no::after { content: ''; position: absolute; left: 50%; top: -8%; width: max(2px, calc(var(--u) * 2.5)); height: 116%; background: var(--wrong); outline: 1px solid var(--ink); transform: translateX(-50%) rotate(45deg); }
 .nx-tick.no::after { transform: translateX(-50%) rotate(-45deg); outline: 0; }
 
-.nx-tile { background: var(--board); white-space: nowrap; }
+.nx-tile { max-width: 100%; background: var(--board); white-space: nowrap; }
 .nx-row { display: flex; align-items: center; justify-content: center; gap: calc(var(--u) * 12); height: calc(var(--u) * 37); padding: 0 calc(var(--u) * 5) 0 calc(var(--u) * 14); }
 .nx-date { color: var(--soft); font-weight: 650; font-size: max(12px, calc(var(--u) * 16)); }
 .nx-title { font: 400 max(13px, calc(var(--u) * 21))/1 var(--display); letter-spacing: 0.014em; }
@@ -40,7 +40,7 @@
 .swing .nx-date, .swing .nx-calls, .swing .nx-judged, .said .nx-date, .said .nx-calls, .said .nx-judged, .said .nx-row > .flaps { display: none; }
 .swing .nx-gauge, .said .nx-gauge { display: flex; }
 .swing .nx-row, .said .nx-row { padding-right: calc(var(--u) * 12); }
-.nx-gauge { position: relative; width: calc(var(--u) * 210); height: calc(var(--u) * 22); background: #6b302c; justify-content: space-between; align-items: center; padding: 0 calc(var(--u) * 7); font-weight: 700; font-size: max(11px, calc(var(--u) * 13)); line-height: 1; }
+.nx-gauge { position: relative; flex: 0 1 auto; width: calc(var(--u) * 210); height: calc(var(--u) * 22); background: #6b302c; justify-content: space-between; align-items: center; padding: 0 calc(var(--u) * 7); font-weight: 700; font-size: max(11px, calc(var(--u) * 13)); line-height: 1; }
 .nx-gauge span { position: relative; }
 .nx-share { position: absolute; left: 0; top: 0; bottom: 0; background: #1f7a54; border-right: max(1px, calc(var(--u) * 2)) solid var(--board); }
 .nx-needle { position: absolute; top: calc(var(--u) * -5); bottom: calc(var(--u) * -5); left: 50%; width: max(3px, calc(var(--u) * 5)); margin-left: calc(var(--u) * -2.5); background: var(--paper); outline: max(1px, calc(var(--u) * 2)) solid var(--board); }
@@ -48,8 +48,9 @@
 .nx-mark { display: grid; place-items: center; width: calc(var(--u) * 27); height: calc(var(--u) * 27); font-size: calc(var(--u) * 20); color: var(--ink); background: var(--right); }
 .nx-mark .icon { stroke-width: 4; }
 .said.no .nx-mark { background: var(--wrong); }
-.said .nx-after { display: flex; align-items: center; justify-content: center; gap: calc(var(--u) * 14); padding: 0 calc(var(--u) * 14) calc(var(--u) * 7); }
-.nx-what { font-size: max(12px, calc(var(--u) * 17)); font-weight: 650; line-height: 1.2; }
+.nx-row > :not(.nx-gauge) { flex: none; }              /* when there isn't room for it all, the needle's strip gives way */
+.said .nx-after { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0 calc(var(--u) * 14); padding: 0 calc(var(--u) * 14) calc(var(--u) * 7); }
+.nx-what { font-size: max(12px, calc(var(--u) * 17)); font-weight: 650; line-height: 1.2; white-space: normal; text-align: center; }
 .nx-mine { padding: calc(var(--u) * 3) calc(var(--u) * 9) calc(var(--u) * 4); font: 400 max(12px, calc(var(--u) * 18))/1.05 var(--display); letter-spacing: 0.012em; color: var(--ink); background: var(--wrong); }
 .nx-mine:empty { display: none; }
 .nx-mine.good { background: var(--right); }

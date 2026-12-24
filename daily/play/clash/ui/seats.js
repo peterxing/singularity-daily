@@ -5,7 +5,7 @@ import { animate, flag, h, write } from './dom.js';
 import { glyph } from './icons.js';
 import { Stand } from './lobby.js';
 import { dial } from './pick.js';
-import { ARENAS, LEVELS, WARS, sharedMatch } from './setup.js';
+import { ARENAS, LEVELS, WARS, sharedMatch, sizeName } from './setup.js';
 
 const MOST = 4;
 // What each half of the keyboard does here, by where the key is. The second player's half is whichever they reach for.
@@ -53,7 +53,7 @@ export class Screen {
       this.game.click('pick');
       this.draw();
     };
-    const maps = () => (war() ? WARS : ARENAS), sizes = () => (war() ? [1, 2, 3, 4].map(n => `${n} a side`) : [2, 3, 4, 5, 6].map(n => `${n} fighters`));
+    const maps = () => (war() ? WARS : ARENAS), sizes = () => (war() ? [2, 4, 6, 8] : [2, 3, 4, 5, 6]).map(n => sizeName(war(), n));
     const map = dial('Map', maps().map(k => MAPS[k].name), Math.max(0, maps().indexOf(war() ? how.map : how.arena)), i => save(war() ? { map: maps()[i] } : { arena: maps()[i] }));
     const size = dial('Size', sizes(), war() ? how.size - 1 : how.fighters - 2, i => save(war() ? { size: i + 1 } : { fighters: i + 2 }));
     const mode = dial('Game', ['Brawl', 'Timeline War'], war() ? 1 : 0, i => {

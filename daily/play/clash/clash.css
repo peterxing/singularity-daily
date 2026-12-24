@@ -9,7 +9,7 @@
 
 .clash-host { position: relative; overflow: hidden; background: #0b0b0c; }
 .clash {
-  --u: 1px;
+  --u: 1px; --t: 1px;
   --ink: #0b0b0c; --board: #131211; --board-2: #201f1c; --paper: #f5f3ef; --paper-2: #e6e2d9; --rule: rgba(11, 11, 12, 0.2);
   --orange: #ff5a1f; --blue: #4cc9f0; --right: #3ddc97; --wrong: #ff8a80; --right-ink: #0f6b43; --wrong-ink: #a82b22;
   --soft: rgba(245, 243, 239, 0.72); --hair: rgba(245, 243, 239, 0.24); --grey-ink: #5c5850;
@@ -17,9 +17,11 @@
   --out: cubic-bezier(0.2, 0.9, 0.25, 1);
   --safe-l: env(safe-area-inset-left, 0px); --safe-r: env(safe-area-inset-right, 0px); --safe-t: env(safe-area-inset-top, 0px); --safe-b: env(safe-area-inset-bottom, 0px);
   position: absolute; inset: 0; overflow: hidden; background: var(--ink); color: var(--paper); font: 500 max(12px, calc(var(--u) * 17))/1.4 var(--sans);
-  -webkit-font-smoothing: antialiased; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent;
+  -webkit-font-smoothing: antialiased; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation; /* a double tap never zooms the page. In the menus a pinch still may, for anyone who needs it bigger */
 }
-.clash.is-taking { position: fixed; z-index: 2147483000; height: 100dvh; }
+/* a match under two thumbs has the whole window, and nothing zooms the page: main.js refuses what Safari does anyway, and fits the game to a page that was zoomed already */
+.clash.is-taking { position: fixed; z-index: 2147483000; height: 100dvh; transform-origin: 0 0; touch-action: pan-x pan-y; }
 /* what the page around the game says about plain elements stops here; these weigh nothing, so any class beats them */
 .clash *, .clash *::before, .clash *::after { box-sizing: border-box; }
 .clash [hidden] { display: none !important; }
@@ -39,8 +41,10 @@
 .c-note button { font-weight: 700; text-decoration: underline; text-underline-offset: 0.2em; }
 .icon { width: 1em; height: 1em; display: block; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: square; stroke-linejoin: miter; }
 
-.c-view { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
-.clash:not(.is-playing) .c-view { touch-action: auto; }
+.c-view { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.is-playing :is(.c-view, .c-hud) { touch-action: none; }
+.is-playing.is-zoomed :is(.c-view, .c-hud, .c-hud button) { touch-action: pan-x pan-y pinch-zoom; }
+.is-playing.is-zoomed .c-hud .th-zone { touch-action: pinch-zoom; }
 .c-hud, .c-screen, .c-over { position: absolute; inset: 0; pointer-events: none; isolation: isolate; } /* what's in front of what is settled inside each layer, so nothing in a match can sit on a menu */
 .c-hud > *, .c-screen > *, .c-over > * { pointer-events: auto; }
 
@@ -135,6 +139,12 @@
 [data-shape='tall'] .row-play { height: calc(var(--u) * 60); }
 [data-shape='tall'] .row-play b { font-size: calc(var(--u) * 34); }
 [data-shape='tall'] .t-foot { margin-top: calc(var(--u) * 10); font-size: 12px; }
+/* and with little height, the menu goes two by two */
+[data-short] .t-big { font-size: calc(var(--u) * 70); }
+[data-short] .title .menu { grid-template-columns: 1fr 1fr; column-gap: calc(var(--u) * 14); }
+[data-short] .title .row:not(.row-play) span { display: none; }
+[data-short] .title .row-play { grid-column: 1 / -1; }
+[data-short] .title .row-play + .row + .row { border-top: 0; }
 
 @media (prefers-reduced-motion: reduce) {
   .clash *, .clash *::before, .clash *::after { animation: none !important; transition: none !important; }

@@ -76,9 +76,15 @@ export class Screen {
     game.endMatch();
     game.go(game.room && !game.room.closed ? 'lobby' : 'online');
   }
-  /** In a public room the next match starts by itself, so say when. */
+  /** In a public room the next match starts by itself, so say when; in your own, say if somebody has come in while you were reading. */
   waiting(s) {
-    if (s.public && s.phase === 'lobby' && s.startsIn != null) write(this.again, `Next match in ${s.startsIn}`);
+    const people = s.slots.filter(o => !o.bot).length;
+    if (s.public && s.phase === 'lobby' && s.startsIn != null) write(this.again, `${people > 1 ? 'Rematch' : 'Next match'} in ${s.startsIn}`);
+    else if (!s.public && people > (this.people || people)) {
+      write(this.again, 'Your opponent\'s here');
+      this.game.click('join');
+    }
+    this.people = people;
   }
   roomGone() {
     write(this.again, 'Find another match');

@@ -24,7 +24,7 @@ export class Memory {
   constructor() {
     this.settings = load('settings', { music: 0.6, effects: 0.9, graphics: 'auto', shake: 1, markers: false, hints: true, tapjump: false, numpad: true });
     this.me = load('me', { hero: 'docket', skin: 0, name: '' });
-    this.setup = load('setup', { mode: 'war', map: 'meridian', arena: 'rooftop', level: -1, size: 3, brawlers: 4 });
+    this.setup = load('setup', { mode: 'war', map: 'meridian', arena: 'rooftop', level: -1, size: 3, brawlers: 4, versus: '', duel: true });
     this.counts = load('counts', { matches: 0, won: 0, called: 0, right: 0, hinted: 0 });
     this.daily = load('daily', { day: '', won: false, headline: '', right: 0, made: 0, code: '' });
   }

@@ -82,6 +82,8 @@
 [data-shape='tall'] .pk-skins { left: auto; right: calc(var(--u) * 14); top: calc(var(--u) * 16); bottom: auto; }
 [data-shape='tall'] .pk-foot { left: 0; right: 0; bottom: 0; width: auto; padding: calc(var(--u) * 8) calc(var(--u) * 12) calc(var(--u) * 10 + var(--safe-b)); gap: calc(var(--u) * 8); background: var(--ink); }
 [data-shape='tall'] .pk-fight { height: calc(var(--u) * 54); font-size: calc(var(--u) * 32); }
+[data-short] .pk-strip { top: calc(var(--u) * 146); }
+[data-short] .hf { top: calc(var(--u) * 204); }
 
 /* ---------------------------------------------------------------- pause */
 .pause { position: absolute; inset: 0; background: rgba(11, 11, 12, 0.82); display: grid; grid-template-columns: minmax(0, 1fr) calc(var(--u) * 640); gap: calc(var(--u) * 60); padding: calc(var(--u) * 60) calc(var(--u) * 64); align-items: center; }

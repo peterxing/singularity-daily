@@ -5,7 +5,7 @@ import { animate, calm, flag, h, longDay, write } from './dom.js';
 import { head } from './art.js';
 import { HeroFile } from './file.js';
 import { glyph } from './icons.js';
-import { ARENAS, LEVELS, WARS, dailyCast, dailyMatch, practiceMatch, soloMatch } from './setup.js';
+import { ARENAS, LEVELS, WARS, dailyCast, dailyMatch, practiceMatch, sizeName, soloMatch } from './setup.js';
 import { today } from './save.js';
 
 /** A row of heads to choose from. */
@@ -72,7 +72,7 @@ export class Screen {
       memory.put('setup', o);
       this.game.click('pick');
     };
-    const war = () => setup.mode === 'war', sizes = () => (war() ? [1, 2, 3, 4].map(n => `${n} a side`) : [2, 3, 4, 5, 6].map(n => `${n} fighters`));
+    const war = () => setup.mode === 'war', sizes = () => (war() ? [2, 4, 6, 8] : [2, 3, 4, 5, 6]).map(n => sizeName(war(), n));
     const maps = () => (war() ? WARS : ARENAS).map(k => MAPS[k].name), mapAt = () => Math.max(0, war() ? WARS.indexOf(setup.map) : ARENAS.indexOf(setup.arena)), sizeAt = () => (war() ? setup.size - 1 : setup.brawlers - 2);
     const map = dial('Map', maps(), mapAt(), i => save(war() ? { map: WARS[i] } : { arena: ARENAS[i] }));
     const size = dial('Size', sizes(), sizeAt(), i => save(war() ? { size: i + 1 } : { brawlers: i + 2 }));

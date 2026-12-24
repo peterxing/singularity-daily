@@ -5,6 +5,8 @@ import { dice, seedOf, shuffled, today } from './save.js';
 export const WARS = Object.keys(MAPS).filter(k => MAPS[k].mode === 'war'), ARENAS = Object.keys(MAPS).filter(k => MAPS[k].mode === 'brawl');
 export const LEVELS = ['Chill', 'Sharp', 'Superhuman'];
 export const MODES = { war: 'Timeline War', brawl: 'Brawl', practice: 'Practice' };
+/** How many are fighting, in words. */
+export const sizeName = (war, n) => (n === 2 ? '1 v 1' : war ? `${n / 2} a side` : `${n} fighters`);
 
 const fresh = () => Math.floor(Math.random() * 0x7fffffff);
 

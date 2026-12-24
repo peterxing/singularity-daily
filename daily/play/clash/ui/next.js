@@ -1,7 +1,7 @@
 // The top of the picture: the match clock on flaps, the years to 2040 with a mark for every forecast, and one tile for the next forecast,
 // which you can call. As the clock gets there its odds become a needle; it settles, and the board says what happened.
 import { EVENTS, RULES } from '../data.js';
-import { animate, calm, flag, h, percent, shortDate, write } from './dom.js';
+import { animate, calm, flag, h, percent, press, shortDate, write } from './dom.js';
 import { Flaps } from './flap.js';
 import { glyph } from './icons.js';
 
@@ -41,7 +41,7 @@ export class Next {
   }
 
   button(call, word) {
-    const key = h('span.key'), b = h('button.nx-call', { tabindex: -1, 'aria-label': `Call it: ${word}`, onclick: () => this.hud.call(call) }, key, h('b', null, word));
+    const key = h('span.key'), b = press(h('button.nx-call', { tabindex: -1, 'aria-label': `Call it: ${word}` }, key, h('b', null, word)), () => this.hud.call(call));
     b.key = key;
     return b;
   }

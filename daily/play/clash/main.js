@@ -41,6 +41,7 @@ export class Game {
     this.view = this.scenes = this.sound = this.scene = this.match = this.screen = this.over = null;
     this.steps = 0;
     this.gone = false;
+    this.small = false;                                // on a touch screen: a match was asked to stay in its place on the page
     this.last = 0;
     this.shown = true;                                 // whether enough of the box is on screen to be worth drawing
 
@@ -58,7 +59,9 @@ export class Game {
     this.input.tapjump = this.memory.settings.tapjump;
     this.input.numpad = this.memory.settings.numpad;
     this.root.addEventListener('pointerdown', e => this.pointer(e), true);
+    for (const type of ['pointerup', 'touchend']) this.root.addEventListener(type, () => this.wake(), true);   // an iPhone may only let the sound begin as a finger lifts
     this.root.addEventListener('pointerover', e => this.hover(e));
+    this.guard();
     this.vis = () => this.hidden();
     document.addEventListener('visibilitychange', this.vis);
     this.blur = () => { if (this.match) this.match.pause(true); };
@@ -81,7 +84,7 @@ export class Game {
   /** #join=CODE opens the door to a friend's room; #shot=... poses the world for a poster. */
   route() {
     const m = /[#&]join=([A-Za-z]{5})\b/.exec(location.hash);
-    if (m) this.go('online', { code: m[1].toUpperCase() });
+    if (m) this.go('online', { code: m[1].toUpperCase(), asked: true });
     this.shotOf = (/[#&]shot=([^&]+)/.exec(location.hash) || [])[1] || null;
     if (this.shotOf) this.root.classList.add('is-shot');
   }
@@ -177,18 +180,43 @@ export class Game {
     this.w = w;
     this.h = t;
     this.dpr = window.devicePixelRatio;
-    const shape = w < t * 0.95 && w < 1000 ? 'tall' : t < 530 ? 'low' : 'wide';
-    const u = shape === 'tall' ? Math.min(1.7, Math.max(0.82, Math.min(w / 390, t / 700))) : shape === 'low' ? Math.min(1.35, Math.max(0.8, Math.min(w / 844, t / 390))) : Math.max(0.6, Math.min(w / 1440, t / 820));
+    const shape = (w < t * 0.95 && w < 1000) || w < 540 ? 'tall' : t < 530 ? 'low' : 'wide';
+    const u = shape === 'tall' ? Math.min(1.7, Math.max(0.82, Math.min(w / 390, t / 700))) : shape === 'low' ? Math.min(1.35, Math.max(0.66, Math.min(w / 844, t / 390))) : Math.max(0.6, Math.min(w / 1440, t / 820));
     this.shape = shape;
     this.root.dataset.shape = shape;
+    this.root.toggleAttribute('data-tight', shape === 'low' && u < 0.8);
+    this.root.toggleAttribute('data-short', shape === 'tall' && t < 574);   // upright, with too little height for the full layout: a small phone, one folded shut, or any with its browser's bars showing
     this.root.style.setProperty('--u', `${u.toFixed(4)}px`);
     this.u = u;
+    this.thumb = shape === 'wide' ? u * 1.4 : Math.max(0.8, u);   // what a thumb presses is sized in these: a small phone doesn't come with smaller thumbs
+    this.root.style.setProperty('--t', `${this.thumb.toFixed(4)}px`);
     if (this.view) {
       this.view.resize(w, t, window.devicePixelRatio || 1);
       this.pose(true);
     }
     if (this.match) this.match.resize();
     if (this.screen && this.screen.resize) this.screen.resize();
+  }
+  /** Two busy thumbs look like a pinch to Safari, and quick ones like a double tap: either zooms the page, whatever touch-action says, and then there's no zooming back with
+   *  the match's buttons under every finger. So in a match those are refused where they start. Nothing in the match waits for a click (see press in ui/dom.js). */
+  guard() {
+    const no = e => { if (this.root.classList.contains('is-playing') && !this.root.classList.contains('is-zoomed') && e.cancelable) e.preventDefault(); }, on = (type, fn) => this.root.addEventListener(type, fn, { passive: false });
+    for (const type of ['gesturestart', 'gesturechange', 'gestureend', 'dblclick']) on(type, no);
+    on('touchmove', e => { if (e.touches.length > 1) no(e); });
+    on('touchstart', e => { if (e.touches.length > 1 || e.target === this.canvas || this.hudLayer.contains(e.target)) no(e); });
+    this.refit = () => this.fit();
+    if (window.visualViewport) for (const type of ['resize', 'scroll']) window.visualViewport.addEventListener(type, this.refit);
+  }
+  /** A match that has the window fills what can be seen of it. If the page was zoomed before the match began, that's only a part of the window, so the game is drawn smaller by
+   *  as much and comes out its proper size, with everything in reach. Anywhere else on a zoomed page, a pinch has to be able to zoom it back. */
+  fit() {
+    const v = window.visualViewport, { style, classList } = this.root, zoomed = !!v && v.scale > 1.01, taking = classList.contains('is-taking');
+    classList.toggle('is-zoomed', zoomed && !taking);
+    Object.assign(style, { transform: '', width: '', height: '' });
+    if (!zoomed || !taking) return;
+    Object.assign(style, { width: `${v.width * v.scale}px`, height: `${v.height * v.scale}px` });
+    const at = this.root.getBoundingClientRect();
+    style.transform = `translate(${v.offsetLeft - at.left}px, ${v.offsetTop - at.top}px) scale(${1 / v.scale})`;
   }
   onscreen(entry) {
     this.shown = entry.isIntersecting && entry.intersectionRatio > 0.02;
@@ -330,10 +358,11 @@ export class Game {
     const el = e.target.closest('button, a[href]');
     if (el && el !== document.activeElement && this.root.contains(document.activeElement) && document.activeElement.tagName !== 'INPUT') el.focus({ preventScroll: true });
   }
-  /** The first tap or key lets the sound begin. */
+  /** The first tap or key lets the sound begin; every one tells an online room there's somebody here. */
   wake() {
     this.touched = true;
     if (this.sound) this.sound.unlock();
+    if (this.room) this.room.awake();
   }
   relabel() {
     this.root.dataset.device = this.input.device;
@@ -362,12 +391,12 @@ export class Game {
 
   /** On a phone the match takes the whole screen, sideways, where the browser allows it. It has to be asked for straight from a tap. */
   immerse() {
-    if (this.input.device !== 'touch' || document.fullscreenElement || !this.host.requestFullscreen || Math.min(window.innerWidth, window.innerHeight) > 620) return;
+    if (this.small || this.input.device !== 'touch' || document.fullscreenElement || !this.host.requestFullscreen || Math.min(window.innerWidth, window.innerHeight) > 620) return;
     this.immersed = true;
     this.host.requestFullscreen({ navigationUI: 'hide' }).then(() => window.screen.orientation.lock('landscape')).catch(() => {});
   }
-  surface() {
-    if (this.immersed && document.fullscreenElement) document.exitFullscreen().catch(() => {});
+  surface(always = false) {
+    if ((always || this.immersed) && document.fullscreenElement) document.exitFullscreen().catch(() => {});
     this.immersed = false;
   }
 
@@ -432,6 +461,7 @@ export class Game {
     this.seen.disconnect();
     document.removeEventListener('visibilitychange', this.vis);
     window.removeEventListener('blur', this.blur);
+    if (window.visualViewport) for (const type of ['resize', 'scroll']) window.visualViewport.removeEventListener(type, this.refit);
     if (this.view) this.view.dispose();
     if (this.sound) this.sound.dispose();
     this.root.remove();

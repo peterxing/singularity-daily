@@ -16,7 +16,7 @@
 .row:focus .se-bars i, .row:hover .se-bars i { background: #cfc9bc; }
 .row:focus .se-bars i.is-on, .row:hover .se-bars i.is-on { background: var(--ink); }
 
-[data-shape='low'] .sub-in { left: calc(var(--u) * 22 + var(--safe-l)); width: calc(var(--u) * 400); top: calc(var(--u) * 52); bottom: calc(var(--u) * 8); transform: none; overflow: hidden auto; scrollbar-width: none; }
+[data-shape='low'] .sub-in { left: calc(var(--u) * 22 + var(--safe-l)); width: calc(var(--u) * 400); top: calc(var(--u) * 11 + max(36px, var(--u) * 44)); bottom: calc(var(--u) * 8); transform: none; overflow: hidden auto; scrollbar-width: none; } /* below the way back */
 [data-shape='low'] .sub-name { display: none; }
 [data-shape='low'] .se-list { grid-template-columns: minmax(0, 1fr); }
 [data-shape='low'] .se-list .row { height: max(36px, calc(var(--u) * 37)); }
@@ -27,6 +27,8 @@
 [data-shape='tall'] .sub-in { left: calc(var(--u) * 16); right: calc(var(--u) * 16); width: auto; top: auto; bottom: calc(var(--u) * 14 + var(--safe-b)); transform: none; }
 [data-shape='tall'] .sub-name { font-size: calc(var(--u) * 74); margin-bottom: calc(var(--u) * 12) !important; }
 [data-shape='tall'] .se-list .row { height: max(44px, calc(var(--u) * 46)); }
+[data-short] .sub-name { display: none; }
+[data-short] .sub-in { top: calc(var(--u) * 16 + max(36px, var(--u) * 44)); overflow: hidden auto; scrollbar-width: none; }
 /* the values reach further across than the title's words do */
 [data-shape='low'] .settings .scrim { background: linear-gradient(90deg, rgba(11, 11, 12, 0.94) 0, rgba(11, 11, 12, 0.92) 47%, rgba(11, 11, 12, 0) 64%); }
 [data-shape='tall'] .settings .scrim { background: linear-gradient(180deg, rgba(11, 11, 12, 0.35) 0, rgba(11, 11, 12, 0.35) 12%, rgba(11, 11, 12, 0.93) 26%, rgba(11, 11, 12, 0.95) 100%); }
@@ -39,7 +41,10 @@
 [data-shape='tall'] .online .scrim { background: var(--board); }
 .on-next .go { min-height: max(44px, calc(var(--u) * 54)); padding: 0 calc(var(--u) * 24); font-size: max(18px, calc(var(--u) * 28)); }
 .on-quick { display: grid; }
-.on-quick .dial { height: calc(var(--u) * 40); background: var(--board); }
+.on-body > .row { width: 100%; }
+.on-dials { display: flex; }
+.on-quick .dial { flex: 1 1 0; height: calc(var(--u) * 40); background: var(--board); }
+.on-quick .dial:hover, .on-quick .dial:focus-visible { background: var(--paper); }
 .on-quick + .row { border-top: 0; margin-top: calc(var(--u) * 10); height: calc(var(--u) * 58); }
 .on-with { display: flex; align-items: center; gap: calc(var(--u) * 16); padding: calc(var(--u) * 14) 0 0 calc(var(--u) * 14); border-top: 1px solid var(--hair); }
 .on-with > b { flex: 1; font: 400 calc(var(--u) * 25)/1 var(--display); letter-spacing: 0.012em; white-space: nowrap; }
@@ -69,6 +74,7 @@
 .on-note { grid-column: 1 / -1; padding-top: calc(var(--u) * 14); border-top: 1px solid var(--rule); font: 500 max(13px, calc(var(--u) * 18.5))/1.34 var(--serif); }
 
 [data-shape='low'] .on-quick .row { height: calc(var(--u) * 50); }
+[data-shape='low'] .on-quick .row-play span { max-width: 9.5em; white-space: normal; line-height: 1.15; text-wrap: balance; }
 [data-shape='low'] .on-quick .dial { height: 32px; }
 [data-shape='low'] .on-quick + .row { height: calc(var(--u) * 40); margin-top: calc(var(--u) * 5); }
 [data-shape='low'] .on-quick + .row span { display: block; font-size: 12px; }
@@ -88,13 +94,24 @@
 [data-shape='tall'] .on-you .head { width: calc(var(--u) * 48); }
 [data-shape='tall'] .on-you .plain { padding: 0 calc(var(--u) * 9); }
 [data-shape='tall'] .on-quick .dial { height: 40px; }
-[data-shape='tall'] .on-quick + .row span { font-size: 12px; max-width: 11em; white-space: normal; line-height: 1.2; }
+[data-shape='tall'] .on-quick + .row span { font-size: 12px; max-width: 15em; white-space: normal; line-height: 1.2; }
 [data-shape='tall'] .on-with { flex-wrap: wrap; padding: calc(var(--u) * 12) 0 0; }
 [data-shape='tall'] .on-with > b { flex: 1 0 100%; padding-left: calc(var(--u) * 10); font-size: calc(var(--u) * 21); }
 [data-shape='tall'] .on-cells { font-size: calc(var(--u) * 58); }
 [data-shape='tall'] .on-join { flex: 1; min-height: calc(var(--u) * 76); }
 [data-shape='tall'] .on-state { font-size: calc(var(--u) * 56); }
 [data-shape='tall'] .on-fail h3 { font-size: calc(var(--u) * 42); }
+/* with little height the way in comes first, on one line where it can, and your card follows it */
+[data-short] .online { display: grid; align-content: start; gap: calc(var(--u) * 10); padding: calc(var(--u) * 12) calc(var(--u) * 16) calc(var(--u) * 12 + var(--safe-b)); overflow: hidden auto; scrollbar-width: none; }
+[data-short] .online > :is(.to-back, .sub-in, .on-card) { position: relative; inset: auto; width: auto; overflow: visible; }
+[data-short] .online > .to-back { justify-self: start; }
+[data-short] .on-busy, [data-short] .on-fail { gap: calc(var(--u) * 10); }
+[data-short] .on-with { flex-wrap: nowrap; gap: calc(var(--u) * 12); padding: calc(var(--u) * 12) calc(var(--u) * 6) calc(var(--u) * 6) 0; }
+[data-short] .on-with > b { flex: 1; }
+[data-short] .on-cells { font-size: calc(var(--u) * 40); }
+[data-short] .on-join { flex: none; min-height: 44px; padding: 0 calc(var(--u) * 16); font-size: calc(var(--u) * 23); }
+[data-short] .on-card { padding: calc(var(--u) * 9) calc(var(--u) * 12); gap: calc(var(--u) * 7) calc(var(--u) * 12); }
+[data-short] .on-note { padding-top: calc(var(--u) * 7); font-size: 12.5px; line-height: 1.24; }
 
 /* ---------------------------------------------------------------- somebody standing on their colour: the lobby and same screen */
 .stand { position: relative; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; min-width: 0; height: 100%; }
@@ -124,7 +141,10 @@
 .lb-key { display: flex; align-items: center; gap: calc(var(--u) * 18); font: 400 calc(var(--u) * 34)/1 var(--display); letter-spacing: 0.012em; white-space: nowrap; }
 .lb-code { font-size: calc(var(--u) * 74); }
 .lb-send { display: flex; justify-content: flex-end; gap: calc(var(--u) * 10); }
-.lb-field { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); min-height: 0; overflow: hidden; }
+.lb-field { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); min-height: 0; overflow: hidden; }
+/* one against one: say so where they meet */
+.duel .lb-field::after { content: 'v'; position: absolute; left: 50%; top: 50%; z-index: 2; transform: translate(-50%, -56%); font: 400 calc(var(--u) * 150)/1 var(--display); color: var(--paper); paint-order: stroke fill; -webkit-text-stroke: calc(var(--u) * 14) var(--ink); pointer-events: none; }
+:is([data-shape='low'], [data-shape='tall']) .duel .lb-field::after { font-size: calc(var(--u) * 84); -webkit-text-stroke-width: calc(var(--u) * 9); }
 .lb-side { position: relative; background: var(--side); overflow: hidden; min-width: 0; }
 .lb-big { position: absolute; top: calc(var(--u) * 6); left: calc(var(--u) * 26); font: 400 calc(var(--u) * 176)/1 var(--display); text-transform: uppercase; color: var(--deep); opacity: 0.2; white-space: nowrap; }
 .s1 .lb-big { left: auto; right: calc(var(--u) * 26); }
@@ -178,6 +198,11 @@
 [data-shape='tall'] .lb-foot { grid-template-columns: minmax(0, 1fr); gap: calc(var(--u) * 9); padding: calc(var(--u) * 9) calc(var(--u) * 12) calc(var(--u) * 12 + var(--safe-b)); }
 [data-shape='tall'] .lb-look { margin-bottom: calc(var(--u) * 7); }
 [data-shape='tall'] .lb-look .lb-swap { margin-left: auto; }
+/* two people face each other however the phone is held */
+[data-shape='tall'] .duel:not(.brawl) .lb-field { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); }
+[data-shape='tall'] .duel .lb-big { font-size: calc(var(--u) * 56); }
+[data-short] :is(.lb-here, .lb-look) { display: none; }
+[data-short] .lb-play .pk-fight { height: 46px; min-height: 0; }
 
 /* ---------------------------------------------------------------- same screen */
 .seats { position: absolute; inset: 0; display: grid; grid-template-rows: auto minmax(0, 1fr) auto; background: var(--board); }

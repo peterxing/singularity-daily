@@ -13,8 +13,9 @@ export class Pause {
       return h('li' + (done ? '.' + e.state : ''), null, h('span.ps-date', null, `${m} ${y}`), h('span.ps-what', null, EVENTS[e.i].title),
         done ? h('span.ps-out', null, glyph(e.state === 'yes' ? 'tick' : 'cross'), e.state === 'yes' ? 'happened' : 'didn\'t') : h('span.ps-odds', null, percent(e.odds)));
     }));
+    const { wide } = play, words = wide ? 'Leave full screen' : 'Fill the screen';
     this.menu1 = h('div.ps-menu', null, h('button.go', { 'data-first': true, onclick: () => this.back() }, online ? 'Back to the match' : 'Carry on'), h('button.plain', { onclick: () => this.settings() }, 'Settings'),
-      h('button.plain', { onclick: () => this.leave() }, online ? 'Leave the match' : 'Give up'));
+      wide === null ? null : h('button.plain', { onclick: () => this.widen(!wide) }, words), h('button.plain', { onclick: () => this.leave() }, online ? 'Leave the match' : 'Give up'));
     this.el = h('section.pause', { 'aria-label': 'Paused' }, h('div.ps-side', null, h('h2.anton', null, online ? 'Menu' : 'Paused'), online ? h('p', null, 'The match carries on while you\'re here.') : null, this.menu1),
       w.timeline.length ? h('div.ps-paper.paper', null, h('h3', null, 'The timeline'), this.list) : null);
   }
@@ -25,6 +26,10 @@ export class Pause {
   }
   back() {
     this.play.resume();
+  }
+  widen(on) {
+    this.play.widen(on);
+    this.back();
   }
   menu(act) {
     if (act !== 'start') return false;

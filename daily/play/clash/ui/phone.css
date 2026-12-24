@@ -1,8 +1,8 @@
 /* A match on a small screen, and a match under two thumbs. They're separate: a short window on a computer is small with no thumbs, and a tablet
-   has thumbs and plenty of room. --t is the size of everything a thumb presses. */
+   has thumbs and plenty of room. --t, from main.js, is the size of everything a thumb presses. */
 
 /* ---------------------------------------------------------------- small: a phone on its side, or a short or narrow window */
-:is([data-shape='low'], [data-shape='tall']) .next { top: calc(var(--u) * 6 + var(--safe-t)); gap: calc(var(--u) * 4); width: calc(var(--u) * 470); }
+:is([data-shape='low'], [data-shape='tall']) .next { top: calc(var(--u) * 6 + var(--safe-t)); gap: calc(var(--u) * 4); width: calc(100% - var(--u) * 376 - var(--safe-l) - var(--safe-r)); } /* what the two sides leave it */
 :is([data-shape='low'], [data-shape='tall']) .nx-clock { font-size: calc(var(--u) * 19); gap: calc(var(--u) * 5); }
 :is([data-shape='low'], [data-shape='tall']) .nx-line { width: calc(var(--u) * 250); height: calc(var(--u) * 9); }
 :is([data-shape='low'], [data-shape='tall']) .nx-row { height: calc(var(--u) * 31); gap: calc(var(--u) * 8); padding: 0 calc(var(--u) * 4) 0 calc(var(--u) * 9); }
@@ -13,7 +13,7 @@
 :is([data-shape='low'], [data-shape='tall']) .nx-calls { margin-left: 0; }
 :is([data-shape='low'], [data-shape='tall']) .nx-gauge { width: calc(var(--u) * 118); height: calc(var(--u) * 17); }
 :is([data-shape='low'], [data-shape='tall']) .nx-mark { width: calc(var(--u) * 20); height: calc(var(--u) * 20); font-size: calc(var(--u) * 15); }
-:is([data-shape='low'], [data-shape='tall']) .said .nx-after { gap: calc(var(--u) * 8); padding: 0 calc(var(--u) * 9) calc(var(--u) * 5); }
+:is([data-shape='low'], [data-shape='tall']) .said .nx-after { gap: 0 calc(var(--u) * 8); padding: 0 calc(var(--u) * 9) calc(var(--u) * 5); }
 :is([data-shape='low'], [data-shape='tall']) .nx-mine { font-size: 13px; padding: 1px calc(var(--u) * 6) 2px; }
 
 :is([data-shape='low'], [data-shape='tall']) .side { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: calc(var(--u) * 3) calc(var(--u) * 8); top: calc(var(--u) * 6 + var(--safe-t)); width: calc(var(--u) * 176); padding: calc(var(--u) * 5) calc(var(--u) * 7) calc(var(--u) * 6); border-left-width: calc(var(--u) * 5); }
@@ -68,7 +68,7 @@
 :is([data-shape='low'], [data-shape='tall']) .of-use { min-height: 44px; }
 :is([data-shape='low'], [data-shape='tall']) .of-words b { font-size: max(15px, calc(var(--u) * 17)); }
 :is([data-shape='low'], [data-shape='tall']) .of-ring { width: calc(var(--u) * 32); height: calc(var(--u) * 32); }
-:is([data-shape='low'], [data-shape='tall']) .of-pick { width: calc(var(--u) * 98); padding: calc(var(--u) * 7) calc(var(--u) * 4); gap: calc(var(--u) * 3); }
+:is([data-shape='low'], [data-shape='tall']) .of-pick { width: max(86px, calc(var(--u) * 98)); padding: calc(var(--u) * 7) calc(var(--u) * 4); gap: calc(var(--u) * 3); }
 :is([data-shape='low'], [data-shape='tall']) .of-pick .icon { font-size: calc(var(--u) * 22); }
 :is([data-shape='low'], [data-shape='tall']) .of-pick b { font-size: 12px; }
 :is([data-shape='low'], [data-shape='tall']) .edge .head { width: calc(var(--u) * 26); margin: calc(var(--u) * -13); }
@@ -97,14 +97,16 @@
 /* and with keys in a short window, the same */
 [data-shape='low']:not([data-device='touch']) .hud-foot:not(.is-many) .draft { position: absolute; left: 50%; bottom: calc(100% + var(--u) * 134); transform: translateX(-50%); width: calc(var(--u) * 480); }
 
+/* a small phone, or a folded one: words stop shrinking at 12px, so the board has less to say. The line above it still shows when */
+[data-tight] .nx-date, [data-tight] .said .nx-gauge { display: none; }
+
 /* upright, the clock goes under the two sides */
 [data-shape='tall'] .war .next { top: calc(var(--u) * 92 + var(--safe-t)); width: 100%; }
+[data-shape='tall'] .brawl .next { width: 100%; }
 [data-shape='tall'] .nx-date { display: none; }
 [data-shape='tall'] .draft { width: calc(var(--u) * 374); }
 
 /* ---------------------------------------------------------------- two thumbs */
-[data-device='touch'] .hud { --t: var(--u); }
-[data-device='touch'][data-shape='wide'] .hud { --t: calc(var(--u) * 1.4); }
 [data-device='touch'] .thumbs { display: contents; }
 /* the stick's area is large and can't be seen, so anything you can press goes in front of it */
 [data-device='touch'] .offer { z-index: 2; }
@@ -139,8 +141,8 @@
 [data-device='touch'] .brawlers { top: calc(var(--u) * 8 + var(--safe-t)); bottom: auto; }
 [data-device='touch'] .hud-pause { position: absolute; z-index: 4; display: grid; place-items: center; left: calc(var(--u) * 6 + var(--safe-l)); top: calc(var(--under, 0px) + var(--u) * 5); width: max(44px, calc(var(--u) * 40)); height: max(44px, calc(var(--u) * 40)); background: rgba(19, 18, 17, 0.8); font-size: calc(var(--u) * 22); }
 [data-device='touch'][data-shape='wide'] .hud-pause { left: calc(var(--u) * 10); }
-[data-device='touch'] :is(.feed, .war .feed) { left: calc(var(--u) * 58 + var(--safe-l)); right: auto; top: calc(var(--under, 0px) + var(--u) * 5); justify-items: start; }
-[data-device='touch'][data-shape='wide'] :is(.feed, .war .feed) { left: calc(var(--u) * 70); }
+[data-device='touch'] :is(.feed, .war .feed) { left: calc(var(--u) * 14 + max(44px, var(--u) * 40) + var(--safe-l)); right: auto; top: calc(var(--under, 0px) + var(--u) * 5); justify-items: start; } /* past the pause button */
+[data-device='touch'][data-shape='wide'] :is(.feed, .war .feed) { left: calc(var(--u) * 26 + max(44px, var(--u) * 40)); }
 /* yes and no look small but take a whole fingertip */
 [data-device='touch'] .nx-call::before { content: ''; position: absolute; inset: -11px -3px; }
 [data-device='touch'] .nx-call { position: relative; }

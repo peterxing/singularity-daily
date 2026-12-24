@@ -4,7 +4,7 @@ import { IN } from '../data.js';
 import { h } from './dom.js';
 
 const { LEFT, RIGHT, UP, DOWN, JUMP, ATTACK, DASH } = IN, AIM = LEFT | RIGHT | UP | DOWN | JUMP;
-const REACH = 46, DEAD = 0.26;                         // how far the stick travels (in --u), and the part of that which does nothing
+const REACH = 46, DEAD = 0.26;                         // how far the stick travels (in --t), and the part of that which does nothing
 
 export class Touch {
   constructor(hud) {
@@ -39,26 +39,36 @@ export class Touch {
     e.preventDefault();
     this.id = e.pointerId;
     this.zone.setPointerCapture(e.pointerId);
-    const { game } = this.hud, box = this.zone.getBoundingClientRect(), r = REACH * game.u * (game.shape === 'wide' ? 1.4 : 1);
+    const w = this.zone.offsetWidth, t = this.zone.offsetHeight, r = REACH * this.hud.game.thumb;
     this.r = r;
-    this.x = Math.max(r * 1.1, Math.min(box.width, e.clientX - box.left)) + box.left;
-    this.y = Math.min(box.height - r * 1.1, e.clientY - box.top) + box.top;
-    this.base.style.transform = `translate(${this.x - box.left}px, ${this.y - box.top}px)`;
+    this.box = this.zone.getBoundingClientRect();
+    this.k = w / this.box.width;
+    const [x, y] = this.at(e);
+    this.x = Math.max(r * 1.1, Math.min(w, x));
+    this.y = Math.min(t - r * 1.1, y);
+    this.put();
     this.base.classList.add('is-on');
     this.zone.classList.add('is-held');
     this.calmAt = e.timeStamp;
     this.jumping = false;
     this.move(e);
   }
+  /** Where a touch is in the stick's area, in the game's own pixels: on a page that was zoomed the game is drawn smaller to fit (see fit in main.js). */
+  at(e) {
+    return [(e.clientX - this.box.left) * this.k, (e.clientY - this.box.top) * this.k];
+  }
+  put() {
+    this.base.style.transform = `translate(${this.x}px, ${this.y}px)`;
+  }
   move(e) {
     if (e.pointerId !== this.id) return;
-    let dx = (e.clientX - this.x) / this.r, dy = (e.clientY - this.y) / this.r;
+    const [x, y] = this.at(e);
+    let dx = (x - this.x) / this.r, dy = (y - this.y) / this.r;
     const len = Math.hypot(dx, dy);
     if (len > 1.35) {                                  // the base follows a thumb that wanders
       this.x += dx * this.r * (1 - 1.35 / len);
       this.y += dy * this.r * (1 - 1.35 / len);
-      const box = this.zone.getBoundingClientRect();
-      this.base.style.transform = `translate(${this.x - box.left}px, ${this.y - box.top}px)`;
+      this.put();
     }
     if (len > 1) {
       dx /= len;
