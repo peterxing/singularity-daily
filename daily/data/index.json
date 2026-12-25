@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T14:51:53+00:00",
- "latest": "2026-12-25",
+ "updated": "2026-12-25T21:47:26+00:00",
+ "latest": "2026-12-26",
  "site": "https://peterxing.com/",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "repo": "https://github.com/peterxing/singularity-daily",
@@ -20,6 +20,34 @@
  },
  "data": "e77163e417ab",
  "episodes": [
+  {
+   "date": "2026-12-26",
+   "ep": 83,
+   "hook": "Perfect getaway.",
+   "day": "Saturday 26 December 2026",
+   "stories": 16,
+   "forecasts": 5,
+   "links": {
+    "supports": 0,
+    "early": 4,
+    "challenges": 1
+   },
+   "titles": [
+    "Suspected burglars used a Waymo as their getaway car in San Francisco",
+    "The Pope and King Charles both spoke about AI on Christmas Day",
+    "Elon Musk says AI will beat almost all humans at everything in 2027"
+   ],
+   "cover": "daily/media/2026-12-26/cover.webp",
+   "thumb": "daily/media/2026-12-26/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/media/2026-12-26/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-26/Singularity-Daily_2026-12-26.mp4",
+    "mb": 27.6,
+    "bytes": 27622546,
+    "seconds": 170.01
+   }
+  },
   {
    "date": "2026-12-25",
    "ep": 82,
@@ -208,7 +236,7 @@
    "cover": "daily/media/2026-12-19/cover.webp",
    "thumb": "daily/media/2026-12-19/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/media/2026-12-19/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-19/Singularity-Daily_2026-12-19.mp4",
     "mb": 69.1,

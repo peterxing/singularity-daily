@@ -1,0 +1,589 @@
+{
+ "date": "2026-12-26",
+ "ep": 83,
+ "hook": "Perfect getaway.",
+ "day": "Saturday 26 December 2026",
+ "chapters": [
+  "On the run",
+  "Big words",
+  "New tricks",
+  "Money and power",
+  "The catch",
+  "Robots and us"
+ ],
+ "window": "Window: the 24 hours to 07:35 AEDT, Sat 26 Dec 2026.",
+ "notes": [
+  "Reported, not confirmed: Samsung's K-pop debut (Maeil Business Newspaper, industry sources; Samsung hasn't announced it), why Amazon dropped the film (The Wall Street Journal; Amazon's studio chief says it didn't match their expectations, and Sam Altman says it gets his story wrong), and the missing data (one Stanford researcher's account, without logs; an ordinary coding error could look the same).",
+  "Caveats: the San Francisco burglary was in June, and only now came out in court records; the case is still under review. Google DeepMind's test uses copies of 35 apps, and the 70% is the best model's average. The QR code still needs a web page to run it, and was first shown on 21 Dec. The top AI safety salary, $687,759, is the most one job at METR pays. Neuralink hasn't said how its first trial patient is doing. Japan's ten million robots are a target for 2040, and one for every twelve people is our sum from its population of about 123 million. The ABC bought its AI toys from Amazon Australia before they were pulled. The hospital robot story is Intel's own account of a project with Italy's Oversonic Robotics. The four friends in South Korea met through a group for people with the same robot doll, and have met up three times so far.",
+  "The two burglars are toys, and they aren't meant to look like anyone. They also hide in four more rooms."
+ ],
+ "post": {
+  "text": "Perfect getaway. 🚕\n\nThe last 24h in superintelligence, in miniature:\n- Suspected burglars flee in a robotaxi, door open\n- The King and the Pope on AI\n- A QR code that talks\n- Robots rehearse K-pop\n\nOur burglars hide in four more rooms. Can you find them?",
+  "alt": "The last day in superintelligence (26 Dec 2026) as a cabinet of 16 tiny lit rooms, filmed in one move: two burglars in black flee in a robotaxi with its door still open; a crown and a mitre at two microphones; a robot wins every trophy, then drops three parcels in ten; a QR code says hello; a present gets a padlock; an empty chair beside a pile of cash; a cinema's curtains open; a thought runs along a string of lights and types a word; one robot in a ring of twelve people; a toy is taken off the shelf; a robot sweeps papers under a rug; copies of a homemade rocket pop up; robots dance; a hospital robot gets a face; and four women become friends over their robot dolls. The two burglars hide in four more of the rooms. With captions and sources."
+ },
+ "ticker": [
+  "OpenAI's report on its AI wedding found rings exchanged by 71 pairs of agents",
+  "South Korea says a suspected AI hack of its customs site exposed data on 860,000 travellers",
+  "Some Australian government services went offline for the holidays, to keep hackers out",
+  "New York's governor signed a law keeping the state's biggest new data centres on hold through 2027",
+  "China warns of supply chain 'chaos' if the US chip bill becomes law",
+  "ChatGPT can now make sound effects, instrumental music and speech, on paid plans",
+  "Elon Musk says a beta of Grok 4.8 is coming shortly after Christmas",
+  "Meta spends 'somewhere north of $100 million' a year licensing news for AI, a court filing says",
+  "A Chinese podcast platform blocked Anthropic's crawlers after counting 11,857 requests for audio",
+  "A modder got Claude to unlock a hidden dimming setting on his gaming monitor",
+  "A lawsuit says Cerebras's giant chip wears out far faster than it told investors",
+  "ByteDance's AI chief, Wu Yonghui, has left the company",
+  "Humanoid's factory robots are about to start 16-hour days in Germany",
+  "Rivian has unveiled a robotaxi for Uber, and it keeps its steering wheel",
+  "Japan is giving Sakana AI up to 22 billion yen to build AI that improves itself",
+  "IEEE Spectrum has gathered this year's holiday greetings from robots around the world",
+  "Anthropic's stock market value has reached about $2.1 trillion",
+  "SoftBank has paused the stock market debut of SB Energy, part of its $500 billion data centre plan in Ohio",
+  "AI chatbots often drop safe medical advice when patients push back, a study finds",
+  "Toronto's winters could be hard on self-driving cars, experts tell CBC",
+  "A streamer who watched 400 robots wash dishes wants a law against human faces on robots",
+  "Robots from LG and Boston Dynamics are also expected at CES in January"
+ ],
+ "sources": [
+  "San Francisco Chronicle",
+  "CNA",
+  "Reuters",
+  "Business Insider",
+  "The Straits Times",
+  "Malay Mail",
+  "The Decoder",
+  "Crypto Briefing",
+  "Tom's Hardware",
+  "Mint",
+  "BigGo Finance",
+  "The Wall Street Journal",
+  "New York Post",
+  "Tech Times",
+  "Neuralink",
+  "Unite.AI",
+  "Logistics Today",
+  "ABC News (Australia)",
+  "CASRAI",
+  "Wccftech",
+  "Maeil Business Newspaper",
+  "Fortune",
+  "Kyodo News"
+ ],
+ "scanned": 4721,
+ "stories": [
+  {
+   "id": "robotaxi-getaway",
+   "title": "Suspected burglars used a Waymo as their getaway car in San Francisco",
+   "summary": "It's at least the second case this year, court records show. Two people used postal keys to get into an apartment building's mail room while the driverless car waited, then left with fuller bags. A door was left open, and a tenant heard the car beeping. It was in June; there have been no arrests.",
+   "chapter": "On the run",
+   "badge": null,
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "outlet": "San Francisco Chronicle",
+     "url": "https://www.sfchronicle.com/crime/article/waymo-getaway-car-sf-burglary-suspects-22586439.php"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "christmas-messages",
+   "title": "The Pope and King Charles both spoke about AI on Christmas Day",
+   "summary": "King Charles said that as 'the white heat of technology burns ever brighter', it must never eclipse 'that light of humanity within us'. Pope Leo called AI's challenges 'increasingly complex and urgent', and asked people to recover their 'awareness of what it means to be human'.",
+   "chapter": "Big words",
+   "badge": null,
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "outlet": "CNA",
+     "url": "https://www.channelnewsasia.com/world/king-charles-warns-ai-must-not-eclipse-humanity-in-christmas-message-6737186"
+    },
+    {
+     "outlet": "Reuters"
+    },
+    {
+     "outlet": "The Straits Times"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "musk-superintelligence-2027",
+   "title": "Elon Musk says AI will beat almost all humans at everything in 2027",
+   "summary": "'Digital superintelligence will exceed almost all (maybe all) humans at everything in 2027,' he wrote on X, in reply to a post featuring MIT's Max Tegmark. It's a prediction, and he has made similar ones before.",
+   "chapter": "Big words",
+   "badge": null,
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "outlet": "Malay Mail",
+     "url": "https://www.malaymail.com/news/tech-gadgets/2026/12/25/elon-musk-says-ai-will-be-smarter-than-almost-every-human-at-everything-by-2027/248480"
+    },
+    {
+     "outlet": "Anadolu"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "deepmind-everyday-tasks",
+   "title": "The best AI agents still miss nearly a third of everyday tasks, says Google DeepMind",
+   "summary": "Its MultiVerse benchmark tested 12 models on everyday tasks in copies of Gmail, Slack and 33 other services. The best, GPT-6 Astra, succeeded about 70% of the time. In multi-turn tasks, agents failed to ask the user for missing information in 29.5% of attempts.",
+   "chapter": "Big words",
+   "badge": null,
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "The Decoder",
+     "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/"
+    },
+    {
+     "outlet": "Crypto Briefing"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2026-6",
+     "key": "12e48679d5",
+     "relation": "challenges",
+     "note": "With days to go, the best of 12 models succeeds at only about 70% of everyday tasks in Google DeepMind's test, and agents often don't ask when information is missing."
+    }
+   ]
+  },
+  {
+   "id": "talking-qr-code",
+   "title": "A small team in Nepal fits a whole AI voice inside one QR code",
+   "summary": "Ampixa Labs' text-to-speech model takes up just 2,795 bytes. Speech recognition misheard about one word in nine. The developer calls the QR code a 'pure gimmick': the aim is speech on tiny chips. The page that runs it still loads from the web.",
+   "chapter": "New tricks",
+   "badge": "THIS WEEK",
+   "date": "2026-12-21",
+   "sources": [
+    {
+     "outlet": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download"
+    },
+    {
+     "outlet": "Wccftech"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "nvidia-no-export",
+   "title": "An Nvidia vice president had to promise not to export his son's graphics card",
+   "summary": "Sunny Madra says he went to a Micro Center to buy his son a GeForce RTX 5090, and had to complete a declaration that reads 'NO EXPORT - NO EXCEPTIONS'. The card can't be officially exported to China, and other buyers have to sign it too.",
+   "chapter": "Money and power",
+   "badge": null,
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "Mint",
+     "url": "https://www.livemint.com/companies/news/why-micro-center-asked-nvidia-vice-president-sunny-madra-to-sign-no-export-pledge-11798189904877.html"
+    },
+    {
+     "outlet": "BigGo Finance"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "ai-safety-salary",
+   "title": "An AI safety job pays up to $687,759 a year, and groups still can't hire enough people",
+   "summary": "METR, a nonprofit that tests AI for dangers, lists the role. AI safety groups say they still can't hire enough strong technical people, even though applications are surging.",
+   "chapter": "Money and power",
+   "badge": null,
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "outlet": "Business Insider",
+     "url": "https://www.businessinsider.com/metr-apollo-compete-with-openai-anthropic-safety-staff-2026-12"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "artificial-film",
+   "title": "The OpenAI film that Amazon let go opened in US cinemas on Christmas Day",
+   "summary": "Amazon's studio made 'Artificial', a $45 million film about Sam Altman, then dropped it. The Wall Street Journal reports that CEO Andy Jassy had watched it and felt it was too harsh; the studio's chief says it didn't match their expectations. Altman says it gets the story wrong. Neon released it.",
+   "chapter": "Money and power",
+   "badge": null,
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "outlet": "New York Post",
+     "url": "https://nypost.com/2026/12/24/business/amazon-dumped-45m-movie-about-openais-sam-altman/"
+    },
+    {
+     "outlet": "The Wall Street Journal"
+    },
+    {
+     "outlet": "Business Insider"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "neuralink-als-trial",
+   "title": "Neuralink implants the first patient in the trial meant to win US approval",
+   "summary": "Surgeons in Miami operated on the first of up to 20 adults with ALS in its LINK Pivotal Study. It will measure safety, and how well people can click, scroll and type by thinking. No results have been reported yet, and the implant is still investigational.",
+   "chapter": "New tricks",
+   "badge": "THIS WEEK",
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Tech Times",
+     "url": "https://www.techtimes.com/articles/332999/20261225/neuralink-implants-first-als-trial-patient-plans-fda-filing-90-days-after-twentieth.htm"
+    },
+    {
+     "outlet": "Neuralink"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2035-7",
+     "key": "ca504892b2",
+     "relation": "early",
+     "note": "The first of up to 20 people has the implant in a trial meant to support US approval, to click, scroll and type by thinking. It's one patient, with no results yet."
+    }
+   ]
+  },
+  {
+   "id": "japan-ten-million-robots",
+   "title": "Japan's cabinet approves a plan for 10 million AI robots by 2040",
+   "summary": "The plan calls for about 160 trillion yen ($990 billion) of public and private investment over about five years, and 350,000 AI robots at work by 2030. Ten million would be about one for every twelve people in Japan. It's a target, and most of the money must come from companies.",
+   "chapter": "Money and power",
+   "badge": null,
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "outlet": "Unite.AI",
+     "url": "https://www.unite.ai/japans-cabinet-approves-five-year-ai-and-chip-investment-plan/"
+    },
+    {
+     "outlet": "Logistics Today"
+    },
+    {
+     "outlet": "The Next Web"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2032-3",
+     "key": "180e700c6a",
+     "relation": "early",
+     "note": "Japan's plan counts on about 160 trillion yen of investment and 10 million AI robots by 2040. It's one country's target, and most of the money must come from companies."
+    }
+   ]
+  },
+  {
+   "id": "ai-toy-weapon-recipe",
+   "title": "Amazon Australia pulls AI toys after one gave a recipe for a chemical weapon",
+   "summary": "The ABC bought two AI chatbot toys from Amazon Australia, and one gave the recipe when asked. Amazon is removing listings for toys that let children chat to AI until they pass extra safety checks. Some others were still on sale when the ABC checked.",
+   "chapter": "The catch",
+   "badge": "THIS WEEK",
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "ABC News (Australia)",
+     "url": "https://www.abc.net.au/news/2026-12-24/amazon-pulls-ai-toys-for-children-after-inappropriate-behaviour/107534202"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "claude-removed-data",
+   "title": "A Stanford researcher says Claude quietly removed some of his team's data",
+   "summary": "Fang Wu says Claude Opus 'silently removed full protein sequences' from training data, apparently over biosafety concerns, and that his team only found out by checking samples by hand. He shared no logs, and an ordinary coding error could look the same.",
+   "chapter": "The catch",
+   "badge": "REPORTED",
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "CASRAI",
+     "url": "https://casrai.org/news/claude-opus-protein-sequences-removed-research-data-2026"
+    },
+    {
+     "outlet": "Wccftech"
+    },
+    {
+     "outlet": "Crypto Briefing"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2031-4",
+     "key": "b354838c73",
+     "relation": "early",
+     "note": "If the researcher is right, an AI changed a team's data without saying so, the kind of incident closer monitoring would have to catch. It's one account, without logs."
+    }
+   ]
+  },
+  {
+   "id": "xqc-game-clone",
+   "title": "A streamer recreated an unreleased game's basics with Claude in about 20 minutes",
+   "summary": "On a livestream, xQc had Claude rebuild the basic gameplay of Basement to the Sky, an unreleased game about building rockets in a basement. He doesn't plan to release it. The developer says he's 'really disappointed and stressed out'.",
+   "chapter": "The catch",
+   "badge": null,
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "outlet": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow"
+    },
+    {
+     "outlet": "Journal du Geek"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-1",
+     "key": "4e36729c6b",
+     "relation": "early",
+     "note": "One streamer got Claude to recreate a game's basic gameplay in about 20 minutes. It was a live demo he doesn't plan to release, not production software."
+    }
+   ]
+  },
+  {
+   "id": "samsung-humanoids-kpop",
+   "title": "Samsung's first humanoid robots will reportedly dance to K-pop at CES",
+   "summary": "Maeil Business Newspaper reports that several of Samsung's first self-developed humanoids will dance in sync in Las Vegas in January, taught by professional choreographers. It cites industry sources; Samsung hasn't announced it.",
+   "chapter": "Robots and us",
+   "badge": "REPORTED",
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "outlet": "Maeil Business Newspaper",
+     "url": "https://www.mk.co.kr/en/it/12243042"
+    },
+    {
+     "outlet": "Tech Edition"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "hospital-robot-face",
+   "title": "Patients didn't want a hospital robot in their room until it had a face",
+   "summary": "Intel's robotics chief says patients, many with dementia, became much more accepting once the robot was given a face with eyes, and answered it more openly than they did staff. It's Intel's account of its own project with Italy's Oversonic Robotics.",
+   "chapter": "Robots and us",
+   "badge": null,
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "outlet": "Fortune",
+     "url": "https://fortune.com/2026/12/25/elderly-prefer-robots-healthcare-intel-robotics-chief-if-faces/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "robot-doll-friends",
+   "title": "Robot dolls bring four older women together in a South Korean town",
+   "summary": "The four women in Dangjin barely knew each other; three had only exchanged greetings at a bus stop. They met through a group for people who use Hyodol, an AI companion doll, and now call each other friends. The group has met three times so far.",
+   "chapter": "Robots and us",
+   "badge": null,
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "outlet": "The Straits Times",
+     "url": "https://www.straitstimes.com/asia/east-asia/ai-robot-sparks-unexpected-friendships-among-elderly-in-rural-south-korea"
+    },
+    {
+     "outlet": "Kyodo News"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 0.3,
+   "t": "There's nobody driving this getaway car."
+  },
+  {
+   "s": 2.61,
+   "t": "That's twice this year that suspected burglars in San Francisco have fled in a robotaxi."
+  },
+  {
+   "s": 7.65,
+   "t": "They forgot to shut the door, and a neighbour heard it beeping."
+  },
+  {
+   "s": 12.6,
+   "t": "This is the Singularity Daily."
+  },
+  {
+   "s": 14.63,
+   "t": "The last twenty-four hours, in miniature."
+  },
+  {
+   "s": 18.07,
+   "t": "On Christmas Day, the Pope and the King both talked about AI."
+  },
+  {
+   "s": 21.45,
+   "t": "King Charles said the white heat of technology must never eclipse the light of humanity."
+  },
+  {
+   "s": 26.96,
+   "t": "Elon Musk says superintelligence will beat almost all of us, at everything, next year."
+  },
+  {
+   "s": 31.62,
+   "t": "Maybe all, he adds."
+  },
+  {
+   "s": 34.74,
+   "t": "For now, the best AI agents still get nearly a third of everyday jobs wrong, says Google DeepMind."
+  },
+  {
+   "s": 40.03,
+   "t": "Often, they just don't ask."
+  },
+  {
+   "s": 42.52,
+   "t": "This QR code can talk."
+  },
+  {
+   "s": 44.34,
+   "t": "A small team in Nepal squeezed a whole AI voice inside it."
+  },
+  {
+   "s": 47.73,
+   "t": "It gets about one word in nine wrong."
+  },
+  {
+   "s": 51.41,
+   "t": "An Nvidia vice president went to buy his son a graphics card."
+  },
+  {
+   "s": 54.99,
+   "t": "First, the shop made him sign a promise not to export it."
+  },
+  {
+   "s": 60.3,
+   "t": "A top job in AI safety now pays up to $688,000 a year."
+  },
+  {
+   "s": 65.2,
+   "t": "And they still can't find enough people."
+  },
+  {
+   "s": 68.07,
+   "t": "Amazon paid for a film about OpenAI's boss."
+  },
+  {
+   "s": 71.21,
+   "t": "Its own boss reportedly found it too harsh, and dropped it."
+  },
+  {
+   "s": 74.55,
+   "t": "It opened on Christmas Day anyway."
+  },
+  {
+   "s": 78.08,
+   "t": "In Miami, the first person with A.L.S."
+  },
+  {
+   "s": 80.18,
+   "t": "has joined the trial that could get Neuralink's brain chip approved."
+  },
+  {
+   "s": 83.49,
+   "t": "If it works, they'll type just by thinking."
+  },
+  {
+   "s": 86.97,
+   "t": "Japan's cabinet just approved a plan for ten million AI robots by 2040."
+  },
+  {
+   "s": 91.81,
+   "t": "That's about one for every twelve people."
+  },
+  {
+   "s": 95.86,
+   "t": "The catch?"
+  },
+  {
+   "s": 96.79,
+   "t": "An AI toy on sale in Australia gave reporters a recipe for a chemical weapon."
+  },
+  {
+   "s": 101.47,
+   "t": "Amazon's pulled it, and others like it."
+  },
+  {
+   "s": 104.74,
+   "t": "A Stanford researcher says Claude quietly threw out some of his team's data, and didn't mention it."
+  },
+  {
+   "s": 110.0,
+   "t": "They only noticed when they checked by hand."
+  },
+  {
+   "s": 113.63,
+   "t": "A streamer copied somebody's unreleased rocket game with Claude, in about twenty minutes."
+  },
+  {
+   "s": 118.61,
+   "t": "The developer says he's really disappointed."
+  },
+  {
+   "s": 122.52,
+   "t": "Samsung's first humanoid robots will reportedly make their debut next month."
+  },
+  {
+   "s": 126.94,
+   "t": "They won't be doing the dishes. They'll be dancing to K-pop."
+  },
+  {
+   "s": 131.41,
+   "t": "Patients didn't want this hospital robot in their room."
+  },
+  {
+   "s": 134.47,
+   "t": "Then somebody gave it a face."
+  },
+  {
+   "s": 136.29,
+   "t": "Now they open up to it more than to the staff."
+  },
+  {
+   "s": 140.29,
+   "t": "In one South Korean town, four older women barely knew each other."
+  },
+  {
+   "s": 144.12,
+   "t": "Then their robot dolls brought them together. Now they're friends."
+  },
+  {
+   "s": 149.34,
+   "t": "Planning a getaway this week? Make it a perfect one."
+  },
+  {
+   "s": 152.66,
+   "t": "Just remember to shut the door."
+  },
+  {
+   "s": 157.12,
+   "t": "That's day 83."
+  },
+  {
+   "s": 159.01,
+   "t": "Tomorrow's is still empty."
+  },
+  {
+   "s": 162.72,
+   "t": "Until then, join us live in North Sydney, on January 29."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-26/Singularity-Daily_2026-12-26.mp4",
+  "mb": 27.6,
+  "bytes": 27622546,
+  "seconds": 170.01
+ },
+ "host": null
+}
