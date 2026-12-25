@@ -1,13 +1,37 @@
 {
  "show": "Microsoft for Education Daily",
- "updated": "2026-12-24T01:58:14+00:00",
- "latest": "2026-12-24",
+ "updated": "2026-12-25T01:01:52+00:00",
+ "latest": "2026-12-25",
  "site": "https://peterxing.com/",
  "section": "https://peterxing.com/#/education",
  "share": "https://peterxing.com/daily/education",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2026-12-25",
+   "ep": 60,
+   "hook": "Good catch.",
+   "day": "Friday 25 December 2026",
+   "name": "Microsoft for Education Daily",
+   "stories": 15,
+   "edu": 3,
+   "titles": [
+    "A student found two security holes in Microsoft's software and was awarded $25,000",
+    "A hacker's AI agents tried 100 passwords on a site that writes students' essays, and all failed",
+    "Microsoft Planner is getting a Blocked status, for jobs that are stuck"
+   ],
+   "cover": "daily/edu/media/2026-12-25/cover.webp",
+   "thumb": "daily/edu/media/2026-12-25/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/edu/media/2026-12-25/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-25/Microsoft-for-Education-Daily_2026-12-25.mp4",
+    "mb": 22.5,
+    "bytes": 22487905,
+    "seconds": 166.57
+   }
+  },
   {
    "date": "2026-12-24",
    "ep": 59,
@@ -72,7 +96,7 @@
    "cover": "daily/edu/media/2026-12-22/cover.webp",
    "thumb": "daily/edu/media/2026-12-22/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/edu/media/2026-12-22/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-22/Microsoft-for-Education-Daily_2026-12-22.mp4",
     "mb": 58.3,

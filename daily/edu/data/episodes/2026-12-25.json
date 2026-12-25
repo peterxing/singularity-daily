@@ -1,0 +1,572 @@
+{
+ "show": "Microsoft for Education Daily",
+ "name": "Microsoft for Education Daily",
+ "date": "2026-12-25",
+ "ep": 60,
+ "hook": "Good catch.",
+ "day": "Friday 25 December 2026",
+ "note": "",
+ "tldr": "A student in Vietnam earned $25,000 for finding two holes in Microsoft's software, and school IT has a Windows file-sharing flaw to guard against until the fix arrives.",
+ "chapters": [
+  "The classroom",
+  "Detention",
+  "The library",
+  "The science lab",
+  "The art room",
+  "The language lab",
+  "The server room",
+  "The IT desk",
+  "The school office",
+  "The staff room",
+  "The store cupboard",
+  "The computer lab",
+  "The computing club",
+  "The school trip",
+  "Home time"
+ ],
+ "window": "Window: the 24 hours to 10:40 AEDT on Fri 25 Dec 2026 (Christmas Eve in the US), plus a few from earlier in the week.",
+ "notes": [
+  "Status: Planner's Blocked status is due in mid-January. Pay-as-you-go SharePoint storage isn't open to education customers. Scheduled tasks in GitHub Copilot for JetBrains are in preview.",
+  "Reported: Paint's paywall comes from journalists' tests, and native NVMe for Windows 11 hasn't been formally announced.",
+  "The Georgia school district's move to Microsoft 365 dates from about 2023; GovTech wrote about it this week."
+ ],
+ "post": {
+  "text": "Good catch. 🎄\n\nThe last 24h at Microsoft for education, one classroom at a time:\n- A student found two holes in Microsoft's software and got $25,000\n- School IT: encrypt shared files until the Windows fix lands\n- Is that really IT on Teams? Go and check",
+  "alt": "Microsoft news for education (25 Dec 2026) as a toy school with its front off, one tiny lit room for each story: a student looking out through a hole in a software window, robots guessing passwords, a forged wax seal, a dinosaur in a Santa hat, and a snow globe with the school itself inside."
+ },
+ "ticker": [
+  "VIETNAM: THE STUDENT'S TWO BUG REPORTS EARNED $15,000 AND $10,000 FROM MICROSOFT",
+  "VIETNAM: HE STUDIES DATA ENGINEERING AND TAUGHT HIMSELF SECURITY",
+  "SMB FLAW: WINDOWS 11 EDUCATION IS AFFECTED, AND NO ATTACKS ARE KNOWN SO FAR",
+  "SMB FLAW: REQUIRING ENCRYPTION LOCKS OUT VERY OLD DEVICES, SO CHECK FIRST",
+  "SMB FLAW: SAMBA ON LINUX SERVERS HAS ITS OWN FIX, OUT SINCE 10 DECEMBER",
+  "FAKE IT SUPPORT: THE CALLERS ASK STAFF TO OPEN QUICK ASSIST",
+  "SCHOOLS CAN STILL BUY EXTRA SHAREPOINT STORAGE AS AN ADD-ON",
+  "PLANNER: A JOB CAN BE BLOCKED AND STILL SAY 60% DONE",
+  "PAINT: ERASING OBJECTS AND REMOVING BACKGROUNDS ARE STILL FREE",
+  "NOTEPAD'S AI WRITING TOOLS ASKED TESTERS FOR A MICROSOFT 365 PLAN TOO",
+  "TEAMS: ONLY PEOPLE WITH A COPILOT LICENCE CAN OPEN A MEETING'S AI SUMMARY",
+  "COPILOT'S LEARNING AGENT: ITS PERSONAL LESSONS HAVE SLIPPED TO MID-JANUARY",
+  "SHAREPOINT ADMINS: SOME CLASSIC ADMIN PAGES ARE TURNING READ-ONLY, OR RETIRING, BY LATE FEBRUARY",
+  "ENTRA: CHECK YOUR APPS FOR SECRETS NOBODY REMEMBERS ADDING, SAYS MICROSOFT AFTER THE IVANTI BREACH",
+  "MICROSOFT PUTS FIVE DAYS OF ONE HACKER'S AI USE AT ABOUT $30",
+  "WINDOWS 11 IS UP TO 20% MORE RESPONSIVE THAN A YEAR AGO, MICROSOFT SAYS",
+  "FASTER SSDS: WINDOWS INSIDERS SHOULD GET NATIVE NVME FIRST, EARLY IN 2027",
+  "MINECRAFT: JAVA REALMS HAS SEVEN FESTIVE MAPS FOR SUBSCRIBERS",
+  "BING'S HOME PAGE HAS A SNOW GLOBE TODAY AS WELL"
+ ],
+ "sources": [
+  "PTIT",
+  "Vietnam.vn",
+  "Microsoft Security Blog",
+  "Microsoft 365 Message Center",
+  "Microsoft Research",
+  "MarkTechPost",
+  "Windows Latest",
+  "Neowin",
+  "BleepingComputer",
+  "The Hacker News",
+  "NCSC New Zealand",
+  "GovTech",
+  "eWeek",
+  "Microsoft Learn",
+  "Microsoft 365 Roadmap",
+  "GitHub Changelog",
+  "Windows Central",
+  "XDA",
+  "Minecraft",
+  "Search Engine Roundtable"
+ ],
+ "scanned": 1768,
+ "stories": [
+  {
+   "id": "student-bug-bounty",
+   "title": "A student found two security holes in Microsoft's software and was awarded $25,000",
+   "summary": "He's in the fourth year of a data engineering degree at PTIT in Vietnam, not a security one. Microsoft confirmed both reports through its bug bounty programme: $15,000 for one rated critical and $10,000 for one rated important.",
+   "for": "Computing students and their lecturers",
+   "status": "Awarded",
+   "edu": true,
+   "chapter": "The classroom",
+   "badge": null,
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "PTIT",
+     "url": "https://ptit.edu.vn/sinh-vien-ptit-phat-hien-hai-lo-hong-bao-mat-duoc-microsoft-trao-thuong-25-000-usd/"
+    },
+    {
+     "outlet": "InfosecPTIT",
+     "url": "https://infosec.ptit.edu.vn/2026/12/04/thanh-vien-doi-tuyen-infosecptit-lien-tiep-dat-thanh-tich-bug-bounty-voi-tong-gia-tri-25-000-usd/"
+    }
+   ]
+  },
+  {
+   "id": "agents-vs-essay-site",
+   "title": "A hacker's AI agents tried 100 passwords on a site that writes students' essays, and all failed",
+   "summary": "Microsoft read the chats attackers had left open on hundreds of their own servers. In one, a team of AI agents went after a site its own notes called a grey market for coursework and ghost-written papers. A strong password held them off.",
+   "for": "Students, and anyone teaching cyber security",
+   "status": "Research",
+   "edu": false,
+   "chapter": "Detention",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Microsoft Security Blog",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"
+    }
+   ]
+  },
+  {
+   "id": "planner-blocked",
+   "title": "Microsoft Planner is getting a Blocked status, for jobs that are stuck",
+   "summary": "It joins Not started, In progress and Completed, with a percentage column you can edit, so a job can be 60% done and blocked. Group projects are our example: the others can see who needs a hand.",
+   "for": "Project teams, staff and students",
+   "status": "Due mid-January 2027",
+   "edu": false,
+   "chapter": "The library",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Message Center (archive)",
+     "url": "https://mc.merill.net/message/MC1603756"
+    }
+   ]
+  },
+  {
+   "id": "agensh-group-work",
+   "title": "Sixteen AI agents working together did in four hours what took one agent four days",
+   "summary": "Microsoft Research's open-source Agensh 1.5 lets coding agents share a job with no boss. On its five hardest tests, sixteen matched one agent's 96-hour score in four hours, for about 40% less. Those are the team's own results, with one of the two models it tried.",
+   "for": "Computing researchers and lecturers",
+   "status": "Open source, research",
+   "edu": false,
+   "chapter": "The science lab",
+   "badge": null,
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "Microsoft on GitHub",
+     "url": "https://github.com/microsoft/Agensh"
+    },
+    {
+     "outlet": "MarkTechPost",
+     "url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/"
+    }
+   ]
+  },
+  {
+   "id": "paint-image-creator-paywall",
+   "title": "Paint's AI picture maker asked testers for a paid Microsoft 365 plan",
+   "summary": "In journalists' tests on ordinary Windows 11 PCs, Image Creator wouldn't start without a subscription, and neither would Notepad's AI writing tools. Drawing, erasing objects and removing backgrounds are still free. Nobody tested school accounts.",
+   "for": "Students and art teachers",
+   "status": "Seen in tests",
+   "edu": false,
+   "chapter": "The art room",
+   "badge": "REPORTED",
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "Windows Latest",
+     "url": "https://www.windowslatest.com/2026/12/22/paint-and-notepad-have-been-account-free-since-windows-1-0-but-windows-11-now-wants-a-microsoft-account-before-you-can-use-their-ai-tools/"
+    },
+    {
+     "outlet": "Computing.net",
+     "url": "https://computing.net/microsoft-puts-paint-and-notepad-ai-tools-behind-a-sign-in-and-a-paywall/"
+    }
+   ]
+  },
+  {
+   "id": "windows-native-nvme",
+   "title": "Windows 11 should learn to talk to fast SSDs directly, without a translator",
+   "summary": "Today Windows turns old-style disk commands into the ones modern drives use. Native support is reportedly coming to Windows 11, for Insiders first, early in 2027. In Microsoft's Windows Server test it gave about 34% more reads a second; laptops may differ.",
+   "for": "School IT and anyone with a slow laptop",
+   "status": "Reported for 2027, Insiders first",
+   "edu": false,
+   "chapter": "The language lab",
+   "badge": "REPORTED",
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "Neowin",
+     "url": "https://www.neowin.net/news/windows-11-27h2-getting-native-nvme-and-more-ssd-features-bringing-big-performance-benefits/"
+    },
+    {
+     "outlet": "Windows Latest",
+     "url": "https://www.windowslatest.com/2026/12/25/were-not-done-microsoft-says-windows-11-got-20-faster-in-2026-and-2027-could-bring-a-free-ssd-speed-boost-and-more-ram-savings/"
+    }
+   ]
+  },
+  {
+   "id": "smb-signing-flaw",
+   "title": "The signature that protects Windows shared files can be forged, and there's no fix yet",
+   "summary": "Someone who can intercept the traffic could read, change or delete shared files. It affects Windows 11, Education editions included, and recent Windows Server. Microsoft's first stopgap is to require SMB encryption, which very old devices can't use. No attacks are known.",
+   "for": "School and university IT",
+   "status": "Security advisory, fix in development",
+   "edu": false,
+   "chapter": "The server room",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+    },
+    {
+     "outlet": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+    }
+   ]
+  },
+  {
+   "id": "fake-it-support-teams",
+   "title": "Thieves are posing as IT support on Teams, New Zealand's cyber agency warns",
+   "summary": "They message staff from outside accounts, ask to share control of the computer, then take files from SharePoint and OneDrive. No flaw in Teams is involved. The advice: check with IT through contact details you already know before letting anyone in.",
+   "for": "Everyone on staff, and school IT",
+   "status": "Security alert",
+   "edu": false,
+   "chapter": "The IT desk",
+   "badge": "THIS WEEK",
+   "date": "2026-12-21",
+   "sources": [
+    {
+     "outlet": "NCSC New Zealand",
+     "url": "https://www.ncsc.govt.nz/alerts/threat-actors-exploiting-microsoft-teams-to-gain-access-to-sharepoint-and-onedrive-data/"
+    },
+    {
+     "outlet": "eSecurity Planet",
+     "url": "https://www.esecurityplanet.com/threats/news-new-zealand-fake-teams-it-support-apac/"
+    }
+   ]
+  },
+  {
+   "id": "barrow-county-move",
+   "title": "What it takes for a school to leave Google: one US district moved 12,000 accounts",
+   "summary": "GovTech looks back at Barrow County in Georgia, which moved more than 12,000 staff and student accounts and 50 terabytes to Microsoft 365. The move dates from about 2023. What it cost and why the district moved weren't disclosed.",
+   "for": "School leaders and IT planning a move",
+   "status": "Case study",
+   "edu": true,
+   "chapter": "The school office",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "GovTech",
+     "url": "https://www.govtech.com/education/k-12/what-would-it-take-for-schools-to-quit-google"
+    },
+    {
+     "outlet": "CloudFuze",
+     "url": "https://www.cloudfuze.com/barrow-county-school-system-case-study/"
+    }
+   ]
+  },
+  {
+   "id": "teams-recap-no-transcript",
+   "title": "Teams can sum up a meeting without keeping the transcript, but the summary can name names",
+   "summary": "The organiser needs a Microsoft 365 Copilot licence, and so does anyone who wants to open the summary. The temporary transcript is deleted within 24 hours. The summary can still say who said or agreed to something. Staff meetings are our example.",
+   "for": "Staff with a Copilot licence, and school IT",
+   "status": "Generally available",
+   "edu": false,
+   "chapter": "The staff room",
+   "badge": null,
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/microsoftteams/intelligent-recap-without-saving-transcripts"
+    },
+    {
+     "outlet": "eWeek",
+     "url": "https://www.eweek.com/news/microsoft-teams-ai-recap-access/"
+    }
+   ]
+  },
+  {
+   "id": "sharepoint-storage-not-schools",
+   "title": "Pay-as-you-go SharePoint storage arrives in January, but not for education customers",
+   "summary": "Organisations that go over their storage limit should be able to pay for just the extra they use. Microsoft says the option isn't available to education tenants for now, and asks them to say if they'd like it. Schools can still buy the storage add-on.",
+   "for": "School IT and business managers",
+   "status": "Due January 2027, not for education yet",
+   "edu": true,
+   "chapter": "The store cupboard",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=506743"
+    },
+    {
+     "outlet": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/microsoft-365/commerce/add-storage-space?view=o365-worldwide"
+    }
+   ]
+  },
+  {
+   "id": "copilot-jetbrains-schedule",
+   "title": "GitHub Copilot in JetBrains apps can now start a task at a time you choose",
+   "summary": "In coding apps such as PyCharm, you can give an automation a set time, and stop it while it's running. You can also carry a quick inline chat over into Copilot Chat.",
+   "for": "Computing students and developers",
+   "status": "Preview",
+   "edu": false,
+   "chapter": "The computer lab",
+   "badge": null,
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "GitHub Changelog",
+     "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/"
+    }
+   ]
+  },
+  {
+   "id": "xllama-on-xbox",
+   "title": "A hobby project runs small AI models on an Xbox, without the internet",
+   "summary": "xllama is an independent open-source project, not a Microsoft one. Once a model is downloaded, it runs on the console itself. A lighter version is in the Microsoft Store on Xbox; the full one needs Developer Mode. Computing clubs are our example.",
+   "for": "Computing clubs and tinkerers",
+   "status": "Independent project, available now",
+   "edu": false,
+   "chapter": "The computing club",
+   "badge": null,
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "XDA",
+     "url": "https://www.xda-developers.com/the-xllama-project-turns-your-xbox-series-x-or-s-into-an-llm-server/"
+    },
+    {
+     "outlet": "xllama on GitHub",
+     "url": "https://github.com/gianlucamazza/xllama"
+    }
+   ]
+  },
+  {
+   "id": "java-realms-santasaurus",
+   "title": "Minecraft's festive Java Realms maps include a museum with a Santasaurus",
+   "summary": "Java Realms Day brings seven festive maps. One of them, Fossil Frights, is a dark museum with a Santasaurus in the basement. They need a Realms subscription for Minecraft: Java Edition.",
+   "for": "Students, after hours",
+   "status": "Out now for Realms subscribers",
+   "edu": false,
+   "chapter": "The school trip",
+   "badge": "THIS WEEK",
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Minecraft",
+     "url": "https://www.minecraft.net/en-us/article/new-on-java-realms-festive-edition-2026"
+    },
+    {
+     "outlet": "Minecraft.pl",
+     "url": "https://minecraft.pl/en/news/java-realms-day-2026-seven-festive-maps-hit-realms"
+    }
+   ]
+  },
+  {
+   "id": "bing-snow-globe",
+   "title": "Search for Christmas on Bing and you get a snow globe to shake",
+   "summary": "Click the snow icon in the results and a frosted globe appears: defrost it, light it up and shake it. Bing's home page has one too. The school inside the globe in our film is ours, not Bing's.",
+   "for": "Students and teachers on their holidays",
+   "status": "Available now",
+   "edu": false,
+   "chapter": "Home time",
+   "badge": null,
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "Search Engine Roundtable",
+     "url": "https://www.seroundtable.com/bing-christmas-snow-globe-42848.html"
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 0.21,
+   "t": "This student found two holes in Microsoft's software."
+  },
+  {
+   "s": 3.28,
+   "t": "His reward was twenty-five thousand dollars."
+  },
+  {
+   "s": 5.82,
+   "t": "Security isn't even his subject."
+  },
+  {
+   "s": 9.59,
+   "t": "This is Microsoft for Education Daily."
+  },
+  {
+   "s": 11.94,
+   "t": "What's new, one classroom at a time."
+  },
+  {
+   "s": 15.72,
+   "t": "A hacker's AI agents went after a website that writes students' essays."
+  },
+  {
+   "s": 19.9,
+   "t": "They tried a hundred passwords. None of them worked."
+  },
+  {
+   "s": 22.89,
+   "t": "Even cheats pick a good password."
+  },
+  {
+   "s": 26.07,
+   "t": "In a group project, the hardest thing to say is, I'm stuck."
+  },
+  {
+   "s": 29.8,
+   "t": "In January, Microsoft Planner should let you mark a job blocked, so the others can see."
+  },
+  {
+   "s": 35.37,
+   "t": "Does group work really pay? Microsoft's researchers tried it on AI."
+  },
+  {
+   "s": 39.69,
+   "t": "Sixteen agents did in four hours what took one agent four days, and for less money."
+  },
+  {
+   "s": 45.72,
+   "t": "Testers asked Paint's AI for a picture this week. It asked them for a subscription."
+  },
+  {
+   "s": 50.5,
+   "t": "The paintbrush is still free."
+  },
+  {
+   "s": 53.99,
+   "t": "Windows still talks to its fastest drives through an interpreter."
+  },
+  {
+   "s": 57.34,
+   "t": "Next year it should learn the language, and school laptops could feel quicker."
+  },
+  {
+   "s": 62.27,
+   "t": "Open a file on the school network, and Windows checks its seal."
+  },
+  {
+   "s": 65.87,
+   "t": "That seal can now be forged."
+  },
+  {
+   "s": 67.56,
+   "t": "Until Microsoft's fix is ready, school IT should turn on encryption too."
+  },
+  {
+   "s": 73.65,
+   "t": "Is that really IT on Teams, asking to take over your screen?"
+  },
+  {
+   "s": 76.94,
+   "t": "In New Zealand, it's been thieves."
+  },
+  {
+   "s": 79.16,
+   "t": "Real IT won't mind if you walk over and check."
+  },
+  {
+   "s": 82.96,
+   "t": "How would a school leave Google? One U.S."
+  },
+  {
+   "s": 85.2,
+   "t": "district did it a few years ago, and moved twelve thousand accounts to Microsoft."
+  },
+  {
+   "s": 89.46,
+   "t": "Fifty terabytes, and not one cardboard box."
+  },
+  {
+   "s": 93.31,
+   "t": "With Copilot, Teams can sum up the staff meeting, then bin the transcript."
+  },
+  {
+   "s": 97.56,
+   "t": "Careful, though. The summary can still name names."
+  },
+  {
+   "s": 101.58,
+   "t": "From January, businesses that fill up SharePoint should be able to pay for more as they go."
+  },
+  {
+   "s": 106.33,
+   "t": "Schools can't, not yet. If you'd like it, tell Microsoft."
+  },
+  {
+   "s": 111.93,
+   "t": "GitHub Copilot can now keep a timetable."
+  },
+  {
+   "s": 114.43,
+   "t": "In coding apps like PyCharm, you pick the time, and it starts by itself."
+  },
+  {
+   "s": 118.99,
+   "t": "It doesn't even mind Monday mornings."
+  },
+  {
+   "s": 122.28,
+   "t": "Somebody's got an Xbox running its own little AI, no internet needed once it's set up."
+  },
+  {
+   "s": 127.27,
+   "t": "It's a hobby project, and it's perfect for the computing club."
+  },
+  {
+   "s": 131.58,
+   "t": "One of Minecraft's Christmas maps for Java Realms is a museum after dark."
+  },
+  {
+   "s": 135.68,
+   "t": "And yes, there's a Santasaurus."
+  },
+  {
+   "s": 138.82,
+   "t": "Search Bing for Christmas, and you get a snow globe to play with."
+  },
+  {
+   "s": 142.26,
+   "t": "Defrost it, light it up, give it a shake."
+  },
+  {
+   "s": 144.99,
+   "t": "Ours has a school in it."
+  },
+  {
+   "s": 147.25,
+   "t": "So if something doesn't look right, say so."
+  },
+  {
+   "s": 149.55,
+   "t": "Good catch, and merry Christmas."
+  },
+  {
+   "s": 154.5,
+   "t": "That's day 60."
+  },
+  {
+   "s": 155.98,
+   "t": "Class dismissed."
+  },
+  {
+   "s": 159.73,
+   "t": "Tonight's homework? Encrypt shared files."
+  },
+  {
+   "s": 162.45,
+   "t": "See you in the morning."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-25/Microsoft-for-Education-Daily_2026-12-25.mp4",
+  "mb": 22.5,
+  "bytes": 22487905,
+  "seconds": 166.57
+ },
+ "links": {}
+}
