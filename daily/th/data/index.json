@@ -1,13 +1,48 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-25T00:39:57+00:00",
- "latest": "2026-12-25",
+ "updated": "2026-12-25T22:23:10+00:00",
+ "latest": "2026-12-26",
  "site": "https://peterxing.com/",
  "section": "https://peterxing.com/#/transhuman",
  "share": "https://peterxing.com/daily/transhuman",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2026-12-26",
+   "ep": 55,
+   "hook": "Who left the lights on?",
+   "day": "Saturday 26 December 2026",
+   "tldr": "Who left the lights on? Brighter streets and older-looking brains, nose drops for Alzheimer's in Cuba, a robot that needed a face, and the King on the light within us.",
+   "stories": 14,
+   "forecasts": 1,
+   "links": {
+    "supports": 0,
+    "early": 1,
+    "challenges": 0
+   },
+   "pillars": {
+    "longevity": 4,
+    "wellbeing": 3,
+    "intelligence": 4,
+    "frontier": 3
+   },
+   "titles": [
+    "The brighter your street at night, the older your brain may look",
+    "People who see minds in machines are less willing to wipe a robot that begs them not to",
+    "A chip in Korea links two separate networks of living brain cells"
+   ],
+   "cover": "daily/th/media/2026-12-26/cover.webp",
+   "thumb": "daily/th/media/2026-12-26/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/th/media/2026-12-26/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-26/The-Transhuman-Daily_2026-12-26.mp4",
+    "mb": 22.6,
+    "bytes": 22590330,
+    "seconds": 159.25
+   }
+  },
   {
    "date": "2026-12-25",
    "ep": 54,
@@ -105,7 +140,7 @@
    "cover": "daily/th/media/2026-12-23/cover.webp",
    "thumb": "daily/th/media/2026-12-23/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/th/media/2026-12-23/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-23/The-Transhuman-Daily_2026-12-23.mp4",
     "mb": 49.4,

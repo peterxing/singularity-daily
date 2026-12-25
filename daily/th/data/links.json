@@ -1,8 +1,22 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-25T00:39:57+00:00",
- "episodes": 47,
+ "updated": "2026-12-25T22:23:10+00:00",
+ "episodes": 48,
  "links": [
+  {
+   "fid": "2035-7",
+   "key": "ca504892b2",
+   "relation": "early",
+   "note": "KAIST's silicon neurons swapped signals with living ones in both directions, in real time. It was in a dish, and long-term stability is still to be shown.",
+   "ep": 55,
+   "on": "2026-12-26",
+   "date": "2026-12-23",
+   "story": "kaist-neuron-bridge",
+   "title": "A chip in Korea links two separate networks of living brain cells",
+   "pillar": "frontier",
+   "outlet": "Tech Xplore",
+   "url": "https://techxplore.com/news/2026-12-electronic-bridge-links-neural-networks.html"
+  },
   {
    "fid": "2031-4",
    "key": "b354838c73",

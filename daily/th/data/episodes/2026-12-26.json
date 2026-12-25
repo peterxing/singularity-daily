@@ -1,0 +1,530 @@
+{
+ "show": "The Transhuman Daily",
+ "date": "2026-12-26",
+ "ep": 55,
+ "hook": "Who left the lights on?",
+ "day": "Saturday 26 December 2026",
+ "note": "",
+ "tldr": "Who left the lights on? Brighter streets and older-looking brains, nose drops for Alzheimer's in Cuba, a robot that needed a face, and the King on the light within us.",
+ "chapters": [
+  "The head",
+  "The arms",
+  "The heart",
+  "The hands",
+  "The belly",
+  "The catch",
+  "Hips and back",
+  "The legs"
+ ],
+ "window": "Window: the 24 hours to 07:49 AEDT, Sat 26 Dec 2026; the brain-cell bridge, the leaky rats and Australia's switch-off are from 23 Dec, and the school phone survey came out on 21 Dec.",
+ "notes": [
+  "Evidence: the leaky guts are in rats and the brain cells were in a dish; the night-light, cat and meditation studies show links, not causes; the milk study had eleven mothers and the dopamine study five patients.",
+  "Cuba's nose drops are approved in Cuba only. The robot with a face is Intel's own account, and the school phone figures are what school leaders say they saw.",
+  "The King didn't name AI: he spoke of 'the white heat of technology'."
+ ],
+ "post": {
+  "text": "Who left the lights on? 💡\n\nThe last 24h in transhumanism, from head to toe:\n- Brighter streets, older-looking brains\n- Cuba approves nose drops for Alzheimer's\n- Cats that share your cuddle hormone\n- A robot nobody wanted until it got a face",
+  "alt": "The last day in transhumanism (26 Dec 2026) as a giant toy person, half human and half machine, with a tiny lit room for each story: a brain wide awake in bed under a street lamp in the head, a cat and its owner by the heart, eleven walking mums in the chest and two astronauts beaten by a stuck clamp in the legs."
+ },
+ "ticker": [
+  "BRIGHT NIGHTS ALSO WENT WITH OLDER-LOOKING KIDNEYS, PANCREASES AND INTESTINES, BUT NOT HEARTS OR LIVERS",
+  "THE NIGHT-LIGHT STUDY FOUND NO LEVEL OF STREET LIGHT AT WHICH THE BRAIN LINK DISAPPEARED",
+  "ZAGREB'S PLEADING ROBOT: 519 VOLUNTEERS, AND THE ROBOT'S FACE MADE NO CLEAR DIFFERENCE TO THE CHOICE",
+  "MORE EMPATHETIC PEOPLE EXPECTED TO FEEL WORSE ABOUT RESETTING THE ROBOT, BUT WEREN'T RELIABLY LESS WILLING",
+  "KAIST'S SILICON NEURON NEEDS NO OUTSIDE COMPUTER, AND COULD ONE DAY CARRY SIGNALS AROUND DAMAGED NERVES",
+  "KYOTO'S CATS WORE BLUETOOTH BEACONS FOR A MONTH; THEIR STRESS HORMONES SHOWED NO CLEAR LINK TO THEIR OWNERS'",
+  "MAYO CLINIC: THE CHANGE IN MILK LASTED AT LEAST TWO HOURS AFTER A WALK; EFFECTS ON BABIES WEREN'T MEASURED",
+  "SLOWER SWINGS IN DOPAMINE WENT WITH HOW STEADY PEOPLE'S SENSE OF TIME WAS",
+  "NEURALCIM'S 2023 TRIAL: AFTER 48 WEEKS, PATIENTS SCORED 7 TO 8 POINTS BETTER THAN PLACEBO ON A 70-POINT TEST",
+  "COLOMBO'S MEDITATORS HAD ABOUT 42% MORE DOPAMINE AND 18% LESS GLUTAMATE IN THEIR BLOOD",
+  "OLD RATS HAD UP TO 6.8 TIMES THE DIGESTIVE ENZYME ACTIVITY OF YOUNG ONES OUTSIDE THE GUT",
+  "ATO ONLINE STAYS UP OVER THE HOLIDAYS; ASIC'S REGISTERS, AUSTENDER AND GRANTCONNECT DON'T",
+  "MORE THAN 90 AUSTRALIAN ORGANISATIONS HAVE BEEN HIT BY CYBERATTACKS THIS MONTH, BY IRONSIGHTS' COUNT",
+  "RAND: 43% OF US SCHOOL LEADERS SAY THEIR PHONE RULES IMPROVED STUDENTS' MOOD",
+  "THE SPACE STATION'S SECOND COOLING LOOP IS WORKING NORMALLY, AND THE CREW IS SAFE",
+  "POPE LEO WARNED ABOUT THE RISKS OF AI IN HIS CHRISTMAS DAY MESSAGE, TOO",
+  "MIT: COOL A YOUNG FINCH'S BRAIN CLOCK WHILE HE LISTENS TO HIS TUTOR, AND HE GROWS UP SINGING FASTER",
+  "UMEÅ'S EXPERIMENTAL VACCINE PREVENTED STOMACH CANCER IN MICE; NOBODY KNOWS YET IF IT WORKS IN PEOPLE",
+  "US CLAIMS DATA: OLDER ADULTS WHO STARTED WEGOVY OR ZEPBOUND HAD A 33% LOWER RISK OF NEW SLEEP APNOEA",
+  "UNITREE PUTS TWO-ARMED HUMANOIDS TO WORK LOADING MACHINES AT A CHINESE CAR-PARTS PLANT",
+  "A SHOP'S HUMANOID ROBOT IN SARATOV, RUSSIA, DROPPED ITS SNOW SHOVEL AND WALKED OFF; THE COLD SLOWS IT DOWN, THE SHOP SAYS",
+  "OPENAI SHARES PICTURES FROM ITS AI AGENTS' WEDDING, WHERE 71 COUPLES GOT HITCHED"
+ ],
+ "sources": [
+  "Medical Xpress",
+  "Environmental Research",
+  "PsyPost",
+  "Frontiers in Psychology",
+  "KAIST",
+  "Tech Xplore",
+  "iScience",
+  "Science Advances",
+  "Brain",
+  "teleSUR",
+  "Alzheimer's Research & Therapy",
+  "Mindfulness",
+  "Frontiers in Aging",
+  "Fortune",
+  "Yahoo Finance Australia",
+  "CNA",
+  "NPR",
+  "RAND",
+  "NASA",
+  "ABC News",
+  "France 24"
+ ],
+ "scanned": 1546,
+ "stories": [
+  {
+   "id": "street-lights-brain-age",
+   "title": "The brighter your street at night, the older your brain may look",
+   "summary": "In 37,323 people in UK cities, the brighter it was outside at night around their homes, the older their brains looked in a test of blood proteins. Kidneys, intestines and pancreases looked older too, but not hearts or livers. It's a link, not proof: city life brings more than street lights.",
+   "pillar": "longevity",
+   "evidence": "Observational, 37,323 people",
+   "chapter": "The head",
+   "badge": "OBSERVATIONAL",
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-brighter-night-neighborhood-linked-faster.html"
+    },
+    {
+     "outlet": "Environmental Research",
+     "url": "https://www.sciencedirect.com/science/article/abs/pii/S0013935126024461"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "robot-begs",
+   "title": "People who see minds in machines are less willing to wipe a robot that begs them not to",
+   "summary": "In a University of Zagreb study, 519 volunteers imagined a home robot with a possibly dangerous fault that needed a reset, while it pleaded to keep its memories. People who tend to see minds in things were less willing to do it, though the effect was small.",
+   "pillar": "intelligence",
+   "evidence": "Online experiment with an imagined robot",
+   "chapter": "The head",
+   "badge": null,
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "outlet": "PsyPost",
+     "url": "https://www.psypost.org/when-a-malfunctioning-robot-begs-not-to-be-reset-ancient-social-instincts-collide-with-modern-tech-new-psychology-research-suggests/"
+    },
+    {
+     "outlet": "Frontiers in Psychology",
+     "url": "https://doi.org/10.3389/fpsyg.2026.1936740"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "kaist-neuron-bridge",
+   "title": "A chip in Korea links two separate networks of living brain cells",
+   "summary": "KAIST's silicon neurons swapped signals with living ones in both directions, with no outside computer. Placed between two networks in a dish, the chip passed the signals on and they fired in step. The team hopes it could one day carry signals around damaged nerves.",
+   "pillar": "frontier",
+   "evidence": "Brain cells in a dish",
+   "chapter": "The arms",
+   "badge": "IN CELLS",
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Tech Xplore",
+     "url": "https://techxplore.com/news/2026-12-electronic-bridge-links-neural-networks.html"
+    },
+    {
+     "outlet": "Advanced Materials",
+     "url": "https://doi.org/10.1002/adma.76123"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2035-7",
+     "key": "ca504892b2",
+     "relation": "early",
+     "note": "KAIST's silicon neurons swapped signals with living ones in both directions, in real time. It was in a dish, and long-term stability is still to be shown."
+    }
+   ]
+  },
+  {
+   "id": "cats-share-oxytocin",
+   "title": "Cat owners with more of the cuddle hormone tend to have cats with more of it, too",
+   "summary": "A Kyoto University-led team followed 19 cat carers and 29 indoor cats for a month. Owners with more oxytocin tended to have cats with more of it, but stress hormones showed little sign of matching. Owners whose cats stayed closer also reported more energy. It's a small study.",
+   "pillar": "wellbeing",
+   "evidence": "Small study, 19 people and 29 cats",
+   "chapter": "The heart",
+   "badge": "OBSERVATIONAL",
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "outlet": "PsyPost",
+     "url": "https://www.psypost.org/scientists-put-bluetooth-beacons-on-pet-cats-and-found-an-intriguing-hormone-link-with-their-owners/"
+    },
+    {
+     "outlet": "iScience",
+     "url": "https://doi.org/10.1016/j.isci.2026.117934"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "walk-changes-milk",
+   "title": "A half-hour walk changed the breast milk of 11 mothers",
+   "summary": "After one 30-minute walk on a treadmill, their milk carried more tiny parcels of molecules for at least two hours. Human cells given those parcels in the lab could make more energy. It was a Mayo Clinic study of 11 mothers, and it didn't measure any effect on their babies.",
+   "pillar": "longevity",
+   "evidence": "Eleven mothers, one walk each",
+   "chapter": "The heart",
+   "badge": null,
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-workout-breast-richer-molecules-newborn.html"
+    },
+    {
+     "outlet": "Science Advances",
+     "url": "https://www.science.org/doi/10.1126/sciadv.aej8798"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "dopamine-long-flash",
+   "title": "When dopamine dipped for a split second, a flash of light seemed to last longer",
+   "summary": "Dopamine was measured directly in five people with Parkinson's, awake during planned brain operations, as they judged how long flashes lasted. Quick dips went with flashes seeming longer, which challenges the idea of dopamine as a single dial for the brain's clock. With five patients, it's early.",
+   "pillar": "intelligence",
+   "evidence": "Five patients, awake during surgery",
+   "chapter": "The arms",
+   "badge": null,
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "outlet": "PsyPost",
+     "url": "https://www.psypost.org/real-time-dopamine-measurements-in-awake-patients-challenge-how-scientists-think-the-brain-tracks-time/"
+    },
+    {
+     "outlet": "Brain",
+     "url": "https://doi.org/10.1093/brain/awag336"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "cuba-nose-drops",
+   "title": "Cuba approves nose drops for Alzheimer's",
+   "summary": "NeuralCIM is a treatment given through the nose. In a trial of 174 people, those who took it scored 7 to 8 points better than placebo on a 70-point test of thinking after 48 weeks. Its makers say it isn't a cure. It's approved in Cuba only, on the strength of one main trial.",
+   "pillar": "longevity",
+   "evidence": "Approved in Cuba, one trial of 174 people",
+   "chapter": "The hands",
+   "badge": null,
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "teleSUR",
+     "url": "https://www.telesurenglish.net/neuralcim-receives-health-registration-in-cuba-for-the-treatment-of-alzheimers-patients/"
+    },
+    {
+     "outlet": "Alzheimer's Research & Therapy",
+     "url": "https://link.springer.com/article/10.1186/s13195-023-01356-w"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "meditators-blood",
+   "title": "Long-time meditators turn out to have different blood",
+   "summary": "In Sri Lanka, 30 skilled meditators had about 42% more dopamine and 18% less glutamate in their blood than 30 people who had never meditated. Blood isn't the brain, and people drawn to years of meditation may have been different to begin with. It's a link, not proof.",
+   "pillar": "wellbeing",
+   "evidence": "Observational, 60 people, one blood sample each",
+   "chapter": "The belly",
+   "badge": "OBSERVATIONAL",
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "outlet": "PsyPost",
+     "url": "https://www.psypost.org/long-term-meditators-show-distinct-neurotransmitter-profiles-in-their-blood/"
+    },
+    {
+     "outlet": "Mindfulness",
+     "url": "https://doi.org/10.1007/s12671-026-02891-x"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "old-rats-leaky-guts",
+   "title": "As rats get old, their guts leak, and start digesting the rest of them",
+   "summary": "Outside the gut, in organs such as the brain, heart and liver, old rats had 3.3 to 6.8 times the digestive enzyme activity of young ones. A week of an oral drug cut one of those enzymes by almost half. Whether that protects the organs, or the same happens in people, isn't known.",
+   "pillar": "longevity",
+   "evidence": "Rat study",
+   "chapter": "The belly",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-gut-enzyme-leakage-aging-affects.html"
+    },
+    {
+     "outlet": "Frontiers in Aging",
+     "url": "https://www.frontiersin.org/journals/aging/articles/10.3389/fragi.2026.1912228/full"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "robot-gets-a-face",
+   "title": "People with dementia didn't want a robot around until somebody gave it a face",
+   "summary": "Once the healthcare robot had a face with eyes, patients accepted it much more, and answered its questions more openly than they did the staff's, says Intel's robotics chief. It's Intel's account of its work with Italy's Oversonic Robotics; no study was cited.",
+   "pillar": "frontier",
+   "evidence": "Intel's own account",
+   "chapter": "The hands",
+   "badge": "COMPANY CLAIM",
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "outlet": "Fortune",
+     "url": "https://fortune.com/2026/12/25/elderly-prefer-robots-healthcare-intel-robotics-chief-if-faces/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "australia-offline",
+   "title": "Some Australian government services have switched themselves off for the holidays",
+   "summary": "ASIC's registers, AusTender, GrantConnect and some tax and employment services went offline as a precaution: fewer people are on watch over Christmas, and hackers have AI tools now. ATO Online stays up, and most of the rest is due back on 4 January.",
+   "pillar": "intelligence",
+   "evidence": "Agencies' own statements",
+   "chapter": "The catch",
+   "badge": "THIS WEEK",
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Yahoo Finance Australia",
+     "url": "https://au.finance.yahoo.com/news/ato-asic-and-other-major-aussie-government-services-go-dark-over-christmas-and-nye-202458557.html"
+    },
+    {
+     "outlet": "CNA",
+     "url": "https://www.channelnewsasia.com/world/australia-government-services-down-holiday-cyberattack-fears-6735031"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "phones-out-of-school",
+   "title": "Take phones out of school and pupils talk more, say two thirds of US school leaders",
+   "summary": "RAND surveyed 406 leaders of US public middle and high schools about their phone rules: 66% saw more face-to-face socialising, and 43% a better mood. Leaders of schools that ban phones all day were likelier to see improvements. It's what they say they saw, not a measurement.",
+   "pillar": "wellbeing",
+   "evidence": "Survey of 406 school leaders",
+   "chapter": "Hips and back",
+   "badge": null,
+   "date": "2026-12-21",
+   "sources": [
+    {
+     "outlet": "NPR",
+     "url": "https://www.npr.org/2026/12/25/nx-s1-6088911/phone-bans-have-improved-student-wellbeing-study-finds"
+    },
+    {
+     "outlet": "RAND",
+     "url": "https://www.rand.org/news/press/2026/12/stricter-school-cell-phone-policies-linked-to-broader.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "stuck-clamp",
+   "title": "One stuck clamp beat two astronauts on a Christmas Eve spacewalk",
+   "summary": "Anil Menon and Joshua Kutryk spent 6 hours 20 minutes outside the space station, working on a failed cooling pump. They took off two of its four fluid lines before a clamp stuck on the third. The next try is no earlier than Sunday. The crew is safe, and a second cooling loop is working.",
+   "pillar": "frontier",
+   "evidence": "NASA's own update",
+   "chapter": "The legs",
+   "badge": null,
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "NASA",
+     "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/"
+    },
+    {
+     "outlet": "NASA, after the spacewalk",
+     "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "kings-light",
+   "title": "The King's Christmas message: technology must never eclipse the light of humanity within us",
+   "summary": "King Charles said new technologies could do tremendous good and great harm, and praised compassion as something that can't be written in computer code. However brightly 'the white heat of technology' burns, he said, it mustn't outshine us. He didn't mention AI by name.",
+   "pillar": "intelligence",
+   "evidence": "A speech, reported by ABC News and France 24",
+   "chapter": "The legs",
+   "badge": null,
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "url": "https://www.abc.net.au/news/2026-12-26/king-charles-delivers-christmas-message/107536784"
+    },
+    {
+     "outlet": "France 24",
+     "url": "https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 0.2,
+   "t": "The brighter your street at night, the older your brain may look."
+  },
+  {
+   "s": 3.46,
+   "t": "That's what blood tests suggest, in thirty-seven thousand people in British cities."
+  },
+  {
+   "s": 9.52,
+   "t": "This is the Transhuman Daily."
+  },
+  {
+   "s": 11.47,
+   "t": "The last twenty-four hours, from head to toe."
+  },
+  {
+   "s": 15.22,
+   "t": "Say your robot's faulty, and has to be wiped. It begs you not to."
+  },
+  {
+   "s": 19.62,
+   "t": "People who see minds in things were less willing to press the button."
+  },
+  {
+   "s": 24.45,
+   "t": "In Korea, a chip has linked two separate networks of living brain cells."
+  },
+  {
+   "s": 28.46,
+   "t": "It listened to one, spoke to the other, and they fell into step."
+  },
+  {
+   "s": 33.68,
+   "t": "Cat owners with more of the cuddle hormone tend to have cats with more of it, too."
+  },
+  {
+   "s": 37.79,
+   "t": "And the closer the cat stays, the more energy its owner reports."
+  },
+  {
+   "s": 42.91,
+   "t": "Eleven new mums went for a half-hour walk, and their milk changed."
+  },
+  {
+   "s": 46.59,
+   "t": "It carried more tiny parcels, full of molecules that help cells make energy."
+  },
+  {
+   "s": 52.13,
+   "t": "Why do some moments feel longer than others?"
+  },
+  {
+   "s": 54.67,
+   "t": "In five patients, when dopamine dipped for a split second, a flash of light seemed to last longer."
+  },
+  {
+   "s": 61.37,
+   "t": "Cuba has approved nose drops for Alzheimer's."
+  },
+  {
+   "s": 64.17,
+   "t": "The main evidence is one trial, in 174 people. Even its makers say it's no cure."
+  },
+  {
+   "s": 71.75,
+   "t": "Long-time meditators turn out to have different blood."
+  },
+  {
+   "s": 74.58,
+   "t": "More dopamine, for a start. Unless calm people are simply better at sitting still."
+  },
+  {
+   "s": 80.98,
+   "t": "As rats get old, their guts leak, and start digesting the rest of them."
+  },
+  {
+   "s": 85.01,
+   "t": "A week of medicine cut one of those enzymes by almost half."
+  },
+  {
+   "s": 89.06,
+   "t": "People with dementia didn't want this robot around, until somebody gave it a face."
+  },
+  {
+   "s": 93.47,
+   "t": "Then they opened up to it more than to the staff, says Intel, which helped build it."
+  },
+  {
+   "s": 99.45,
+   "t": "Some Australian government services have switched themselves off for the holidays."
+  },
+  {
+   "s": 103.26,
+   "t": "Hackers have AI now, and fewer people are on watch."
+  },
+  {
+   "s": 106.61,
+   "t": "Most are back on the fourth of January."
+  },
+  {
+   "s": 109.83,
+   "t": "Take phones out of school, and what do you get? Talking."
+  },
+  {
+   "s": 113.37,
+   "t": "Of four hundred American school leaders, two thirds saw more of it, face to face."
+  },
+  {
+   "s": 119.06,
+   "t": "On Christmas Eve, two astronauts spent six hours outside the space station, working on its cooling."
+  },
+  {
+   "s": 124.49,
+   "t": "They were beaten by one stuck clamp. They'll try again on Sunday."
+  },
+  {
+   "s": 129.44,
+   "t": "Even the King's Christmas message got on to technology."
+  },
+  {
+   "s": 132.42,
+   "t": "However bright it gets, he said, it must never eclipse the light of humanity within us."
+  },
+  {
+   "s": 138.84,
+   "t": "So, who left the lights on?"
+  },
+  {
+   "s": 140.92,
+   "t": "Outside, that's the council. In here, that's you."
+  },
+  {
+   "s": 146.91,
+   "t": "That's day 55."
+  },
+  {
+   "s": 148.85,
+   "t": "You don't look a day over 54."
+  },
+  {
+   "s": 152.73,
+   "t": "Bring the rest of you to North Sydney, on January 29."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-26/The-Transhuman-Daily_2026-12-26.mp4",
+  "mb": 22.6,
+  "bytes": 22590330,
+  "seconds": 159.25
+ },
+ "links": {}
+}
