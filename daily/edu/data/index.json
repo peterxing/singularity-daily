@@ -1,13 +1,37 @@
 {
  "show": "Microsoft for Education Daily",
- "updated": "2026-12-25T01:01:52+00:00",
- "latest": "2026-12-25",
+ "updated": "2026-12-25T23:42:53+00:00",
+ "latest": "2026-12-26",
  "site": "https://peterxing.com/",
  "section": "https://peterxing.com/#/education",
  "share": "https://peterxing.com/daily/education",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2026-12-26",
+   "ep": 61,
+   "hook": "Still got it.",
+   "day": "Saturday 26 December 2026",
+   "name": "Microsoft for Education Daily",
+   "stories": 15,
+   "edu": 2,
+   "titles": [
+    "A hobbyist's tool got Windows 11 running on a chip from 2004",
+    "Word can read your essay back to you, which is a good way to catch mistakes",
+    "PowerPoint can turn a slide deck into a narrated video with Copilot"
+   ],
+   "cover": "daily/edu/media/2026-12-26/cover.webp",
+   "thumb": "daily/edu/media/2026-12-26/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/edu/media/2026-12-26/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-26/Microsoft-for-Education-Daily_2026-12-26.mp4",
+    "mb": 21.3,
+    "bytes": 21344000,
+    "seconds": 161.39
+   }
+  },
   {
    "date": "2026-12-25",
    "ep": 60,
@@ -72,7 +96,7 @@
    "cover": "daily/edu/media/2026-12-23/cover.webp",
    "thumb": "daily/edu/media/2026-12-23/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/edu/media/2026-12-23/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-23/Microsoft-for-Education-Daily_2026-12-23.mp4",
     "mb": 50.1,

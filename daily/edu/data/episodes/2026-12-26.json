@@ -1,0 +1,563 @@
+{
+ "show": "Microsoft for Education Daily",
+ "name": "Microsoft for Education Daily",
+ "date": "2026-12-26",
+ "ep": 61,
+ "hook": "Still got it.",
+ "day": "Saturday 26 December 2026",
+ "note": "",
+ "tldr": "A hobbyist got Windows 11 running on a chip from 2004, and school IT has PaperCut print servers to keep off the internet until next week's fix.",
+ "chapters": [
+  "The computing club",
+  "The English room",
+  "The drama studio",
+  "The canteen",
+  "The careers office",
+  "The computer lab",
+  "The print room",
+  "The sick bay",
+  "The science lab",
+  "The hair salon",
+  "The store cupboard",
+  "The workshop",
+  "The assembly hall",
+  "The staff room",
+  "Home time"
+ ],
+ "window": "Window: the 24 hours to 09:50 AEDT on Sat 26 Dec 2026 (Christmas Day in the US), plus some from earlier in the week.",
+ "notes": [
+  "Status: PowerPoint's narrated films are rolling out until mid-January. Edge's new pages, the Teams folder, Teams' highlights and the new model in Copilot+ PCs are planned for January and February.",
+  "PaperCut isn't a Microsoft product: its fixes are due at 10:00 AEDT on Tuesday 29 December (23:00 UTC on Monday). The Windows 11 trick is a hobbyist's, not Microsoft's.",
+  "The MIT and Microsoft Research paper on hiring is from November; the press picked it up this week."
+ ],
+ "post": {
+  "text": "Still got it. 💾\n\nThe last 24h at Microsoft for education, one classroom at a time:\n- A computer from 2004 is running Windows 11\n- Big firms with Copilot hired 40% fewer junior coders\n- School IT: keep PaperCut servers offline till the fix",
+  "alt": "Microsoft news for education (26 Dec 2026) as a toy school with its front off, one tiny lit room for each story: an old beige computer with a smile on its screen, a ladder that has lost its bottom rungs, a photocopier having its cable pulled out, a laptop in the sick bay, and an 82-year-old with her first Xbox."
+ },
+ "ticker": [
+  "PAPERCUT: VERSIONS 26.0.8 AND 25.0.15 ARE THE ONES TO INSTALL ON 28 OR 29 DECEMBER",
+  "PAPERCUT: VERSION 24 AND OLDER GET NO FIX, SO MOVE TO A NEWER ONE NOW",
+  "PAPERCUT HIVE, POCKET, MOBILITY PRINT AND PRINT DEPLOY AREN'T AFFECTED",
+  "SEPTEMBER'S PAPERCUT ATTACKS: 204 OF THE 440 SERVERS BROKEN INTO WERE IN EDUCATION",
+  "WORD'S READ ALOUD: CTRL + ALT + SPACE, OR THE REVIEW TAB",
+  "POWERPOINT'S NARRATED FILMS NEED A MICROSOFT 365 COPILOT LICENCE AND CLIPCHAMP",
+  "CORNELL: UNDERGRADUATES GET THEIR AI ACCOUNTS EARLY IN 2027, FOR A TWO-YEAR PILOT",
+  "COPILOT AND JOBS: THE STUDY COVERS 5,414 BIG FIRMS, AND FOUND NO RISE IN PEOPLE LEAVING",
+  "C# AND RUST: MICROSOFT'S GUIDANCE KEEPS RUST FOR CODE THAT USED TO BE C OR C++",
+  "WINDOWS 10 AT HOME: FREE UPDATES RUN TO 12 OCTOBER 2027 ONCE THE PC IS ENROLLED",
+  "COPILOT+ PCS: AION 1.0 INSTRUCT TAKES 32K TOKENS AT A TIME, UP FROM 3.5K",
+  "POWER AUTOMATE: UNSAVED DESKTOP FLOWS SHOULD COME BACK AFTER A CRASH, FROM MARCH",
+  "SOUTHAMPTON: RESIDENTS CAN COMMENT ON MICROSOFT'S FIBRE TOWER UNTIL 6 JANUARY",
+  "NEMESIIS: CHINA'S VIRUS CENTRE HAS CAUGHT A WORM USING IT, AND THE FIX HAS BEEN OUT SINCE 8 DECEMBER",
+  "OLD SCANNERS THAT EMAIL WITH JUST A PASSWORD START LOSING ACCESS TO EXCHANGE ONLINE FROM LATE JANUARY",
+  "SCHOOL IT: ASK YOUR SUPPLIERS WHO STILL HOLDS ADMIN RIGHTS TO YOUR MICROSOFT 365",
+  "OUTLOOK CAN ADD NEXT YEAR'S PUBLIC HOLIDAYS TO YOUR CALENDAR: ADD CALENDAR, THEN HOLIDAYS",
+  "PURVIEW: A NEW POLICY SHOULD KEEP SENSITIVE FILES OUT OF COWORK PROMPTS",
+  "NOTEPAD'S AI TOOLS NOW NEED A MICROSOFT 365 PLAN, BUT PAINT'S GENERATIVE ERASE STAYS FREE",
+  "LEARNING ZONE CLOSES ON 15 JANUARY: EXPORT YOUR LESSONS BEFORE THEN"
+ ],
+ "sources": [
+  "Wccftech",
+  "Neowin",
+  "How-To Geek",
+  "Microsoft 365 Message Center",
+  "The Cornell Daily Sun",
+  "Cornell Chronicle",
+  "arXiv",
+  "India Today",
+  "Windows Latest",
+  "PaperCut",
+  "BleepingComputer",
+  "Microsoft",
+  "Windows Central",
+  "Microsoft 365 Roadmap",
+  "Southern Daily Echo",
+  "AzEdu",
+  "ICI Paris Île-de-France",
+  "GTA BOOM"
+ ],
+ "scanned": 2573,
+ "stories": [
+  {
+   "id": "windows-11-on-a-2004-chip",
+   "title": "A hobbyist's tool got Windows 11 running on a chip from 2004",
+   "summary": "WinPOPBit 1.1 is an open-source project that changes Windows files so it starts on processors Microsoft no longer supports. An enthusiast showed a test build of Windows 11 on an AMD Athlon 64 from January 2004. It can be unstable, so our advice is to keep it for computing club.",
+   "for": "Computing clubs and tinkerers",
+   "status": "Independent project, available now",
+   "edu": false,
+   "chapter": "The computing club",
+   "badge": null,
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "outlet": "Wccftech",
+     "url": "https://wccftech.com/windows-11-26h2-can-now-run-on-23-year-old-amd-athlon-64-cpus-thanks-to-winpopbit-1-1/"
+    },
+    {
+     "outlet": "Neowin",
+     "url": "https://www.neowin.net/news/windows-11-27h2-legacy-bios-block-may-already-have-an-unofficial-fix/"
+    }
+   ]
+  },
+  {
+   "id": "word-read-aloud",
+   "title": "Word can read your essay back to you, which is a good way to catch mistakes",
+   "summary": "How-To Geek's writer calls Read Aloud the best proofreading tool he's used: you hear missing and repeated words exactly as they're typed. It's on the Review tab, or press Ctrl + Alt + Space. It can't tell their from there, because they sound the same.",
+   "for": "Students, and anyone who writes",
+   "status": "How-to",
+   "edu": false,
+   "chapter": "The English room",
+   "badge": null,
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "outlet": "How-To Geek",
+     "url": "https://www.howtogeek.com/microsoft-word-read-aloud-best-proofreading-tool/"
+    },
+    {
+     "outlet": "Microsoft Support",
+     "url": "https://support.microsoft.com/en-us/word/listen-to-your-word-documents"
+    }
+   ]
+  },
+  {
+   "id": "powerpoint-narrated-video",
+   "title": "PowerPoint can turn a slide deck into a narrated video with Copilot",
+   "summary": "Export to Video, Enhanced with Copilot writes a script from the slides and speaker notes, adds an AI voice and lets you edit it before you save an MP4. It needs a Microsoft 365 Copilot licence and Clipchamp. Catching up on a missed lesson is our example.",
+   "for": "Teachers and staff with a Copilot licence",
+   "status": "Rolling out until mid-January 2027",
+   "edu": false,
+   "chapter": "The drama studio",
+   "badge": null,
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Message Center (archive)",
+     "url": "https://mc.merill.net/message/MC1605705"
+    }
+   ]
+  },
+  {
+   "id": "cornell-four-ais",
+   "title": "Cornell explains why it's giving students ChatGPT, Claude, Copilot and Gemini",
+   "summary": "When a tool is free on the internet you're the product, says the university's vice provost for AI strategy. Its own contracts allow no training on what people type. Staff and doctoral students went first in November; undergraduates and master's students follow early in 2027.",
+   "for": "Students, staff and university leaders",
+   "status": "For students from early 2027",
+   "edu": true,
+   "chapter": "The canteen",
+   "badge": null,
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "The Cornell Daily Sun",
+     "url": "https://www.cornellsun.com/article/2026/12/you-re-not-the-customer-you-re-the-product-cornell-administrators-on-ai-in-education"
+    },
+    {
+     "outlet": "Cornell Chronicle",
+     "url": "https://news.cornell.edu/stories/2026/10/seat-table-cornell-expands-access-multiple-ai-tools-faculty-staff-students"
+    }
+   ]
+  },
+  {
+   "id": "copilot-junior-hiring",
+   "title": "Big firms that adopted GitHub Copilot hired about 40% fewer junior software engineers, a study finds",
+   "summary": "Researchers at MIT and Microsoft Research followed 5,414 multinational firms. Within a year of adopting Copilot they hired far fewer juniors, while hiring of experienced engineers held steady and no more people left. The working paper is from November; the press picked it up this week.",
+   "for": "Careers advisers and computing departments",
+   "status": "Working paper",
+   "edu": false,
+   "chapter": "The careers office",
+   "badge": null,
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "outlet": "arXiv",
+     "url": "https://arxiv.org/abs/2611.31083"
+    },
+    {
+     "outlet": "India Today",
+     "url": "https://www.indiatoday.in/technology/news/story/tech-companies-are-hiring-40-fewer-junior-engineers-after-using-github-copilot-study-3068608-2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "csharp-not-replaced",
+   "title": "C# isn't being replaced by Rust, says a Microsoft engineer",
+   "summary": "A chart in Microsoft's own Rust training guide seemed to steer new projects away from C#. One of its engineers calls it \"100% not official\" and says Microsoft is investing heavily in C# and .NET. Rust is meant for code that used to be written in C or C++.",
+   "for": "Computing teachers and students",
+   "status": "Clarified by an engineer on X",
+   "edu": false,
+   "chapter": "The computer lab",
+   "badge": null,
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "outlet": "Windows Latest",
+     "url": "https://www.windowslatest.com/2026/12/25/100-not-official-microsoft-engineer-says-c-isnt-being-replaced-with-rust-despite-a-chart-on-its-own-site-that-suggests-it/"
+    },
+    {
+     "outlet": "9to5Windows",
+     "url": "https://9to5windows.com/csharp-replaced-by-rust-microsoft-engineer-denies/"
+    }
+   ]
+  },
+  {
+   "id": "papercut-print-servers",
+   "title": "PaperCut warns of attacks on its print servers, with fixes due on 28 or 29 December",
+   "summary": "PaperCut runs printing in many schools and universities. Until versions 26.0.8 and 25.0.15 arrive (10:00 AEDT on 29 December), take NG and MF servers that face the internet off it, and check them for break-ins. It isn't a Microsoft product; on Windows its server runs with full system rights.",
+   "for": "School and university IT",
+   "status": "Security alert, fix due 28-29 December",
+   "edu": false,
+   "chapter": "The print room",
+   "badge": null,
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "PaperCut",
+     "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
+    },
+    {
+     "outlet": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+    }
+   ]
+  },
+  {
+   "id": "windows-10-free-updates",
+   "title": "Windows 10 PCs at home can get free security updates until October 2027",
+   "summary": "The extended updates run to 12 October 2027, but the owner has to enrol the PC: Settings, Update & Security, Windows Update. There are free ways to do it, with an adult's Microsoft account. It's for home PCs; computers managed by a school have a separate paid programme.",
+   "for": "Families and students with older laptops",
+   "status": "Available now, once enrolled",
+   "edu": false,
+   "chapter": "The sick bay",
+   "badge": null,
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "outlet": "Microsoft",
+     "url": "https://www.microsoft.com/en-us/windows/extended-security-updates"
+    },
+    {
+     "outlet": "How-To Geek",
+     "url": "https://www.howtogeek.com/windows-10s-free-updates-run-to-2027-still-put-linux-mint-on-an-old-pc/"
+    }
+   ]
+  },
+  {
+   "id": "aion-copilot-plus-pcs",
+   "title": "Copilot+ PCs are due a new built-in AI model in late January",
+   "summary": "Aion 1.0 Instruct should replace Phi Silica, the small language model that runs on the laptop itself. It's smaller (2.3 billion parameters instead of 3.8 billion) but can take in about nine times as much text at once. Microsoft says most apps won't need to change.",
+   "for": "Schools and students with Copilot+ PCs",
+   "status": "Due late January 2027",
+   "edu": false,
+   "chapter": "The science lab",
+   "badge": null,
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "Microsoft",
+     "url": "https://devblogs.microsoft.com/foundry-on-windows/aion-instruct-local-ai-windows-gpu/"
+    },
+    {
+     "outlet": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/windows/ai/apis/phi-silica"
+    }
+   ]
+  },
+  {
+   "id": "edge-error-pages",
+   "title": "Edge's \"no internet\" page is due a new look in February",
+   "summary": "Microsoft Edge is modernising its built-in network error pages, with updated styling and accessibility improvements. What the pages do, how Edge behaves offline and the policies IT has set all stay the same.",
+   "for": "Everyone who uses Edge on campus",
+   "status": "Due February 2027",
+   "edu": false,
+   "chapter": "The hair salon",
+   "badge": null,
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583239"
+    }
+   ]
+  },
+  {
+   "id": "teams-chat-files-folder",
+   "title": "You should soon be able to rename the OneDrive folder that holds your Teams chat files",
+   "summary": "Files you share in Teams chats are kept in a OneDrive folder called Microsoft Teams chat files. It's becoming a special folder, which means people can give it any name they like.",
+   "for": "Staff and students who use Teams",
+   "status": "Due February 2027",
+   "edu": false,
+   "chapter": "The store cupboard",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582563"
+    }
+   ]
+  },
+  {
+   "id": "southampton-hollow-fibre",
+   "title": "Microsoft wants to build a tower in Southampton for hollow glass fibre, a university spin-out's idea",
+   "summary": "Hollow-core fibre sends light through air instead of solid glass, so data can travel faster. Microsoft bought Lumenisity, a University of Southampton spin-out that specialises in it, in 2022. The plans include a 36.5-metre tower, and residents can comment until 6 January.",
+   "for": "University researchers and physics classes",
+   "status": "Planning application",
+   "edu": false,
+   "chapter": "The workshop",
+   "badge": null,
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "outlet": "Southern Daily Echo",
+     "url": "https://www.dailyecho.co.uk/news/26840042.microsoft-submits-southampton-research-centre-plans/"
+    },
+    {
+     "outlet": "Southern Daily Echo, November",
+     "url": "https://www.dailyecho.co.uk/news/26697352.microsoft-plans-world-leading-southamton-tech-centre/"
+    }
+   ]
+  },
+  {
+   "id": "teams-event-highlights",
+   "title": "Teams should write up the highlights of big online events from late January",
+   "summary": "In organisations with Microsoft 365 Copilot, organisers can make a summary, key topics, questions and speaker details from an event's transcript, edit them, then publish them for anyone who missed it. A school assembly held online is our example.",
+   "for": "School leaders and event organisers",
+   "status": "Due late January 2027",
+   "edu": false,
+   "chapter": "The assembly hall",
+   "badge": null,
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Message Center (archive)",
+     "url": "https://mc.merill.net/message/MC1605704"
+    }
+   ]
+  },
+  {
+   "id": "azerbaijan-teacher-finalist",
+   "title": "A Microsoft expert teacher in Azerbaijan is up for Young Teacher of the Year",
+   "summary": "The primary school teacher has been a Microsoft expert since 2021 and is a Google Certified Educator too. She's in the competition's top 10, reports AzEdu, which helps to run it. Microsoft's own training for teachers, Elevate for Educators, is free.",
+   "for": "Teachers",
+   "status": "Finalist",
+   "edu": true,
+   "chapter": "The staff room",
+   "badge": null,
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "outlet": "AzEdu",
+     "url": "https://azedu.az/en/news/114910/microsoft-and-google-international-success-award-in-europe-finalist-in-young-teacher-of-the-year-2026"
+    },
+    {
+     "outlet": "Microsoft",
+     "url": "https://blogs.microsoft.com/on-the-issues/2026/12/02/ai-for-schools-what-families-and-schools-can-expect-from-microsoft/"
+    }
+   ]
+  },
+  {
+   "id": "xbox-at-82",
+   "title": "Microsoft gave an Xbox to an 82-year-old in France who had just learned to play",
+   "summary": "She held a game controller for the first time in November, at her seniors' residence near Paris, then asked for a console on local radio. The station delivered it on 23 December, with three extra controllers for the other residents. \"At my age, Santa Claus still exists,\" she said.",
+   "for": "Anyone who thinks it's too late to learn",
+   "status": "Good news",
+   "edu": false,
+   "chapter": "Home time",
+   "badge": null,
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "ICI Paris Île-de-France",
+     "url": "https://www.ici.fr/ile-de-france/seine-et-marne-77/serris/video-une-belle-surprise-ici-offre-une-console-a-jacqueline-la-mamie-de-serris-passionnee-par-gta-vi-6944951"
+    },
+    {
+     "outlet": "GTA BOOM",
+     "url": "https://www.gtaboom.com/jacqueline-82-gets-her-own-xbox-for-gta-6-after-asking-for-a-console-on-french-radio-9192"
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 0.2,
+   "t": "This computer is older than every child in the school."
+  },
+  {
+   "s": 3.05,
+   "t": "And it's running Windows 11."
+  },
+  {
+   "s": 4.67,
+   "t": "It takes a hobbyist's trick, so keep it for computing club."
+  },
+  {
+   "s": 9.59,
+   "t": "This is Microsoft for Education Daily."
+  },
+  {
+   "s": 11.94,
+   "t": "What's new, one classroom at a time."
+  },
+  {
+   "s": 15.72,
+   "t": "Word can read your essay aloud, so you hear what you wrote, not what you meant."
+  },
+  {
+   "s": 20.07,
+   "t": "Just don't ask it to tell their from there."
+  },
+  {
+   "s": 22.96,
+   "t": "Missed the lesson? PowerPoint can now turn the slides into a film, and narrate it."
+  },
+  {
+   "s": 27.78,
+   "t": "You'll need a Copilot licence, but not a film crew."
+  },
+  {
+   "s": 32.27,
+   "t": "When an AI is free, says Cornell University, you're the product."
+  },
+  {
+   "s": 36.2,
+   "t": "So its students are getting four that won't learn from their homework, Copilot included."
+  },
+  {
+   "s": 41.59,
+   "t": "Big firms that gave their coders Copilot hired about 40% fewer juniors, say researchers at M.I.T. and Microsoft."
+  },
+  {
+   "s": 49.35,
+   "t": "The ladder's still there. It's just lost its bottom rungs."
+  },
+  {
+   "s": 53.99,
+   "t": "Is C# still worth teaching? A chart on Microsoft's own site seemed to say no."
+  },
+  {
+   "s": 58.82,
+   "t": "It's 100% not official, says one of its engineers."
+  },
+  {
+   "s": 63.31,
+   "t": "Hackers are after PaperCut, which runs the printing in a lot of schools."
+  },
+  {
+   "s": 67.29,
+   "t": "The fix is due early next week."
+  },
+  {
+   "s": 69.43,
+   "t": "Till then, keep the print server off the internet."
+  },
+  {
+   "s": 73.65,
+   "t": "The family's old Windows 10 laptop can have free security updates till next October."
+  },
+  {
+   "s": 78.64,
+   "t": "But you have to sign it up."
+  },
+  {
+   "s": 80.89,
+   "t": "In January, the AI inside Copilot+ laptops should get a new brain."
+  },
+  {
+   "s": 85.31,
+   "t": "It's smaller, with nine times the attention span."
+  },
+  {
+   "s": 89.17,
+   "t": "In February, Edge's no-internet page should get a makeover."
+  },
+  {
+   "s": 92.46,
+   "t": "You still won't have any internet."
+  },
+  {
+   "s": 95.37,
+   "t": "Every file you've shared in a Teams chat sits in one folder."
+  },
+  {
+   "s": 98.55,
+   "t": "From February, you should be able to call it something nicer."
+  },
+  {
+   "s": 102.61,
+   "t": "Light goes faster through air than glass, so this glass thread is hollow."
+  },
+  {
+   "s": 106.51,
+   "t": "It came out of a university in Southampton."
+  },
+  {
+   "s": 109.02,
+   "t": "Now Microsoft wants to build it a tower."
+  },
+  {
+   "s": 111.92,
+   "t": "Nodded off in assembly?"
+  },
+  {
+   "s": 113.34,
+   "t": "From late January, Teams should write up the highlights of a big online event."
+  },
+  {
+   "s": 117.48,
+   "t": "You'll need Copilot, and a better excuse."
+  },
+  {
+   "s": 121.24,
+   "t": "A primary teacher in Azerbaijan has Microsoft's badges and Google's, and now she's up for Young Teacher of the Year."
+  },
+  {
+   "s": 127.85,
+   "t": "Microsoft's training is free, if you fancy joining her."
+  },
+  {
+   "s": 132.62,
+   "t": "A woman of 82 in France picked up her first game controller last month."
+  },
+  {
+   "s": 136.85,
+   "t": "So Microsoft sent her an Xbox."
+  },
+  {
+   "s": 139.06,
+   "t": "At my age, she said, Santa still exists."
+  },
+  {
+   "s": 143.12,
+   "t": "New toys are lovely. But go easy on the old ones."
+  },
+  {
+   "s": 146.33,
+   "t": "They've still got it."
+  },
+  {
+   "s": 150.36,
+   "t": "That's day 61."
+  },
+  {
+   "s": 151.98,
+   "t": "Class dismissed."
+  },
+  {
+   "s": 155.59,
+   "t": "Tonight's homework? Check PaperCut."
+  },
+  {
+   "s": 157.91,
+   "t": "See you in the morning."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-26/Microsoft-for-Education-Daily_2026-12-26.mp4",
+  "mb": 21.3,
+  "bytes": 21344000,
+  "seconds": 161.39
+ },
+ "links": {}
+}
