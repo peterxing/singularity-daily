@@ -32,7 +32,9 @@ Microsoft for Education Daily, About the show), then **Play**, the game. Every a
 - **The stories** — every story in the episode, grouped by the show's chapters, with its source and a plain-language note on
   each forecast it touches.
 - **The week in the forecasts** (`#/weekly`) — every Friday, the three developments from the week's episodes that changed
-  the outlook for a forecast, and one practical implication. It has its own feed, `daily/weekly.xml`.
+  the outlook for a forecast, and one practical implication. Under each is the forecast it moved, in full: its odds, its
+  best-guess month, and its verdict once it has one, or until then whether the story is evidence for it, an early sign or
+  evidence against it. It has its own feed, `daily/weekly.xml`.
 - **What it got right or wrong** (`#/scorecard`) — every forecast whose best-guess month has passed, judged against a test
   written before it fell due: **right**, **partly right**, **wrong**, or **not settled yet** while its window is open, with
   what happened and the sources (a forecast that has plainly come true before its month is judged **right** early); the

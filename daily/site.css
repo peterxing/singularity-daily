@@ -374,15 +374,24 @@ a.fp-col:hover .t { color: var(--orange); }
 .ticker li { margin-bottom: 8px; break-inside: avoid; }
 .notes { display: grid; gap: 5px; margin: 20px 0 0; padding: 0; list-style: none; font-size: 14px; color: var(--faint); }
 
-/* the week */
+/* the week: news above, and under each story the forecast it moved, the three in line so they can be read across */
 .wk { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0; padding: 22px 0 0; list-style: none; border-top: 3px solid var(--white); }
+.wk-i { display: grid; grid-row: span 5; grid-template-rows: subgrid; }
 .wk-i + .wk-i { padding-left: calc(var(--gap) / 1.6); border-left: 1px solid var(--line); }
 .wk-i:not(:last-child) { padding-right: calc(var(--gap) / 1.6); }
 .wk-i .n { display: block; margin-bottom: 10px; font: 400 40px/1 var(--display); color: var(--orange); }
 .wk-i h3 { margin: 0 0 12px; font: 500 26px/1.14 var(--serif); letter-spacing: -0.012em; color: var(--white); }
 .wk-i p { margin: 0 0 14px; font-size: 16.5px; }
-.wk-m { display: flex; flex-wrap: wrap; gap: 5px 16px; font-size: 14.5px; font-weight: 600; }
-.wk-m .wk-f { flex-basis: 100%; margin-top: 6px; padding-top: 10px; border-top: 1px solid var(--line); font-weight: 450; color: var(--dim); }
+.wk-m { display: flex; flex-wrap: wrap; align-content: start; gap: 5px 16px; margin-bottom: 20px; font-size: 14.5px; font-weight: 600; }
+.wk-f { display: grid; grid-template-columns: 58px minmax(0, 1fr); align-content: start; gap: 7px 16px; padding-top: 18px; border-top: 1px solid var(--line-2); text-decoration: none; }
+.wk-f .od { grid-row: 1 / span 2; align-self: start; }
+.wk-f .hd { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 6px 14px; min-height: 26px; } /* a verdict's height, so the claims stay in line */
+.wk-f .fy { font: 400 21px/1 var(--display); letter-spacing: 0.02em; }
+.wk-f .f { grid-column: 2; font: 500 19.5px/1.28 var(--serif); letter-spacing: -0.004em; text-wrap: pretty; }
+.wk-f .f small { display: block; margin-top: 6px; font: 450 14px/1.3 var(--sans); letter-spacing: 0; color: var(--faint); }
+.wk-f:hover { color: var(--white); }
+.wk-f:hover .f { color: var(--orange); }
+@media (min-width: 941px) and (max-width: 1180px) { .wk-f .od { grid-row: 1; } .wk-f .f { grid-column: 1 / -1; } } /* narrow columns: the claim takes the whole width */
 .wk-imp { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); gap: 6px var(--gap); margin-top: 44px; padding: clamp(20px, 2.6vw, 34px); background: var(--fill); color: var(--on-fill); border-radius: var(--radius); }
 .wk-imp .lab { grid-column: 1 / -1; color: inherit; opacity: 0.8; }
 .wk-imp h3 { margin: 0; font: 400 clamp(30px, 3.4vw, 50px)/0.98 var(--display); text-transform: uppercase; color: inherit; }
@@ -914,9 +923,10 @@ html.reading { overflow: hidden; }
   .card { grid-template-columns: minmax(0, 1fr); }
   .links { grid-column: 1; grid-row: auto; margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); }
   .wk { grid-template-columns: minmax(0, 1fr); }
-  .wk-i { padding: 20px 0 !important; border-left: 0 !important; }
+  .wk-i { display: block; padding: 20px 0 !important; border-left: 0 !important; }
   .wk-i:first-child { padding-top: 0 !important; }
   .wk-i + .wk-i { border-top: 1px solid var(--line); }
+  .wk-imp { row-gap: 14px; }
   .moving, .scoreboard { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 0; }
   .moving > .mover:nth-of-type(odd) { padding-left: 0; border-left: 0; }
   .tile:nth-child(3) { padding-left: 0; border-left: 0; }

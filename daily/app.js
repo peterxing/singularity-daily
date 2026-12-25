@@ -622,7 +622,7 @@
     if (!weeks.length) { sec.hidden = true; return; }
     sec.hidden = false;
     const w = weeks[0];
-    $('weeklyKicker').textContent = `The week in the forecasts\u00a0\u00b7 ${fmt(w.date, { day: 'numeric', month: 'long', year: 'numeric' })}`;
+    $('weeklyKicker').replaceChildren(h('span', { class: 'facts' }, h('span', { text: 'The week in the forecasts' }), h('span', { text: fmt(w.date, { day: 'numeric', month: 'long', year: 'numeric' }) })));
     $('weeklyList').replaceChildren(...w.developments.map((x, i) => weekItem(x, i)));
     $('weeklyImp').replaceChildren(h('span', { class: 'lab mono', text: 'One practical implication' }), h('h3', { text: w.implication.title }), h('p', { text: w.implication.text }));
     const past = weeks.slice(1);
@@ -636,13 +636,22 @@
     const p = state.byId.get(x.forecast);
     return h('li', { class: 'wk-i' },
       h('span', { class: 'n mono', text: String(i + 1).padStart(2, '0') }),
-      h('div', null,
-        h('h3', { text: x.title }),
-        h('p', { text: x.text }),
-        h('div', { class: 'wk-m' },
-          h('a', { href: `#/ep/${x.on}/${x.story}`, text: `EP.${pad3(x.ep)} · ${short(x.on)}` }),
-          x.url ? h('a', { href: x.url, target: '_blank', rel: 'noopener', text: `${x.outlet || 'Source'} ↗` }) : null,
-          p ? h('a', { class: 'wk-f', href: forecastHref(p), text: `${when(p)} · ${odds(p)}: ${clip(p.t, 90)}` }) : null)));
+      h('h3', { text: x.title }),
+      h('p', { text: x.text }),
+      h('div', { class: 'wk-m' },
+        h('a', { href: `#/ep/${x.on}/${x.story}`, text: `EP.${pad3(x.ep)} · ${short(x.on)}` }),
+        x.url ? h('a', { href: x.url, target: '_blank', rel: 'noopener', text: `${x.outlet || 'Source'} ↗` }) : null),
+      p ? weekForecast(p, x) : null);
+  }
+  // the forecast a story moved, in full: its verdict once it has one, until then how the episode said the story bears on it
+  function weekForecast(p, x) {
+    const hz = p.kind === 'horizon', verdict = isDue(p) ? verdictOf(p) : '';
+    const said = ((trackerFor(p.id) || {}).items || []).find(i => !i.show && i.on === x.on && i.story === x.story);
+    return h('a', { class: 'wk-f', href: forecastHref(p) },
+      oddsMark(hz ? p.cond : p.prob, hz ? `${p.cond}% if what it depends on arrives first` : `The Guide\u2019s odds: ${p.prob}%`),
+      h('span', { class: 'hd' }, h('span', { class: 'fy', text: when(p) }),
+        ['right', 'partly', 'wrong'].includes(verdict) ? verdictPill(verdict) : said ? relPill(said.relation) : null),
+      h('span', { class: 'f' }, p.t, hz ? h('small', { text: 'conditional' }) : null));
   }
   function openWeek(date) {
     if (!state.weekly.items.length) return $('weekly');
