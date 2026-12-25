@@ -2068,6 +2068,7 @@
   function jump(el, how) {
     const first = el.matches('main > section') && [...$('main').children].find(s => s.offsetHeight) === el;
     if (first) { window.scrollTo({ top: 0, behavior: how }); return; } // a view's own first section: show the page from its top
+    topHeight(); // the header may have just gained its row of tabs (the front page has none), sooner than its observer says so
     try { el.scrollIntoView({ block: 'start', behavior: how }); } catch (e) { el.scrollIntoView(true); }
   }
   function land(el, instant) {
@@ -2242,13 +2243,16 @@
 
   // The header's height, which section links land below (html's scroll-padding-top): it wraps its tabs onto more lines as the
   // window narrows, and on a phone it scrolls away with the page (not sticky), so nothing needs clearing there
+  function topHeight() {
+    const top = document.querySelector('.top');
+    if (top) root.style.setProperty('--top-h', `${getComputedStyle(top).position === 'sticky' ? top.offsetHeight : 0}px`);
+  }
   function keepTopHeight() {
     const top = document.querySelector('.top');
     if (!top) return;
-    const set = () => document.documentElement.style.setProperty('--top-h', `${getComputedStyle(top).position === 'sticky' ? top.offsetHeight : 0}px`);
-    set();
-    if (typeof ResizeObserver === 'function') new ResizeObserver(set).observe(top);
-    addEventListener('resize', set);
+    topHeight();
+    if (typeof ResizeObserver === 'function') new ResizeObserver(topHeight).observe(top);
+    addEventListener('resize', topHeight);
   }
 
   function wireStatic() {

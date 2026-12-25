@@ -350,7 +350,7 @@ a.fp-col:hover .t { color: var(--orange); }
 .chapter .n { display: none; }
 .chapter h3 { margin: 0; font: 400 25px/1.02 var(--display); text-transform: uppercase; color: var(--white); }
 .cards { display: grid; }
-.card { display: grid; grid-template-columns: minmax(0, 11fr) minmax(0, 9fr); grid-template-rows: repeat(5, auto) 1fr; gap: 0 var(--gap); padding: 22px 0 28px; border-bottom: 1px solid var(--line); scroll-margin-top: calc(var(--top-h, 60px) + 10px); }
+.card { display: grid; grid-template-columns: minmax(0, 11fr) minmax(0, 9fr); grid-template-rows: repeat(5, auto) 1fr; gap: 0 var(--gap); padding: 22px 0 28px; border-bottom: 1px solid var(--line); scroll-margin-top: 10px; } /* on top of html's scroll-padding-top, which clears the header */
 .cards > .card:last-child { border-bottom-color: var(--line-2); }
 .card > * { grid-column: 1; }
 .card-top { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin-bottom: 8px; min-height: 18px; font-size: 14px; }
@@ -416,7 +416,7 @@ a.fp-col:hover .t { color: var(--orange); }
 .vt.right b { color: var(--green); } .vt.partly b { color: var(--amber); } .vt.wrong b { color: var(--rose); } .vt.open b { color: var(--cool); }
 .vt-note { grid-column: 1 / -1; margin: 0; padding: 12px 0; border-top: 1px solid var(--line); font-size: 15px; color: var(--dim); }
 .verdicts { margin: 0; padding: 0; list-style: none; }
-.vc { padding: 24px 0 26px; border-top: 1px solid var(--line-2); scroll-margin-top: calc(var(--top-h, 60px) + 10px); }
+.vc { padding: 24px 0 26px; border-top: 1px solid var(--line-2); scroll-margin-top: 10px; }
 .verdicts > .vc:first-child { border-top: 3px solid var(--white); }
 .vc-top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; font-size: 14.5px; color: var(--dim); }
 .vc-on { margin-left: auto; }
@@ -480,7 +480,7 @@ a.fp-col:hover .t { color: var(--orange); }
 .dim .why { max-width: 88ch; margin: 24px 0 0; }
 .dim .src { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 10px 0 0; font-size: 14.5px; }
 .path-list { margin: 0; padding: 0; list-style: none; }
-.path { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 8px var(--gap); padding: 24px 0; border-top: 1px solid var(--line); scroll-margin-top: calc(var(--top-h, 60px) + 10px); }
+.path { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 8px var(--gap); padding: 24px 0; border-top: 1px solid var(--line); scroll-margin-top: 10px; }
 .path .sh { font: 400 62px/0.9 var(--display); color: var(--dim); }
 .path.leading .sh { color: var(--cool); }
 .path .sh small { display: block; margin-top: 12px; font: 450 14px/1.3 var(--sans); color: var(--faint); }
@@ -538,7 +538,7 @@ a.fp-col:hover .t { color: var(--orange); }
 .field input:focus, .field select:focus, .mform textarea:focus { outline: 2px solid var(--orange); outline-offset: 0; }
 .count { margin: 0 0 6px; font-size: 14.5px; color: var(--faint); }
 .fyears { border-top: 3px solid var(--white); }
-.yr { border-bottom: 1px solid var(--line-2); scroll-margin-top: calc(var(--top-h, 60px) + 4px); }
+.yr { border-bottom: 1px solid var(--line-2); scroll-margin-top: 4px; }
 .yr > summary { position: sticky; top: var(--top-h, 60px); z-index: 2; display: grid; grid-template-columns: 210px minmax(0, 1fr) auto; gap: 8px var(--gap); align-items: end; padding: 16px 0 14px; background: var(--ink); list-style: none; }
 .yr > summary::-webkit-details-marker, .fc > summary::-webkit-details-marker { display: none; }
 .yr .y { font: 400 clamp(46px, 5.6vw, 84px)/0.86 var(--display); text-transform: uppercase; color: var(--dim); transition: color 0.12s; }
@@ -550,7 +550,7 @@ a.fp-col:hover .t { color: var(--orange); }
 .yr[open] > summary .tally::after { content: '–'; }
 .ysum { max-width: 78ch; margin: 0; padding: 0 0 22px calc(210px + var(--gap)); font: 400 18.5px/1.48 var(--serif); }
 .forecasts { margin: 0; padding: 0; list-style: none; }
-.fc { border-top: 1px solid var(--line); scroll-margin-top: calc(var(--top-h, 60px) + 96px); }
+.fc { border-top: 1px solid var(--line); scroll-margin-top: 96px; } /* clear of its year's own row, which stays at the top */
 .fc > summary { display: grid; grid-template-columns: 112px 64px minmax(0, 1fr) auto; gap: 6px 34px; align-items: start; padding: 17px 0; list-style: none; }
 .fc .meta { display: grid; gap: 6px; padding-top: 3px; }
 .fc .fy { font: 400 21px/1 var(--display); letter-spacing: 0.02em; color: var(--white); }
@@ -1004,6 +1004,7 @@ html.reading { overflow: hidden; }
   .controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .field input, .field select { width: 100%; min-width: 0; }
   .yr > summary { position: static; grid-template-columns: auto minmax(0, 1fr); gap: 8px 18px; }
+  .fc { scroll-margin-top: 10px; }
   .yr > summary .tally { grid-area: 1 / 2; place-self: center end; }
   .yr .yc { grid-area: 2 / 1 / auto / -1; font-size: 15.5px; }
   .fc > summary { grid-template-columns: 72px minmax(0, 1fr); gap: 4px 16px; padding: 15px 0; }
