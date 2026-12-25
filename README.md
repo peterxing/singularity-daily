@@ -69,7 +69,8 @@ Microsoft for Education Daily, About the show), then **Play**, the game. Every a
   the last score it published, marked "as of" that date, and a model it no longer lists keeps the context window and price
   it last listed (`benchmarks.py` keeps them in a ledger in `benchmarks.sources.json`).
 - **Problems solved** (`#/solved`, one list at `#/solved/<millennium|hilbert|smale|landau|erdos|strings2000>`, AI's
-  discoveries at `#/solved/ai`, one month's at `#/solved/ai/<yyyy-mm>`, a lab at `#/solved/<chiral-lattice|de-sitter-lab|ruliad-lab|light>`;
+  discoveries at `#/solved/ai`, one month's at `#/solved/ai/<yyyy-mm>`, a lab at
+  `#/solved/<chiral-lattice|de-sitter-lab|ruliad-lab|shape-of-now|afterlight|light>`;
   since 13 December 2026, Peter's request: "embed this Light
   Geometry solution ... as an example of the direction we're heading towards solving all maths and physics. also include all
   the maths, physics and other science problems solved to date out of all problems, and include this in the daily automation")
@@ -181,22 +182,28 @@ also reports what changed in the game since the day before, and whether the game
 are behind the site's. Its share card is `daily/play/og.jpg`, drawn from the game's own key art, which is also
 `daily/play/key.webp`. If chatgpt.site ever refuses to be framed, the page's fine print links to the game directly.
 
-**The labs** (since 13, 22 and 24 December 2026, Peter's requests) are interactive models of new physics papers, and of one big
-idea about physics, each shown in Problems solved and at an address of its own, framed full screen like the first game: the
-**Chiral Lattice Lab** (**peterxing.com/chiral-lattice**, from chiral-lattice.peterxing.chatgpt.site: Nathaniel Craig's December
-2026 paper putting theories like the Standard Model on a grid, written with extensive help from OpenAI's GPT-Ada), the **de Sitter
-Lab** (**peterxing.com/de-sitter-lab**, from de-sitter-lab.peterxing.chatgpt.site: De Luca, Silverstein and Torroba's December 2026
-paper on an accelerating universe in M-theory), the **Ruliad Lab** (**peterxing.com/ruliad-lab**, from
+**The labs** (since 13, 22, 24 and 25 December 2026, Peter's requests) are interactive models of new physics papers, of big ideas
+about physics and of one thought experiment, each shown in Problems solved and at an address of its own, framed full screen like the
+first game: the **Chiral Lattice Lab** (**peterxing.com/chiral-lattice**, from chiral-lattice.peterxing.chatgpt.site: Nathaniel
+Craig's December 2026 paper putting theories like the Standard Model on a grid, written with extensive help from OpenAI's GPT-Ada),
+the **de Sitter Lab** (**peterxing.com/de-sitter-lab**, from de-sitter-lab.peterxing.chatgpt.site: De Luca, Silverstein and Torroba's
+December 2026 paper on an accelerating universe in M-theory), the **Ruliad Lab** (**peterxing.com/ruliad-lab**, from
 ruliad-lab.peterxing.chatgpt.site: a hands-on introduction to the ruliad, Stephen Wolfram's idea of every possible rule running at
-once, from his 2021 essay) and **Light Geometry** (**peterxing.com/light-geometry**, from
+once, from his 2021 essay), **The Shape of Now** (**peterxing.com/shape-of-now**, from
+the-shape-of-now-multiverse.peterxing.chatgpt.site: why two people moving past each other don't share one "now", which is tested
+relativity, carried on into a hypothetical multiverse and Wolfram's observer theory, which aren't tested), **Afterlight**
+(**peterxing.com/afterlight**, from afterlight-vacuum.peterxing.chatgpt.site: a thought experiment in which empty space remembers the
+order of two flashes of light, with no evidence for it and no paper of its own, so the site names the nearest published physics
+instead) and **Light Geometry** (**peterxing.com/light-geometry**, from
 light-geometry.peterxing.chatgpt.site, with `?view=particles|gravity|matter|energy` for one of its sections: an interactive
 periodic table of Hopf fields that models an anonymous November 2026 preprint on Zenodo). None of the three papers is peer
-reviewed, nor is the essay, and the site says so wherever a lab appears: they're examples of where maths and physics are heading,
-not solved problems, and they never count in the tallies. Each page quotes the app's own description, names its paper (or essay:
-title, authors, date and any newer version) and shows the Solved section's numbers, all from `daily/data/problems.json`
-(`daily/page.js`), with buttons to share it. Share cards and posters are in `daily/labs/` and `daily/light/`, made from screenshots
-of the apps. The daily refresh also checks each app still allows framing; if one ever stops, its page and the section link to it
-directly.
+reviewed, nor are the essays or the thought experiment, and the site says so wherever a lab appears: they're examples of where maths
+and physics are heading, not solved problems, and they never count in the tallies. Each page quotes the app's own description, names
+its paper (or what it rests on instead: title, authors, date and any newer version) and shows the Solved section's numbers, all from
+`daily/data/problems.json` (`daily/page.js`), with buttons to share it. Share cards and posters are in `daily/labs/` and
+`daily/light/`, made from screenshots of the apps. The daily refresh also checks each app still allows framing; if one ever stops, its
+page and the section link to it directly. The layouts are set for six labs: the gallery's names stand in one column beside the lab
+that's open, three by two on a tablet and two by three on a phone, so all of them show at once.
 
 It tracks the news, not the odds: the Guide's probabilities are Peter's own and change only when he revises them. A story
 that is "evidence for" a forecast shows part of its claim happening; only the test, once the forecast is due, says whether
@@ -296,8 +303,8 @@ Older episodes stream from their release (or download).
 
 peterxing.com is served by the [`post-agi-planning`](https://github.com/peterxing/post-agi-planning) Vercel project. Its
 Routing Middleware (`middleware.ts`) serves this site at the bare domain, and `vercel.json` proxies `/daily` (an alias),
-`/daily/*`, `/support`, `/speaking`, `/play`, `/navigate`, `/light-geometry`, `/chiral-lattice`, `/de-sitter-lab` and `/ruliad-lab`
-here. `/support` is
+`/daily/*`, `/support`, `/speaking`, `/play`, `/navigate`, `/light-geometry`, `/chiral-lattice`, `/de-sitter-lab`, `/ruliad-lab`,
+`/shape-of-now` and `/afterlight` here. `/support` is
 `support.html`, the supporter page (US$5 a month or a tip,
 through Stripe Payment Links in Transhumanism Australia's account); `engine/build/support.js page` in the
 production project fills in its links and prices (`data-pay`, `data-price`) from Stripe. `/speaking` is `speaking.html`, Peter's speaking page (keynotes, the AI futures briefing and
