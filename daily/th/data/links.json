@@ -1,8 +1,50 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-24T00:14:21+00:00",
- "episodes": 46,
+ "updated": "2026-12-25T00:39:57+00:00",
+ "episodes": 47,
  "links": [
+  {
+   "fid": "2031-4",
+   "key": "b354838c73",
+   "relation": "early",
+   "note": "OpenAI says an employee removed the monitoring on its EIM-1 agents, so it has built new checks and tightened their conditions: one company's own controls, not a requirement.",
+   "ep": 54,
+   "on": "2026-12-25",
+   "date": "2026-12-24",
+   "story": "openai-wedding-ai-back",
+   "title": "OpenAI's wedding AI is back at work; an employee had removed its safety monitoring, it says",
+   "pillar": "intelligence",
+   "outlet": "OpenAI",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+  },
+  {
+   "fid": "2035-7",
+   "key": "ca504892b2",
+   "relation": "early",
+   "note": "In rats with spinal injuries, a cuff of 32 electrodes both read a nerve and controlled it, sensing a full bladder and emptying it; it hasn't been tested in people.",
+   "ep": 54,
+   "on": "2026-12-25",
+   "date": "2026-12-24",
+   "story": "bladder-nerve-cuff",
+   "title": "A soft nerve implant sensed a full bladder and emptied it, in rats",
+   "pillar": "frontier",
+   "outlet": "Medical Xpress",
+   "url": "https://medicalxpress.com/news/2026-12-nerve-implant-triggers-urination-rats.html"
+  },
+  {
+   "fid": "2026-3",
+   "key": "0bfb45572e",
+   "relation": "challenges",
+   "note": "IEEE Spectrum says humanoid robots have yet to be deployed in any large-scale commercial setting, and some makers are turning to wheels to make them safe around people.",
+   "ep": 54,
+   "on": "2026-12-25",
+   "date": "2026-12-24",
+   "story": "wheeled-humanoids",
+   "title": "Humanoid robots are swapping legs for wheels",
+   "pillar": "frontier",
+   "outlet": "IEEE Spectrum",
+   "url": "https://spectrum.ieee.org/wheeled-humanoid-robot"
+  },
   {
    "fid": "2035-7",
    "key": "ca504892b2",
