@@ -5,7 +5,7 @@
    arrive and shown(view) when the reader moves between pages. */
 window.SDFront = x => {
   const { state, h, $, MEDIA, MONTHS, REL, VERDICT, clip, short, pad3, longDay, daysBetween, when, odds, windowText, domainName, isDue, verdictOf, liveItems, trackerFor,
-    forecastHref, verdictPill, singularityForecast, bfmt, prBar, prNum, calm, guide, labList } = x;
+    forecastHref, verdictPill, singularityForecast, bfmt, prBar, prNum, calm, guide, labList, atlasLab } = x;
   const NS = 'http://www.w3.org/2000/svg';
   const s = (tag, attrs, ...kids) => {
     const el = document.createElementNS(NS, tag);
@@ -279,7 +279,12 @@ window.SDFront = x => {
     if (!P) return;
     $('fpSolvedBig').replaceChildren(prNum(P.totals.solved), h('small', { text: ` of ${prNum(P.totals.problems)} on the famous lists` }));
     $('fpSolvedBar').replaceChildren(prBar(P.totals));
-    $('fpLabs').replaceChildren(...labList().map(L => h('a', { class: 'fp-lab', href: `#/solved/${L.id}` }, h('img', { src: L.poster, alt: '', loading: 'lazy', width: '1280', height: '800' }), h('b', { text: L.name }), h('small', { text: L.kicker }))));
+    const lab = (L, cls, pic, line) => h('a', { class: cls, href: `#/solved/${L.id}` }, pic, h('b', { text: L.name }), h('small', { text: line })), A = atlasLab();
+    $('fpLabs').replaceChildren(...labList().map(L => lab(L, 'fp-lab', h('img', { src: L.poster, alt: '', loading: 'lazy', width: '1280', height: '800' }), L.kicker)));
+    if (A) { // twice as wide as a lab, and it asks the day's question
+      $('fpLabs').append(lab(A, 'fp-lab fp-atlas', h('picture', null, h('source', { media: '(max-width: 760px)', srcset: `daily/labs/${A.id}.webp` }),
+        h('img', { src: `daily/labs/${A.id}-wide.webp`, alt: '', loading: 'lazy', width: '1184', height: '352' })), A.atlas.today.question));
+    }
   }
 
   // ------------------------------------------------------------------ the week, and the book's first chapters

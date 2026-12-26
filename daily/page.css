@@ -1,5 +1,5 @@
-/* The standalone pages (play, navigate, light-geometry, chiral-lattice, de-sitter-lab, ruliad-lab, shape-of-now, afterlight, speaking,
-   support), on top of base.css. */
+/* The standalone pages (play, navigate, light-geometry, chiral-lattice, de-sitter-lab, ruliad-lab, shape-of-now, afterlight,
+   hypothesis-atlas, speaking, support), on top of base.css. */
 
 /* ================================================================== an app that fills the first screen, and the way down from it */
 .stage { position: relative; height: calc(100vh - 60px - 48px); height: calc(100svh - 60px - 48px); min-height: 440px; background: var(--screen) center / cover no-repeat; }
@@ -44,12 +44,12 @@
 .fine a { color: var(--dim); }
 
 /* the other labs: a row of pictures (on a phone, a list) */
-.pics { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 26px clamp(16px, 2vw, 30px); }
+.pics { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 26px clamp(14px, 1.7vw, 24px); }
 .pic { color: var(--white); text-decoration: none; }
 .pic img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; margin-bottom: 12px; border-radius: 4px; box-shadow: 0 0 0 1px var(--line); transition: box-shadow 0.12s; }
 .pic:hover img { box-shadow: 0 0 0 2px var(--fill); }
-.pic b { display: block; font: 400 clamp(23px, 1.85vw, 27px)/1 var(--display); text-transform: uppercase; }
-.pic span { display: block; margin-top: 5px; font: 400 17px/1.3 var(--serif); text-wrap: balance; color: var(--dim); }
+.pic b { display: block; font: 400 clamp(19px, 1.5vw, 22px)/1 var(--display); text-transform: uppercase; }
+.pic span { display: block; margin-top: 5px; font: 400 16.5px/1.3 var(--serif); text-wrap: balance; color: var(--dim); }
 .pic:hover { color: var(--white); }
 .also { margin-top: 26px !important; font-size: 16px; color: var(--dim); }
 
@@ -159,6 +159,7 @@
 
 @media (max-width: 1080px) {
   .pics { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .pic b { font-size: 24px; }
   .plays, .cast, .bcards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .plays li:nth-child(3), .hc:nth-child(odd), .bcards section:nth-child(3) { padding-left: 0; border-left: 0; }
   .plays li:nth-child(n + 3), .bcards section:nth-child(n + 3) { margin-top: 24px; border-top: 1px solid var(--line); }

@@ -32,6 +32,7 @@
     prMonth: null, prShow: null, labIds: [], labShow: null,
   };
   let front = null; // the front page (front.js)
+  let atlas = null; // the Hypothesis Atlas (atlas.js)
 
   const $ = id => document.getElementById(id);
   const curl = window.sdCurl; // typographic quotes (look.js)
@@ -997,11 +998,13 @@
   // Chiral Lattice Lab and the de Sitter Lab since 22 Dec 2026), of big ideas about physics (the Ruliad Lab since 24 Dec 2026, The
   // Shape of Now since 25 Dec 2026), and a thought experiment (Afterlight since 25 Dec 2026).
   // Each runs from its own address and loads in place only when a reader asks for it; each has a full-screen page here too.
-  // #/solved/<id> opens one ('light' is Light Geometry).
+  // #/solved/<id> opens one ('light' is Light Geometry). The Hypothesis Atlas (since 26 Dec 2026) is on the same list but isn't one
+  // lab: its many studies have a map of their own under the labs (atlas.js).
+  const atlasLab = () => { const x = ((state.pr || {}).labs || []).find(l => l.atlas); return x ? { ...x, page: x.page.replace(SITE, '') } : null; };
   function labList() {
     const P = state.pr;
     if (!P) return [];
-    const L = P.light, out = (P.labs || []).map(x => ({ ...x, page: x.page.replace(SITE, ''), quote: x.description, poster: `daily/labs/${x.id}.webp`,
+    const L = P.light, out = (P.labs || []).filter(x => !('atlas' in x)).map(x => ({ ...x, page: x.page.replace(SITE, ''), quote: x.description, poster: `daily/labs/${x.id}.webp`,
       views: (x.views || []).map(v => ({ label: v.label, src: `${x.url}#${v.id}` })) }));
     if (L) {
       const p = L.paper || {};
@@ -1013,7 +1016,7 @@
     return out;
   }
   /** What a lab rests on: its own paper, or whatever the board calls what it cites instead ("The essay: ..."). */
-  const labCites = p => h('p', { class: 'lab-paper' }, `The ${p.kind || 'paper'}: `, outLink(p.url, `${p.title} \u2197`), `, ${p.by}, ${p.where}, ${/-/.test(p.date) ? dayMonthYear(p.date) : p.date}.`);
+  const labCites = p => h('p', { class: 'lab-paper' }, `The ${p.kind || 'paper'}: `, outLink(p.url, `${p.title} \u2197`), `, ${[p.by, p.where, /-/.test(p.date) ? dayMonthYear(p.date) : p.date].filter(Boolean).join(', ')}.`);
   function prLabs(labs) {
     const panel = h('div', { class: 'labs-panel', role: 'tabpanel', id: 'labPanel', tabindex: '-1' });
     const tabs = labs.map(L => h('button', { type: 'button', role: 'tab', id: `lab-${L.id}`, 'aria-controls': 'labPanel', onclick: () => show(L.id, true) },
@@ -1197,12 +1200,14 @@
     if (!P) return;
     const t = P.totals, mil = P.lists.find(l => l.id === 'millennium');
     const aiMil = mil && mil.problems ? mil.problems.filter(p => p.status === 'claimed' && p.ai).length : 0;
-    const labs = labList();
-    if (also) $('solvedAlsoT').textContent = `${aiMil ? `AI-made proofs of ${aiMil} of the seven Millennium Prize Problems are being checked. ` : ''}${labs.length ? `And ${labs.length === 1 ? 'one lab lets' : `${['two', 'three', 'four', 'five', 'six', 'seven', 'eight'][labs.length - 2] || labs.length} labs let`} you take physics apart by hand:` : ''}`.trim();
+    const labs = labList(), A = atlasLab();
+    if (also) $('solvedAlsoT').textContent = `${aiMil ? `AI-made proofs of ${aiMil} of the seven Millennium Prize Problems are being checked. ` : ''}${labs.length ? `And ${labs.length === 1 ? 'one lab lets' : `${['two', 'three', 'four', 'five', 'six', 'seven', 'eight'][labs.length - 2] || labs.length} labs let`} you take physics apart by hand${A ? `, beside an atlas of ${A.atlas.count} untested ideas` : ''}:` : ''}`.trim();
     $('solvedHero').replaceChildren(...prHero(P).filter(Boolean));
     const light = $('solvedLight');
     light.hidden = !labs.length;
     if (labs.length && !light.querySelector('iframe')) light.replaceChildren(...prLabs(labs));
+    $('solvedAtlas').hidden = !A || !atlas;
+    if (A && atlas) atlas.mount($('solvedAtlas'), A);
     $('solvedLists').replaceChildren(...P.lists.map(prList));
     $('solvedAiWrap').hidden = !P.ai;
     if (P.ai) $('solvedAi').replaceChildren(...prAi(P.ai));
@@ -1217,6 +1222,7 @@
       'Statuses are checked every day against Wikipedia, whose text is shared under CC BY-SA 4.0; the Erdős counts come from its database on GitHub (Apache-2.0). ',
       'Each science\u2019s open problems are the top-level entries on Wikipedia\u2019s list of unsolved problems in that field, some of which group several questions, so the counts are a guide, not a census. ',
       'The labs are interactive models of new physics papers that haven\u2019t been peer reviewed (Light Geometry\u2019s is anonymous, and its physics unverified) and, in the Ruliad Lab, of an idea from an essay that hasn\u2019t been either. The Shape of Now starts from tested relativity and goes on to speculation, and Afterlight is a thought experiment with no evidence behind it. They\u2019re here as an example of where things are heading, not as solved problems. ',
+      A ? 'The Hypothesis Atlas is a collection of ideas that haven\u2019t been tested or peer reviewed, and everything it shows is simulated. ' : '',
       `Pulled ${[f.wikipedia, f.erdos].filter(Boolean).map(x => dayMonthYear(x.slice(0, 10)))[0] || 'daily'}.`);
   }
 
@@ -2148,7 +2154,9 @@
         if (state.prShow) state.prShow(state.prMonth);
       }
       if (state.labShow) state.labShow(parts[1] === 'light' ? 'light' : parts[1]);
-      el = $(`sl-${parts[1]}`) || (parts[1] === 'ai' ? $('solvedAiWrap') : state.labIds.includes(parts[1]) ? $('solvedLight') : null) || $('solved');
+      const A = atlas && atlasLab(), inAtlas = A && parts[1] === A.id;
+      if (inAtlas) atlas.show(parts[2]);
+      el = $(`sl-${parts[1]}`) || (parts[1] === 'ai' ? $('solvedAiWrap') : inAtlas ? $('solvedAtlas') : state.labIds.includes(parts[1]) ? $('solvedLight') : null) || $('solved');
       if (el !== $('solved')) flash(el);
     }
     else if (parts[0] === 'members' && parts[1] === 'p' && parts[2]) el = await openMember(parts[2]);
@@ -2300,9 +2308,10 @@
     }
     state.lastSync = Date.now();
     buildFilters();
+    if (window.SDAtlas) atlas = window.SDAtlas({ h, outLink, labCites, calm });
     if (window.SDFront) {
       front = window.SDFront({ state, h, $, MEDIA, MONTHS, REL, VERDICT, clip, short, pad3, shortDay, longDay, daysBetween, when, odds, windowText, domainName, isDue, verdictOf, liveItems,
-        trackerFor, forecastHref, itemEp, relPill, verdictPill, singularityForecast, bfmt, prBar, prNum, calm, guide, ensureGuide, labList });
+        trackerFor, forecastHref, itemEp, relPill, verdictPill, singularityForecast, bfmt, prBar, prNum, calm, guide, ensureGuide, labList, atlasLab });
     }
     renderAll();
     watchGuide();

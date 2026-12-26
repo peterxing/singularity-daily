@@ -1,10 +1,10 @@
 /* The standalone pages' small jobs, after look.js. On a lab's page (body[data-lab]: "light", "chiral-lattice", "de-sitter-lab",
-   "ruliad-lab", "shape-of-now" or "afterlight") it fills in the lab's words, its paper (or what it rests on instead) and the "Solved"
-   section's numbers from daily/data/problems.json, which the daily site sync refreshes (engine\build\problems.py in the production
-   project); the words in the page are the fallback. Light Geometry also opens at one of its sections with ?view=<section>, the others
-   at #<view> (The Shape of Now has no such addresses). Singularity: Navigate the Future's page quotes the game's own words from
-   daily/data/game.json, which the show's daily game check (engine\build\game.py) refreshes from the live game. The share button opens
-   the browser's share sheet, or copies the page's address. */
+   "ruliad-lab", "shape-of-now", "afterlight" or "hypothesis-atlas") it fills in the lab's words, its paper (or what it rests on instead)
+   and the "Solved" section's numbers from daily/data/problems.json, which the daily site sync refreshes (engine\build\problems.py in the
+   production project); the words in the page are the fallback. Light Geometry also opens at one of its sections with ?view=<section>, the
+   others at #<view> (The Shape of Now has no such addresses; the Hypothesis Atlas's are its studies' numbers, #01 and on). Singularity:
+   Navigate the Future's page quotes the game's own words from daily/data/game.json, which the show's daily game check
+   (engine\build\game.py) refreshes from the live game. The share button opens the browser's share sheet, or copies the page's address. */
 (function () {
   var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   var $ = function (id) { return document.getElementById(id); };
@@ -21,7 +21,7 @@
     if (frame) {
       var view = new URLSearchParams(location.search).get('view') || '', hash = location.hash.slice(1);
       if (id === 'light' && /^[a-z]{3,20}$/.test(view) && view !== 'elements') frame.src = app + '?view=' + view;
-      else if (id !== 'light' && /^[a-z]{3,20}$/.test(hash) && !$(hash)) frame.src = app + '#' + hash;
+      else if (id !== 'light' && /^([a-z]{3,20}|\d{2,4})$/.test(hash) && !$(hash)) frame.src = app + '#' + hash;
     }
     var set = function (el, text) { if ($(el) && text) $(el).textContent = window.sdCurl(text); };
     fetch('daily/data/problems.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
@@ -39,12 +39,16 @@
         var p = L.paper, box = $('labPaper');
         if (p && p.url && p.title && box) {
           box.replaceChildren('The ' + (p.kind || 'paper') + ': ', link(p.url, p.title + ' \u2197'),
-            ', ' + (p.by || (p.creators || []).join(', ') || 'Anonymous') + ', ' + (p.where || 'Zenodo') + ', ' + (day(p.date) || p.date) + (p.license === 'cc-by-4.0' ? ' (CC BY 4.0)' : '') + '.');
+            ', ' + (L.atlas ? '' : (p.by || (p.creators || []).join(', ') || 'Anonymous') + ', ') + (p.where || 'Zenodo') + ', ' + (day(p.date) || p.date) + (p.license === 'cc-by-4.0' ? ' (CC BY 4.0)' : '') + '.');
           if (p.latest && p.latest.url) box.append(' A newer version is out: ', link(p.latest.url, 'read it \u2197'), '.');
           else if (p.version > 1) box.append(' Revised ' + day(p.revised) + ' (version ' + p.version + ').');
           (L.also || []).forEach(function (c) {
             box.append(document.createElement('br'), 'The ' + (c.kind || 'paper') + ': ', link(c.url, c.title + ' \u2197'), ', ' + c.by + ', ' + c.where + ', ' + (day(c.date) || c.date) + '.');
           });
+        }
+        if (L.atlas) {
+          set('atlasT', 'All ' + n(L.atlas.count) + ' on one map');
+          set('atlasS', 'Each one as the curves its model draws. Today it opens on: ' + L.atlas.today.question);
         }
       }
       var t = d.totals || {}, mil = (d.lists || []).filter(function (x) { return x.id === 'millennium'; })[0];

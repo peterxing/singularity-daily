@@ -70,7 +70,8 @@ Microsoft for Education Daily, About the show), then **Play**, the game. Every a
   it last listed (`benchmarks.py` keeps them in a ledger in `benchmarks.sources.json`).
 - **Problems solved** (`#/solved`, one list at `#/solved/<millennium|hilbert|smale|landau|erdos|strings2000>`, AI's
   discoveries at `#/solved/ai`, one month's at `#/solved/ai/<yyyy-mm>`, a lab at
-  `#/solved/<chiral-lattice|de-sitter-lab|ruliad-lab|shape-of-now|afterlight|light>`;
+  `#/solved/<chiral-lattice|de-sitter-lab|ruliad-lab|shape-of-now|afterlight|light>`, the Hypothesis Atlas at
+  `#/solved/hypothesis-atlas` and one of its studies at `#/solved/hypothesis-atlas/<number>`;
   since 13 December 2026, Peter's request: "embed this Light
   Geometry solution ... as an example of the direction we're heading towards solving all maths and physics. also include all
   the maths, physics and other science problems solved to date out of all problems, and include this in the daily automation")
@@ -78,7 +79,8 @@ Microsoft for Education Daily, About the show), then **Play**, the game. Every a
   famous lists (the Millennium Prize Problems, Hilbert's 23, Smale's 18, Landau's 4, the Erdős problems and the ten problems
   physics set itself at Strings 2000), how many Millennium problems have AI-made proofs being checked, and how many
   mathematical discoveries AI has made since July 2026; then the labs (below), each loaded in place only when a reader asks
-  for it; then each list with every problem's status (solved, claimed and being checked, partly solved, open or too vague to
+  for it, and the Hypothesis Atlas's map of its studies; then each list with every problem's status (solved, claimed and being
+  checked, partly solved, open or too vague to
   settle, as its keeper or the consensus Wikipedia records), who solved it, when, and the source; AI's discoveries month by
   month with the latest ten and whether others have checked them; how many open problems Wikipedia's lists name in each
   science, with the latest solved; and the Guide's forecast and the tracked prediction they bear on. The production
@@ -210,6 +212,19 @@ its paper (or what it rests on instead: title, authors, date and any newer versi
 page and the section link to it directly. The layouts are set for six labs: the gallery's names stand in one column beside the lab
 that's open, three by two on a tablet and two by three on a phone, so all of them show at once.
 
+**The Hypothesis Atlas** (**peterxing.com/hypothesis-atlas**, from hypothesis-atlas-48.peterxing.chatgpt.site; since 26 December 2026,
+Peter's request) isn't one lab but many small untested ideas (72 when it arrived, eighteen in each of four subjects), each with a model
+to run beside a rival explanation's, a three-page paper and two 25-second films. So under the labs it has a map of its own
+(`daily/atlas.js`), which draws every study as its model does: the line its idea predicts and the line its rival does, with the space
+between them filled, because that space is what an experiment would have to find. The study that's open has its picture (loaded from the
+app), its question and a dial: what you'd change, and what you'd measure if the idea is right or if its rival is. It opens on a
+different study each day, whose question is also on the front page. Its studies are in `daily/data/atlas.json`, fetched only when a
+reader comes near them; the production project's `engine/build/problems.py` pulls them each day from the app's own script and works out
+the lines from the app's own models (`engine/build/atlas.mjs`), so when the app gains studies the map does too. A study has an address
+here (`#/solved/hypothesis-atlas/67`) and on the Atlas's page (`/hypothesis-atlas#67`). None of it is peer reviewed or tested and every
+number is simulated, which the site says beside it. Its films play only in the app: chatgpt.site doesn't serve parts of a file, which
+Apple says a video's server must do for Safari, so they may not play on an iPhone.
+
 It tracks the news, not the odds: the Guide's probabilities are Peter's own and change only when he revises them. A story
 that is "evidence for" a forecast shows part of its claim happening; only the test, once the forecast is due, says whether
 it came true.
@@ -248,7 +263,7 @@ labels take whichever spot hides the fewest dots, or go unsaid.
 | `daily/site.css`, `daily/page.css` | the Daily's own styles; the standalone pages' (play, the labs, speaking, support) |
 | `daily/look.js` | in every page's head: the reader's edition, typographic quotes, and what a line never splits (a day and its month, an initial and its name, a short sum such as n² + 1); the data keeps plain quotes and spaces |
 | `daily/route.js` | before anything is drawn: which view an address opens, and where links to the old layouts go |
-| `daily/app.js` | loads the data and draws every view; `daily/front.js` the front page, `daily/th.js` and `daily/edu.js` the other shows, `daily/members.js` the members' part |
+| `daily/app.js` | loads the data and draws every view; `daily/front.js` the front page, `daily/atlas.js` the Hypothesis Atlas's map, `daily/th.js` and `daily/edu.js` the other shows, `daily/members.js` the members' part |
 | `daily/page.js` | the standalone pages: the labs' and the game's words, the share buttons |
 
 Every asset is loaded with `?v=<date><letter>`, which changes with each design release so readers' browsers fetch the new one.
@@ -309,7 +324,7 @@ Older episodes stream from their release (or download).
 peterxing.com is served by the [`post-agi-planning`](https://github.com/peterxing/post-agi-planning) Vercel project. Its
 Routing Middleware (`middleware.ts`) serves this site at the bare domain, and `vercel.json` proxies `/daily` (an alias),
 `/daily/*`, `/support`, `/speaking`, `/play`, `/navigate`, `/light-geometry`, `/chiral-lattice`, `/de-sitter-lab`, `/ruliad-lab`,
-`/shape-of-now` and `/afterlight` here. `/support` is
+`/shape-of-now`, `/afterlight` and `/hypothesis-atlas` here. `/support` is
 `support.html`, the supporter page (US$5 a month or a tip,
 through Stripe Payment Links in Transhumanism Australia's account); `engine/build/support.js page` in the
 production project fills in its links and prices (`data-pay`, `data-price`) from Stripe. `/speaking` is `speaking.html`, Peter's speaking page (keynotes, the AI futures briefing and
@@ -378,6 +393,7 @@ Members' predictions are theirs, not the Guide's, and aren't judged.
 | `daily/data/markets.json` | the prediction markets: each platform (what it is), and each question on the board (platform, its own words and outcome, link, topic, the Guide forecast or predictions it tests and how it differs, status and result, close date, the month it sits in, its odds now with 7- and 30-day moves and 120 days of history, bid and ask and volume or Metaculus forecasters, the Community Prediction where Metaculus's API shares it, its embed link, and an excerpt of its rules), from the production project's `markets.json` and what `engine/build/markets.py refresh` pulled |
 | `daily/data/game.json` | the first game's own words (name, subtitle, premise, tagline and description), as the production project's daily `engine/build/game.py check` last read them from the game, with when they last changed; peterxing.com/navigate quotes them |
 | `daily/data/problems.json` | Problems solved: the totals; each famous list (what it is, who set it and when, its keeper, its tally, and each problem's status, who and when, whether AI took part, a note and its source; for the Erdős problems the database's counts); each science's open and solved problems as Wikipedia's lists name them, with the latest solved; AI's mathematical discoveries month by month and the latest ten (date, topic, field, people, model, review status, Lean, source); the labs (the site's words about each, the app's own words, its sections, whether it can be framed, and its paper); and the Guide forecast and prediction the section links, from the production project's `problems.json` and what `engine/build/problems.py refresh` pulled |
+| `daily/data/atlas.json` | the Hypothesis Atlas's studies: each one's number, subject, field, title, question and what its model shows, its first dial (name, unit, stops and where it starts), what it measures, and what its idea and its rival predict at every point along the dial, worked out from the app's own models by `engine/build/atlas.mjs` |
 | `daily/edu/data/index.json` | Microsoft for Education Daily: every episode (newest first), hook, counts, cover, video location |
 | `daily/edu/data/episodes/<date>.json` | one of its episodes: updates (title, summary, who it's for, status, education-specific or not, chapter, date, sources), TL;DR, transcript, ticker, notes, post links |
 | `daily/th/data/index.json` | The Transhuman Daily: every episode (newest first), hook, counts by pillar, forecasts touched, cover, video location |
