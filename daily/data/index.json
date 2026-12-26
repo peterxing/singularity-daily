@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T10:23:21+00:00",
- "latest": "2026-12-26",
+ "updated": "2026-12-26T21:26:32+00:00",
+ "latest": "2026-12-27",
  "site": "https://peterxing.com/",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "repo": "https://github.com/peterxing/singularity-daily",
@@ -18,8 +18,36 @@
   "price": "Free",
   "url": "https://www.eventbrite.com.au/e/ai-singularity-syndicate-monthly-meetup-tickets-2004177233055"
  },
- "data": "b2a2ee3f8dd2",
+ "data": "46dccf0ac255",
  "episodes": [
+  {
+   "date": "2026-12-27",
+   "ep": 84,
+   "hook": "Press play.",
+   "day": "Sunday 27 December 2026",
+   "stories": 16,
+   "forecasts": 5,
+   "links": {
+    "supports": 0,
+    "early": 4,
+    "challenges": 1
+   },
+   "titles": [
+    "A developer plays a record without a needle, using phone video and OpenAI's Astra",
+    "Minecraft's creator makes a Christmas game with AI, after calling AI coding a bad idea",
+    "China's AgiBot X2 humanoid robot balances on a rolling ball"
+   ],
+   "cover": "daily/media/2026-12-27/cover.webp",
+   "thumb": "daily/media/2026-12-27/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/media/2026-12-27/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-27/Singularity-Daily_2026-12-27.mp4",
+    "mb": 29.3,
+    "bytes": 29294729,
+    "seconds": 170.01
+   }
+  },
   {
    "date": "2026-12-26",
    "ep": 83,
@@ -208,7 +236,7 @@
    "cover": "daily/media/2026-12-20/cover.webp",
    "thumb": "daily/media/2026-12-20/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/media/2026-12-20/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-20/Singularity-Daily_2026-12-20.mp4",
     "mb": 73.7,

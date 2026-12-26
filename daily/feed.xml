@@ -6,6 +6,22 @@
   <description>The last 24 hours in superintelligence in three minutes, every day, with every story mapped to the forecasts in The Hitchhiker's Guide to the Singularity.</description>
   <language>en-au</language>
   <item>
+   <title>EP.084 · Press play.</title>
+   <link>https://peterxing.com/#/ep/2026-12-27</link>
+   <guid isPermaLink="false">singularity-daily-2026-12-27</guid>
+   <pubDate>Sun, 27 Dec 2026 06:00:00 +1100</pubDate>
+   <description>Press play. ▶️
+
+The last 24h in superintelligence, in miniature:
+- A record played without a needle
+- Glasses that read a blind man the menu
+- A robot on a ball
+- Witches in Silicon Valley
+
+The empty chair in the last room is yours.</description>
+   <enclosure url="https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-27/Singularity-Daily_2026-12-27.mp4" length="29294729" type="video/mp4"/>
+  </item>
+  <item>
    <title>EP.083 · Perfect getaway.</title>
    <link>https://peterxing.com/#/ep/2026-12-26</link>
    <guid isPermaLink="false">singularity-daily-2026-12-26</guid>
@@ -936,22 +952,6 @@ The last 24h in AI:
 
 Which one surprised you?</description>
    <enclosure url="https://github.com/peterxing/singularity-daily/releases/download/ep-2026-10-28/Singularity-Daily_2026-10-28.mp4" length="71037213" type="video/mp4"/>
-  </item>
-  <item>
-   <title>EP.023 · AI GOES PUBLIC.</title>
-   <link>https://peterxing.com/#/ep/2026-10-27</link>
-   <guid isPermaLink="false">singularity-daily-2026-10-27</guid>
-   <pubDate>Tue, 27 Oct 2026 06:00:00 +1100</pubDate>
-   <description>AI GOES PUBLIC 📈
-
-The last 24h in AI:
-- Anthropic files to list on Nasdaq as ANT
-- Its filing: $16B revenue in 6 months and a warning about &#x27;forms of sentience&#x27;
-- Meta seeks up to $95B for AI
-- A 12-year-old wins a poetry slam with &#x27;Dear ChatGPT&#x27;
-
-Which one surprised you?</description>
-   <enclosure url="https://github.com/peterxing/singularity-daily/releases/download/ep-2026-10-27/Singularity-Daily_2026-10-27.mp4" length="70573856" type="video/mp4"/>
   </item>
  </channel>
 </rss>

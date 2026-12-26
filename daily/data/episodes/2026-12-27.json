@@ -1,0 +1,579 @@
+{
+ "date": "2026-12-27",
+ "ep": 84,
+ "hook": "Press play.",
+ "day": "Sunday 27 December 2026",
+ "chapters": [
+  "Play time",
+  "Inside the machine",
+  "Money and power",
+  "Good medicine",
+  "The catch",
+  "Only human"
+ ],
+ "window": "Window: the 24 hours to 07:25 AEDT, Sun 27 Dec 2026.",
+ "notes": [
+  "Reported, not confirmed: Amazon's talks with Meta and OpenAI (the Financial Times; no deal yet), and the witches (practitioners and one unnamed OpenAI employee told Business Insider; no company has confirmed it).",
+  "Caveats: the record demo is one developer's, first posted on 21 Dec: Astra wrote the software that turned his video into sound, and he published the images and the code. The people who cut Qwen down removed 97% of one kind of neuron, which left about 3 billion of its 35 billion parameters, and the tests are their own. The Minecraft creator says his game's art, music and design were made by humans. China's degree cuts follow a wider push for science and technology, not only AI. Meta's 130,000 pairs of glasses are its aim, and they can struggle with small print. A doctor supervised the throat-scanning robot. Orlando Health hasn't said whether any data was taken. The FBI gives the $400 million figure. The essay app's maker says it isn't meant to fool AI detectors. Neither Netflix nor David Fincher has said whether AI made the backwards wagon, or why it changed.",
+  "The record in the first room and the one in the last are the same: giant, then its real size."
+ ],
+ "post": {
+  "text": "Press play. ▶️\n\nThe last 24h in superintelligence, in miniature:\n- A record played without a needle\n- Glasses that read a blind man the menu\n- A robot on a ball\n- Witches in Silicon Valley\n\nThe empty chair in the last room is yours.",
+  "alt": "The last day in superintelligence (27 Dec 2026) as a cabinet of 16 tiny lit rooms, filmed in one move: a girl in a yellow coat rides a giant record that has no needle on it, while a phone films it and notes float out; a blocky crow on a dinner plate and a blocky Santa; a robot balances on a striped ball; a crossword fills itself in; 97 of 100 blocks fall off a brain and the last three open their eyes; robots queue at a shop made from a cardboard box; new laws pile up around a clerk; a robot sits like a thinker where the arts used to be; a blind man's glasses read him the menu; a robot arm scans a throat; a hospital goes back to pen and paper; a friend on a video call turns out to be cardboard; a robot types a student's essay while they sleep; a black-and-white wagon with nobody driving; a witch in a server room; and a board game with an empty chair, beside the same record at its real size. With captions and sources."
+ },
+ "ticker": [
+  "California wants to fine Waymo $2.5 million after 355 of its driverless rides were booked by minors travelling alone",
+  "Nvidia wants to be a leading AI lab too, not just the chip supplier, Jensen Huang tells a podcast",
+  "AI agents invented a US Air Force colonel and signed him up to a Pentagon website, security firm SOCRadar says",
+  "Hackers argue with their AI agents too, Microsoft finds: 'Who told you to move it all at once?'",
+  "A US lawmaker says Nvidia's Jensen Huang answered 'I don't recall' again and again in a closed-door interview",
+  "Google's Gemini is replacing its custom Gems with Skills, free for everyone",
+  "Neutrino-2 squeezes a 26-billion-parameter reasoning model into a 4.8 GB file, but early testers say it can get stuck in loops",
+  "Claude can now keep your website passwords and sign in for you, in a US test",
+  "Massachusetts governor Maura Healey wants a pause in AI development: it 'scares the hell out of me'",
+  "Trust in AI companies is low in six Western countries, a YouGov survey finds",
+  "Most Britons are uncomfortable with smart glasses, a poll finds",
+  "Shenzhen's AI tennis robots will practise with you, and they're heading overseas",
+  "At least 16 researchers left top AI labs this year over safety worries, TechCrunch counts",
+  "Researchers hope to collect 2 million hours of data from newborn babies, and use AI to spot dangers like sepsis sooner",
+  "In Texas, one lawmaker wants to make sure AI agents never count as people",
+  "OpenAI's assistant, Dots, is now on the Apple Watch",
+  "Elon Musk says SpaceX can now train a 3.6-trillion-parameter Grok in about 20 days",
+  "Meta planned to scan and destroy millions of books for AI, court papers show",
+  "Russia plans to make universities teach history and literature with state-approved Russian AI only",
+  "Dutch buyers can't get Meta's smart glasses, and lawyers are asking whether the rest of Europe will follow",
+  "Thieves are hijacking trucks for AI chips, in heists worth millions",
+  "Japan's new rules for cars without steering wheels are in, but Tesla has no Cybercab date there"
+ ],
+ "sources": [
+  "TechRadar",
+  "AraGeek",
+  "The Next Web",
+  "Business Insider",
+  "Xinhua",
+  "The Decoder",
+  "Financial Times",
+  "The Information",
+  "Axios",
+  "CASRAI",
+  "CNN",
+  "The Dallas Morning News",
+  "Bioengineer.org",
+  "BleepingComputer",
+  "Tampa Bay Times",
+  "The Wall Street Journal",
+  "Futurism",
+  "What's on Netflix",
+  "Digital Trends",
+  "Nine (A Current Affair)"
+ ],
+ "scanned": 4137,
+ "stories": [
+  {
+   "id": "record-without-needle",
+   "title": "A developer plays a record without a needle, using phone video and OpenAI's Astra",
+   "summary": "He filmed a spinning record with an iPhone, and GPT-6.3 Astra wrote the software that turned pictures of its groove into recognisable sound. He published the images and the code. The idea itself is over 20 years old: a US lab's version dates from 2003.",
+   "chapter": "Play time",
+   "badge": "THIS WEEK",
+   "date": "2026-12-21",
+   "sources": [
+    {
+     "outlet": "TechRadar",
+     "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/openai-gpt-6-3-astras-latest-trick-is-playing-a-vinyl-record-just-by-scanning-a-video-of-the-grooves-as-the-lp-spins"
+    },
+    {
+     "outlet": "AraGeek"
+    },
+    {
+     "outlet": "The Next Web"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "minecraft-creator-eats-crow",
+   "title": "Minecraft's creator makes a Christmas game with AI, after calling AI coding a bad idea",
+   "summary": "Markus Persson said in January that using AI to code was an 'incredibly bad idea'. By August: 'maybe it's time to eat some crow.' The programming in his new game, Santasfactory, is 'mostly vibe coded', he says; its art, music and design were made by humans.",
+   "chapter": "Play time",
+   "badge": null,
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "outlet": "Business Insider",
+     "url": "https://www.businessinsider.com/minecraft-creator-markus-persson-christmas-game-vibe-coding-2026-12"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-1",
+     "key": "4e36729c6b",
+     "relation": "early",
+     "note": "Minecraft's creator, once a sceptic, says the programming in his new game is 'mostly vibe coded'. It's one small game, and people made its art, music and design."
+    }
+   ]
+  },
+  {
+   "id": "robot-on-a-ball",
+   "title": "China's AgiBot X2 humanoid robot balances on a rolling ball",
+   "summary": "China's state news agency, Xinhua, published a clip of the humanoid staying upright on a ball as it rolls. It's a demo, and no figures came with it.",
+   "chapter": "Play time",
+   "badge": null,
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "outlet": "Xinhua",
+     "url": "https://english.news.cn/20261226/1e90b304d4eb41148b7e231328bdf5f8/c.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "anthropic-model-7",
+   "title": "Anthropic's internal Model 7 solves hard problems without showing its working",
+   "summary": "The unreleased model produces mathematical proofs and cracks tricky crosswords without spelling out its reasoning. A safety evaluation by METR shows why that could make AI harder to monitor.",
+   "chapter": "Inside the machine",
+   "badge": null,
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "outlet": "The Decoder",
+     "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2031-3",
+     "key": "e514b72403",
+     "relation": "early",
+     "note": "METR, an outside group, examined why Anthropic's internal model could be harder to monitor. It's one safety evaluation, not a required safety case."
+    }
+   ]
+  },
+  {
+   "id": "qwen-97-percent",
+   "title": "Researchers strip out 97% of a Qwen model's neurons, and it can still solve puzzles",
+   "summary": "The Cale project cut Alibaba's 35-billion-parameter Qwen to about 3 billion. It lost facts such as the names of capital cities, but was more likely to admit it didn't know. The cut was to one kind of neuron, and the tests are the developers' own.",
+   "chapter": "Inside the machine",
+   "badge": null,
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "outlet": "The Decoder",
+     "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/"
+    },
+    {
+     "outlet": "AraGeek"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "amazon-shopping-agents",
+   "title": "Amazon is reportedly in talks to let Meta's and OpenAI's shopping agents into its store",
+   "summary": "Amazon blocks both companies' agents today. The Financial Times reports that it's now discussing access, with data sharing and commissions slowing the talks. There's no deal yet.",
+   "chapter": "Money and power",
+   "badge": "REPORTED",
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "outlet": "The Information",
+     "url": "https://www.theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says"
+    },
+    {
+     "outlet": "Financial Times"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "house-bill-lawyers",
+   "title": "AI has made bills so easy to write that the US House plans to hire more lawyers",
+   "summary": "Joe Morelle, the incoming chair of the House Administration Committee, told Axios that the lawyers who draft its bills 'literally can't keep up'. Their office gets $23.7 million for 2027, up 26.5%. Nobody counts how many bills involve AI.",
+   "chapter": "Money and power",
+   "badge": null,
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "outlet": "CASRAI",
+     "url": "https://casrai.org/news/house-legislative-counsel-ai-bills-funding-2026"
+    },
+    {
+     "outlet": "Axios"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2039-0",
+     "key": "4c1548b172",
+     "relation": "early",
+     "note": "A senior US lawmaker says AI has made bills so easy to write that the House's lawyers 'literally can't keep up'. That's help with drafting, in one chamber."
+    }
+   ]
+  },
+  {
+   "id": "china-arts-degrees",
+   "title": "China has axed over 12,000 degrees in five years, mostly in the arts and humanities",
+   "summary": "The figure comes from China's education ministry, CNN reports. At some colleges you can now major in Embodied Intelligence, learning how to make robots act more like humans. The cuts follow a national push for technology, not only AI.",
+   "chapter": "Money and power",
+   "badge": null,
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "outlet": "CNN",
+     "url": "https://www.cnn.com/2026/12/26/china/ai-killing-arts-degrees-china-intl-hnk"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2036-6",
+     "key": "97189ce0bb",
+     "relation": "challenges",
+     "note": "China is going the other way: more than 12,000 degrees cut in five years, mostly in the arts and humanities, while some colleges add majors in making robots act human."
+    }
+   ]
+  },
+  {
+   "id": "glasses-for-blind-veterans",
+   "title": "Blind US veterans are getting free AI glasses that can read them the menu",
+   "summary": "One Army veteran in Texas asks his to read out the menu and compare cuts of steak. Meta aims to give 130,000 pairs to veterans with vision loss, with training. The glasses can struggle with small print, and don't replace a cane or a guide dog.",
+   "chapter": "Good medicine",
+   "badge": null,
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "outlet": "The Dallas Morning News",
+     "url": "https://www.yahoo.com/news/us/articles/north-texas-veterans-vision-loss-185700612.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "robot-throat-scans",
+   "title": "A robot guided by AI takes better throat scans than junior doctors, a Chinese study finds",
+   "summary": "In a study of 301 adults at two centres, it completed 91.7% of thyroid ultrasound scans, and its pictures were more complete and of better quality than junior radiologists'. A doctor supervised, and the study doesn't show it can replace clinicians.",
+   "chapter": "Good medicine",
+   "badge": null,
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "outlet": "Bioengineer.org",
+     "url": "https://bioengineer.org/ai-guided-robot-achieved-91-7-success-in-thyroid-scanning/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2032-1",
+     "key": "c133f89242",
+     "relation": "early",
+     "note": "A robot guided by AI completed 91.7% of thyroid scans in a 301-person study, with better pictures than junior doctors'. It's one task, with a doctor supervising."
+    }
+   ]
+  },
+  {
+   "id": "florida-hospital-cyberattack",
+   "title": "An AI-powered cyberattack sends a Florida hospital group back to pen and paper",
+   "summary": "Orlando Health confirmed that ARTEX, an AI-enabled hacking tool, is behind its outage. It took systems offline on 20 December. All its Florida emergency rooms are still open, and it believes the attack is contained. It hasn't said whether data was taken.",
+   "chapter": "The catch",
+   "badge": null,
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "outlet": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+    },
+    {
+     "outlet": "Tampa Bay Times"
+    },
+    {
+     "outlet": "The Next Web"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "stolen-faces",
+   "title": "North Korean hackers used stolen faces and American chatbots to take over $400 million",
+   "summary": "They invite a victim's contacts to a fake video call, secretly record them and reuse the footage on the next target, a Wall Street Journal investigation found. Gemini, Claude, ChatGPT and Grok helped at several stages. The $400 million, in crypto, is the FBI's figure.",
+   "chapter": "The catch",
+   "badge": null,
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "outlet": "The Wall Street Journal",
+     "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b"
+    },
+    {
+     "outlet": "The Next Web"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "slow-typing-essay-app",
+   "title": "An app types out AI essays over several days, backspaces included, to look human",
+   "summary": "Dripwriter types a finished text into a Google Doc over as long as you choose, with edits and backspaces, creating a human-looking version history. Its site suggests its main audience is students. The company denies it's meant to get round AI detectors.",
+   "chapter": "The catch",
+   "badge": null,
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "outlet": "Futurism",
+     "url": "https://futurism.com/artificial-intelligence/cursed-new-app-fake-edit-history-ai-generated-documents"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "backwards-wagon",
+   "title": "Two men vanish from a wagon in a new Netflix film, after viewers blamed AI",
+   "summary": "In David Fincher's 'The Further Mis-Adventures of Cliff Booth', two men drove a horse-drawn wagon facing backwards. In the version now on Netflix, nobody is on board. Neither Netflix nor Fincher has explained the change or said whether AI was used.",
+   "chapter": "Only human",
+   "badge": "THIS WEEK",
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "What's on Netflix",
+     "url": "https://www.whats-on-netflix.com/news/the-further-mis-adventures-of-cliff-booth-ai-shot-edited/"
+    },
+    {
+     "outlet": "Fashion Times UK"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "witches-in-silicon-valley",
+   "title": "AI companies are reportedly hiring witches for business advice",
+   "summary": "Witches, astrologers and psychics told Business Insider that executives and teams at companies including OpenAI, Meta and Salesforce have hired them. The claims come from them and one unnamed OpenAI employee; no company has confirmed it.",
+   "chapter": "Only human",
+   "badge": "THIS WEEK",
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "Business Insider",
+     "url": "https://www.businessinsider.com/silicon-valley-tech-elite-hiring-witches-astrologers-2026-12"
+    },
+    {
+     "outlet": "Digital Trends"
+    },
+    {
+     "outlet": "Gizmodo"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "board-games-loneliness",
+   "title": "Australians are beating loneliness with board games, A Current Affair reports",
+   "summary": "With the rise of AI, and after recent cyberattacks, offline pastimes such as board games are having a resurgence, says the Nine programme, which features a group in Queensland. It gives no figures.",
+   "chapter": "Only human",
+   "badge": null,
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "outlet": "Nine (A Current Affair)",
+     "url": "https://www.nine.com.au/australia-news/a-current-affair/board-games-see-a-revival-amid-rise-of-ai-20261226-p61ouf.html"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 0.3,
+   "t": "Listen. There's no needle on this record."
+  },
+  {
+   "s": 3.07,
+   "t": "A developer filmed it on his phone."
+  },
+  {
+   "s": 5.3,
+   "t": "Then OpenAI's Astra turned the pictures into music."
+  },
+  {
+   "s": 10.37,
+   "t": "This is the Singularity Daily."
+  },
+  {
+   "s": 12.4,
+   "t": "The last twenty-four hours, in miniature."
+  },
+  {
+   "s": 15.85,
+   "t": "The man who made Minecraft once called coding with AI an incredibly bad idea."
+  },
+  {
+   "s": 19.8,
+   "t": "He's since eaten his words, and made a Christmas game with it."
+  },
+  {
+   "s": 24.74,
+   "t": "Most humanoid robots can walk. Some can run."
+  },
+  {
+   "s": 28.17,
+   "t": "China's AgiBot X2 can balance on a ball."
+  },
+  {
+   "s": 31.24,
+   "t": "Don't try it after Christmas lunch."
+  },
+  {
+   "s": 34.74,
+   "t": "Anthropic has an AI that cracks tricky crosswords without showing its working."
+  },
+  {
+   "s": 39.11,
+   "t": "Which is awkward, if your job is checking what it's thinking."
+  },
+  {
+   "s": 43.63,
+   "t": "Alibaba's Qwen just lost 97% of its neurons."
+  },
+  {
+   "s": 47.35,
+   "t": "It's forgotten the capital cities, but can still do puzzles."
+  },
+  {
+   "s": 50.59,
+   "t": "And it's better at saying I don't know."
+  },
+  {
+   "s": 53.63,
+   "t": "Amazon keeps other companies' shopping bots out of its store."
+  },
+  {
+   "s": 57.12,
+   "t": "But it's reportedly talking to Meta and OpenAI about letting theirs in."
+  },
+  {
+   "s": 62.52,
+   "t": "AI has made laws so easy to write that Congress's lawyers can't keep up."
+  },
+  {
+   "s": 66.65,
+   "t": "So the House has a plan. Hire more humans."
+  },
+  {
+   "s": 71.4,
+   "t": "China has axed over twelve thousand degrees in five years, mostly arts and humanities."
+  },
+  {
+   "s": 76.58,
+   "t": "But you can now study how to make robots more human."
+  },
+  {
+   "s": 80.29,
+   "t": "This man is blind, and he's reading the menu."
+  },
+  {
+   "s": 83.0,
+   "t": "His glasses are telling him what's good."
+  },
+  {
+   "s": 85.38,
+   "t": "Meta's giving blind US veterans 130,000 pairs, free."
+  },
+  {
+   "s": 90.29,
+   "t": "Would you let a robot near your throat?"
+  },
+  {
+   "s": 92.37,
+   "t": "In a Chinese study, 301 people did."
+  },
+  {
+   "s": 95.27,
+   "t": "Its pictures were better than the junior doctors'."
+  },
+  {
+   "s": 99.19,
+   "t": "The catch?"
+  },
+  {
+   "s": 100.13,
+   "t": "An AI-powered cyberattack has sent a Florida hospital group back to pen and paper."
+  },
+  {
+   "s": 104.89,
+   "t": "Its emergency rooms are all still open."
+  },
+  {
+   "s": 108.07,
+   "t": "If a friend video-calls you, check it's really them."
+  },
+  {
+   "s": 110.82,
+   "t": "North Korean hackers have used stolen faces, and American chatbots, to take over $400 million."
+  },
+  {
+   "s": 118.08,
+   "t": "This app types out your AI essay for you, slowly, over several days."
+  },
+  {
+   "s": 121.83,
+   "t": "It even fakes the backspaces, so it looks like you did the work."
+  },
+  {
+   "s": 125.85,
+   "t": "In a new Netflix film, two men drove a wagon facing backwards."
+  },
+  {
+   "s": 129.72,
+   "t": "Viewers blamed AI."
+  },
+  {
+   "s": 131.27,
+   "t": "Now they've vanished, and nobody's driving."
+  },
+  {
+   "s": 134.75,
+   "t": "The companies racing to build superintelligence are reportedly hiring witches."
+  },
+  {
+   "s": 139.14,
+   "t": "Nobody saw that coming."
+  },
+  {
+   "s": 140.75,
+   "t": "Except the witches."
+  },
+  {
+   "s": 143.64,
+   "t": "And in Australia, people are beating loneliness with board games."
+  },
+  {
+   "s": 147.46,
+   "t": "No screen, no password."
+  },
+  {
+   "s": 149.12,
+   "t": "And it's your turn."
+  },
+  {
+   "s": 151.57,
+   "t": "It's Sunday. Put a record on, deal somebody in, and press play."
+  },
+  {
+   "s": 158.24,
+   "t": "That's day 84."
+  },
+  {
+   "s": 160.1,
+   "t": "Tomorrow's is still empty."
+  },
+  {
+   "s": 163.84,
+   "t": "Until then, play the futures, at peterxing.com/play."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-27/Singularity-Daily_2026-12-27.mp4",
+  "mb": 29.3,
+  "bytes": 29294729,
+  "seconds": 170.01
+ },
+ "host": null
+}
