@@ -73,10 +73,13 @@
 :is([data-shape='low'], [data-shape='tall']) .of-pick b { font-size: 12px; }
 :is([data-shape='low'], [data-shape='tall']) .edge .head { width: calc(var(--u) * 26); margin: calc(var(--u) * -13); }
 :is([data-shape='low'], [data-shape='tall']) .ed-arrow::before { left: calc(var(--u) * 18); top: calc(var(--u) * -6); border-width: calc(var(--u) * 6); border-left-width: calc(var(--u) * 8); border-right-width: 0; }
+:is([data-shape='low'], [data-shape='tall']) .mark b { padding: calc(var(--u) * 3) calc(var(--u) * 9) calc(var(--u) * 4); font-size: 14px; }
+:is([data-shape='low'], [data-shape='tall']) .mk-tip { width: max(18px, calc(var(--u) * 24)); margin-top: -2px; }
+:is([data-shape='low'], [data-shape='tall']) .is-saying .mk-tip { width: max(15px, calc(var(--u) * 20)); }
 :is([data-shape='low'], [data-shape='tall']) .coach p { max-width: calc(var(--u) * 310); padding: calc(var(--u) * 6) calc(var(--u) * 10); font-size: 14px; }
 :is([data-shape='low'], [data-shape='tall']) .mo-word { font-size: calc(var(--u) * 78); -webkit-text-stroke-width: calc(var(--u) * 9); }
 :is([data-shape='low'], [data-shape='tall']) .mo-word.is-long { font-size: calc(var(--u) * 40); -webkit-text-stroke-width: calc(var(--u) * 7); }
-:is([data-shape='low'], [data-shape='tall']) .mo-word.is-count { font-size: calc(var(--u) * 150); }
+:is([data-shape='low'], [data-shape='tall']) .mo-word.is-count { font-size: calc(var(--u) * 105); }
 :is([data-shape='low'], [data-shape='tall']) .mo-word.won { font-size: calc(var(--u) * 104); -webkit-text-stroke-width: calc(var(--u) * 11); }
 :is([data-shape='low'], [data-shape='tall']) :is(.feed, .war .feed) { top: calc(var(--u) * 114 + var(--safe-t)); right: calc(var(--u) * 10 + var(--safe-r)); gap: calc(var(--u) * 3); }
 :is([data-shape='low'], [data-shape='tall']) .feed li { padding: calc(var(--u) * 3); gap: calc(var(--u) * 4); }

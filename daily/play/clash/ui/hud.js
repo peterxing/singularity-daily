@@ -6,7 +6,7 @@ import { Draft } from './draft.js';
 import { glyph } from './icons.js';
 import { Feed, Moments } from './moments.js';
 import { Next } from './next.js';
-import { Edges, Offer } from './place.js';
+import { Edges, Mark, Offer } from './place.js';
 import { Row, Sides } from './sides.js';
 import { Touch } from './touch.js';
 import { You } from './you.js';
@@ -24,6 +24,7 @@ export class Hud {
     this.feed = new Feed(this);
     this.edges = new Edges();
     this.you = mine.map((o, i) => new You(this, this.seats[i], o, war, { small: many, color: war ? TEAMS[o.team].color : FFA_COLORS[o.team % FFA_COLORS.length] }));
+    this.marks = mine.map((o, i) => (many ? new Mark(this, o.id, o.name, String(i + 1)) : new Mark(this, o.id, 'You')));
     this.offers = war ? mine.map((o, i) => new Offer(this, this.seats[i], o.id)) : [];
     this.drafts = mine.map((o, i) => new Draft(this, this.seats[i], o.id));
     const { settings, counts } = game.memory;
@@ -33,7 +34,7 @@ export class Hud {
       : h('div.hud-foot', null, this.drafts.map(d => d.el), h('div.yours', null, this.you.map(y => y.el)));
     this.pauseBtn = press(h('button.hud-pause', { 'aria-label': 'Pause', tabindex: -1 }, glyph('pause')), () => play.pause());
     this.noteEl = h('p.hud-note', { hidden: true, 'aria-live': 'polite' });
-    this.el = h('div.hud' + (war ? '.war' : '.brawl'), null, this.edges.el, this.offers.map(o => o.el), this.coach && this.coach.el, this.sides.el, this.next.el, this.feed.el, foot, this.touch && this.touch.el, this.moments.el, this.noteEl, this.pauseBtn);
+    this.el = h('div.hud' + (war ? '.war' : '.brawl'), null, this.marks.map(m => m.el), this.edges.el, this.offers.map(o => o.el), this.coach && this.coach.el, this.sides.el, this.next.el, this.feed.el, foot, this.touch && this.touch.el, this.moments.el, this.noteEl, this.pauseBtn);
     this.next.begin(w);
     this.sides.begin(w, this.locals);
     this.edges.begin(w, many ? [] : this.locals);      // sharing a screen, one of you can be left outside it
@@ -110,6 +111,7 @@ export class Hud {
     this.edges.update(w, this.view, this.game, this.room, this.thumb);
     this.moments.update(w, now);
     if (this.coach) this.coach.update(w, dt, bits, this.view);
+    for (const m of this.marks) m.update(w, this.view, dt, !!this.coach && this.coach.talking);
   }
 
   /** Something happened in the match (the director passes everything on). */
@@ -128,6 +130,9 @@ export class Hud {
       case 'ko':
         this.feed.ko(e, w);
         if (!w.war && w.heroes[e.id] && w.heroes[e.id].stocks <= 0 && w.heroes.filter(o => o.stocks > 0).length <= 1) this.moments.shout('Last knockout', { now: true });
+        break;
+      case 'spawn':
+        for (const m of this.marks) if (m.id === e.id) m.back(w);
         break;
       case 'card':
         for (const d of this.drafts) if (d.id === e.id) d.taken(e.fid, w);

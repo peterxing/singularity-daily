@@ -185,7 +185,13 @@
 .is-many .ticket > .key { position: static; align-self: center; margin-right: calc(var(--u) * 6); font-size: max(11px, calc(var(--u) * 13)); }
 
 /* ---------------------------------------------------------------- pinned to the stage */
-.offer, .edge, .coach { position: absolute; left: 0; top: 0; will-change: transform; }
+.offer, .edge, .coach, .mark { position: absolute; left: 0; top: 0; will-change: transform; }
+/* which of them is you. With its word it's a small hint; once the word has folded away, the pointer stays, inked so it shows against any sky */
+.mark p { position: absolute; left: 0; bottom: 0; transform: translateX(-50%); display: grid; justify-items: center; }
+.mark b { padding: calc(var(--u) * 5) calc(var(--u) * 14) calc(var(--u) * 6); background: var(--heat); color: var(--ink); font-size: max(13px, calc(var(--u) * 20)); line-height: 1.15; white-space: nowrap; transform-origin: 50% 100%; transition: transform 0.12s ease-in; }
+.mark:not(.is-saying) b { transform: scaleY(0); }
+.mk-tip { display: block; overflow: visible; width: max(17px, calc(var(--u) * 36)); margin-top: calc(var(--u) * -3); fill: var(--heat); stroke: var(--ink); stroke-width: 3; }
+.is-saying .mk-tip { width: max(15px, calc(var(--u) * 28)); stroke: none; }
 .of-use { display: flex; align-items: center; gap: calc(var(--u) * 10); transform: translate(-50%, -100%); padding: calc(var(--u) * 6) calc(var(--u) * 16) calc(var(--u) * 6) calc(var(--u) * 7); background: var(--orange); color: var(--ink); white-space: nowrap; box-shadow: 0 0 0 max(1px, calc(var(--u) * 3)) var(--ink); }
 .of-ring { position: relative; display: grid; place-items: center; width: calc(var(--u) * 42); height: calc(var(--u) * 42); border-radius: 50%; background: conic-gradient(var(--ink) var(--fill, 0deg), rgba(11, 11, 12, 0.22) 0); }
 .of-ring::before { content: ''; position: absolute; inset: calc(var(--u) * 6); border-radius: 50%; background: var(--orange); }
@@ -221,7 +227,8 @@
 .moments { position: absolute; inset: 0; }
 .mo-word { position: absolute; left: 50%; top: 40%; transform: translate(-50%, -50%); font: 400 calc(var(--u) * 150)/0.95 var(--display); text-transform: uppercase; letter-spacing: 0.002em; white-space: nowrap; color: var(--paper); paint-order: stroke fill; -webkit-text-stroke: calc(var(--u) * 14) var(--ink); }
 .mo-word.is-long { font-size: calc(var(--u) * 76); -webkit-text-stroke-width: calc(var(--u) * 10); }
-.mo-word.is-count { font-size: calc(var(--u) * 260); }
+.mo-word.is-count { top: 35%; font-size: calc(var(--u) * 220); } /* clear of the word over your own hero, who stands just under the middle */
+.mo-word.fight { top: 37%; }
 .mo-word.won { font-size: calc(var(--u) * 200); top: 30%; -webkit-text-stroke-width: calc(var(--u) * 18); }
 .feed { position: absolute; right: calc(var(--u) * 72 + var(--safe-r)); top: calc(var(--u) * 190); display: grid; justify-items: end; gap: calc(var(--u) * 5); }
 .war .feed { top: calc(var(--u) * 276); }
@@ -252,4 +259,4 @@
 
 .hud-pause { display: none; }
 .thumbs { display: none; }
-.hud.is-over .hud-foot, .hud.is-over .edges, .hud.is-over .offer, .hud.is-over .coach, .hud.is-over .thumbs, .hud.is-over .brawlers, .hud.is-over .mo-alarm, .hud.is-over .next, .hud.is-over .feed, .hud.is-over .sides { display: none; }
+.hud.is-over .hud-foot, .hud.is-over .mark, .hud.is-over .edges, .hud.is-over .offer, .hud.is-over .coach, .hud.is-over .thumbs, .hud.is-over .brawlers, .hud.is-over .mo-alarm, .hud.is-over .next, .hud.is-over .feed, .hud.is-over .sides { display: none; }

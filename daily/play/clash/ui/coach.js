@@ -32,6 +32,11 @@ export class Coach {
     this.was = 0;
   }
 
+  /** Whether a hint is over the player's head, or still folding away. */
+  get talking() {
+    return !this.el.hidden && !!this.seen;
+  }
+
   event(e) {
     const { s, id } = this;
     if (e.k === 'jump' && e.id === id) s.jumps++;

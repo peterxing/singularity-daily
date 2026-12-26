@@ -145,6 +145,11 @@ is back from sending it is kept knocking for a minute. Once people are playing, 
 own (`eu-0` and `us-0.turn.peerjs.com`) no longer exist, so two networks that won't let each other in, most often two phones on mobile data,
 can't play each other and are told so. A free account with Metered or Cloudflare would fix that; it would go in `ICE` in `net/link.js`.
 
+**Which one is you** (since 26 December 2026). A match has up to eight heroes in it, and on a phone each is about half a centimetre tall, so a
+pointer stays over your own (`Mark` in `ui/place.js`), warming with your percent as the big number does. It says "You" from the countdown until
+the fight is under way, and again each time you're back on the stage; when several people share the screen it has their numbers. A hint points at
+you already, so while one is up the pointer isn't, and nothing is offered at your Core or on a pad until the word "Fight" has gone.
+
 **Phones.** A match on a touch screen takes the whole window (`is-taking`), and `guard` and `fit` in `main.js` keep the page still under it:
 Safari takes two busy thumbs for a pinch or a double tap whatever `touch-action` says, so both are refused where they start, and if the page was
 zoomed before the match began the game is drawn to fit what can be seen (Peter's iPhone Duo got stuck zoomed in, 24 December 2026). In a match

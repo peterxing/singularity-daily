@@ -1,10 +1,11 @@
-// Things pinned to places on the stage: what you could do where you're standing, and markers at the edge of the picture for whoever is
-// out of view. Everything here moves every frame, so it's only ever transforms.
-import { AGES, BUILDINGS, FFA_COLORS, IN, PAD_CHOICES, TEAMS } from '../data.js';
+// Things pinned to places on the stage: which of the heroes is yours, what you could do where you're standing, and markers at the edge of the
+// picture for whoever is out of view. Everything here moves every frame, so it's only ever transforms.
+import { AGES, BUILDINGS, FFA_COLORS, FX, IN, PAD_CHOICES, TEAMS } from '../data.js';
 import { buildCost } from '../sim/index.js';
-import { flag, h, write } from './dom.js';
+import { flag, h, svg, write } from './dom.js';
 import { head } from './art.js';
 import { glyph } from './icons.js';
+import { heatOf } from './you.js';
 
 const AT = { x: 0, y: 0 };
 const hold = (input, bit, el) => {
@@ -53,7 +54,7 @@ export class Offer {
   }
   /** up: how many offers at the same place go under this one; others: how many there are besides it. */
   update(w, view, up = 0, others = 0) {
-    const o = w.heroes[this.id], near = o.near, kind = near && o.out <= 0 && !o.draft && near.type !== 'site' ? near.type : '';
+    const o = w.heroes[this.id], near = o.near, kind = near && o.out <= 0 && !o.draft && near.type !== 'site' && w.time > 0.9 ? near.type : '';   // the match says "Fight" first
     if (kind !== this.kind) {
       this.kind = kind;
       this.el.hidden = !kind;
@@ -95,6 +96,42 @@ export class Offer {
     // clear of the board above, and of the buttons under a right thumb
     const step = this.tall + gap, x = Math.max(this.half, Math.min(game.w - this.hud.thumb - this.half, AT.x)), y = Math.max(room.mid + gap + this.tall + others * step, AT.y) - up * step;
     this.el.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px)`;
+  }
+}
+
+const LOOK = 1.6;                                      // seconds the word stays: long enough to find yourself
+const OVERHEAD = FX.STUN | FX.SILENCE | FX.REVERSE | FX.STEERED | FX.SLOWTIME;   // what the view draws just over a head (view/actors.js)
+/** Which of them is you: a pointer over the hero of whoever plays here, as warm as their percent. As a match begins, and each time they're back
+ *  on the stage, it says so in a word. after: what it goes on saying, when several people share the screen. */
+export class Mark {
+  constructor(hud, id, word, after = '') {
+    Object.assign(this, { hud, id, word, after });
+    this.name = h('b');
+    this.el = h('div.mark', { 'aria-hidden': 'true', hidden: true }, h('p', null, this.name, svg('<path d="M4 2h20L14 14.500z"/>', { box: '0 0 28 17', cls: 'mk-tip' })));
+    this.until = LOOK;
+    this.up = 0;
+  }
+  back(w) {
+    this.until = w.time + LOOK;
+  }
+  /** talking: a hint is up, and points at them already. */
+  update(w, view, dt, talking) {
+    const o = w.heroes[this.id], { game } = this.hud, seen = o.out <= 0 && !talking && view.project(o.rx, o.ry + o.h + 0.75 + this.up, 0, AT) && AT.x > 0 && AT.x < game.w && AT.y > 0 && AT.y < game.h;
+    if (seen !== this.seen) {
+      this.seen = seen;
+      this.el.hidden = !seen;
+    }
+    const pad = !!o.near && !o.draft && (o.near.type === 'pad' || o.near.type === 'wonder');   // what's on offer there hangs low: stay under it
+    this.up += ((pad ? -0.4 : o.fx & OVERHEAD ? 0.8 : 0) - this.up) * Math.min(1, dt * 14);
+    if (!seen) return;
+    const saying = w.phase === 'ready' || w.time < this.until, heat = heatOf(o.pct);
+    if (heat !== this.heat) {
+      this.heat = heat;
+      this.el.style.setProperty('--heat', heat);
+    }
+    flag(this.el, 'is-saying', saying || !!this.after);
+    write(this.name, saying || !this.after ? this.word : this.after);
+    this.el.style.transform = `translate(${AT.x.toFixed(1)}px, ${AT.y.toFixed(1)}px)`;
   }
 }
 
