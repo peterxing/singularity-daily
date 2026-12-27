@@ -787,7 +787,7 @@
   // has stopped publishing (Artificial Analysis takes deprecated models off its leaderboard) is the last one it published, with that
   // date ("kept"; since 12 Dec 2026), and a model it no longer lists keeps the context window and price it last listed ("aa_seen").
   // Dune Bench (since 24 Dec 2026, a community benchmark) has run few of these models, so its card has its whole ranking beside it.
-  const bench = { col: 'aa-index', dir: -1 };
+  const bench = { col: 'aa-index', dir: -1, open: new Set() }; // open: the benchmarks opened on a phone, where each is a row (site.css)
   const SRC_NAME = { aa: 'Artificial Analysis', epoch: 'Epoch AI', dune: 'DuneCity' };
   const EFFORT = { max: 'max', xhigh: 'extra-high', high: 'high', medium: 'medium', low: 'low', minimal: 'minimal' };
   function bfmt(b, v) {
@@ -827,14 +827,24 @@
     svg.append(area, line);
     return svg;
   }
-  function sotaCard(b, onBoard) {
+  // on a phone a card is a row until it's opened; on anything wider it always shows all of itself
+  function foldBench(id, open) {
+    const card = $(`bb-${id}`);
+    if (!card) return;
+    bench.open[open ? 'add' : 'delete'](id);
+    card.classList.toggle('open', open);
+    card.querySelector('.sota-more').setAttribute('aria-expanded', String(open));
+  }
+  function sotaCard(b, onBoard, i, all) {
     const s = b.sota, ceil = b.fmt === 'pct' && s.value >= 0.9;
     const leader = onBoard.get(s.model);
-    return h('div', { class: 'sota-card', id: `bb-${b.id}` },
+    return h('div', { class: `sota-card${i && all[i - 1].group === b.group ? '' : ' first'}`, id: `bb-${b.id}` },
       h('span', { class: 'k', text: b.group }),
       h('h4', { text: b.name }),
-      h('div', { class: 'v' }, bfmt(b, s.value), ceil ? h('span', { class: 'ceil', text: s.value >= 0.995 ? 'At its ceiling' : 'Near its ceiling' }) : null),
-      h('p', { class: 'who' }, leader ? h('a', { href: `#/benchmarks/${leader.id}`, text: s.model }) : s.model, s.date ? ` \u00b7 ${bmonth(s.date)}` : ''),
+      h('button', { type: 'button', class: 'sota-more', 'aria-label': `More about ${b.name}`, 'aria-expanded': 'false', onclick: () => foldBench(b.id, !bench.open.has(b.id)) }),
+      h('div', { class: 'v', text: bfmt(b, s.value) }),
+      ceil ? h('span', { class: 'ceil', text: s.value >= 0.995 ? 'At its ceiling' : 'Near its ceiling' }) : null,
+      h('p', { class: 'who' }, leader ? h('a', { href: `#/benchmarks/${leader.id}`, text: s.model }) : s.model, s.date ? ` \u00b7 ${bmonth(s.date).replace(' ', '\u00a0')}` : ''),
       spark(b),
       b.year_ago != null ? h('p', { class: 'ago', text: `A year ago the best was ${bfmt(b, b.year_ago)}` }) : h('p', { class: 'ago', text: `Scored on ${b.scored} models by ${SRC_NAME[b.src]} so far` }),
       h('p', { class: 'desc', text: b.desc }),
@@ -870,7 +880,8 @@
     sec.hidden = !B;
     if (!B) return;
     const onBoard = new Map(B.models.map(m => [m.name, m]));
-    $('benchSota').replaceChildren(...B.benchmarks.map(b => (b.ranking ? h('div', { class: 'sota-wide' }, sotaCard(b, onBoard), sotaRank(b, onBoard)) : sotaCard(b, onBoard))));
+    $('benchSota').replaceChildren(...B.benchmarks.map((b, i, all) => { const card = sotaCard(b, onBoard, i, all); return b.ranking ? h('div', { class: 'sota-wide' }, card, sotaRank(b, onBoard)) : card; }));
+    bench.open.forEach(id => foldBench(id, true));
     const groups = [];
     B.benchmarks.forEach(b => { const g = groups[groups.length - 1]; if (g && g.name === b.group) g.n += 1; else groups.push({ name: b.group, n: 1 }); });
     const cols = [...B.benchmarks.map(benchCol),
@@ -2147,7 +2158,7 @@
     else if (parts[0] === 'people') el = showWho(parts[1] ? `person:${parts[1]}` : 'others');
     else if (parts[0] === 'markets') el = !parts[1] ? showWho('markets') : (state.mk && state.mk.platforms && state.mk.platforms[parts[1]]) ? showWho(`platform:${parts[1]}`) : openMk(parts[1]);
     else if (parts[0] === 'paths' && parts[1]) { el = $(`path-${parts[1]}`) || $(`dim-${parts[1]}`) || $('paths'); if (el !== $('paths')) flash(el); }
-    else if (parts[0] === 'benchmarks' && parts[1]) { el = $(`bm-${parts[1]}`) || $(`bb-${parts[1]}`) || $('benchmarks'); if (el !== $('benchmarks')) flash(el); }
+    else if (parts[0] === 'benchmarks' && parts[1]) { el = $(`bm-${parts[1]}`) || $(`bb-${parts[1]}`) || $('benchmarks'); if (el !== $('benchmarks')) flash(el); if (el.matches('.sota-card')) foldBench(parts[1], true); }
     else if (parts[0] === 'solved' && parts[1]) {
       if (parts[1] === 'ai') {
         state.prMonth = /^\d{4}-\d{2}$/.test(parts[2] || '') ? parts[2] : null;

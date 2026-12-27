@@ -639,8 +639,9 @@ a.fp-col:hover .t { color: var(--orange); }
 .sota-card { display: flex; flex-direction: column; gap: 7px; padding: 20px 0 24px; border-top: 1px solid var(--line); min-width: 0; }
 .sota-card .k { font-size: 14px; color: var(--faint); }
 .sota-card h4 { margin: 0; font-weight: 650; font-size: 17px; line-height: 1.25; color: var(--white); min-height: 2.5em; }
-.sota-card .v { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; font: 400 62px/0.94 var(--display); color: var(--white); }
-.sota-card .ceil { flex-basis: 100%; font: 650 14px/1.2 var(--sans); color: var(--orange); }
+.sota-more { display: none; }
+.sota-card .v { font: 400 62px/0.94 var(--display); color: var(--white); }
+.sota-card .ceil { margin-top: -3px; font: 650 14px/1.2 var(--sans); color: var(--orange); }
 .sota-card .who { margin: 0; font-weight: 600; }
 .sota-card .spark { display: block; width: 100%; height: 44px; margin: 4px 0; overflow: visible; }
 .sota-card .ln { fill: none; stroke: var(--orange); stroke-width: 2; vector-effect: non-scaling-stroke; }
@@ -661,6 +662,28 @@ a.fp-col:hover .t { color: var(--orange); }
 .sota-rank .v { text-align: right; color: var(--dim); }
 .sota-rank .own { color: var(--dim); }
 .sota-rank .own .g i { background: var(--faint); }
+@media (max-width: 620px) { /* one column: a benchmark is a row, its score over the climb to it, then the test and who leads it; tapping it opens the rest of its card */
+  .sota { grid-template-columns: minmax(0, 1fr); }
+  .sota-card { --n: clamp(26px, 8.2vw, 32px); display: grid; grid-template-columns: calc(var(--n) * 3) minmax(0, 1fr) 18px; gap: 2px 14px; padding: 13px 0 14px; }
+  .sota-card.first { padding-top: 14px; border-top-color: var(--line-2); }
+  .sota-card .k { display: none; grid-area: 1 / 1 / auto / -1; margin-bottom: 9px; }
+  .sota-card.first .k { display: block; }
+  .sota-card .v { grid-area: 2 / 1 / span 2; font-size: var(--n); line-height: 1.1; }
+  .sota-card h4 { grid-area: 2 / 2; min-height: 0; }
+  .sota-card .who { grid-area: 3 / 2 / auto / -1; font-weight: 450; font-size: 14.5px; color: var(--dim); }
+  .sota-card .who a { color: inherit; text-decoration: none; }
+  .sota-card .ceil { grid-area: 4 / 2 / auto / -1; margin: 0; }
+  .sota-card .spark { grid-area: 4 / 1; height: 22px; margin: 0; }
+  .sota-more { display: block; grid-area: 2 / 1 / 5 / -1; position: relative; z-index: 1; padding: 0; border: 0; background: none; cursor: pointer; }
+  .sota-more::after { content: '+'; position: absolute; top: 0; right: 0; font: 400 26px/0.8 var(--sans); color: var(--dim); }
+  .sota-card.open .sota-more::after { content: '–'; }
+  .sota-card:not(.open) :is(.ago, .desc, .src), .sota-card:not(.open) + .sota-rank { display: none; }
+  .sota-card.open .spark { grid-area: 5 / 1 / auto / -1; height: 44px; margin: 12px 0 4px; }
+  .sota-card .ago { grid-area: 6 / 1 / auto / -1; margin-top: 8px; }
+  .sota-card .desc { grid-area: 7 / 1 / auto / -1; margin-top: 4px; }
+  .sota-card .src { grid-area: 8 / 1 / auto / -1; margin-top: 4px; }
+  .sota-card.open .who a { position: relative; z-index: 2; color: var(--white); text-decoration: underline; text-decoration-color: var(--orange-line); }
+}
 .btable-wrap { overflow-x: auto; margin-top: 8px; border-top: 3px solid var(--white); }
 .btable { width: 100%; min-width: 1120px; border-collapse: separate; border-spacing: 0; font-size: 14.5px; }
 .btable th, .btable td { padding: 12px 5px; border-bottom: 1px solid var(--line); text-align: right; vertical-align: top; white-space: nowrap; }

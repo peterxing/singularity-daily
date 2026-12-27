@@ -275,6 +275,10 @@ reader's own browser as `sd-edition`). A new colour goes there or not at all.
 had. The grid bends around the Guide's best guess for superintelligence, but the dots never move, so the chart stays true. Its
 labels take whichever spot hides the fewest dots, or go unsaid.
 
+**Benchmarks on a phone** are rows, as the forecasts are: the best score over the climb to it, the way odds sit over their gauge, then
+the test and who leads it. Tapping a row opens the rest of its card (`foldBench` in `daily/app.js`), and so does a link to that
+benchmark (`#/benchmarks/gpqa`). As full cards, the thirteen of them took seven screens, and the models table came after that.
+
 **The files.**
 
 | File | What it does |
