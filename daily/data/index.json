@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T02:02:06+00:00",
- "latest": "2026-12-27",
+ "updated": "2026-12-27T22:39:43+00:00",
+ "latest": "2026-12-28",
  "site": "https://peterxing.com/",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "repo": "https://github.com/peterxing/singularity-daily",
@@ -18,8 +18,36 @@
   "price": "Free",
   "url": "https://www.eventbrite.com.au/e/ai-singularity-syndicate-monthly-meetup-tickets-2004177233055"
  },
- "data": "013470c549ac",
+ "data": "8ab2040846d5",
  "episodes": [
+  {
+   "date": "2026-12-28",
+   "ep": 85,
+   "hook": "Imagine the late fees.",
+   "day": "Monday 28 December 2026",
+   "stories": 16,
+   "forecasts": 4,
+   "links": {
+    "supports": 0,
+    "early": 2,
+    "challenges": 3
+   },
+   "titles": [
+    "Brussels is opening a library that lends humanoid robots",
+    "Amazon's small home robot, Sprout, climbs and dances until its motors overheat",
+    "UBTECH makes its 5,000th industrial robot, and gives it a staff card"
+   ],
+   "cover": "daily/media/2026-12-28/cover.webp",
+   "thumb": "daily/media/2026-12-28/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/media/2026-12-28/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-28/Singularity-Daily_2026-12-28.mp4",
+    "mb": 28.8,
+    "bytes": 28793733,
+    "seconds": 172.22
+   }
+  },
   {
    "date": "2026-12-27",
    "ep": 84,
@@ -208,7 +236,7 @@
    "cover": "daily/media/2026-12-21/cover.webp",
    "thumb": "daily/media/2026-12-21/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/media/2026-12-21/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-21/Singularity-Daily_2026-12-21.mp4",
     "mb": 73.1,

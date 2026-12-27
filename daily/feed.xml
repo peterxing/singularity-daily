@@ -6,6 +6,22 @@
   <description>The last 24 hours in superintelligence in three minutes, every day, with every story mapped to the forecasts in The Hitchhiker's Guide to the Singularity.</description>
   <language>en-au</language>
   <item>
+   <title>EP.085 · Imagine the late fees.</title>
+   <link>https://peterxing.com/#/ep/2026-12-28</link>
+   <guid isPermaLink="false">singularity-daily-2026-12-28</guid>
+   <pubDate>Mon, 28 Dec 2026 06:00:00 +1100</pubDate>
+   <description>Imagine the late fees. 📚
+
+The last 24h in superintelligence, in miniature:
+- A library that lends robots
+- A 2,478-page maths proof
+- A star that dims every 143 days
+- A cameraman who dances for tips
+
+Which room would you walk into?</description>
+   <enclosure url="https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-28/Singularity-Daily_2026-12-28.mp4" length="28793733" type="video/mp4"/>
+  </item>
+  <item>
    <title>EP.084 · Press play.</title>
    <link>https://peterxing.com/#/ep/2026-12-27</link>
    <guid isPermaLink="false">singularity-daily-2026-12-27</guid>
@@ -936,22 +952,6 @@ The last 24h in AI:
 
 Which one surprised you?</description>
    <enclosure url="https://github.com/peterxing/singularity-daily/releases/download/ep-2026-10-29/Singularity-Daily_2026-10-29.mp4" length="74570244" type="video/mp4"/>
-  </item>
-  <item>
-   <title>EP.024 · AI DOES THE MATH.</title>
-   <link>https://peterxing.com/#/ep/2026-10-28</link>
-   <guid isPermaLink="false">singularity-daily-2026-10-28</guid>
-   <pubDate>Wed, 28 Oct 2026 06:00:00 +1100</pubDate>
-   <description>AI DOES THE MATH 🧮
-
-The last 24h in AI:
-- OpenAI and Anthropic say their AI disproved a 27-year-old CS idea
-- Google&#x27;s Genie 4 builds worlds you edit by typing
-- Nvidia puts $3B into Meta&#x27;s share sale
-- Musk&#x27;s AI Odyssey gets one star
-
-Which one surprised you?</description>
-   <enclosure url="https://github.com/peterxing/singularity-daily/releases/download/ep-2026-10-28/Singularity-Daily_2026-10-28.mp4" length="71037213" type="video/mp4"/>
   </item>
  </channel>
 </rss>

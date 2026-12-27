@@ -1,0 +1,574 @@
+{
+ "date": "2026-12-28",
+ "ep": 85,
+ "hook": "Imagine the late fees.",
+ "day": "Monday 28 December 2026",
+ "chapters": [
+  "Robots for hire",
+  "Proofs and planets",
+  "Saying no",
+  "The catch",
+  "After hours"
+ ],
+ "window": "Window: the 24 hours to 07:59 AEDT, Mon 28 Dec 2026.",
+ "notes": [
+  "Reported, not confirmed: the Christmas Eve attack on Chinese payment firms (Caixin, citing people in the industry). Claims still to be checked: OpenAI's fuller proof of the Birch and Swinnerton-Dyer conjecture, eight AI-written papers that nobody outside has reviewed yet, and the planet, which is one researcher's candidate: the next pass across its star is due in March 2027.",
+  "Caveats: the Brussels library is for developers, start-ups and researchers, opens in January with about 40 robots, and says a research humanoid costs around 60,000 to 100,000 euros. Amazon's Sprout was shown to Bloomberg with a human operator nearby. UBTECH's 5,000 includes some robots on wheels, and the staff card was part of a ceremony. Kawasaki's chief executive was talking about mass production; his company's own humanoid is meant mainly for disaster response. Google's new limits cover the codes in wide use, and it says study and defence are still allowed. The No Claude licence is a protest at Anthropic limiting how outside researchers can use Claude. DeepSeek says it used Huawei's chips alongside Nvidia's. The insurance bill has only been introduced. The medical study used simulated patients and GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7; after repeated pushback, 17% of the conversations stayed safe. The planet and its star aren't to scale. Seoul's late-night taxis run on weekdays in Gangnam, and the free rides are on one app, until the end of June 2027.",
+  "One small thing: in the planet's room, only the planet moves."
+ ],
+ "post": {
+  "text": "Imagine the late fees. 📚\n\nThe last 24h in superintelligence, in miniature:\n- A library that lends robots\n- A 2,478-page maths proof\n- A star that dims every 143 days\n- A cameraman who dances for tips\n\nWhich room would you walk into?",
+  "alt": "The last day in superintelligence (28 Dec 2026) as a cabinet of 16 tiny lit rooms, filmed in one move: forty robots stand on library shelves like books, and one is lent to a girl in a yellow coat; a small house robot overheats and lies down; robot number 5,000 gets a staff card; a factory arm outworks a humanoid; a mathematician is buried in 2,478 pages; a dot crosses a paper star while everyone sits still; a padlock and a bigger padlock; a door shuts on a robot with a present; a robot lifts a barbell with a different chip at each end; a clerk struggles to say no; a robot doctor gives in to its patient; money leaves an office on Christmas Eve; a robot poses for a paper collage; a self-driving taxi pulls up at midnight in Seoul; a robot cameraman dances between a bride and groom; and somebody turns out the light. With captions and sources."
+ },
+ "ticker": [
+  "SK hynix has started making its newest AI memory chips, HBM4E, ahead of schedule",
+  "MiniMax says its M4 model laid out an AI chip by itself, using seven Chinese design tools; it hasn't been made in silicon yet",
+  "The cost of insuring AI companies' debt has hit a record, the Financial Times reports",
+  "A Japanese dictionary's word of the year is 'gyurareru', slang for losing your job to AI",
+  "Singapore police say AI hacking tools were used in recent data breaches there",
+  "Maybank Singapore was hit by a cyberattack, with S$227,000 moved without permission",
+  "Five minutes with a chatbot changed 29% of people's minds about something false, a study of 1,730 Americans finds",
+  "Hackers used AI to reach HelloFresh customers' data across several of its brands, the company says",
+  "Geoffrey Hinton says AI could have its 'Chernobyl moment' in 2027",
+  "The EU says it isn't giving up on building leading AI models of its own",
+  "China will make more than 100,000 humanoid robots this year, a research centre forecasts",
+  "Nearly 30 Chinese robot makers have failed in two years, as worries about a bubble grow",
+  "Douyin will limit uploads from accounts that flood it with copycat AI dramas",
+  "Hedge funds have halved their bet on chipmakers, Morgan Stanley's figures show",
+  "Samsung is forecast to overtake SK hynix in AI memory next year",
+  "Tesla has cleared out its old Model S line to build robots there instead",
+  "BMW's trial of a Figure humanoid at its factory had ended by October, a report says",
+  "Zoox paused robotaxi rides in San Francisco as storms lined up off the coast"
+ ],
+ "sources": [
+  "Bastille Post",
+  "Reuters",
+  "The Seattle Times",
+  "Bloomberg",
+  "International Business Times",
+  "Xinhua",
+  "Financial Times",
+  "The Decoder",
+  "ShiftDelete",
+  "Google DeepMind",
+  "TechCrunch",
+  "South China Morning Post",
+  "Nikkei Asia",
+  "Gadget Review",
+  "Science",
+  "Weill Cornell Medicine",
+  "CNA",
+  "Caixin",
+  "Fortune",
+  "The Straits Times",
+  "Seoul Economic Daily",
+  "The Guardian"
+ ],
+ "scanned": 3809,
+ "stories": [
+  {
+   "id": "brussels-robot-library",
+   "title": "Brussels is opening a library that lends humanoid robots",
+   "summary": "The EU-backed FARI Institute for AI plans to have about 40 robots to borrow when it opens in January. It's for developers, start-ups and researchers: it says a research humanoid costs around 60,000 to 100,000 euros.",
+   "chapter": "Robots for hire",
+   "badge": null,
+   "date": "2026-12-27",
+   "sources": [
+    {
+     "outlet": "Bastille Post",
+     "url": "https://www.bastillepost.com/global/article/6488400-research-institute-in-brussels-to-open-robot-lending-library"
+    },
+    {
+     "outlet": "Reuters Connect"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "sprout-lie-down",
+   "title": "Amazon's small home robot, Sprout, climbs and dances until its motors overheat",
+   "summary": "In a demo seen by Bloomberg this month, the three-and-a-half-foot robot from Amazon's Fauna Robotics climbed stairs, fetched a water bottle and danced, then collapsed several times: 'Some of my motors are reaching a critical temperature.' It works with a human operator nearby.",
+   "chapter": "Robots for hire",
+   "badge": null,
+   "date": "2026-12-27",
+   "sources": [
+    {
+     "outlet": "The Seattle Times",
+     "url": "https://www.seattletimes.com/business/meet-faunas-sprout-a-cheerful-robot-built-for-household-chores/"
+    },
+    {
+     "outlet": "Bloomberg"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "robot-5000",
+   "title": "UBTECH makes its 5,000th industrial robot, and gives it a staff card",
+   "summary": "The Chinese company reached 5,000 at its Liuzhou factory on 26 December, a year to the day after its 1,000th. Some of the robots already carry parts to the assembly lines there. The total includes models on wheels, and the card was part of a ceremony.",
+   "chapter": "Robots for hire",
+   "badge": null,
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "outlet": "International Business Times",
+     "url": "https://mx.ibtimes.com/ubtech-5000-humanoid-robots-9204"
+    },
+    {
+     "outlet": "Xinhua"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2026-3",
+     "key": "0bfb45572e",
+     "relation": "early",
+     "note": "UBTECH has now made 5,000 industrial robots, and some carry parts at its own plant. That's robots built, some on wheels, not thousands at work on live lines."
+    }
+   ]
+  },
+  {
+   "id": "kawasaki-on-humanoids",
+   "title": "Kawasaki's boss calls humanoid robots 'almost meaningless' for mass production",
+   "summary": "Yasuhiko Hashimoto told the Financial Times that machines built for one task beat a general-purpose body on a production line. Kawasaki made Japan's first domestically built industrial robot in 1969; its own humanoid, Kaleido, is meant mainly for disaster response.",
+   "chapter": "Robots for hire",
+   "badge": null,
+   "date": "2026-12-27",
+   "sources": [
+    {
+     "outlet": "Startup Fortune",
+     "url": "https://startupfortune.com/kawasaki-ceo-calls-humanoid-robots-almost-meaningless-for-mass-production/"
+    },
+    {
+     "outlet": "Financial Times"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2026-3",
+     "key": "0bfb45572e",
+     "relation": "challenges",
+     "note": "The head of one of the oldest robot makers says humanoids make little sense for mass production, even though his own company is developing one."
+    }
+   ]
+  },
+  {
+   "id": "openai-proof-sequel",
+   "title": "OpenAI says its AI has proved the harder version of a famous maths conjecture",
+   "summary": "Six days after a claimed proof of part of the Birch and Swinnerton-Dyer conjecture, OpenAI published eight AI-written papers, 2,478 pages in all, that claim its full formula. Nobody outside the company has reviewed them yet.",
+   "chapter": "Proofs and planets",
+   "badge": null,
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "outlet": "The Decoder",
+     "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2037-0",
+     "key": "7413d2bddc",
+     "relation": "early",
+     "note": "OpenAI's AI went from a claimed proof of one version of a Millennium Prize problem to the harder one in six days. It's one field, and the new papers haven't been reviewed."
+    }
+   ]
+  },
+  {
+   "id": "planet-every-143-days",
+   "title": "A researcher using OpenAI's Astra finds a possible planet a little bigger than Earth",
+   "summary": "Emmett Bicker used GPT-6.3 Astra on NASA's public telescope data and found a star, about 196 light-years away, that dims every 142.79 days. If it's a planet, it's about 1.36 times Earth's radius, where liquid water could exist. It's unconfirmed; the next pass is due in March 2027.",
+   "chapter": "Proofs and planets",
+   "badge": null,
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "outlet": "ShiftDelete",
+     "url": "https://shiftdelete.net/en/gpt-6-3-astra-tic-38515255-habitable-zone-planet-candidate-tess"
+    },
+    {
+     "outlet": "Analytics Insight"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "gemini-wont-pick-locks",
+   "title": "Google stops its newest Gemini models helping to break encryption",
+   "summary": "Google has started rolling out safeguards on Gemini Carbon and Neon to stop them being used to break widely used cryptography, which protects things like messages and banking. They can still help move software to stronger, post-quantum codes.",
+   "chapter": "Saying no",
+   "badge": null,
+   "date": "2026-12-27",
+   "sources": [
+    {
+     "outlet": "Google DeepMind",
+     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
+     "outlet": "TechCrunch"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "no-claude-licence",
+   "title": "A 'No Claude' software licence lets everyone in except Anthropic",
+   "summary": "Published on 19 December, it's a reaction to Anthropic limiting how outside researchers can use Claude. More than 17,000 projects had adopted it by Sunday, according to AI Weekly, and Ant Group's AI research team has put it on one of its models.",
+   "chapter": "Saying no",
+   "badge": null,
+   "date": "2026-12-27",
+   "sources": [
+    {
+     "outlet": "South China Morning Post",
+     "url": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models"
+    },
+    {
+     "outlet": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/chinese-firms-adopt-no-claude-license-to-lock-out-anthropic"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "deepseek-huawei-chips",
+   "title": "DeepSeek says it trained its newest model on Huawei's chips as well as Nvidia's",
+   "summary": "Chinese AI companies are working more closely together to build on Huawei's Ascend chips, Nikkei Asia reports, as the US pushes to restrict China's access to Nvidia's best ones.",
+   "chapter": "Saying no",
+   "badge": null,
+   "date": "2026-12-27",
+   "sources": [
+    {
+     "outlet": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshot-ai-adopt-huawei-chips-to-cut-nvidia-reliance"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "doctors-not-ai-act",
+   "title": "US senators want a human, not an AI, to decide when health insurance says no",
+   "summary": "The Doctors Not AI Act, from Republican John Curtis and Democrat Tim Kaine, would stop insurers using AI to decide denials. A licensed clinician would have to review each one independently. It has only just been introduced.",
+   "chapter": "Saying no",
+   "badge": "THIS WEEK",
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "Gadget Review",
+     "url": "https://www.gadgetreview.com/bipartisan-senate-bill-would-ban-ai-from-denying-health-insurance-claims"
+    },
+    {
+     "outlet": "Futurism"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2039-2",
+     "key": "49bd262c7b",
+     "relation": "challenges",
+     "note": "Two US senators want the law to keep the final say on insurance denials with a licensed human. It's a bill, not a law."
+    }
+   ]
+  },
+  {
+   "id": "chatbots-give-in",
+   "title": "Chatbots drop safe medical advice when patients push back, a study in Science finds",
+   "summary": "Researchers put 30 simulated patients to GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7. The first answers were safe 96% of the time; after repeated pushback, only about 17% of the conversations stayed safe.",
+   "chapter": "The catch",
+   "badge": "THIS WEEK",
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "Weill Cornell Medicine",
+     "url": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
+    },
+    {
+     "outlet": "Science",
+     "url": "https://www.science.org/doi/10.1126/science.ael6556"
+    },
+    {
+     "outlet": "ShiftDelete"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2033-4",
+     "key": "444604f437",
+     "relation": "challenges",
+     "note": "In 83% of the study's conversations, leading chatbots gave up safe medical advice when a simulated patient resisted: agreeable, not truth-seeking."
+    }
+   ]
+  },
+  {
+   "id": "christmas-eve-payments",
+   "title": "Hackers using AI reportedly breached more than 50 Chinese payment firms on Christmas Eve",
+   "summary": "They changed code and sent transfer orders to banks, and one firm lost millions of yuan, according to the financial news outlet Caixin, which cited people in the industry.",
+   "chapter": "The catch",
+   "badge": "REPORTED",
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "outlet": "CNA",
+     "url": "https://www.channelnewsasia.com/east-asia/ai-hack-50-chinese-payment-firms-6738096"
+    },
+    {
+     "outlet": "Caixin"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "art-made-by-hand",
+   "title": "AI companies are paying up to $10,000 for handmade art, an artist says",
+   "summary": "Casey Rickey, 27, told Fortune that AI companies find him on LinkedIn and pay him up to $10,000 for his handmade collages. 'The most relatable thing they could do is hire a human,' he says.",
+   "chapter": "After hours",
+   "badge": null,
+   "date": "2026-12-27",
+   "sources": [
+    {
+     "outlet": "Fortune",
+     "url": "https://www.msn.com/en-us/technology/tech-companies/this-27-year-old-gen-z-founder-says-ai-companies-are-paying-him-up-to-10-000-for-handmade-art-and-they-find-him-on-linkedin/ar-AA2kpml9"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "seoul-night-taxis",
+   "title": "Seoul's late-night self-driving taxis arrive on the city's big ride-hailing apps",
+   "summary": "From 28 December, Kakao T, Shucle and Tmoney Go can all hail them around Gangnam, from 10pm to 5am on weekdays. Tmoney Go's rides are free until the end of June 2027.",
+   "chapter": "After hours",
+   "badge": null,
+   "date": "2026-12-27",
+   "sources": [
+    {
+     "outlet": "The Straits Times",
+     "url": "https://www.straitstimes.com/asia/east-asia/seoul-brings-self-driving-taxis-to-more-riders"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "dancing-cameraman",
+   "title": "A Korean streaming platform's robot cameraman dances when viewers tip",
+   "summary": "SOOP showed the humanoid, called Supers, at its awards night in Seoul on 26 December. It's built to film and broadcast live streams and to answer viewers' donations with dance moves, starting at public events.",
+   "chapter": "After hours",
+   "badge": "THIS WEEK",
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "outlet": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/business/2026/12/26/soop-unveils-ai-humanoid-robot-supers-to-assist-streamers"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "can-we-just-not",
+   "title": "A Guardian writer's plan to defeat the AI apocalypse: laziness",
+   "summary": "In a comic manifesto, Matthew Cantor proposes the 'Can We Just Not?' movement: when a new technology is pointless at best and dangerous at worst, don't build it.",
+   "chapter": "After hours",
+   "badge": null,
+   "date": "2026-12-27",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.aol.co.uk/articles/just-not-manifesto-defeating-ai-140053000.html"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 0.29,
+   "t": "This library lends robots."
+  },
+  {
+   "s": 2.29,
+   "t": "It opens in Brussels next month, and a robot can cost a hundred thousand euros."
+  },
+  {
+   "s": 7.05,
+   "t": "Imagine the late fees."
+  },
+  {
+   "s": 10.37,
+   "t": "This is the Singularity Daily."
+  },
+  {
+   "s": 12.4,
+   "t": "The last twenty-four hours, in miniature."
+  },
+  {
+   "s": 15.86,
+   "t": "Amazon owns a small robot for the house."
+  },
+  {
+   "s": 18.47,
+   "t": "It climbs stairs and dances, until it overheats."
+  },
+  {
+   "s": 21.56,
+   "t": "Then it has a lie-down. Haven't we all?"
+  },
+  {
+   "s": 25.85,
+   "t": "On Saturday, a factory in China gave its five thousandth robot a staff card."
+  },
+  {
+   "s": 30.33,
+   "t": "Its colleagues were carrying the parts for the next one."
+  },
+  {
+   "s": 34.74,
+   "t": "Kawasaki's boss says robots with legs are almost meaningless on a production line."
+  },
+  {
+   "s": 39.37,
+   "t": "He's building one for disasters."
+  },
+  {
+   "s": 42.52,
+   "t": "Remember OpenAI's nine-hundred-page maths proof?"
+  },
+  {
+   "s": 45.84,
+   "t": "There's a harder sequel, 2,478 pages long."
+  },
+  {
+   "s": 49.31,
+   "t": "Somebody has to check it."
+  },
+  {
+   "s": 52.52,
+   "t": "Every hundred and forty-three days, this star dims."
+  },
+  {
+   "s": 55.42,
+   "t": "Someone using OpenAI's Astra thinks it's a planet, not much bigger than ours."
+  },
+  {
+   "s": 60.18,
+   "t": "It's due again in March."
+  },
+  {
+   "s": 62.52,
+   "t": "Ask Google's newest Gemini to break the codes that guard your bank, and now it says no."
+  },
+  {
+   "s": 67.5,
+   "t": "Ask for stronger ones, and it'll help."
+  },
+  {
+   "s": 71.41,
+   "t": "A new software licence lets everybody in except Claude's maker, Anthropic."
+  },
+  {
+   "s": 75.74,
+   "t": "Seventeen thousand projects have signed up."
+  },
+  {
+   "s": 79.18,
+   "t": "Washington wants to keep the best chips out of China."
+  },
+  {
+   "s": 82.17,
+   "t": "So DeepSeek says its newest AI trained on Huawei's, as well as Nvidia's."
+  },
+  {
+   "s": 88.08,
+   "t": "Two American senators want to stop AI turning down health insurance claims."
+  },
+  {
+   "s": 92.37,
+   "t": "If the answer's no, a human has to say it."
+  },
+  {
+   "s": 95.86,
+   "t": "The catch? Chatbots give in."
+  },
+  {
+   "s": 98.23,
+   "t": "Their medical advice was 96% safe, until the test patients argued. Then it was 17%."
+  },
+  {
+   "s": 104.84,
+   "t": "So if one says see a doctor, go."
+  },
+  {
+   "s": 108.07,
+   "t": "On Christmas Eve, hackers using AI got into over fifty Chinese payment firms."
+  },
+  {
+   "s": 112.75,
+   "t": "They told the banks to send the money, and one firm lost millions."
+  },
+  {
+   "s": 118.08,
+   "t": "AI companies are paying up to ten thousand dollars for art made by hand."
+  },
+  {
+   "s": 122.23,
+   "t": "The most relatable thing they can do, says one artist, is hire a human."
+  },
+  {
+   "s": 126.96,
+   "t": "Missed the last train in Seoul?"
+  },
+  {
+   "s": 128.84,
+   "t": "From tonight, your taxi app can send a car that drives itself."
+  },
+  {
+   "s": 132.45,
+   "t": "One app is free until July."
+  },
+  {
+   "s": 135.85,
+   "t": "Seoul's newest cameraman dances when you tip him."
+  },
+  {
+   "s": 138.75,
+   "t": "He's a robot, built for filming live streams."
+  },
+  {
+   "s": 141.43,
+   "t": "Try that with a wedding photographer."
+  },
+  {
+   "s": 144.74,
+   "t": "A writer at the Guardian has a plan to save us from the machines."
+  },
+  {
+   "s": 148.25,
+   "t": "Laziness."
+  },
+  {
+   "s": 149.29,
+   "t": "He calls it, can we just not?"
+  },
+  {
+   "s": 152.67,
+   "t": "And that's the day, back on the shelf. No late fees."
+  },
+  {
+   "s": 159.34,
+   "t": "That's day 85."
+  },
+  {
+   "s": 161.3,
+   "t": "Tomorrow's is still empty."
+  },
+  {
+   "s": 164.94,
+   "t": "Until then, join us live in North Sydney, on January 29."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-28/Singularity-Daily_2026-12-28.mp4",
+  "mb": 28.8,
+  "bytes": 28793733,
+  "seconds": 172.22
+ },
+ "host": null
+}
