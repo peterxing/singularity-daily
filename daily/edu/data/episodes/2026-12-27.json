@@ -1,0 +1,553 @@
+{
+ "show": "Microsoft for Education Daily",
+ "name": "Microsoft for Education Daily",
+ "date": "2026-12-27",
+ "ep": 62,
+ "hook": "Show of hands.",
+ "day": "Sunday 27 December 2026",
+ "note": "",
+ "tldr": "A Minecraft farm shows New Zealand children how garlic gets to the shops, and two security incidents have the University of Arizona's logins and Blackboard's online classrooms switched off.",
+ "chapters": [
+  "The school garden",
+  "The canteen",
+  "The art room",
+  "The geography room",
+  "The classroom",
+  "The front gate",
+  "The maths room",
+  "The computer lab",
+  "The IT desk",
+  "The school office",
+  "The registry",
+  "The library",
+  "The gym",
+  "The debating club",
+  "Home time"
+ ],
+ "window": "Window: the week's best to 11:40 AEDT on Sun 27 Dec 2026 (Saturday evening in the US), most of it from the last 72 hours.",
+ "notes": [
+  "As of late Sunday morning in Sydney, Blackboard and the University of Arizona's logins were still off, both as a precaution. Nothing suggests a fault at Microsoft.",
+  "Flight Simulator's tides are an independent add-on that isn't out yet, and Garlic Guardians is an independent pilot built in Minecraft. The Windows update fix is one user's, reported by Neowin.",
+  "Word's Spike and PowerToys Workspaces aren't new: they're tips published this week."
+ ],
+ "post": {
+  "text": "Show of hands. ✋\n\nThe week's best at Microsoft for education, one classroom at a time:\n- A Minecraft farm teaches NZ students where food comes from\n- Cyber incident: University of Arizona switches off Microsoft 365\n- Microsoft's new Windows hill: made by people, not AI",
+  "alt": "Microsoft news for education (27 Dec 2026) as a toy school with its front off, one tiny lit room for each story: children growing giant garlic as a flood comes in, bits of an essay on a café spike, painters beside a green hill, a university with its doors shut and a red telephone, and a snowball fight at home time. In the last shot, the whole school puts its hands up."
+ },
+ "ticker": [
+  "BLACKBOARD: ON SUNDAY MORNING IN SYDNEY IT EXPECTED TO BE OFFLINE FOR AT LEAST ANOTHER 24 HOURS",
+  "UNIVERSITY OF ARIZONA: BRIGHTSPACE, BOX AND UACCESS ARE OFF TOO, AND THERE'S NO DATE YET FOR TURNING THEM BACK ON",
+  "GOT A SIGN-IN PROMPT YOU DIDN'T START? SAY NO, AND TELL YOUR IT TEAM",
+  "IMAGINE CUP 2027: APPLICATIONS CLOSE ON 28 FEBRUARY, AND THERE'S A STUDENT CATEGORY",
+  "LEARNING ZONE CLOSES ON 15 JANUARY: EXPORT YOUR LESSONS BEFORE THEN",
+  "WORD'S SPIKE: CTRL + F3 PICKS A PIECE UP, CTRL + SHIFT + F3 PUTS THEM ALL DOWN (CMD ON A MAC)",
+  "POWERTOYS WORKSPACES REMEMBERS YOUR APPS AND THEIR PLACES, BUT NOT NECESSARILY THE FILES YOU HAD OPEN",
+  "EDGE CAN READ A WEB PAGE ALOUD: CTRL + SHIFT + U",
+  "COPILOT: AUDIO OVERVIEWS MADE FROM ONENOTE PAGES ARE ROLLING OUT UNTIL MID-JANUARY",
+  "COPILOT VOICE: CHOOSE THE LANGUAGE YOU'LL SPEAK, ROLLING OUT UNTIL MID-JANUARY",
+  "PAPERCUT: THE FIX IS DUE AT 10AM AEDT ON TUESDAY 29 DECEMBER, SO KEEP THE PRINT SERVER OFF THE INTERNET UNTIL THEN",
+  "DECEMBER'S WINDOWS UPDATE STUCK? MICROSOFT SUGGESTS FIX PROBLEMS USING WINDOWS UPDATE, UNDER RECOVERY",
+  "GITHUB: SECRET SCANNING IS FREE FOR PUBLIC REPOSITORIES, AND NOW SPOTS BASETEN KEYS TOO",
+  "TEAMS: THE FACILITATOR'S FOLLOW-UP MODE HAS SLIPPED FROM DECEMBER TO APRIL",
+  "TASKBAR SEARCH: TYPE TURN ON BLUETOOTH AND DECEMBER'S UPDATE OFFERS YOU THE SWITCH",
+  "WINDOWS' NEW HILL COMES IN DAY AND NIGHT VERSIONS, FREE AT 5K",
+  "COMSCORE: US VISITORS OVER 65 TO AI ASSISTANTS ON PHONES ARE UP 166% IN A YEAR",
+  "AXIOS: THE US HOUSE WANTS MORE BILL-DRAFTING STAFF, BECAUSE AI MAKES BILLS SO EASY TO WRITE",
+  "ESPORTS IN KENORA, ONTARIO: THE NEXT TOURNAMENT IS ON 16 JANUARY",
+  "GAME PASS: LEGEND OF MANA, TRIALS OF MANA, VISIONS OF MANA AND HOUSE FLIPPER ALSO LEAVE ON 31 DECEMBER",
+  "THE SNOWBALL SHOWDOWN NEEDS MINECRAFT: BEDROCK EDITION AND A MICROSOFT ACCOUNT"
+ ],
+ "sources": [
+  "NZ Herald",
+  "SunLive",
+  "How-To Geek",
+  "Windows Latest",
+  "Windows Central",
+  "MSFS Addons",
+  "Microsoft Learn",
+  "University of Arizona",
+  "USA TODAY",
+  "Blackboard",
+  "GitHub Changelog",
+  "Neowin",
+  "Microsoft 365 Roadmap",
+  "Microsoft 365 Message Center",
+  "Microsoft Global Agent-a-thon",
+  "ScreenRant",
+  "TrueAchievements",
+  "NWONewsWatch",
+  "OfficeChai",
+  "Minecraft",
+  "Engadget",
+  "Comscore",
+  "Axios"
+ ],
+ "scanned": 2273,
+ "stories": [
+  {
+   "id": "garlic-guardians-minecraft",
+   "title": "A Minecraft farm shows New Zealand children how garlic gets to the shops",
+   "summary": "Garlic Guardians is a quest for 8 to 15-year-olds. They prepare the soil, choose the fertiliser and get their crop through floods, drought and garlic rust, all the way from a Taranaki paddock to the supermarket shelf. It's an independent pilot by Craffft, not made by Microsoft.",
+   "for": "Teachers and pupils aged 8 to 15",
+   "status": "Pilot, by an independent maker",
+   "edu": true,
+   "chapter": "The school garden",
+   "badge": null,
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "outlet": "NZ Herald",
+     "url": "https://www.nzherald.co.nz/the-country/news/garlic-guardians-minecraft-game-teaches-students-how-garlic-gets-to-supermarket-shelves/J6MXCEEEBJEU3LHBXWZQQCX3C4/"
+    },
+    {
+     "outlet": "SunLive",
+     "url": "https://www.sunlive.co.nz/news/387937-minecraft-game-brings-farming-to-life.html"
+    }
+   ]
+  },
+  {
+   "id": "word-spike",
+   "title": "Word's Spike picks up the bits of an essay and puts them all down together",
+   "summary": "Press Ctrl + F3 to cut a piece, and again for the next one. Then Ctrl + Shift + F3 pastes them all, in the order you picked them up (use Cmd on a Mac). The feature isn't new: it's a tip published this week.",
+   "for": "Students, and anyone who writes",
+   "status": "How-to",
+   "edu": false,
+   "chapter": "The canteen",
+   "badge": null,
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "How-To Geek",
+     "url": "https://www.howtogeek.com/microsoft-word-spike-second-clipboard-wish-discovered-years-earlier/"
+    }
+   ]
+  },
+  {
+   "id": "windows-hill-no-ai",
+   "title": "Windows' new take on its famous green hill was made by people, not AI",
+   "summary": "People online had guessed that AI made the new version of Windows XP's Bliss wallpaper. \"No AI. No committees,\" says Microsoft's design chief for Windows: a few people made it in extra time they'd found. The day and night versions are free to download.",
+   "for": "Art and design classes, and anyone with a PC",
+   "status": "Available now",
+   "edu": false,
+   "chapter": "The art room",
+   "badge": null,
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "outlet": "Windows Latest",
+     "url": "https://www.windowslatest.com/2026/12/27/microsoft-defends-its-windows-xp-bliss-remix-saying-it-wasnt-made-with-ai-but-by-a-few-people-who-genuinely-care-about-windows/"
+    },
+    {
+     "outlet": "9to5Windows",
+     "url": "https://9to5windows.com/microsoft-defends-windows-xp-bliss-remix-not-ai/"
+    }
+   ]
+  },
+  {
+   "id": "flight-simulator-live-tides",
+   "title": "An add-on should bring real tides to Flight Simulator, starting with the UK",
+   "summary": "Live Tides makes the sea rise and fall by the real local amount while you fly, mudflats included. The UK is nearly ready, with no date yet, and the Netherlands is next. It's an independent, paid add-on, not made by Microsoft. Using it for geography is our own example.",
+   "for": "Geography teachers and flight sim fans",
+   "status": "Not out yet, no date",
+   "edu": false,
+   "chapter": "The geography room",
+   "badge": null,
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "outlet": "MSFS Addons",
+     "url": "https://msfsaddons.com/2026/12/26/live-tides-uk-msfs-2024/"
+    },
+    {
+     "outlet": "Flight Simulator Forums",
+     "url": "https://forums.flightsimulator.com/t/live-tides/783598"
+    }
+   ]
+  },
+  {
+   "id": "powertoys-workspaces",
+   "title": "PowerToys Workspaces opens all your programs in one click, each in its place",
+   "summary": "Save a set of apps once, and Microsoft's free PowerToys opens them together in the sizes and positions you chose. It won't necessarily bring back the files or tabs you had open. Setting up for a lesson is our own example.",
+   "for": "Teachers and staff with a Windows PC",
+   "status": "How-to, free",
+   "edu": false,
+   "chapter": "The classroom",
+   "badge": null,
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "outlet": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/windows/powertoys/workspaces"
+    },
+    {
+     "outlet": "How-To Geek, on Yahoo Tech",
+     "url": "https://tech.yahoo.com/computing/articles/powertoys-workspaces-opens-every-app-120015269.html"
+    }
+   ]
+  },
+  {
+   "id": "arizona-logins-off",
+   "title": "The University of Arizona has switched off everything that needs a login, Microsoft 365 included",
+   "summary": "It's a precaution after a cybersecurity incident on 24 December. Outlook, Teams, Brightspace and Box are among the systems that are off, and there's no date yet for bringing them back. If you get a sign-in prompt you didn't start, say no and tell your IT team.",
+   "for": "University IT, and anyone who signs in",
+   "status": "Off as a precaution, no return date yet",
+   "edu": true,
+   "chapter": "The front gate",
+   "badge": null,
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "outlet": "University of Arizona",
+     "url": "https://it.arizona.edu/incident"
+    },
+    {
+     "outlet": "USA TODAY",
+     "url": "https://www.usatoday.com/story/news/education/college/2026/12/26/university-arizona-cybersecurity-incident-email-outage/93383104007/"
+    }
+   ]
+  },
+  {
+   "id": "blackboard-offline",
+   "title": "Blackboard took its online classrooms offline worldwide on Saturday",
+   "summary": "It's investigating a security incident that it believes affected only some of its customers, and says it will contact any whose information was involved. It expected to stay offline until at least Sunday afternoon, US Eastern time. It isn't a Microsoft product: it's here because so many universities teach on it.",
+   "for": "Schools and universities that teach on Blackboard",
+   "status": "Offline as of Sunday 27 December",
+   "edu": true,
+   "chapter": "The maths room",
+   "badge": null,
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "outlet": "Blackboard",
+     "url": "https://status.blackboard.com/"
+    },
+    {
+     "outlet": "TMC Insight",
+     "url": "https://insight.tmcnet.com/insight/blackboard-lms-outage-expected-to-last-24-more-hours-f727e0"
+    }
+   ]
+  },
+  {
+   "id": "github-claude-logins",
+   "title": "GitHub can now stop you publishing a login for Claude by mistake",
+   "summary": "GitHub's secret scanning now recognises login tokens and client secrets from Anthropic, which makes Claude. Where push protection is on, it blocks code that contains them. It's free for public repositories. Handing in homework with the key still in it is our own example.",
+   "for": "Computing students and teachers",
+   "status": "Available now",
+   "edu": false,
+   "chapter": "The computer lab",
+   "badge": null,
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "outlet": "GitHub Changelog",
+     "url": "https://github.blog/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/"
+    }
+   ]
+  },
+  {
+   "id": "windows-update-graphics-tools",
+   "title": "December's Windows update stuck? One user found an old extra in the way",
+   "summary": "It was Graphics Tools, an optional feature that only some developers need. Removing it (Settings, System, Optional features) and restarting let the update in. It's one user's fix, reported by Neowin; Microsoft's own suggestion is Fix problems using Windows Update, under Recovery.",
+   "for": "School IT",
+   "status": "One user's fix",
+   "edu": false,
+   "chapter": "The IT desk",
+   "badge": "REPORTED",
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "outlet": "Neowin",
+     "url": "https://www.neowin.net/news/user-discovers-an-unnecessary-microsoft-feature-breaks-windows-11-update-installs/"
+    }
+   ]
+  },
+  {
+   "id": "teams-queues-mobile",
+   "title": "Teams' phone queue and shared call history are now on mobile",
+   "summary": "People who answer calls in Teams' Queues app can see the live queue numbers and who still needs ringing back, on an iPhone or an Android phone. It needs Teams Phone and Teams Premium licences. The school office is our own example.",
+   "for": "School and university offices",
+   "status": "Launched, with Teams Phone and Premium",
+   "edu": false,
+   "chapter": "The school office",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap, call history",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=578858"
+    },
+    {
+     "outlet": "Microsoft 365 Roadmap, live queue",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579859"
+    }
+   ]
+  },
+  {
+   "id": "course-credit-checker",
+   "title": "A Copilot agent that checks course credits is one of Microsoft's latest contest winners",
+   "summary": "It compares programme documents with the official catalogue and finds course titles, credits and prerequisites that don't match. It was built with Agent Builder in Microsoft Copilot, for faculties and curriculum committees. The credit numbers in the film are only an example.",
+   "for": "Faculties, registries and curriculum committees",
+   "status": "Winner, December's Global Agent-a-thon",
+   "edu": true,
+   "chapter": "The registry",
+   "badge": "THIS WEEK",
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "Microsoft Global Agent-a-thon",
+     "url": "https://www.linkedin.com/pulse/announcing-winners-december-2026-microsoft-global-narelle-stefanac-72wmc/"
+    }
+   ]
+  },
+  {
+   "id": "game-pass-leaving-december",
+   "title": "Eight games leave Xbox Game Pass on Thursday 31 December",
+   "summary": "Until then you can still play Final Fantasy, Legend of Mana, Trials of Mana, Visions of Mana, House Flipper, Nickelodeon All-Star Brawl 2, Brews & Bastards and Arkheron, on console, PC and cloud.",
+   "for": "Students with Game Pass",
+   "status": "Until 31 December",
+   "edu": false,
+   "chapter": "The library",
+   "badge": null,
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "outlet": "ScreenRant",
+     "url": "https://screenrant.com/xbox-game-pass-games-leaving-december-31-2026/"
+    },
+    {
+     "outlet": "TrueAchievements",
+     "url": "https://www.trueachievements.com/news/xbox-game-pass-leaving-soon-december-2026"
+    }
+   ]
+  },
+  {
+   "id": "kenora-esports-camp",
+   "title": "A Canadian school's new esports team is redesigning a summer camp so that everyone can get around",
+   "summary": "At St. Thomas Aquinas High School in Kenora, Ontario, the team has taken on a Minecraft Education challenge: reimagine the Muskoka Woods camp with accessible routes and four activity hubs. It's making friends across year groups too.",
+   "for": "Teachers who run clubs, and students",
+   "status": "School story",
+   "edu": true,
+   "chapter": "The gym",
+   "badge": null,
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "outlet": "NWONewsWatch",
+     "url": "https://www.nwonewswatch.com/local-news/new-esports-team-builds-friendships-at-kenora-school-13160229"
+    },
+    {
+     "outlet": "Respawn Gaming Lounge",
+     "url": "https://respawngaminglounge.com/event/20261221-1"
+    }
+   ]
+  },
+  {
+   "id": "suleyman-ai-rights",
+   "title": "AI that earns its own money and has rights is the kind we shouldn't make, says Microsoft's head of AI",
+   "summary": "Mustafa Suleyman was answering people who want AI to have rights because it might have feelings. He would rather it amplified people and human connection. It's an opinion from an interview, quoted by one outlet, and a good motion for a debating club.",
+   "for": "Debating clubs and philosophy classes",
+   "status": "Opinion",
+   "edu": false,
+   "chapter": "The debating club",
+   "badge": null,
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "outlet": "OfficeChai",
+     "url": "https://officechai.com/ai/ai-that-lives-on-its-own-earns-its-own-money-and-has-its-own-rights-is-exactly-the-kind-of-ai-we-should-not-make-mustafa-suleyman/"
+    }
+   ]
+  },
+  {
+   "id": "minecraft-snowball-showdown",
+   "title": "Minecraft's Snowball Showdown is on until 2 January",
+   "summary": "There are three teams in one arena: Arctic Allays, Frosty Foxes and Frozen Frostbites. You pick a team when you first join, and then you're locked in. It needs Minecraft: Bedrock Edition and a Microsoft account.",
+   "for": "Students on holiday",
+   "status": "Open until 2 January 2027",
+   "edu": false,
+   "chapter": "Home time",
+   "badge": null,
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "outlet": "Minecraft",
+     "url": "https://www.minecraft.net/en-us/article/snowball-showdown"
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 0.2,
+   "t": "These garlic farmers are eight years old, and here comes the flood."
+  },
+  {
+   "s": 3.71,
+   "t": "It's a Minecraft game from New Zealand, about how food gets to the shops."
+  },
+  {
+   "s": 7.61,
+   "t": "Still want to be a farmer?"
+  },
+  {
+   "s": 10.63,
+   "t": "This is Microsoft for Education Daily."
+  },
+  {
+   "s": 12.97,
+   "t": "What's new, one classroom at a time."
+  },
+  {
+   "s": 16.75,
+   "t": "Rearranging an essay? Word's Spike picks up the bits, like orders in a café."
+  },
+  {
+   "s": 21.27,
+   "t": "Then it puts them all down where you want them."
+  },
+  {
+   "s": 24.0,
+   "t": "Did AI paint this? Art teachers know the feeling."
+  },
+  {
+   "s": 27.09,
+   "t": "Microsoft says its new take on the old Windows hill was made by people who found the time."
+  },
+  {
+   "s": 33.31,
+   "t": "In Flight Simulator, the tide never goes out."
+  },
+  {
+   "s": 36.16,
+   "t": "An add-on that's nearly ready should fix that, real mud and all, starting with Britain."
+  },
+  {
+   "s": 41.58,
+   "t": "Opening the same six programs before every lesson?"
+  },
+  {
+   "s": 44.39,
+   "t": "Microsoft's free PowerToys can do it in one click, and put each one where you like it."
+  },
+  {
+   "s": 49.86,
+   "t": "The University of Arizona has locked its own doors."
+  },
+  {
+   "s": 53.0,
+   "t": "After a cyber incident on Christmas Eve, anything with a login is off, Outlook and Teams included."
+  },
+  {
+   "s": 58.84,
+   "t": "The help desk's still on the phone."
+  },
+  {
+   "s": 62.27,
+   "t": "Blackboard, the online classroom, went offline worldwide on Saturday, while it checks a security problem."
+  },
+  {
+   "s": 68.57,
+   "t": "The other kind still works."
+  },
+  {
+   "s": 71.59,
+   "t": "Don't hand in your homework with the key still in it."
+  },
+  {
+   "s": 73.95,
+   "t": "If your code gives away a login for Claude, GitHub can now stop it going public."
+  },
+  {
+   "s": 79.85,
+   "t": "December's Windows update won't go in?"
+  },
+  {
+   "s": 82.04,
+   "t": "For one user, an old extra called Graphics Tools was in the way."
+  },
+  {
+   "s": 85.87,
+   "t": "Out it came, and in it went."
+  },
+  {
+   "s": 89.17,
+   "t": "Whoever answers the school phone can finally leave the desk."
+  },
+  {
+   "s": 92.35,
+   "t": "Teams now puts the queue, and who's rung back, on their mobile."
+  },
+  {
+   "s": 96.41,
+   "t": "Ten credits here, twenty there. Course handbooks never quite agree."
+  },
+  {
+   "s": 100.34,
+   "t": "One of Microsoft's latest contest winners is a Copilot agent that spots the slips."
+  },
+  {
+   "s": 106.75,
+   "t": "Eight games are due back on Thursday."
+  },
+  {
+   "s": 108.73,
+   "t": "That's when they leave Xbox Game Pass, Final Fantasy included."
+  },
+  {
+   "s": 114.0,
+   "t": "This Canadian school's newest team never breaks a sweat."
+  },
+  {
+   "s": 117.05,
+   "t": "It's esports, and they're redesigning a summer camp in Minecraft, so that everyone can get around."
+  },
+  {
+   "s": 123.31,
+   "t": "Should an AI earn its own money, and have rights?"
+  },
+  {
+   "s": 125.9,
+   "t": "That's exactly the kind we shouldn't make, says Microsoft's head of AI."
+  },
+  {
+   "s": 130.55,
+   "t": "In Minecraft, there's a snowball fight on until January the second."
+  },
+  {
+   "s": 134.33,
+   "t": "Pick your side carefully. You can't swap."
+  },
+  {
+   "s": 137.94,
+   "t": "So, who's ready for a new year?"
+  },
+  {
+   "s": 139.8,
+   "t": "Show of hands."
+  },
+  {
+   "s": 144.15,
+   "t": "That's day 62."
+  },
+  {
+   "s": 145.84,
+   "t": "Class dismissed."
+  },
+  {
+   "s": 149.38,
+   "t": "Tonight's homework? Print the phone list."
+  },
+  {
+   "s": 151.81,
+   "t": "See you in the morning."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-27/Microsoft-for-Education-Daily_2026-12-27.mp4",
+  "mb": 21.8,
+  "bytes": 21797528,
+  "seconds": 155.18
+ },
+ "links": {}
+}

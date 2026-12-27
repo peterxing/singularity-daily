@@ -1,13 +1,37 @@
 {
  "show": "Microsoft for Education Daily",
- "updated": "2026-12-25T23:42:53+00:00",
- "latest": "2026-12-26",
+ "updated": "2026-12-27T01:41:08+00:00",
+ "latest": "2026-12-27",
  "site": "https://peterxing.com/",
  "section": "https://peterxing.com/#/education",
  "share": "https://peterxing.com/daily/education",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2026-12-27",
+   "ep": 62,
+   "hook": "Show of hands.",
+   "day": "Sunday 27 December 2026",
+   "name": "Microsoft for Education Daily",
+   "stories": 15,
+   "edu": 5,
+   "titles": [
+    "A Minecraft farm shows New Zealand children how garlic gets to the shops",
+    "Word's Spike picks up the bits of an essay and puts them all down together",
+    "Windows' new take on its famous green hill was made by people, not AI"
+   ],
+   "cover": "daily/edu/media/2026-12-27/cover.webp",
+   "thumb": "daily/edu/media/2026-12-27/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/edu/media/2026-12-27/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-27/Microsoft-for-Education-Daily_2026-12-27.mp4",
+    "mb": 21.8,
+    "bytes": 21797528,
+    "seconds": 155.18
+   }
+  },
   {
    "date": "2026-12-26",
    "ep": 61,
@@ -72,7 +96,7 @@
    "cover": "daily/edu/media/2026-12-24/cover.webp",
    "thumb": "daily/edu/media/2026-12-24/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/edu/media/2026-12-24/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-24/Microsoft-for-Education-Daily_2026-12-24.mp4",
     "mb": 42.4,
