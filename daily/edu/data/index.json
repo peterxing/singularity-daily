@@ -1,13 +1,37 @@
 {
  "show": "Microsoft for Education Daily",
- "updated": "2026-12-27T01:41:08+00:00",
- "latest": "2026-12-27",
+ "updated": "2026-12-27T23:32:00+00:00",
+ "latest": "2026-12-28",
  "site": "https://peterxing.com/",
  "section": "https://peterxing.com/#/education",
  "share": "https://peterxing.com/daily/education",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2026-12-28",
+   "ep": 63,
+   "hook": "You first.",
+   "day": "Monday 28 December 2026",
+   "name": "Microsoft for Education Daily",
+   "stories": 15,
+   "edu": 5,
+   "titles": [
+    "Karnataka's state training centres should teach students to try a task before they ask AI",
+    "Windows voice typing is reportedly getting a filter that shuts out the noise around you",
+    "Yokohama's garden expo opens in March, but you can already walk round it in Minecraft Education"
+   ],
+   "cover": "daily/edu/media/2026-12-28/cover.webp",
+   "thumb": "daily/edu/media/2026-12-28/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/edu/media/2026-12-28/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-28/Microsoft-for-Education-Daily_2026-12-28.mp4",
+    "mb": 22.2,
+    "bytes": 22218189,
+    "seconds": 164.5
+   }
+  },
   {
    "date": "2026-12-27",
    "ep": 62,
@@ -72,7 +96,7 @@
    "cover": "daily/edu/media/2026-12-25/cover.webp",
    "thumb": "daily/edu/media/2026-12-25/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/edu/media/2026-12-25/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-25/Microsoft-for-Education-Daily_2026-12-25.mp4",
     "mb": 22.5,

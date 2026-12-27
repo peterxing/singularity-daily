@@ -1,0 +1,543 @@
+{
+ "show": "Microsoft for Education Daily",
+ "name": "Microsoft for Education Daily",
+ "date": "2026-12-28",
+ "ep": 63,
+ "hook": "You first.",
+ "day": "Monday 28 December 2026",
+ "note": "",
+ "tldr": "Students in Karnataka should learn to try it themselves before they ask AI, Yokohama's 2027 expo is already open in Minecraft Education, and tonight's job is to find your recovery key.",
+ "chapters": [
+  "The classroom",
+  "The English room",
+  "The school garden",
+  "The staff room",
+  "The history room",
+  "The IT desk",
+  "The maths room",
+  "The front gate",
+  "The common room",
+  "The print room",
+  "The exam hall",
+  "The assembly hall",
+  "Film club",
+  "The workshop",
+  "Home time"
+ ],
+ "window": "Window: the weekend to 08:32 AEDT on Mon 28 Dec 2026 (Sunday afternoon in the US), plus a few stories from earlier in the week.",
+ "notes": [
+  "Reported, not announced by Microsoft: voice typing that filters out noise. As of early Monday in Sydney, Blackboard was still offline, and its times are estimates.",
+  "The article about Seto's iPads was paid for by Microsoft Japan. Yokohama's Minecraft world, the pocket Xbox and the card-sized computer aren't Microsoft products.",
+  "The recovery key, the exam deadlines and Edge's A.I. model aren't new: they're advice published this weekend, or a date worth knowing."
+ ],
+ "post": {
+  "text": "You first. 🤖\n\nThe weekend at Microsoft for education, one classroom at a time:\n- Karnataka, India: students try it themselves, then ask AI\n- Yokohama's 2027 garden expo, open now in Minecraft Education\n- Windows may ask for a 48-digit key. Find yours tonight",
+  "alt": "Microsoft news for education (28 Dec 2026) as a toy school with its front off, one tiny lit room for each story: a robot with its hand up while a child does the sum, a pupil dictating inside a glass jar, a garden made of blocks, the Mona Lisa in the rain, a key so long it takes four people to carry, a wooden horse turned away at the gate, and a tiny Xbox in a coat pocket at home time."
+ },
+ "ticker": [
+  "RECOVERY KEY, YOUR OWN PC: AKA.MS/MYRECOVERYKEY. A SCHOOL ONE: AKA.MS/AADRECOVERYKEY, OR ASK IT",
+  "KARNATAKA: THE COURSES ARE OPEN TO ANYONE WHO HAS FINISHED CLASS 10, AND TO WORKING PROFESSIONALS",
+  "KARNATAKA: CERTIFICATES STACK, FROM ONE MONTH TO A TWELVE-MONTH ADVANCED DIPLOMA",
+  "YOKOHAMA IN MINECRAFT EDUCATION: NO ACCOUNT? BORROW ONE FOR 24 HOURS, UP TO 300 A DAY",
+  "THAT MINECRAFT YOKOHAMA COVERS THE WHOLE CITY, ABOUT 485 SQUARE KILOMETRES",
+  "BLACKBOARD: SOME CUSTOMERS MUST CHANGE THEIR SET-UP FIRST, AND ARE BEING TOLD DIRECTLY",
+  "UNIVERSITY OF ARIZONA: LOGINS, EMAIL, ZOOM AND CAMPUS WI-FI WERE STILL OFF ON SUNDAY MORNING, LOCAL TIME",
+  "LEARNING ZONE CLOSES ON 15 JANUARY: EXPORT YOUR LESSONS BEFORE THEN",
+  "SETO'S IPADS: SEVEN SCHOOLS THIS SCHOOL YEAR, AND ALL 22 BY THE END OF THE NEXT ONE",
+  "VOICE TYPING TODAY: PRESS THE WINDOWS KEY + H",
+  "IMAGINE CUP 2027: APPLICATIONS CLOSE ON 28 FEBRUARY, AND THERE'S A STUDENT CATEGORY",
+  "AZ-400 AND MB-330 RETIRE ON 1 FEBRUARY. ALREADY PASSED? IT STAYS ON YOUR TRANSCRIPT",
+  "DUE TO RENEW AZ-400 OR MB-330? DO IT BEFORE THE DATE",
+  "PAPERCUT: THE FIX IS DUE AT 10AM AEDT ON TUESDAY, SO KEEP THE PRINT SERVER OFF THE INTERNET UNTIL THEN",
+  "EDGE'S AI MODEL, FOR SCHOOL IT: SET GENAILOCALFOUNDATIONALMODELSETTINGS TO 1",
+  "EDGE'S AI MODEL, ON YOUR OWN PC: SETTINGS, COPILOT AND AI, ON-DEVICE AI. JUST DELETING THE FILE DOESN'T WORK",
+  "MOST BASIC SCHOOL LAPTOPS CAN'T RUN EDGE'S AI MODEL: IT WANTS 16 GB OF MEMORY AND 20 GB OF FREE SPACE",
+  "FAMILY SAFETY IS LEAVING WINDOWS, BUT THE PHONE APP AND THE WEBSITE CARRY ON",
+  "WINDOWS POWERSHELL 5.1 IS DEPRECATED TOO, BUT IT'S STILL THERE",
+  "OPENED A FAKE EPISODE? TAKE THE PC OFFLINE, SCAN OR REINSTALL IT, AND CHANGE PASSWORDS ON ANOTHER DEVICE",
+  "SATYA NADELLA ALSO WANTS AN EMERGENCY BRAKE ON AI AGENTS",
+  "SHAREPOINT: SENDING NEWS TO ONE AUDIENCE IS DUE IN JANUARY",
+  "THE POCKET XBOX HAS A 7-INCH SCREEN AND THE ORIGINAL XBOX SOFTWARE"
+ ],
+ "sources": [
+  "The Hindu",
+  "The Economic Times",
+  "Kodomo to IT",
+  "Neowin",
+  "BornCity",
+  "Windows Report",
+  "ReseEd",
+  "The Times of India",
+  "NDTV Profit",
+  "How-To Geek",
+  "Microsoft Support",
+  "Blackboard",
+  "University of Arizona",
+  "Microsoft 365 Roadmap",
+  "MakeUseOf",
+  "Microsoft Learn",
+  "The Register",
+  "TorrentFreak",
+  "Notebookcheck",
+  "OMG! Ubuntu",
+  "TechEBlog",
+  "TechSpot",
+  "Tom's Hardware"
+ ],
+ "scanned": 2168,
+ "stories": [
+  {
+   "id": "karnataka-try-it-first",
+   "title": "Karnataka's state training centres should teach students to try a task before they ask AI",
+   "summary": "From 1 January, state-run KEONICS centres across Karnataka, India, are due to share one curriculum: Python, Microsoft 365 and accounting software, plus trying a task yourself before using AI, checking its output and saying you used it. It isn't a Microsoft programme, and the robot with its hand up is our picture of the rule.",
+   "for": "Students and working adults, and anyone teaching with AI",
+   "status": "From 1 January 2027",
+   "edu": true,
+   "chapter": "The classroom",
+   "badge": null,
+   "date": "2026-12-27",
+   "sources": [
+    {
+     "outlet": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/karnataka/keonics-to-roll-out-unified-digital-learning-system-across-karnataka-from-jan-1/article71862241.ece"
+    },
+    {
+     "outlet": "The Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/india/keonics-to-roll-out-uniform-digital-training-platform-across-karnataka-from-jan-1/articleshow/137082726.cms"
+    }
+   ]
+  },
+  {
+   "id": "windows-voice-isolation",
+   "title": "Windows voice typing is reportedly getting a filter that shuts out the noise around you",
+   "summary": "A tester found a new look for Windows 11's voice typing, with Voice Isolation, automatic punctuation, and start and stop sounds. Microsoft hasn't announced it, there's no date, and it isn't known which PCs it will need. Today's version opens with Windows key + H. Dictating an essay in class is our own example.",
+   "for": "Students who dictate, and anyone in a noisy room",
+   "status": "Found by a tester, not announced",
+   "edu": false,
+   "chapter": "The English room",
+   "badge": "REPORTED",
+   "date": "2026-12-27",
+   "sources": [
+    {
+     "outlet": "Neowin",
+     "url": "https://www.neowin.net/news/windows-11-voice-typing-is-reportedly-getting-a-revamp/"
+    },
+    {
+     "outlet": "BornCity",
+     "url": "https://borncity.com/news/windows-11-voice-typing-microsoft-plant-neue-oberflaeche-und-geraeuschfilter/"
+    }
+   ]
+  },
+  {
+   "id": "yokohama-expo-minecraft",
+   "title": "Yokohama's garden expo opens in March, but you can already walk round it in Minecraft Education",
+   "summary": "GREEN x EXPO 2027 opens on 19 March. A free Minecraft Education world rebuilds its site, and the rest of the city, for anyone in Japan. Find a plant, and the world names it and adds it to a guide checked by a university professor. You sign up first, and can borrow an account for 24 hours. It's by a Japanese non-profit, not Microsoft.",
+   "for": "Teachers, pupils and families in Japan",
+   "status": "Open now in Japan, free, with sign-up",
+   "edu": true,
+   "chapter": "The school garden",
+   "badge": "THIS WEEK",
+   "date": "2026-12-25",
+   "sources": [
+    {
+     "outlet": "Kodomo to IT",
+     "url": "https://edu.watch.impress.co.jp/docs/news/2167886.html"
+    },
+    {
+     "outlet": "Kodomo to IT, on Yahoo! Japan",
+     "url": "https://news.yahoo.co.jp/articles/d0598b0ee24eb055bded97c52f6da24e217488e7"
+    }
+   ]
+  },
+  {
+   "id": "seto-windows-on-ipads",
+   "title": "Teachers in Seto, Japan, are getting Windows on the iPads they already teach with",
+   "summary": "The city runs Windows in the cloud with Azure Virtual Desktop, so school paperwork no longer needs a separate PC, which part-time staff had to share. Three schools tried it first. It's seven this school year, and all 22 by the end of the next one. The article was paid for by Microsoft Japan.",
+   "for": "Teachers and school IT",
+   "status": "Rolling out, school by school",
+   "edu": true,
+   "chapter": "The staff room",
+   "badge": "THIS WEEK",
+   "date": "2026-12-21",
+   "sources": [
+    {
+     "outlet": "ReseEd",
+     "url": "https://reseed.resemom.jp/article/2026/12/21/14836.html"
+    }
+   ]
+  },
+  {
+   "id": "golden-age-for-the-living",
+   "title": "AI's golden age should feel like one to the people living in it, says Microsoft's chief executive",
+   "summary": "In an essay called A Golden Age for the Living, Satya Nadella says the Renaissance was a hard time to live through, and asks what good a golden age of AI would be if people remember it the same way. He also wants an emergency brake on AI agents. It's an opinion, and a good question for a history class.",
+   "for": "History classes and school leaders",
+   "status": "Opinion",
+   "edu": false,
+   "chapter": "The history room",
+   "badge": null,
+   "date": "2026-12-27",
+   "sources": [
+    {
+     "outlet": "The Times of India",
+     "url": "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-ceo-satya-nadella-has-a-confession-about-the-ai-boom-says-while-often-the-scaling-laws-feel-like-theyre-handing-us-superpowers-i-sometimes-catch-myself-wondering-whether-/articleshow/137088168.cms"
+    },
+    {
+     "outlet": "NDTV Profit, on MSN",
+     "url": "https://www.msn.com/en-in/news/other/satya-nadella-warns-ai-agents-could-become-insider-risks-for-companies-keep-an-emergency-brake/ar-AA2kqBAw"
+    }
+   ]
+  },
+  {
+   "id": "find-your-recovery-key",
+   "title": "Windows may have encrypted your PC by itself, so find its 48-digit recovery key before you need it",
+   "summary": "On compatible PCs, signing in with a Microsoft, work or school account during setup can turn encryption on. A new motherboard or a BIOS update can then make Windows ask for the key. Yours is at aka.ms/myrecoverykey; for a school PC, try aka.ms/aadrecoverykey or ask IT. Microsoft can't replace a lost one.",
+   "for": "Everyone with a Windows PC, and school IT",
+   "status": "How-to",
+   "edu": false,
+   "chapter": "The IT desk",
+   "badge": null,
+   "date": "2026-12-27",
+   "sources": [
+    {
+     "outlet": "Microsoft Support",
+     "url": "https://support.microsoft.com/en-us/windows/security/encryption/find-your-bitlocker-recovery-key"
+    },
+    {
+     "outlet": "How-To Geek",
+     "url": "https://www.howtogeek.com/windows-11-may-have-encrypted-your-ssd-without-asking-but-theres-a-fix/"
+    }
+   ]
+  },
+  {
+   "id": "blackboard-nearly-back",
+   "title": "Blackboard says it's nearly ready to start bringing its online classroom back",
+   "summary": "At 1:06pm on Sunday, US Eastern time, it expected to start later that day, and to reach most customers within 24 to 36 hours of starting. Some must change their set-up first, and are being told directly. Its times are estimates, and nothing suggests a fault at Microsoft.",
+   "for": "Schools and universities that teach on Blackboard",
+   "status": "Still offline early on 28 December",
+   "edu": true,
+   "chapter": "The maths room",
+   "badge": null,
+   "date": "2026-12-27",
+   "sources": [
+    {
+     "outlet": "Blackboard",
+     "url": "https://status.blackboard.com/"
+    }
+   ]
+  },
+  {
+   "id": "teams-blocked-file-types",
+   "title": "Teams admins can now choose which file types are blocked in chats and channels",
+   "summary": "Weaponizable File Protection stops the kinds of file that can carry malware. IT teams can now change the list to fit their own security needs, or keep Microsoft's recommended one. The roadmap doesn't mention education plans, so check yours has it. The wooden horse is our own picture of it.",
+   "for": "School and university IT",
+   "status": "Launched, December 2026",
+   "edu": false,
+   "chapter": "The front gate",
+   "badge": "THIS WEEK",
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=571298"
+    }
+   ]
+  },
+  {
+   "id": "edge-on-device-ai-model",
+   "title": "On powerful PCs, Edge downloads an AI model of 4 to 5 GB unless you tell it not to",
+   "summary": "Settings, Copilot and AI, On-device AI turns it off; just deleting the file doesn't work, because it comes back. School IT can set the policy GenAILocalFoundationalModelSettings to 1, which stops the download and deletes the model. Most basic school laptops don't meet the requirements.",
+   "for": "School IT, and anyone short of space",
+   "status": "How-to",
+   "edu": false,
+   "chapter": "The common room",
+   "badge": null,
+   "date": "2026-12-27",
+   "sources": [
+    {
+     "outlet": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-policies/genailocalfoundationalmodelsettings"
+    },
+    {
+     "outlet": "MakeUseOf",
+     "url": "https://www.makeuseof.com/chrome-edge-on-device-ai-models-storage/"
+    }
+   ]
+  },
+  {
+   "id": "the-49-day-printer-bug",
+   "title": "The Windows bug that only stopped printers after 49 days, and the tester who had to wait for it",
+   "summary": "A Windows counter goes back to zero after about 49 days and 17 hours, and print jobs that relied on it could get stuck, with no error. To see it happen again, a former Microsoft tester tells The Register, he waited nearly 50 days. It's history, not a current fault, and the pizza boxes are our own touch.",
+   "for": "Computing teachers, and anyone who looks after printers",
+   "status": "A story from the archives",
+   "edu": false,
+   "chapter": "The print room",
+   "badge": null,
+   "date": "2026-12-27",
+   "sources": [
+    {
+     "outlet": "The Register",
+     "url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834"
+    }
+   ]
+  },
+  {
+   "id": "az-400-mb-330-retire",
+   "title": "Microsoft's DevOps Engineer Expert exam and a Dynamics 365 supply chain exam retire on 1 February",
+   "summary": "After that date you can't take AZ-400 or MB-330, or earn their certifications. If you're studying for one, sit it in January; if you're due to renew, do it before the date. Certifications you already have stay on your transcript. It's a reminder: the list was last updated on 30 November.",
+   "for": "Students and staff working towards either exam",
+   "status": "Retires 1 February 2027",
+   "edu": true,
+   "chapter": "The exam hall",
+   "badge": null,
+   "date": "2026-11-30",
+   "sources": [
+    {
+     "outlet": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/credentials/support/retired-certification-exams"
+    }
+   ]
+  },
+  {
+   "id": "windows-leavers-2026",
+   "title": "What Windows lost in 2026, and what goes next: Family Safety and the Telnet client",
+   "summary": "3D Viewer left the Microsoft Store on 1 July. The Telnet client and the Family Safety app for Windows are down to go in a future release, with no dates yet; Family Safety's phone app and website carry on. If a lab or a script still uses Telnet, it's worth planning a change.",
+   "for": "School IT, computing teachers and parents",
+   "status": "Due for removal, no dates yet",
+   "edu": false,
+   "chapter": "The assembly hall",
+   "badge": null,
+   "date": "2026-12-27",
+   "sources": [
+    {
+     "outlet": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/windows/whats-new/deprecated-features"
+    },
+    {
+     "outlet": "Neowin",
+     "url": "https://www.neowin.net/news/every-windows-feature-microsoft-removed-or-deprecated-in-2026/"
+    }
+   ]
+  },
+  {
+   "id": "fake-tv-episodes",
+   "title": "A hacked TV download site was handing out Windows malware in place of episodes",
+   "summary": "TorrentFreak checked 500 listings, and 498 led to a ZIP file with malware; a real episode should be a video file. If someone has run one, take the PC offline, scan it or reinstall Windows, and change passwords on another device. It isn't a Microsoft site, or a fault in Windows.",
+   "for": "Students, and the IT teams who help them",
+   "status": "Security warning",
+   "edu": false,
+   "chapter": "Film club",
+   "badge": null,
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "outlet": "Notebookcheck",
+     "url": "https://www.notebookcheck.net/Torrent-site-EZTV-hacked-to-deliver-Windows-malware-instead-of-TV-show-episodes.1489315.0.html"
+    }
+   ]
+  },
+  {
+   "id": "card-sized-windows-computer",
+   "title": "The Radxa X5 is a whole computer the size of a bank card, and it can run Windows 11",
+   "summary": "It has an Intel processor, up to 16 GB of memory, pins for sensors and a Raspberry Pi chip to control them. There's no price or sale date yet; early 2027 looks likely. It isn't made by Microsoft, and watering the class plant is our own example.",
+   "for": "Computing clubs and makers",
+   "status": "Announced, no price or date yet",
+   "edu": false,
+   "chapter": "The workshop",
+   "badge": null,
+   "date": "2026-12-20",
+   "sources": [
+    {
+     "outlet": "OMG! Ubuntu",
+     "url": "https://www.omgubuntu.co.uk/2026/12/radxa-x5-intel-n150-announced"
+    }
+   ]
+  },
+  {
+   "id": "pocket-xbox-series-s",
+   "title": "A hobbyist has turned an Xbox Series S into a handheld that fits in a coat pocket",
+   "summary": "It took about seven months. It has a 7-inch screen, two SSDs and the original Xbox software, and enough battery for about an hour of a big game. It's a one-off, not a product or a Microsoft plan.",
+   "for": "Students who like to build things",
+   "status": "A one-off, not for sale",
+   "edu": false,
+   "chapter": "Home time",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "TechEBlog",
+     "url": "https://www.techeblog.com/diy-custom-built-xbox-series-s-handheld-console/"
+    },
+    {
+     "outlet": "TechSpot",
+     "url": "https://www.techspot.com/news/115098-modder-builds-handheld-xbox-series-s-7-inch.html"
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 0.2,
+   "t": "This robot knows the answer, and it has to wait."
+  },
+  {
+   "s": 2.94,
+   "t": "From January, state training centres across Karnataka, in India, should be teaching Microsoft 365, and a simple rule."
+  },
+  {
+   "s": 11.18,
+   "t": "You first, then the AI."
+  },
+  {
+   "s": 13.73,
+   "t": "This is Microsoft for Education Daily."
+  },
+  {
+   "s": 16.08,
+   "t": "What's new, one classroom at a time."
+  },
+  {
+   "s": 19.86,
+   "t": "Try dictating an essay while everyone else is talking."
+  },
+  {
+   "s": 22.71,
+   "t": "A tester's found Windows voice typing that shuts them out. No date yet."
+  },
+  {
+   "s": 28.13,
+   "t": "Yokohama's garden expo doesn't open till March."
+  },
+  {
+   "s": 31.02,
+   "t": "In Minecraft Education, anyone in Japan can walk round it now, and collect the plants."
+  },
+  {
+   "s": 37.45,
+   "t": "In Seto, Japan, teachers had iPads for lessons, but had to find a PC for the paperwork."
+  },
+  {
+   "s": 43.52,
+   "t": "So the city's putting Windows on the iPads."
+  },
+  {
+   "s": 46.76,
+   "t": "The Renaissance gave us the Mona Lisa, and it was miserable to live in."
+  },
+  {
+   "s": 50.6,
+   "t": "AI's golden age should do better, says Microsoft's chief. Discuss."
+  },
+  {
+   "s": 56.07,
+   "t": "One day, Windows may ask for your recovery key, all forty-eight digits of it."
+  },
+  {
+   "s": 60.15,
+   "t": "Find it tonight, in your Microsoft account. Even Microsoft can't replace a lost one."
+  },
+  {
+   "s": 66.41,
+   "t": "Blackboard, the online classroom, says it's nearly ready to come back."
+  },
+  {
+   "s": 70.69,
+   "t": "For most, that should take up to a day and a half. Keep the chalk handy."
+  },
+  {
+   "s": 75.72,
+   "t": "Somebody's sent the school a lovely wooden horse."
+  },
+  {
+   "s": 78.41,
+   "t": "In Teams, admins can now choose which kinds of file get turned away at the gate."
+  },
+  {
+   "s": 84.0,
+   "t": "If your laptop's powerful enough, Edge may have moved an AI in without asking."
+  },
+  {
+   "s": 88.19,
+   "t": "It's four gigabytes or more. One switch in settings moves it out."
+  },
+  {
+   "s": 93.3,
+   "t": "An old Windows bug waited forty-nine days, then stopped the printers."
+  },
+  {
+   "s": 97.14,
+   "t": "So the tester who caught it had to wait forty-nine days too."
+  },
+  {
+   "s": 101.58,
+   "t": "Even exams retire. Two of Microsoft's go on the first of February."
+  },
+  {
+   "s": 105.99,
+   "t": "Studying DevOps, or supply chains? Sit yours in January."
+  },
+  {
+   "s": 110.89,
+   "t": "It's leavers' assembly for Windows, and 3D Viewer's already gone."
+  },
+  {
+   "s": 114.82,
+   "t": "Family Safety and Telnet are next. Nobody's told them when."
+  },
+  {
+   "s": 119.16,
+   "t": "On a hacked TV site, 498 of 500 downloads led to a virus."
+  },
+  {
+   "s": 124.13,
+   "t": "Tell your students. Real episodes don't come in a ZIP."
+  },
+  {
+   "s": 128.48,
+   "t": "This whole computer is the size of a bank card, and it can run Windows."
+  },
+  {
+   "s": 132.5,
+   "t": "Add a sensor, and it could water the class plant. No price yet."
+  },
+  {
+   "s": 137.79,
+   "t": "Somebody's spent seven months shrinking an Xbox to fit in a coat pocket."
+  },
+  {
+   "s": 141.79,
+   "t": "The battery lasts about an hour. That's the bus ride home."
+  },
+  {
+   "s": 146.23,
+   "t": "So next year, let AI get the door."
+  },
+  {
+   "s": 148.46,
+   "t": "You first."
+  },
+  {
+   "s": 152.43,
+   "t": "That's day 63."
+  },
+  {
+   "s": 154.14,
+   "t": "Class dismissed."
+  },
+  {
+   "s": 157.66,
+   "t": "Tonight's homework? Find your recovery key."
+  },
+  {
+   "s": 160.27,
+   "t": "See you in the morning."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-28/Microsoft-for-Education-Daily_2026-12-28.mp4",
+  "mb": 22.2,
+  "bytes": 22218189,
+  "seconds": 164.5
+ },
+ "links": {}
+}
