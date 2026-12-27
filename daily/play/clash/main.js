@@ -180,7 +180,7 @@ export class Game {
     this.w = w;
     this.h = t;
     this.dpr = window.devicePixelRatio;
-    const shape = (w < t * 0.95 && w < 1000) || w < 540 ? 'tall' : t < 530 ? 'low' : 'wide';
+    const shape = (w < t * (w < 700 ? 1.05 : 0.95) && w < 1000) || w < 540 ? 'tall' : t < 530 ? 'low' : 'wide';   // a folding phone held open is nearly square, and still a phone
     const u = shape === 'tall' ? Math.min(1.7, Math.max(0.82, Math.min(w / 390, t / 700))) : shape === 'low' ? Math.min(1.35, Math.max(0.66, Math.min(w / 844, t / 390))) : Math.max(0.6, Math.min(w / 1440, t / 820));
     this.shape = shape;
     this.root.dataset.shape = shape;

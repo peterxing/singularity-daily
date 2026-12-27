@@ -1,6 +1,6 @@
 /* The look every page of peterxing.com shares (since 22 Dec 2026): fonts, colours, the bar, buttons, the footer. index.html adds
-   site.css (the Daily itself); the standalone pages (play, navigate, light-geometry, chiral-lattice, de-sitter-lab, ruliad-lab,
-   shape-of-now, afterlight, hypothesis-atlas, speaking, support) add page.css.
+   site.css (the Daily itself); the standalone pages (play, eacc-vs-ea, neural-clash, vector-raid, navigate, light-geometry,
+   chiral-lattice, de-sitter-lab, ruliad-lab, shape-of-now, afterlight, hypothesis-atlas, speaking, support) add page.css.
    The idea: things you read are set like print, on ruled columns with no boxes; things you operate (the player, the chart, the labs,
    the game) are framed like screens. Anton is the show's voice (hooks, titles, numerals), Newsreader is the paper's (headlines,
    forecasts, chapters) and Schibsted Grotesk is the interface. Orange is the one signal colour: the present moment, the thing that's
@@ -75,6 +75,13 @@ main:focus { outline: none; }
 .edition .half { fill: currentColor; stroke: none; }
 .edition:hover { color: var(--white); }
 .edition[aria-pressed="true"] svg { transform: rotate(180deg); }
+/* its second row: the pages under the tab you're in (the Daily's are in index.html, and site.css shows the right group; the games' are on each game's page) */
+.subnav { border-top: 1px solid var(--line); }
+.subnav > div { display: flex; gap: 26px; overflow-x: auto; scrollbar-width: none; }
+.subnav > div::-webkit-scrollbar { display: none; }
+.subnav a { flex: none; padding: 11px 0; font-size: 14.5px; color: var(--dim); text-decoration: none; }
+.subnav a:hover { color: var(--white); }
+.subnav a[aria-current] { color: var(--white); font-weight: 700; }
 
 /* ================================================================== buttons */
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 42px; padding: 0 17px; border: 1px solid var(--line-2); border-radius: var(--radius); background: transparent; color: var(--white); font: 650 15px/1.15 var(--sans); text-decoration: none; cursor: pointer; transition: background-color 0.12s, border-color 0.12s, color 0.12s; }
@@ -114,6 +121,8 @@ main:focus { outline: none; }
   .nav a { flex: 1 1 0; min-width: 0; flex-direction: column; justify-content: center; gap: 4px; font-size: 12px; font-weight: 600; }
   .nav svg { display: block; }
   .nav a[aria-current]::after { top: -1px; bottom: auto; left: 22%; right: 22%; }
+  .subnav > div { mask-image: linear-gradient(90deg, #000 calc(100% - 44px), transparent); }
+  .subnav > div::after { content: ''; flex: 0 0 26px; }
   .foot-cols { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 350px) {

@@ -15,13 +15,14 @@ One page holds everything the show publishes, and shows one part of it at a time
 very long page). The bar along the top, under the thumb on a phone, has five groups: **Today** (the front page, Stories, The
 week), **Forecasts** (Predictions vs reality, Right or wrong, Which path?, and Members once that's open), **Frontier**
 (Benchmarks, Problems solved), **The Guide** (the book, the author) and **Shows** (every episode, The Transhuman Daily,
-Microsoft for Education Daily, About the show), then **Play**, the game. Every address below opens its own part.
+Microsoft for Education Daily, About the show), then **Play**, the games (a page each, with a row of their own under the bar).
+Every address below opens its own part.
 
 - **The front page** — one line on what the site is; the countdown (below); the Horizon, a chart of every forecast in the
   Guide by date and odds, with time itself bending around its best guess for superintelligence (point at a dot, or tap it, to
   read its forecast); today's episode and its leading stories; where the forecasts stand (the verdicts so far, the path we
   appear to be on, what's moving now); the frontier (the benchmark leaders, the tally of problems solved and the labs); the
-  game; the book; the week in the forecasts; the other two shows; and lines inviting readers to support the show
+  games; the book; the week in the forecasts; the other two shows; and lines inviting readers to support the show
   (`/support`) and to book Peter to speak (`/speaking`), which the footer also links to.
 - **Countdown to the singularity** — a clock ticking down to the start (midnight, Sydney time) of the
   best-guess month of the Guide's forecast that superintelligence emerges (today May 2028, window January–September
@@ -189,6 +190,26 @@ also reports what changed in the game since the day before, and whether the game
 are behind the site's. Its share card is `daily/play/og.jpg`, drawn from the game's own key art, which is also
 `daily/play/key.webp`. If chatgpt.site ever refuses to be framed, the page's fine print links to the game directly.
 
+**The arcade** (since 27 December 2026, Peter's request: "incorporate these games into the play section") is three more of Peter's games,
+each framed on a page of its own like the first: *Singularity: e/acc vs EA* (**peterxing.com/eacc-vs-ea**, from
+singularity-five.peterxing.chatgpt.site), a five-a-side arena battle over how fast AI should go, for up to ten; *Neural Clash*
+(**peterxing.com/neural-clash**, from neural-clash.peterxing.chatgpt.site), a one-on-one fighter; and *Vector Raid*
+(**peterxing.com/vector-raid**, from vector-raid.peterxing.chatgpt.site), a side-scrolling shooter for one or two. All three share one
+cast, the people who argue over AI's future, so they're satire and each page says so; the site's own pictures of them (posters and
+share cards in `daily/play/arcade/`, made from the games' own scenes) show the games' robots and none of those people's faces.
+What makes them the Daily's is the list under each, "What they've really predicted" (`cast` in `daily/page.js`): the people in the game
+who are among the forecasters this site keeps score of, with the next date each has given for AI, from `daily/data/forecasters.json`, and
+in the two games that can open on a chosen fighter (`?hero=<name>`) a link to play as them. `?room=<code>` goes along to the game too.
+Online play goes through each game's own server, not between players' devices. The show's daily `engine/build/game.py check` reports a
+game that stops loading or can't be framed any more, and anything its page here says that the game no longer does.
+
+**The games that run at their own addresses** (those three and the first) are framed by `arcade` in `daily/page.js`. On a big screen the
+game fills the first screen. On a phone there's too little room for that between the bars, an iPhone can't put a framed game in full
+screen, and a page that two busy thumbs have zoomed can't be zoomed back, so the game waits behind its picture until *Play*, then has the
+whole window, with a thin bar for the way out: across the top, or beside the notch when the phone's on its side. *Close*, or going back,
+ends it. All five games share the row under the bar (each page has its own copy of it: add a game to all five), and the strip under a
+game drops out of the first screen before the game gets any smaller than it was without that row.
+
 **The labs** (since 13, 22, 24 and 25 December 2026, Peter's requests) are interactive models of new physics papers, of big ideas
 about physics and of one thought experiment, each shown in Problems solved and at an address of its own, framed full screen like the
 first game: the **Chiral Lattice Lab** (**peterxing.com/chiral-lattice**, from chiral-lattice.peterxing.chatgpt.site: Nathaniel
@@ -260,11 +281,11 @@ labels take whichever spot hides the fewest dots, or go unsaid.
 | --- | --- |
 | `index.html` | the Daily's sections in order; `data-in` says which views each belongs to |
 | `daily/base.css` | what every page shares: fonts, colours, the bar, buttons, the footer |
-| `daily/site.css`, `daily/page.css` | the Daily's own styles; the standalone pages' (play, the labs, speaking, support) |
+| `daily/site.css`, `daily/page.css` | the Daily's own styles; the standalone pages' (the games, the labs, speaking, support) |
 | `daily/look.js` | in every page's head: the reader's edition, typographic quotes, and what a line never splits (a day and its month, an initial and its name, a short sum such as n² + 1); the data keeps plain quotes and spaces |
 | `daily/route.js` | before anything is drawn: which view an address opens, and where links to the old layouts go |
 | `daily/app.js` | loads the data and draws every view; `daily/front.js` the front page, `daily/atlas.js` the Hypothesis Atlas's map, `daily/th.js` and `daily/edu.js` the other shows, `daily/members.js` the members' part |
-| `daily/page.js` | the standalone pages: the labs' and the game's words, the share buttons |
+| `daily/page.js` | the standalone pages: the labs' and the first game's words, the framed games and who's in them, the share buttons |
 
 Every asset is loaded with `?v=<date><letter>`, which changes with each design release so readers' browsers fetch the new one.
 Inter and JetBrains Mono stay in `daily/fonts/` because the forecasts' share cards are drawn with them.
@@ -323,14 +344,14 @@ Older episodes stream from their release (or download).
 
 peterxing.com is served by the [`post-agi-planning`](https://github.com/peterxing/post-agi-planning) Vercel project. Its
 Routing Middleware (`middleware.ts`) serves this site at the bare domain, and `vercel.json` proxies `/daily` (an alias),
-`/daily/*`, `/support`, `/speaking`, `/play`, `/navigate`, `/light-geometry`, `/chiral-lattice`, `/de-sitter-lab`, `/ruliad-lab`,
-`/shape-of-now`, `/afterlight` and `/hypothesis-atlas` here. `/support` is
+`/daily/*`, `/support`, `/speaking`, `/play`, `/eacc-vs-ea`, `/neural-clash`, `/vector-raid`, `/navigate`, `/light-geometry`,
+`/chiral-lattice`, `/de-sitter-lab`, `/ruliad-lab`, `/shape-of-now`, `/afterlight` and `/hypothesis-atlas` here. `/support` is
 `support.html`, the supporter page (US$5 a month or a tip,
 through Stripe Payment Links in Transhumanism Australia's account); `engine/build/support.js page` in the
 production project fills in its links and prices (`data-pay`, `data-price`) from Stripe. `/speaking` is `speaking.html`, Peter's speaking page (keynotes, the AI futures briefing and
 workshops), written by hand here with its photos and share card in `daily/speaking/`; the briefing's deposit button is the
 Payment Link that `engine/build/support.js speaking` makes in the same Stripe account. `/play` is `play.html`, the game
-(above), and the labs' pages are named after their addresses. The front page and the footer link to them;
+(above), and the other games' and the labs' pages are named after their addresses. The front page and the footer link to them;
 `assemble_pages.py` publishes only the root files it lists, so a new root page needs adding there too. Links made for the
 Guide's old homepage are handled by `daily/route.js`, which opens the same place on this page: `/#chapter-3` the chapter,
 `/#event-2027-1` the forecast (in What it got right or wrong once it's due), `/#year-2030` that year of Predictions vs
@@ -391,7 +412,7 @@ Members' predictions are theirs, not the Guide's, and aren't judged.
 | `daily/data/paths.json` | "Which path are we on?": the four dimensions with each state's forecasters' odds and evidence-weighted odds, the voices on each state and today's reading with its sources; the eight paths with their shares, matched readings, holders and signposts; every voice's positions with their basis; the method; a daily history |
 | `daily/data/benchmarks.json` | the Benchmarks section: each benchmark (name, group, what it measures, source, its state of the art with model and date, the best a year ago and its history where long-running, and Dune Bench's whole ranking) and each frontier model on the board (lab, release date, open weights, context window, price, parameters with where they come from, system card, and its best score on each benchmark with the reasoning-effort setting), from the production project's `benchmarks.json` and what `engine/build/benchmarks.py refresh` pulled |
 | `daily/data/markets.json` | the prediction markets: each platform (what it is), and each question on the board (platform, its own words and outcome, link, topic, the Guide forecast or predictions it tests and how it differs, status and result, close date, the month it sits in, its odds now with 7- and 30-day moves and 120 days of history, bid and ask and volume or Metaculus forecasters, the Community Prediction where Metaculus's API shares it, its embed link, and an excerpt of its rules), from the production project's `markets.json` and what `engine/build/markets.py refresh` pulled |
-| `daily/data/game.json` | the first game's own words (name, subtitle, premise, tagline and description), as the production project's daily `engine/build/game.py check` last read them from the game, with when they last changed; peterxing.com/navigate quotes them |
+| `daily/data/game.json` | the first game's own words (name, subtitle, premise, tagline and description), as the production project's daily `engine/build/game.py check` last read them from the game, with when they last changed (peterxing.com/navigate quotes them), and `arcade.cast`: which of the tracked forecasters are in the arcade's games |
 | `daily/data/problems.json` | Problems solved: the totals; each famous list (what it is, who set it and when, its keeper, its tally, and each problem's status, who and when, whether AI took part, a note and its source; for the Erdős problems the database's counts); each science's open and solved problems as Wikipedia's lists name them, with the latest solved; AI's mathematical discoveries month by month and the latest ten (date, topic, field, people, model, review status, Lean, source); the labs (the site's words about each, the app's own words, its sections, whether it can be framed, and its paper); and the Guide forecast and prediction the section links, from the production project's `problems.json` and what `engine/build/problems.py refresh` pulled |
 | `daily/data/atlas.json` | the Hypothesis Atlas's studies: each one's number, subject, field, title, question and what its model shows, its first dial (name, unit, stops and where it starts), what it measures, and what its idea and its rival predict at every point along the dial, worked out from the app's own models by `engine/build/atlas.mjs` |
 | `daily/edu/data/index.json` | Microsoft for Education Daily: every episode (newest first), hook, counts, cover, video location |

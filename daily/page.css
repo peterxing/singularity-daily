@@ -1,15 +1,40 @@
-/* The standalone pages (play, navigate, light-geometry, chiral-lattice, de-sitter-lab, ruliad-lab, shape-of-now, afterlight,
-   hypothesis-atlas, speaking, support), on top of base.css. */
+/* The standalone pages (play, eacc-vs-ea, neural-clash, vector-raid, navigate, light-geometry, chiral-lattice, de-sitter-lab, ruliad-lab,
+   shape-of-now, afterlight, hypothesis-atlas, speaking, support), on top of base.css. */
 
 /* ================================================================== an app that fills the first screen, and the way down from it */
-.stage { position: relative; height: calc(100vh - 60px - 48px); height: calc(100svh - 60px - 48px); min-height: 440px; background: var(--screen) center / cover no-repeat; }
-.stage iframe { position: absolute; inset: 0; display: block; width: 100%; height: 100%; border: 0; background: transparent; }
+.stage { --bars: 60px; position: relative; height: calc(100vh - var(--bars) - 48px); height: calc(100svh - var(--bars) - 48px); min-height: 440px; background: var(--screen) center / cover no-repeat; }
+.playing-page .stage:not(.is-taking) { --bars: 105px; --room: 560px; height: max(calc(100svh - var(--bars) - 48px), min(calc(100svh - var(--bars)), var(--room))); } /* the games have a second row in the bar; in a short window the strip under the game gives way first, not the game */
+html:has(.playing-page) { --top-h: 105px; }
+.stage iframe { position: absolute; inset: 0; display: block; width: 100%; height: 100%; border: 0; background: transparent; color-scheme: light; } /* a frame that doesn't match its page's scheme is painted white until it has loaded */
 .stage .open { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); }
 .strip { display: flex; align-items: center; justify-content: center; height: 48px; padding: 0 12px; border-block: 1px solid var(--line); font-size: 15px; line-height: 1.25; text-align: center; color: var(--dim); text-decoration: none; }
 .strip .way-down { display: inline-block; } /* stays whole: with no room beside the first sentence, it goes under it */
 .strip b { font-weight: 650; }
 .strip:hover b { color: var(--orange); }
 @media (min-width: 761px) { .strip .short { display: none; } }
+
+/* ================================================================== a game that runs at its own address (page.js, "arcade"): on a big screen it's framed in the stage; on a phone it
+   waits behind its picture, then has the whole window, with a thin bar for the way out: across the top, or beside the notch when the phone's on its side. The bar and the cover sit
+   on pictures and on black, so their colours are fixed. */
+.g-cover { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: flex-end; padding: 0 var(--gut) 18px; background: linear-gradient(180deg, rgba(7, 7, 8, 0) 30%, rgba(7, 7, 8, 0.62) 58%, rgba(7, 7, 8, 0.94) 100%); color: #f6f3ec; }
+.g-name { margin: 0; font: 400 clamp(56px, 18.5vw, 104px)/0.92 var(--display); text-transform: uppercase; letter-spacing: -0.004em; text-wrap: balance; }
+.g-name small { display: block; margin-bottom: 6px; font-size: 0.36em; line-height: 1; letter-spacing: 0.01em; text-transform: uppercase; }
+[data-case="own"] .g-name, .lc { text-transform: none; } /* e/acc is written small */
+@media (orientation: portrait) { .stage:has(.g-cover) { background-size: var(--tall, cover); background-position: var(--tall-at, 50% 50%); } } /* where an upright phone looks in the picture */
+.g-play { display: flex; align-items: center; justify-content: space-between; gap: 14px; width: 100%; max-width: 440px; min-height: 62px; margin-top: 16px; padding: 0 16px; border: 0; border-radius: 0; background: #ff5a1f; color: #0b0b0c; font: 600 14.5px/1.25 var(--sans); text-align: right; cursor: pointer; touch-action: manipulation; }
+.g-play b { font: 400 34px/1 var(--display); color: inherit; }
+.stage.is-taking { position: fixed; inset: 0; z-index: 2147483000; display: flex; flex-direction: column; height: 100dvh; min-height: 0; padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); background: #000; transform-origin: 0 0; touch-action: none; }
+.stage.is-taking iframe { position: static; flex: 1 1 0; min-width: 0; min-height: 0; }
+.stage.is-taking .g-cover { display: none; }
+.has-taken, .has-taken body { overflow: hidden; overscroll-behavior: none; }
+.g-bar { flex: none; display: flex; align-items: center; justify-content: space-between; height: 44px; padding: 0 6px 0 16px; background: #000; color: #a7a298; font: 600 14px/1 var(--sans); }
+.g-bar button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-width: 44px; height: 44px; padding: 0 10px; border: 0; background: none; color: #f6f3ec; font: inherit; cursor: pointer; touch-action: manipulation; }
+.g-bar svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+@media (orientation: landscape) {
+  .stage.is-taking { flex-direction: row; padding-left: 0; }
+  .g-bar { flex-direction: column-reverse; justify-content: flex-end; width: max(44px, env(safe-area-inset-left)); height: auto; padding: 6px 0 0; }
+  .g-bar > span, .g-bar button span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
 
 /* ================================================================== the page's own name, then what it is */
 .pg { padding-top: clamp(34px, 5vw, 72px); }
@@ -117,6 +142,29 @@
 .first-game:hover b { color: var(--orange); }
 .ways.flush { margin-top: 0; }
 
+/* the other games: a shelf of pictures, each with what it is and who can play */
+.shelf { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 34px clamp(14px, 1.7vw, 24px); }
+.shelf a { color: var(--white); text-decoration: none; }
+.shelf img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; margin-bottom: 14px; border-radius: var(--radius); box-shadow: 0 0 0 1px var(--line); transition: box-shadow 0.12s; }
+.shelf a:hover img { box-shadow: 0 0 0 2px var(--fill); }
+.shelf b { display: block; font: 400 clamp(25px, 2.3vw, 33px)/1 var(--display); text-transform: uppercase; text-wrap: balance; }
+.shelf i { display: block; margin-top: 7px; font: 400 18px/1.32 var(--serif); color: var(--bone); text-wrap: balance; }
+.shelf small { display: block; margin-top: 7px; font-size: 14px; text-wrap: balance; color: var(--dim); }
+.shelf.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+/* the people in the arcade's games who have really said when: the date each has given, soonest first */
+.who { columns: 2; column-gap: var(--gap); margin: 0; padding: 0; list-style: none; border-top: 3px solid var(--white); }
+.who li { break-inside: avoid; display: grid; grid-template-columns: 104px minmax(0, 1fr); padding: 15px 0 17px; border-top: 1px solid var(--line); font-size: 15px; line-height: 1.42; }
+.who li:first-child { border-top: 0; }
+.who .d { font: 400 21px/1.2 var(--display); text-transform: uppercase; color: var(--white); }
+.who b { font-size: 16.5px; }
+.who .c { margin: 3px 0 7px; font: 400 18.5px/1.34 var(--serif); color: var(--bone); }
+.who .l { display: flex; flex-wrap: wrap; gap: 3px 18px; font-size: 14.5px; }
+.who .l a { color: var(--dim); text-decoration-color: var(--line-2); }
+.who .l a:hover, .who .l .as { color: var(--orange); }
+.who .l .as { font-weight: 650; text-decoration: none; }
+.who .l .as:hover { color: var(--white); }
+
 /* ================================================================== speaking and support */
 .sp-hero { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 5fr); gap: 26px var(--gap); align-items: end; }
 .sp-hero h1 { font-size: clamp(50px, 8.6vw, 138px); }
@@ -165,6 +213,7 @@
   .plays li:nth-child(n + 3), .bcards section:nth-child(n + 3) { margin-top: 24px; border-top: 1px solid var(--line); }
   .hc:nth-child(even), .bcards section:nth-child(even) { padding-right: 0; }
   .hp { height: 270px; }
+  .shelf { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 940px) {
   .two, .sp-hero, .sp-about { grid-template-columns: minmax(0, 1fr); }
@@ -174,7 +223,9 @@
   .steps li::before { font-size: 44px; }
 }
 @media (max-width: 760px) {
-  .stage { height: calc(100svh - 52px - 48px - 62px - env(safe-area-inset-bottom)); min-height: 380px; }
+  .stage { --bars: 52px; height: calc(100svh - var(--bars) - 48px - 62px - env(safe-area-inset-bottom)); min-height: 380px; }
+  .playing-page .stage:not(.is-taking) { --bars: 97px; --room: 505px; height: max(calc(100svh - var(--bars) - 110px - env(safe-area-inset-bottom)), min(calc(100svh - var(--bars) - 62px - env(safe-area-inset-bottom)), var(--room))); }
+  html:has(.playing-page) { --top-h: 97px; }
   .strip .long { display: none; }
   .pg h1, .sp-hero h1 { font-size: 16.5vw; }
   .ways, .opts { grid-template-columns: minmax(0, 1fr); }
@@ -194,11 +245,20 @@
   .cast { row-gap: 38px; }
   .hc h3 { font-size: 46px; }
   .pw summary, .fold > summary { display: list-item; padding: 12px 0; border-block: 1px solid var(--line); font-weight: 650; color: var(--white); cursor: pointer; }
-  .clock { columns: 1; }
+  .clock, .who { columns: 1; }
+  .who li { grid-template-columns: 92px minmax(0, 1fr); }
+  .shelf, .shelf.three { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .shelf a { display: grid; grid-template-columns: 38% minmax(0, 1fr); gap: 0 16px; align-content: center; padding: 14px 0; border-top: 1px solid var(--line); }
+  .shelf a:first-child { border-top: 0; padding-top: 0; }
+  .shelf img { grid-row: 1 / span 3; align-self: center; margin: 0; border-radius: 4px; }
+  .shelf b { align-self: end; font-size: 26px; }
+  .shelf i { margin-top: 4px; font-size: 17px; }
+  .shelf small { align-self: start; margin-top: 4px; font-size: 13.5px; }
 }
 /* a phone on its side: the game gets the whole screen */
 @media (max-height: 500px) and (orientation: landscape) {
+  html:has(.playing-page) { --top-h: 0px; }
   .playing-page { padding-bottom: 0; }
   .playing-page .top, .playing-page .nav { display: none; }
-  .playing-page .stage { height: 100svh; min-height: 0; }
+  .playing-page .stage:not(.is-taking) { height: 100svh; min-height: 0; }
 }

@@ -22,6 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE_FILES = ["index.html", "404.html", "robots.txt", "support.html", "speaking.html", "play.html", "navigate.html",
+              "eacc-vs-ea.html", "neural-clash.html", "vector-raid.html",
               "light-geometry.html", "chiral-lattice.html", "de-sitter-lab.html", "ruliad-lab.html", "shape-of-now.html", "afterlight.html",
               "hypothesis-atlas.html"]
 

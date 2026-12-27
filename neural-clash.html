@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Play Neural Clash · a free one-on-one fighting game starring the people behind AI</title>
+<meta name="description" content="A free one-on-one fighting game in your browser, starring the people who argue over AI's future. Fight the computer, a friend on the same keyboard, or anyone you send a room code.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'self'; frame-src https://neural-clash.peterxing.chatgpt.site; base-uri 'self'; form-action 'none'; object-src 'none'">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="canonical" href="https://peterxing.com/neural-clash">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Singularity Daily">
+<meta property="og:title" content="Neural Clash">
+<meta property="og:description" content="One against one, first to two rounds, starring the people who argue over AI's future. Free in your browser: against the computer, on one keyboard or online.">
+<meta property="og:url" content="https://peterxing.com/neural-clash">
+<meta property="og:image" content="https://peterxing.github.io/singularity-daily/daily/play/arcade/neural-clash-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Neural Clash. Two fighters in armour trade blows on a wet rooftop above a neon city.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="daily/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://neural-clash.peterxing.chatgpt.site">
+<link rel="stylesheet" href="daily/base.css?v=20261227a">
+<link rel="stylesheet" href="daily/page.css?v=20261227a">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Neural Clash","url":"https://peterxing.com/neural-clash","description":"A free one-on-one fighting game in the browser, a satire starring the people who argue over AI's future, played against the computer, on one keyboard or online with a room code.","image":"https://peterxing.github.io/singularity-daily/daily/play/arcade/neural-clash-og.jpg","author":{"@type":"Person","name":"Peter Xing","url":"https://peterxing.com/"},"publisher":{"@type":"Organization","name":"The Singularity Daily","url":"https://peterxing.com/"},"gamePlatform":"Web browser","applicationCategory":"Game","genre":["Fighting"],"playMode":["SinglePlayer","MultiPlayer"],"numberOfPlayers":{"@type":"QuantitativeValue","minValue":1,"maxValue":2},"inLanguage":"en","isAccessibleForFree":true}</script>
+<script src="daily/look.js?v=20261227a"></script>
+<script src="daily/page.js?v=20261227a" defer></script>
+</head>
+<body class="playing-page">
+<a class="skip" href="#real">Skip past the game</a>
+<header class="top">
+  <div class="top-in wrap">
+    <a class="brand" href="./" aria-label="The Singularity Daily, front page"><span class="brand-the">The</span> Singularity Daily<span class="brand-dot" aria-hidden="true"></span></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h13v13.5a1.5 1.5 0 0 0 3 0V9h-3M7 9h7M7 12.5h7M7 16h4M4 5v13.5A1.5 1.5 0 0 0 5.5 20h13"/></svg><span>Today</span></a>
+      <a href="./#/forecasts"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18M3 20V4"/><circle cx="8" cy="14" r="1.6"/><circle cx="12.5" cy="9" r="1.6"/><circle cx="18.5" cy="6.5" r="1.6"/><circle cx="16" cy="15" r="1.6"/></svg><span>Forecasts</span></a>
+      <a href="./#/solved"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="1.6"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(120 12 12)"/></svg><span>Frontier</span></a>
+      <a href="./#/guide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 4.8 7 4.3 3.5 4.5v13.6c3.5-.2 6.5.3 8.5 1.9 2-1.6 5-2.1 8.5-1.9V4.5C17 4.3 14 4.8 12 6.5Zm0 0V20"/></svg><span>The Guide</span></a>
+      <a href="./#/episodes"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3Z"/></svg><span>Shows</span></a>
+      <a class="nav-play" href="play" aria-current="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 8h9a4.5 4.5 0 0 1 4.4 5.4l-.7 3.3a2.4 2.4 0 0 1-4.3.9L14.5 16h-5l-1.4 1.6a2.4 2.4 0 0 1-4.3-.9l-.7-3.3A4.5 4.5 0 0 1 7.5 8ZM8 10.5v3M6.5 12h3M15.5 11h.01M17.5 13h.01"/></svg><span>Play</span></a>
+    </nav>
+    <div class="top-side">
+      <a href="#share">Share the game</a>
+      <button type="button" class="edition" id="editionBtn" aria-pressed="false" aria-label="Day edition: a light page for reading" title="Day edition"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="half" d="M12 4a8 8 0 0 1 0 16Z"/></svg></button>
+    </div>
+  </div>
+  <nav class="subnav" aria-label="The games"><div class="wrap"><a href="play">Clash of Futures</a><a href="eacc-vs-ea">e/acc vs EA</a><a href="neural-clash" aria-current="page">Neural Clash</a><a href="vector-raid">Vector Raid</a><a href="navigate">Navigate the Future</a></div></nav>
+</header>
+<main>
+<section class="stage" id="stage" aria-label="Neural Clash, the game" style="background-image:url(daily/play/arcade/neural-clash.webp);--tall:auto 128%;--tall-at:21% 80%" data-app="https://neural-clash.peterxing.chatgpt.site/" data-name="Neural Clash" data-who="alone, or against a friend online" data-title="Neural Clash, a one-on-one fighting game">
+<noscript><a class="btn solid open" href="https://neural-clash.peterxing.chatgpt.site/">Open the game</a></noscript>
+</section>
+<a class="strip" href="#said"><span class="long">The game is satire. <span class="way-down"><b><span data-fact="cast">Twelve</span> of its cast have made real predictions</b>: see who says when &darr;</span></span><span class="short">The game is satire. <span class="way-down"><b>These predictions are real</b> &darr;</span></span></a>
+<div class="pg wrap">
+<section id="real">
+<h1>Neural Clash</h1>
+<div class="two">
+<p class="kicker">A free game from The Singularity Daily</p>
+<div>
+<p class="lede">One against one, first to two rounds. The people who argue over AI's future are here in armour, each with a skill and a super of their own. Fight the computer, a friend beside you on the same keyboard, or anyone you send a room code.</p>
+</div>
+</div>
+<ul class="plays">
+<li><h3>Chain your hits</h3><p>Punch, kick, skill, super: each one can follow the last as it lands. Every hit helps fill the meter, and a full one is a super.</p></li>
+<li><h3>Guess high or low</h3><p>Stand to block what comes from above and crouch to block a sweep. Punch and kick together to throw anyone who only guards.</p></li>
+<li><h3>Pick a style</h3><p>Speed, power and armour depend on who you pick. So does the super, from Sam Altman's Stargate to Ray Kurzweil's 2045.</p></li>
+<li><h3>Watch the clock</h3><p>A round lasts sixty seconds. If nobody's down by then, it goes to whoever has more health left.</p></li>
+</ul>
+</section>
+
+<section id="said">
+<h2>What they've really predicted</h2>
+<p class="say"><span data-fact="cast">Twelve</span> of the people in the game are forecasters this site keeps score of. Here's the next date each of them has given for AI, soonest first. When a date passes, the prediction is judged against a test written when it was added.</p>
+<ol class="who" id="who" data-play="neural-clash" data-cast="elon-musk dario-amodei daniel-kokotajlo eli-lifland sam-altman thomas-larsen romeo-dean demis-hassabis eliezer-yudkowsky ray-kurzweil yann-lecun geoffrey-hinton">
+<li><span class="d"></span><div><b>Elon Musk</b><p class="l"><a href="./#/people/elon-musk">The predictions</a></p></div></li>
+<li><span class="d"></span><div><b>Dario Amodei</b><p class="l"><a href="./#/people/dario-amodei">The predictions</a></p></div></li>
+<li><span class="d"></span><div><b>Daniel Kokotajlo</b><p class="l"><a href="./#/people/daniel-kokotajlo">The predictions</a></p></div></li>
+<li><span class="d"></span><div><b>Eli Lifland</b><p class="l"><a href="./#/people/eli-lifland">The predictions</a></p></div></li>
+<li><span class="d"></span><div><b>Sam Altman</b><p class="l"><a href="./#/people/sam-altman">The predictions</a></p></div></li>
+<li><span class="d"></span><div><b>Thomas Larsen</b><p class="l"><a href="./#/people/thomas-larsen">The predictions</a></p></div></li>
+<li><span class="d"></span><div><b>Romeo Dean</b><p class="l"><a href="./#/people/romeo-dean">The predictions</a></p></div></li>
+<li><span class="d"></span><div><b>Demis Hassabis</b><p class="l"><a href="./#/people/demis-hassabis">The predictions</a></p></div></li>
+<li><span class="d"></span><div><b>Eliezer Yudkowsky</b><p class="l"><a href="./#/people/eliezer-yudkowsky">The predictions</a></p></div></li>
+<li><span class="d"></span><div><b>Ray Kurzweil</b><p class="l"><a href="./#/people/ray-kurzweil">The predictions</a></p></div></li>
+<li><span class="d"></span><div><b>Yann LeCun</b><p class="l"><a href="./#/people/yann-lecun">The predictions</a></p></div></li>
+<li><span class="d"></span><div><b>Geoffrey Hinton</b><p class="l"><a href="./#/people/geoffrey-hinton">The predictions</a></p></div></li>
+</ol>
+<div class="ways">
+<a class="way" href="./#/paths"><span class="k">Which path are we on?</span><span class="t">The paths, weighed</span><span class="s">Where the Guide and the leading forecasters stand on the four questions that decide the future, and what today's evidence says.</span></a>
+<a class="way" href="./#/forecasts"><span class="k">Predictions vs reality</span><span class="t">The Guide's forecasts</span><span class="s">Year by year to 2040 and beyond, each with its odds, its test and every story that bears on it.</span></a>
+<a class="way" href="./#/scorecard"><span class="k">Is it holding up?</span><span class="t">What it got right or wrong</span><span class="s">Every forecast that has fallen due, judged against a test written before it did.</span></a>
+<a class="way" href="./#/today"><span class="k">Every morning, 3 minutes</span><span class="t">Today's episode</span><span class="s">The last 24 hours in superintelligence, mapped to the same forecasts.</span></a>
+</div>
+</section>
+
+<section>
+<h2>The arcade</h2>
+<div class="shelf">
+<a href="play"><img src="daily/play/arcade/clash-of-futures.webp" width="960" height="600" alt="" loading="lazy"><b>Clash of Futures</b><i>Every power is a real AI forecast, rolled at its real odds</i><small>1 to 8 players · alone, on one screen or online</small></a>
+<a href="eacc-vs-ea"><img src="daily/play/arcade/eacc-vs-ea.webp" width="1280" height="800" alt="" loading="lazy"><b><span class="lc">e/acc vs EA</span></b><i>Five a side over how fast AI should go</i><small>1 to 10 players · alone or online</small></a>
+<a href="vector-raid"><img src="daily/play/arcade/vector-raid.webp" width="1280" height="800" alt="" loading="lazy"><b>Vector Raid</b><i>Run, gun and bring down the Overseer</i><small>1 or 2 players · alone, on one keyboard or online</small></a>
+<a href="navigate"><img src="daily/play/key.webp" width="960" height="540" alt="" loading="lazy"><b>Navigate the Future</b><i>Live through AI's possible futures, or take the wheel</i><small>A 3D story, or a drive</small></a>
+</div>
+</section>
+
+<section id="share">
+<h2>Share the game</h2>
+<div class="two">
+<p class="kicker">Know someone who'd fancy their chances?</p>
+<div>
+<p style="margin-bottom:18px">Send them to <b>peterxing.com/neural-clash</b>. To fight them yourself, choose <b>Online</b> in the game, create a room and send them the link it gives you.</p>
+<div class="cta">
+<button class="btn solid" type="button" id="shareBtn" data-title="Neural Clash" data-text="One against one, starring the people who argue over AI's future, in a free game from The Singularity Daily." hidden>Copy link</button>
+<a class="btn" href="https://x.com/intent/post?text=One%20against%20one%2C%20starring%20the%20people%20who%20argue%20over%20AI%27s%20future%2C%20in%20Neural%20Clash%2C%20a%20free%20game%20by%20%40peterxing&amp;url=https%3A%2F%2Fpeterxing.com%2Fneural-clash" target="_blank" rel="noopener">Post on X &#8599;</a>
+<a class="btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fpeterxing.com%2Fneural-clash" target="_blank" rel="noopener">LinkedIn &#8599;</a>
+<a class="btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpeterxing.com%2Fneural-clash" target="_blank" rel="noopener">Facebook &#8599;</a>
+</div>
+<span class="status" id="shareMsg" role="status"></span>
+</div>
+</div>
+</section>
+
+<div class="fine">
+<p>This is a parody. The names and pictures in it don't mean that anyone took part or approves, or that they think what the game has them say, and playing never changes a forecast.</p>
+<p>Online rooms go through the game's own server, so players' devices never connect to each other. The game runs from neural-clash.peterxing.chatgpt.site; if it doesn't load here, <a href="https://neural-clash.peterxing.chatgpt.site/" target="_blank" rel="noopener">open it in its own tab &#8599;</a>.</p>
+</div>
+</div>
+</main>
+<footer class="foot"><div class="wrap"><a class="brand" href="./"><span class="brand-the">The</span> Singularity Daily<span class="brand-dot" aria-hidden="true"></span></a><p><a href="./#/today">Today's episode</a> · <a href="./#/guide">The Guide</a> · <a href="support">Support the show</a> · <a href="speaking">Book Peter to speak</a></p></div></footer>
+</body>
+</html>

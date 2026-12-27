@@ -13,16 +13,10 @@ html[data-view="episodes"] main > section:not([data-in~="episodes"]), html[data-
 html[data-view="transhuman"] main > section:not([data-in~="transhuman"]), html[data-view="education"] main > section:not([data-in~="education"]) { display: none; }
 ::view-transition-old(root), ::view-transition-new(root) { animation-duration: 170ms; }
 
-/* ================================================================== the bar's second row: the pages under the tab you're in */
-.subnav { border-top: 1px solid var(--line); }
-html[data-view="front"] .subnav { display: none; }
-.subnav > div { display: none; gap: 26px; overflow-x: auto; scrollbar-width: none; }
-.subnav > div::-webkit-scrollbar { display: none; }
+/* ================================================================== the bar's second row (its look is in base.css) shows the group you're in */
+html[data-view="front"] .subnav, .subnav > div { display: none; }
 html[data-group="today"] .subnav [data-group="today"], html[data-group="forecasts"] .subnav [data-group="forecasts"], html[data-group="frontier"] .subnav [data-group="frontier"],
 html[data-group="guide"] .subnav [data-group="guide"], html[data-group="shows"] .subnav [data-group="shows"] { display: flex; }
-.subnav a { flex: none; padding: 11px 0; font-size: 14.5px; color: var(--dim); text-decoration: none; }
-.subnav a:hover { color: var(--white); }
-.subnav a[aria-current] { color: var(--white); font-weight: 700; }
 
 /* ================================================================== shared pieces */
 .btn.primary { background: var(--green); border-color: var(--green); color: var(--on-mark); }
@@ -277,7 +271,16 @@ a.fp-col:hover .t { color: var(--orange); }
 .fp-game .go { display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; background: #ff5a1f; color: #0b0b0c; border-radius: var(--radius); font-weight: 750; font-size: 17px; }
 .fp-game:hover { color: #f6f3ec; }
 .fp-game:hover .go { background: #f6f3ec; }
-.fp-aside { margin: 12px 0 0; font-size: 15px; color: var(--dim); }
+.fp-games { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 clamp(14px, 1.7vw, 24px); margin-top: 26px; }
+.fp-games .k { grid-column: 1 / -1; }
+.fp-games a { color: var(--white); text-decoration: none; }
+.fp-games img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; margin-bottom: 14px; border-radius: var(--radius); box-shadow: 0 0 0 1px var(--line); transition: box-shadow 0.12s; }
+.fp-games a:hover img { box-shadow: 0 0 0 2px var(--fill); }
+.fp-games b { display: block; font: 400 clamp(26px, 2.7vw, 38px)/1 var(--display); text-transform: uppercase; }
+.fp-games .lc { text-transform: none; } /* e/acc is written small */
+.fp-games i { display: block; margin-top: 7px; font: 400 18px/1.3 var(--serif); text-wrap: balance; color: var(--bone); }
+.fp-games small { display: block; margin-top: 7px; font-size: 14px; text-wrap: balance; color: var(--dim); }
+.fp-aside { margin: 26px 0 0; font-size: 15px; color: var(--dim); }
 .fp-book { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); gap: var(--gap); align-items: stretch; }
 .fp-cover { display: flex; flex-direction: column; align-items: flex-start; padding: clamp(22px, 2.6vw, 36px); background: #22307a; color: #f6f3ec; border-radius: 3px 10px 10px 3px; box-shadow: inset 9px 0 0 rgba(0, 0, 0, 0.22), inset 10px 0 0 rgba(255, 255, 255, 0.08); }
 .fp-cover .k { color: #b9c6ff; margin-bottom: 18px; padding-left: 6px; }
@@ -1049,8 +1052,6 @@ html.reading { overflow: hidden; }
   .sing-u b { font-size: 12.4vw; }
   .sing-clock { gap: 3.4vw; }
   .sing-u i { font-size: clamp(11px, 3.2vw, 12.5px); }
-  .subnav > div { mask-image: linear-gradient(90deg, #000 calc(100% - 44px), transparent); }
-  .subnav > div::after { content: ''; flex: 0 0 26px; }
   .intro-more > summary { display: block; width: fit-content; margin-top: 12px; font: 600 15px/1.4 var(--sans); color: var(--white); text-decoration: underline; text-decoration-color: var(--orange-line); text-underline-offset: 0.2em; list-style: none; }
   .intro-more > summary::-webkit-details-marker { display: none; }
   .ep-touch { grid-template-columns: minmax(0, 1fr); }
@@ -1066,6 +1067,12 @@ html.reading { overflow: hidden; }
   .fp-game { justify-content: flex-end; margin-inline: calc(var(--gut) * -1); border-radius: 0; min-height: 0; padding-top: 80vw; background: linear-gradient(180deg, rgba(7, 7, 8, 0) 58vw, #070708 84vw), url(play/clash-key.webp) 76% 0 / auto 86vw no-repeat, #070708; }
   .fp-game .t { font-size: 15.5vw; max-width: none; }
   .fp-game .s { max-width: none; }
+  .fp-games { grid-template-columns: minmax(0, 1fr); }
+  .fp-games a { display: grid; grid-template-columns: 38% minmax(0, 1fr); gap: 0 16px; align-content: center; padding: 14px 0; border-top: 1px solid var(--line); }
+  .fp-games img { grid-row: 1 / span 3; align-self: center; margin: 0; border-radius: 4px; }
+  .fp-games b { align-self: end; font-size: 27px; }
+  .fp-games i { margin-top: 4px; font-size: 17px; }
+  .fp-games small { align-self: start; margin-top: 4px; font-size: 13.5px; }
   .fp-labs { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .fp-lab { display: grid; grid-template-columns: 116px minmax(0, 1fr); gap: 0 14px; align-content: center; padding: 10px 0; border-top: 1px solid var(--line); }
   .fp-lab img { grid-row: 1 / span 2; margin: 0; }

@@ -4,9 +4,12 @@
    production project); the words in the page are the fallback. Light Geometry also opens at one of its sections with ?view=<section>, the
    others at #<view> (The Shape of Now has no such addresses; the Hypothesis Atlas's are its studies' numbers, #01 and on). Singularity:
    Navigate the Future's page quotes the game's own words from daily/data/game.json, which the show's daily game check
-   (engine\build\game.py) refreshes from the live game. The share button opens the browser's share sheet, or copies the page's address. */
+   (engine\build\game.py) refreshes from the live game. The games that run at an address of their own (that one and the three of the
+   arcade: a .stage with data-app) are framed by arcade() below, which on a phone gives them the whole window, and the arcade's pages list
+   the people in them who have really said when (cast). The share button opens the browser's share sheet, or copies the page's address. */
 (function () {
   var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  var NUMBERS = 'None One Two Three Four Five Six Seven Eight Nine Ten Eleven Twelve Thirteen Fourteen Fifteen Sixteen Seventeen Eighteen Nineteen Twenty'.split(' ');
   var $ = function (id) { return document.getElementById(id); };
   var n = function (x) { return Number(x || 0).toLocaleString('en-AU'); };
   var day = function (iso) { return /^\d{4}-\d{2}-\d{2}$/.test(iso || '') ? Number(iso.slice(8)) + '\u00a0' + MONTHS[Number(iso.slice(5, 7)) - 1] + ' ' + iso.slice(0, 4) : ''; };
@@ -14,6 +17,16 @@
     var a = document.createElement('a');
     a.href = href; a.target = '_blank'; a.rel = 'noopener'; a.textContent = text;
     return a;
+  };
+  /** An element with its attributes and what's in it: words or other elements. */
+  var el = function (tag, attrs) {
+    var e = document.createElement(tag);
+    Object.keys(attrs || {}).forEach(function (k) { e.setAttribute(k, attrs[k]); });
+    Array.prototype.slice.call(arguments, 2).forEach(function (x) { if (x) e.append(typeof x === 'string' ? window.sdCurl(x) : x); });
+    return e;
+  };
+  var data = function (name) {
+    return fetch('daily/data/' + name + '.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
   };
 
   function lab(id) {
@@ -66,6 +79,106 @@
         set('aiS', 'Mathematical discoveries made with AI since July 2026, month by month, as Wikipedia lists them.');
       }
     }).catch(function () {});
+  }
+
+  /* A game that runs at an address of its own. On a big screen it's framed in the stage at once. A phone has too little room for that between
+     the bars, an iPhone can't put a framed game in full screen, and a page that two busy thumbs have zoomed can't be zoomed back with the
+     game's buttons under every finger (Peter's iPhone Duo, 24 Dec 2026). So there it waits behind its picture until Play, then has the whole
+     window, drawn to fit what can be seen of it (as main.js's fit does for Clash of Futures); Close, or going back, ends it. ?room= (a friend's
+     code), ?hero= and ?mode= go along to the game, and so does a "Play as" link's hero. */
+  function arcade() {
+    var stage = $('stage'), app = stage && stage.dataset.app;
+    if (!app) return;
+    var root = document.documentElement, about = new URLSearchParams(location.search), asked = {}, frame = null, bar = null, play = null;
+    var KNOWN = { room: /^[a-z0-9]{6}$/i, hero: /^[a-z0-9-]{2,40}$/, mode: /^online$/ };
+    Object.keys(KNOWN).forEach(function (k) { if (KNOWN[k].test(about.get(k) || '')) asked[k] = about.get(k); });
+    var pocket = matchMedia('(any-pointer: coarse) and (max-width: 760px), (any-pointer: coarse) and (max-height: 600px)').matches;
+    var around = document.querySelectorAll('.skip, .top, .strip, .pg, .foot');
+
+    function open(hero) {
+      var url = new URL(app), want = Object.assign({}, asked, hero ? { hero: hero } : {});
+      Object.keys(want).forEach(function (k) { url.searchParams.set(k, want[k]); });
+      if (frame) frame.remove();
+      frame = el('iframe', { title: stage.dataset.title, allow: 'fullscreen; autoplay; gamepad; clipboard-write', allowfullscreen: '', src: url.href });
+      stage.append(frame);
+    }
+    function fit() {
+      var v = window.visualViewport, s = stage.style;
+      s.transform = s.width = s.height = '';
+      if (!bar || !v || v.scale < 1.01) return;
+      s.width = v.width * v.scale + 'px'; s.height = v.height * v.scale + 'px';
+      var at = stage.getBoundingClientRect();
+      s.transform = 'translate(' + (v.offsetLeft - at.left) + 'px, ' + (v.offsetTop - at.top) + 'px) scale(' + 1 / v.scale + ')';
+    }
+    function take(hero) {
+      if (!bar) {
+        var out = el('button', { type: 'button', 'aria-label': 'Close ' + stage.dataset.name });
+        out.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg><span>Close</span>';
+        out.addEventListener('click', close);
+        bar = el('div', { class: 'g-bar' }, el('span', { 'aria-hidden': 'true' }, stage.dataset.name), out);
+        history.pushState({ game: 1 }, '');              // so that going back closes the game, and doesn't leave the page
+        stage.append(bar);
+        stage.classList.add('is-taking'); root.classList.add('has-taken');
+        around.forEach(function (x) { x.inert = true; });
+        if (/Android/.test(navigator.userAgent) && stage.requestFullscreen) stage.requestFullscreen({ navigationUI: 'hide' }).catch(function () {}); // without the browser's own bars, where that's allowed; swiping out of it leaves the game up
+      }
+      open(hero); fit(); frame.focus();
+    }
+    function leave() {
+      if (!bar) return;
+      frame.remove(); bar.remove(); frame = bar = null;
+      stage.classList.remove('is-taking'); root.classList.remove('has-taken');
+      around.forEach(function (x) { x.inert = false; });
+      if (document.fullscreenElement) document.exitFullscreen().catch(function () {});
+      fit(); play.focus({ preventScroll: true });
+    }
+    function close() { leave(); if (history.state && history.state.game) history.back(); }
+
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest('a[data-hero]');
+      if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault();
+      if (pocket) { take(a.dataset.hero); return; }
+      open(a.dataset.hero);
+      scrollTo({ top: 0 }); frame.focus({ preventScroll: true });
+    });
+    if (!pocket) { open(); return; }
+    if (history.state && history.state.game) history.replaceState(null, ''); // the page was opened afresh while its game was up
+    play = el('button', { type: 'button', class: 'g-play' }, el('b', null, asked.room ? 'Join' : 'Play'), el('span', null, asked.room ? 'your friend\'s room, ' + asked.room.toUpperCase() : stage.dataset.who));
+    play.addEventListener('click', function () { take(); });
+    stage.append(el('div', { class: 'g-cover' }, el('p', { class: 'g-name' }, stage.dataset.over ? el('small', null, stage.dataset.over) : '', stage.dataset.short || stage.dataset.name), play));
+    window.addEventListener('popstate', leave);
+    if (window.visualViewport) ['resize', 'scroll'].forEach(function (t) { window.visualViewport.addEventListener(t, fit); });
+  }
+
+  /** Who in the arcade's games has really said when AI gets there: the next date each has given that isn't judged yet, soonest first, from the site's forecasters. Who's in them comes
+   *  from the daily game check (game.json's "arcade"); the names in the page are the fallback. */
+  function cast() {
+    var list = $('who');
+    if (!list) return;
+    Promise.all([data('forecasters'), data('game')]).then(function (got) {
+      var f = got[0], ids = ((got[1] || {}).arcade || {}).cast || list.dataset.cast.split(' ');
+      if (!f || !f.items) return;
+      var rows = f.people.filter(function (p) { return ids.indexOf(p.id) >= 0; }).map(function (p) {
+        var said = f.items.filter(function (x) { return x.who === p.id; }), open = said.filter(function (x) { return !x.verdict && x.topic === 'ai'; });
+        return { p: p, count: said.length, next: open.sort(function (a, b) { return a.by < b.by ? -1 : 1; })[0] };
+      }).filter(function (r) { return r.next; }).sort(function (a, b) { return a.next.by < b.next.by ? -1 : 1; });
+      if (rows.length < 3) return;
+      list.replaceChildren.apply(list, rows.map(function (r) {
+        var x = r.next, last = r.p.name.split(' ').pop();
+        return el('li', null, el('span', { class: 'd' }, MONTHS[Number(x.by.slice(5, 7)) - 1].slice(0, 3) + ' ' + x.by.slice(0, 4)),
+          el('div', null, el('b', null, r.p.name), el('p', { class: 'c' }, x.claim),
+            el('p', { class: 'l' }, el('a', { href: r.count > 1 ? './#/people/' + r.p.id : './#/predictions/' + x.id }, r.count > 2 ? 'All ' + r.count + ' predictions' : r.count > 1 ? 'Both predictions' : 'The prediction and its test'),
+              list.dataset.play ? el('a', { class: 'as', href: list.dataset.play + '?hero=' + r.p.id, 'data-hero': r.p.id }, 'Play as ' + last) : '')));
+      }));
+      document.querySelectorAll('[data-fact="cast"]').forEach(function (x) { x.textContent = NUMBERS[rows.length] || String(rows.length); });
+    });
+  }
+
+  /** On a phone the row of games scrolls: keep the one that's open in sight. */
+  function tabs() {
+    var on = document.querySelector('.subnav a[aria-current]'), row = on && on.parentNode;
+    if (row) row.scrollLeft = on.offsetLeft - row.offsetLeft - (row.clientWidth - on.offsetWidth) / 2;
   }
 
   function gameWords() {
@@ -126,6 +239,9 @@
 
   document.addEventListener('DOMContentLoaded', function () {
     if (document.body.dataset.lab) lab(document.body.dataset.lab);
+    tabs();
+    arcade();
+    cast();
     gameWords();
     share();
     if ($('clash')) setTimeout(noGame, 15000);
