@@ -349,7 +349,7 @@ Older episodes stream from their release (or download).
 peterxing.com is served by the [`post-agi-planning`](https://github.com/peterxing/post-agi-planning) Vercel project. Its
 Routing Middleware (`middleware.ts`) serves this site at the bare domain, and `vercel.json` proxies `/daily` (an alias),
 `/daily/*`, `/support`, `/speaking`, `/play`, `/eacc-vs-ea`, `/neural-clash`, `/vector-raid`, `/navigate`, `/light-geometry`,
-`/chiral-lattice`, `/de-sitter-lab`, `/ruliad-lab`, `/shape-of-now`, `/afterlight` and `/hypothesis-atlas` here. `/support` is
+`/chiral-lattice`, `/de-sitter-lab`, `/ruliad-lab`, `/shape-of-now`, `/afterlight`, `/hypothesis-atlas` and `/2027` here. `/support` is
 `support.html`, the supporter page (US$5 a month or a tip,
 through Stripe Payment Links in Transhumanism Australia's account); `engine/build/support.js page` in the
 production project fills in its links and prices (`data-pay`, `data-price`) from Stripe. `/speaking` is `speaking.html`, Peter's speaking page (keynotes, the AI futures briefing and
@@ -366,6 +366,14 @@ any rendered episode the show's own run didn't, writes the verdict for any forec
 Friday digest), refreshes the forecast snapshot from the Guide and records any revision (`publish.py sync`), and checks
 that peterxing.com serves the newest commit: `sync` waits for GitHub Pages to deploy it (reading `daily/build.json`),
 including any redeploy, and says why not if it doesn't.
+
+**The forecast for 2027** (**peterxing.com/2027**, `2027.html` with `daily/2027/`; since 28 December 2026, Peter's request) is a special,
+not an episode: a 2:53 film of a weather house with a room for each month, showing the Guide's forecasts for 2027 and a few other
+people's, with their odds on 27 December 2026. Until it plays, the house is the menu: each window starts the film at its month. The rooms
+are laid out below it, each with its forecasts, and `daily/2027/house.js` adds their marks, any odds that have moved and Peter's score from
+`daily/data/`, so the page is marked as the year goes on. A month has an address (`/2027#march`). The film is the release `special-2027`
+(never marked Latest), which `assemble_pages.py` copies into the Pages site (`SPECIALS`). Its script, sets and sound are in
+`C:\Users\peterxing\code\sd-2027`.
 
 The Microsoft for Education Daily section is published by its own production project (`engine/build/publish.py` in
 Microsoft-Daily), which touches only `daily/edu/`: it uploads the web-encoded video as the release `edu-ep-YYYY-MM-DD`

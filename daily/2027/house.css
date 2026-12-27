@@ -1,0 +1,90 @@
+/* The forecast for 2027 (2027.html), on top of base.css and page.css. The film is framed like a screen; its rooms are laid out below as they are in the house, four to a
+   floor, with the forecasts set like print. What sits on the film's own picture keeps fixed colours, the same in both editions. */
+
+/* ================================================================== the film: until it plays, its house is the menu */
+.film { background: var(--screen); }
+.film-in { position: relative; width: min(100%, calc((100vh - 108px) * 16 / 9)); width: min(100%, calc((100svh - 108px) * 16 / 9)); min-width: min(100%, 560px); margin-inline: auto; aspect-ratio: 16 / 9; }
+.film video { display: block; width: 100%; height: 100%; background: #070708; }
+.doors { position: absolute; inset: 0; cursor: pointer; }
+.door { position: absolute; width: 12.1%; height: 13.7%; padding: 0; border: 0; border-radius: 5px; background: none; cursor: pointer; transition: box-shadow 0.12s; }
+.door:hover, .door:focus-visible { outline: none; box-shadow: 0 0 0 clamp(3px, 0.3vw, 5px) #ff5a1f, 0 6px 26px rgba(7, 7, 8, 0.45); }
+.start { position: absolute; right: 3.6%; bottom: 4.7%; display: flex; align-items: center; justify-content: center; gap: 0.5em; height: 9.8%; padding: 0 1.6vw; border: 0; border-radius: var(--radius); background: #ff5a1f; color: #0b0b0c; font: 400 clamp(17px, 2.35vw, 38px)/1 var(--display); text-transform: uppercase; letter-spacing: 0.01em; cursor: pointer; transition: background-color 0.12s, color 0.12s; }
+.start::before { content: ''; width: 0; height: 0; border: solid transparent; border-width: 0.36em 0 0.36em 0.58em; border-left-color: currentColor; }
+.start b { font-weight: 400; color: inherit; }
+.start span { opacity: 0.72; }
+.start:hover, .doors:hover:not(:has(.door:hover)) .start { background: #101113; color: #f6f3ec; }
+.film-note { position: absolute; inset: auto 0 0; margin: 0; padding: 14px 18px; background: rgba(7, 7, 8, 0.9); color: #f6f3ec; text-align: center; }
+.film-note a { color: inherit; }
+
+/* ================================================================== the rooms, four to a floor */
+.rooms { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 52px calc(var(--gap) * 1.1); margin: 0; padding: 0; list-style: none; }
+.room { position: relative; scroll-margin-top: 90px; }
+.room::before { content: ''; position: absolute; inset: 0 auto 0 calc(var(--gap) * -0.55); width: 1px; background: var(--line); } /* the rule between two rooms, so all the pictures are one size */
+.room:nth-child(4n + 1)::before { display: none; }
+.rp { position: relative; display: block; width: 100%; padding: 0; border: 0; border-radius: 4px; background: none; box-shadow: 0 0 0 1px var(--line); overflow: hidden; cursor: pointer; transition: box-shadow 0.12s; }
+.rp img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.rp:hover, .on > .rp { box-shadow: 0 0 0 3px var(--fill); }
+.rt { position: absolute; left: 0; bottom: 0; padding: 7px 11px; border-radius: 0 4px 0 0; background: rgba(7, 7, 8, 0.84); color: #f6f3ec; font: 650 13.5px/1 var(--sans); }
+.rp:hover .rt, .on > .rp .rt { background: #ff5a1f; color: #0b0b0c; }
+.pg .room h3, .pg .eve h3 { margin: 17px 0 12px; font: 400 clamp(33px, 3.1vw, 46px)/0.95 var(--display); text-transform: uppercase; }
+.fcs { margin: 0; padding: 0; list-style: none; }
+.fcs li { display: grid; grid-template-columns: 62px minmax(0, 1fr); padding: 12px 0 14px; border-top: 1px solid var(--line); }
+.fcs .plain { grid-template-columns: minmax(0, 1fr); }
+.fcs .od { padding-top: 1px; }
+.fcs div > a, .ft { display: block; font: 500 20px/1.24 var(--serif); letter-spacing: -0.008em; color: var(--white); text-decoration: none; text-wrap: pretty; }
+.fcs div > a:hover { text-decoration: underline; text-decoration-color: var(--orange-line); text-decoration-thickness: 1px; text-underline-offset: 0.16em; }
+.fcs p { margin-top: 6px; font-size: 14.5px; line-height: 1.4; color: var(--dim); }
+.fcs p a { white-space: nowrap; }
+.mk { display: inline-flex; align-items: center; gap: 7px; margin-top: 9px; font-size: 14.5px; font-weight: 650; line-height: 1.3; }
+.mk::before { display: grid; place-items: center; flex: none; width: 19px; height: 19px; border-radius: 3px; font-weight: 800; font-size: 12px; line-height: 1; color: var(--on-mark); }
+.mk.right { color: var(--green); }
+.mk.right::before { content: '\2713'; background: var(--green); }
+.mk.partly { color: var(--amber); }
+.mk.partly::before { content: '\7e'; background: var(--amber); }
+.mk.wrong { color: var(--rose); }
+.mk.wrong::before { content: '\2717'; background: var(--rose); }
+.mk.open, .mk.pending { color: var(--cool); }
+.mk.open::before, .mk.pending::before { content: '\2026'; color: var(--cool); box-shadow: inset 0 0 0 1.5px var(--cool); }
+.mk.pending::before { content: '?'; }
+.now { display: block; margin-top: 7px; font: 600 13px/1.2 var(--sans); color: var(--orange); }
+
+.eve { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 6fr); gap: 22px var(--gap); align-items: center; margin-top: 62px; padding-top: 26px; border-top: 3px solid var(--white); scroll-margin-top: 80px; }
+.pg .eve h3 { margin-top: 0; font-size: clamp(38px, 4.6vw, 68px); text-wrap: balance; }
+.eve .fcs li { grid-template-columns: 104px minmax(0, 1fr); border-bottom: 1px solid var(--line); }
+.eve .od { font-size: 48px; }
+.eve .fcs div > a { font-size: 27px; }
+.eve-say { margin-top: 16px !important; font: 400 20px/1.42 var(--serif); color: var(--bone); }
+
+/* ================================================================== its words, with the time each is said */
+.tr { margin: 0; padding: 0; list-style: none; max-width: 46em; }
+.tr li { display: grid; grid-template-columns: 62px minmax(0, 1fr); padding: 11px 0 12px; border-top: 1px solid var(--line); }
+.tr li:first-child { border-top: 0; padding-top: 0; }
+.tr button { justify-self: start; align-self: start; min-height: 26px; margin: 0; padding: 0 8px 0 0; border: 0; background: none; color: var(--orange); font: 650 15px/1.75 var(--sans); cursor: pointer; }
+.tr button:hover { color: var(--white); }
+.tr p { font: 400 19px/1.42 var(--serif); color: var(--bone); }
+
+@media (max-width: 1080px) {
+  .rooms { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 44px; }
+  .room:nth-child(odd)::before { display: none; }
+}
+@media (max-width: 760px) {
+  .door { display: none; } /* too small for a thumb: a tap anywhere plays it from the top, and the rooms are below */
+  .start { right: 3%; bottom: 3.6%; height: 12.6%; padding: 0 12px; }
+  .film-in { min-width: 0; width: 100%; }
+  .rooms { grid-template-columns: minmax(0, 1fr); row-gap: 0; }
+  .room { display: grid; grid-template-columns: 40% minmax(0, 1fr); gap: 0 16px; align-items: start; padding: 18px 0 20px; border-top: 1px solid var(--line); }
+  .room::before { display: none; }
+  .room:first-child { border-top: 0; padding-top: 0; }
+  .room .rp { grid-row: 1 / span 2; }
+  .pg .room h3 { margin: -3px 0 7px; font-size: 30px; }
+  .fcs li { grid-template-columns: 52px minmax(0, 1fr); padding: 9px 0 10px; }
+  .fcs li:first-child { border-top: 0; padding-top: 0; }
+  .fcs li:last-child { padding-bottom: 0; }
+  .fcs .od { font-size: 23px; }
+  .fcs div > a, .ft { font-size: 18.5px; }
+  .eve { grid-template-columns: minmax(0, 1fr); margin-top: 26px; padding-top: 22px; }
+  .eve .fcs li:first-child { grid-template-columns: 86px minmax(0, 1fr); padding: 12px 0 14px; border-top: 1px solid var(--line); }
+  .eve .od { font-size: 40px; }
+  .eve .fcs div > a { font-size: 23px; }
+  .tr li { grid-template-columns: 54px minmax(0, 1fr); }
+}
