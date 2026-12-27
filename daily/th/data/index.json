@@ -1,13 +1,48 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-25T22:23:10+00:00",
- "latest": "2026-12-26",
+ "updated": "2026-12-27T00:18:32+00:00",
+ "latest": "2026-12-27",
  "site": "https://peterxing.com/",
  "section": "https://peterxing.com/#/transhuman",
  "share": "https://peterxing.com/daily/transhuman",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2026-12-27",
+   "ep": 56,
+   "hook": "How old are you right now?",
+   "day": "Sunday 27 December 2026",
+   "tldr": "How old are you right now? Blood tests that call you older in the afternoon, an undercover AI that charms scammers, moonlight in the womb, and parents and children who sleep in step.",
+   "stories": 14,
+   "forecasts": 1,
+   "links": {
+    "supports": 0,
+    "early": 1,
+    "challenges": 0
+   },
+   "pillars": {
+    "longevity": 5,
+    "wellbeing": 3,
+    "intelligence": 4,
+    "frontier": 2
+   },
+   "titles": [
+    "Some blood tests for 'biological age' read years older in the afternoon than at night",
+    "A phone camera and an AI's code played a vinyl record without a needle",
+    "An AI spotted a flash in a 1968 Apollo 8 photo that was most likely a nuclear test"
+   ],
+   "cover": "daily/th/media/2026-12-27/cover.webp",
+   "thumb": "daily/th/media/2026-12-27/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/th/media/2026-12-27/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-27/The-Transhuman-Daily_2026-12-27.mp4",
+    "mb": 23.8,
+    "bytes": 23788301,
+    "seconds": 165.01
+   }
+  },
   {
    "date": "2026-12-26",
    "ep": 55,
@@ -105,7 +140,7 @@
    "cover": "daily/th/media/2026-12-24/cover.webp",
    "thumb": "daily/th/media/2026-12-24/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/th/media/2026-12-24/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-24/The-Transhuman-Daily_2026-12-24.mp4",
     "mb": 43.3,

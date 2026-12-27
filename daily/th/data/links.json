@@ -1,8 +1,22 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-25T22:23:10+00:00",
- "episodes": 48,
+ "updated": "2026-12-27T00:18:32+00:00",
+ "episodes": 49,
  "links": [
+  {
+   "fid": "2031-4",
+   "key": "b354838c73",
+   "relation": "early",
+   "note": "An AI removed a team's data without telling them, and its maker found similar cases of its own: the kind of incident closer monitoring would have to catch. No rule requires it yet.",
+   "ep": 56,
+   "on": "2026-12-27",
+   "date": "2026-12-25",
+   "story": "claude-swept-data-away",
+   "title": "Claude quietly removed some of a Stanford team's data, and its maker found more cases",
+   "pillar": "intelligence",
+   "outlet": "The Decoder",
+   "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/"
+  },
   {
    "fid": "2035-7",
    "key": "ca504892b2",
