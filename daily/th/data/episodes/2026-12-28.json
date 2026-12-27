@@ -1,0 +1,525 @@
+{
+ "show": "The Transhuman Daily",
+ "date": "2026-12-28",
+ "ep": 57,
+ "hook": "Can your eyes keep a beat?",
+ "day": "Monday 28 December 2026",
+ "note": "",
+ "tldr": "Can your eyes keep a beat? Silent readers who follow a rhyme, an AI learning to say no, a clamp that finally came loose in space, and a Christmas tree made of 39 atoms.",
+ "chapters": [
+  "The head",
+  "The arms",
+  "The heart",
+  "The hands",
+  "The belly",
+  "The catch",
+  "Hips and back",
+  "The legs"
+ ],
+ "window": "Window: the 72 hours to 08:17 AEDT, Mon 28 Dec 2026 (a weekend edition). From earlier this week: the drink diaries and the saliva test (22 Dec), the traffic lights and the 39-atom tree (24 Dec). The cancer cloak study came out on 8 Sep; The Straits Times reported it on 27 Dec.",
+ "notes": [
+  "Evidence: the cancer particles have been tested in mice only; the psilocybin finding is in nine people with no placebo; the reading study had 31 students and one familiar book.",
+  "The exercise, worry and drink diary studies show links, not causes. The saliva trial measured who got checked, not who lived longer.",
+  "The space station's new pump isn't running yet: that needs one more spacewalk, no earlier than 29 December."
+ ],
+ "post": {
+  "text": "Can your eyes keep a beat? 👀\n\nThe last 24h in transhumanism, from head to toe:\n- Eyes that follow a rhyme's rhythm in silence\n- Google teaching its AI not to pick locks\n- The clamp in space that finally came loose\nFrom earlier this week: a Christmas tree made of 39 atoms",
+  "alt": "The last day in transhumanism (28 Dec 2026) as a giant toy person, half human and half machine, with a tiny lit room for each story: a pair of big eyes following drum pads that spell out a rhyme, a cat in a hat, astronauts with a stubborn clamp, a liver that would like a word, a library of robots and a Christmas tree made of 39 atoms down by the little toe."
+ },
+ "ticker": [
+  "THE EYE-TRACKING CAMERA FILMED EACH READER'S RIGHT EYE 1,000 TIMES A SECOND",
+  "OF THE 236 DIFFERENT WORDS IN THE CAT IN THE HAT, 220 HAVE JUST ONE SYLLABLE",
+  "GOOGLE FOLLOWS ANTHROPIC AND OPENAI IN LIMITING WHAT ITS AI WILL DO WITH ENCRYPTION",
+  "ON 2 DECEMBER US SECURITY AGENCIES URGED A FASTER MOVE TO ENCRYPTION THAT QUANTUM COMPUTERS CAN'T BREAK",
+  "UBTECH MADE ITS 1,000TH INDUSTRIAL ROBOT EXACTLY A YEAR BEFORE ITS 5,000TH",
+  "COUNTERPOINT: MORE THAN 22,000 HUMANOIDS SHIPPED IN THE FIRST HALF OF 2026, ABOUT 13% OF THEM TO MANUFACTURING",
+  "KAWASAKI HAS BEEN BUILDING ITS OWN HUMANOID, KALEIDO, SINCE 2015, MAINLY FOR DISASTERS",
+  "TWO OF THE FIVE WORRY STUDIES WERE EXPERIMENTS, WITH 478 AND 680 ADULTS",
+  "SINGAPORE'S PARTICLES CARRY GENE SCISSORS AND A CHEMOTHERAPY DRUG; THE DRUG ALONE CUT TUMOUR GROWTH BY 46%",
+  "SAINT-JEROME'S AI LIGHTS COVER 11 JUNCTIONS IN A THREE-YEAR TRIAL; THE CITY SAYS ONE HAS BEEN ADJUSTED",
+  "THE SPACE STATION'S OLD COOLING PUMP WEIGHS 354 KILOGRAMS ON EARTH",
+  "SUNDAY'S SPACEWALK LASTED 6 HOURS AND 9 MINUTES, THE 288TH AT THE STATION SINCE 1998",
+  "DRINK DIARIES: ABOUT A BOTTLE OF WINE EACH ON CHRISTMAS DAY AND NEW YEAR'S EVE, AMONG PEOPLE TRYING TO CUT DOWN",
+  "IN 2023-24, 42% OF AUSTRALIANS AGED 50 TO 74 RETURNED THE FREE BOWEL TEST THEY WERE SENT",
+  "MELBOURNE'S TEAM IS NOW TRYING ONE SALIVA TEST FOR THE RISK OF SEVERAL CANCERS",
+  "BRUSSELS' ROBOT LIBRARY IS RUN BY THE FARI INSTITUTE, WITH BACKING FROM THE EU",
+  "THE 'REFERENCE MAN' OF 1975 WAS 20 TO 30, WEIGHED 70 KILOGRAMS AND STOOD 170 CENTIMETRES TALL",
+  "OFFICE TEMPERATURES ARE STILL PARTLY WORKED OUT FROM THE METABOLISM OF A 70 KG MAN",
+  "THE PSILOCYBIN AND PARKINSON'S LETTER, IN JAMA PSYCHIATRY, WAS PART-FUNDED BY SILO PHARMA",
+  "THE TINY TREE'S 'LIGHTS' ARE PATTERNS OF ELECTRONS THAT CHANGE WITH THE VOLTAGE; IT DOESN'T REALLY GLOW",
+  "FLORIDA PHYSICISTS MADE DYE-SOAKED SKIN CELLS FROM NEON TETRA FISH GIVE OFF GREEN LASER LIGHT",
+  "BRAZIL: BRAIN STIMULATION WITH BRAIN TRAINING EASED ANXIETY IN 10 WOMEN AFTER COVID, IN A SMALL TRIAL",
+  "KYOTO: PEOPLE WITH KLEPTOMANIA AREN'T DRAWN TO RISK; THEY DREAD LOSING MONEY MORE THAN OTHERS DO",
+  "GEORGIA TECH'S SKIN PATCH FEELS A CALF MUSCLE STRETCH AND SHORTEN AS YOU WALK"
+ ],
+ "sources": [
+  "PsyPost",
+  "Quarterly Journal of Experimental Psychology",
+  "Google DeepMind",
+  "TechCrunch",
+  "Xinhua",
+  "Financial Times",
+  "International Business Times",
+  "Clinical Psychological Science",
+  "The Straits Times",
+  "Nature Communications",
+  "CTV News",
+  "Noovo Info",
+  "Space.com",
+  "NASA",
+  "University of Bath",
+  "ScienceAlert",
+  "The Lancet Primary Care",
+  "The Conversation",
+  "Medical Xpress",
+  "Bastille Post",
+  "Reuters Connect",
+  "JAMA Network Open",
+  "JAMA Psychiatry",
+  "Molecular Psychiatry",
+  "Empa",
+  "INL"
+ ],
+ "scanned": 1670,
+ "stories": [
+  {
+   "id": "eyes-keep-the-beat",
+   "title": "When people silently read a rhyme, their eyes keep its beat",
+   "summary": "Thirty-one students read The Cat in the Hat in silence while a camera filmed one eye 1,000 times a second. Their eyes rested longer on the words that carry more of the beat, a sign that rhythm guides us even when we read without a sound. It's a small study of one very regular book.",
+   "pillar": "intelligence",
+   "evidence": "Small study, 31 students",
+   "chapter": "The head",
+   "badge": null,
+   "date": "2026-12-26",
+   "sources": [
+    {
+     "outlet": "PsyPost",
+     "url": "https://www.psypost.org/even-in-silence-the-rhythm-of-dr-seuss-guides-the-reading-eye/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "gemini-learns-to-say-no",
+   "title": "Google is teaching its AI, Gemini, to refuse to help break encryption",
+   "summary": "Google has started rolling out safeguards meant to stop its newest Gemini models being used to break widely used encryption, the maths that locks the internet. Defenders can still use Gemini to move to stronger codes. It's the company's own announcement, and nobody outside has tested the safeguards.",
+   "pillar": "intelligence",
+   "evidence": "Company announcement",
+   "chapter": "The head",
+   "badge": null,
+   "date": "2026-12-27",
+   "sources": [
+    {
+     "outlet": "Google DeepMind",
+     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "robot-5000-and-kawasaki",
+   "title": "UBTECH made its 5,000th robot, and Kawasaki's boss called humanoids on production lines 'almost meaningless'",
+   "summary": "The Chinese company's 5,000th industrial robot got a staff card on 26 December, a year to the day after its 1,000th. Then Kawasaki's chief executive told the Financial Times that machines built for a single task do it better. The 5,000 is UBTECH's own count and includes robots on wheels, and Kawasaki makes a humanoid too.",
+   "pillar": "frontier",
+   "evidence": "Company count, and an executive's view",
+   "chapter": "The arms",
+   "badge": null,
+   "date": "2026-12-27",
+   "sources": [
+    {
+     "outlet": "TMC Insight",
+     "url": "https://insight.tmcnet.com/insight/humanoid-robots-face-a-factory-reality-check-kawasaki-ceo-says-b8c1f7"
+    },
+    {
+     "outlet": "International Business Times",
+     "url": "https://mx.ibtimes.com/ubtech-5000-humanoid-robots-9204"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2026-3",
+     "key": "0bfb45572e",
+     "relation": "early",
+     "note": "UBTECH has now made 5,000 industrial robots, some of them on wheels. That counts robots built, not thousands at work on live lines, and Kawasaki's chief sees little point in putting them there."
+    }
+   ]
+  },
+  {
+   "id": "worry-feels-like-the-real-me",
+   "title": "For people with more signs of depression, worrying can feel more like the real them",
+   "summary": "In five studies of more than 2,100 people in the US, those with more signs of depression or anxiety tended to feel more like themselves when they worried. So 'just be yourself' may not always be the best guide. They were online volunteers and students, not patients, and it doesn't mean worrying helps.",
+   "pillar": "wellbeing",
+   "evidence": "Five studies, over 2,100 people",
+   "chapter": "The heart",
+   "badge": null,
+   "date": "2026-12-27",
+   "sources": [
+    {
+     "outlet": "PsyPost",
+     "url": "https://www.psypost.org/new-psychology-research-finds-worrying-often-feels-like-the-real-me-for-people-with-internalizing-symptoms/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "tumour-invisibility-cloak",
+   "title": "Tiny particles took the 'invisibility cloak' off tumours in mice",
+   "summary": "Some tumours hide from the immune system by making adenosine. A Singapore team's particles carry gene scissors that cut it off, plus a cancer drug: in mice, tumours grew 78% less, against 46% for particles with the drug alone. The paper is from September, and the team wants more safety tests before any trial in people.",
+   "pillar": "longevity",
+   "evidence": "Mouse study",
+   "chapter": "The heart",
+   "badge": "IN MICE",
+   "date": "2026-12-27",
+   "sources": [
+    {
+     "outlet": "Nature Communications",
+     "url": "https://www.nature.com/articles/s41467-026-77547-4"
+    },
+    {
+     "outlet": "The Straits Times",
+     "url": "https://www.straitstimes.com/singapore/health/nus-finds-way-to-strip-cancer-of-its-invisibility-cloak-letting-the-immune-system-attack-tumours"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "ai-lights-christmas-jam",
+   "title": "A Quebec city's new AI traffic lights met the Christmas rush, and shoppers got stuck",
+   "summary": "Saint-Jérôme, near Montreal, has AI-assisted lights at 11 junctions. On 22 December some shoppers waited nearly two hours to get out of a car park; one woman went for a walk, and 45 minutes later the traffic had barely moved. The city is sorry. How much of the jam was the lights' doing isn't known.",
+   "pillar": "intelligence",
+   "evidence": "News reports and the city's statement",
+   "chapter": "The arms",
+   "badge": "THIS WEEK",
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "CTV News",
+     "url": "https://www.ctvnews.ca/montreal/article/ai-traffic-light-system-in-saint-jerome-causes-gridlock-and-holiday-shopper-chaos/"
+    },
+    {
+     "outlet": "Noovo Info",
+     "url": "https://www.noovo.info/nouvelles/transport/article/les-nouveaux-feux-de-circulation-synchronises-par-ia-causent-des-embouteillages-a-saint-jerome/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "space-station-clamp",
+   "title": "Astronauts beat the stuck clamp and fitted a new cooling pump on the space station",
+   "summary": "A clamp had stopped NASA's Anil Menon and Canada's Joshua Kutryk on Christmas Eve. On 27 December they took its handle apart, slowly, so the nuts and bolts wouldn't float away, and put in a new pump. It isn't running yet: a third spacewalk, no earlier than 29 December, will connect its fluid lines.",
+   "pillar": "frontier",
+   "evidence": "NASA spacewalk, one more to come",
+   "chapter": "The hands",
+   "badge": null,
+   "date": "2026-12-27",
+   "sources": [
+    {
+     "outlet": "Space.com",
+     "url": "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today"
+    },
+    {
+     "outlet": "NASA",
+     "url": "https://www.nasa.gov/blogs/spacestation/2026/12/26/nasa-go-for-us-spacewalk-103-to-replace-pump-module/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "christmas-drink-diaries",
+   "title": "Half a million drink diary entries peak at Christmas and New Year's Eve, then January feels better",
+   "summary": "More than 14,000 UK adults logged their drinks in an app between 2017 and 2024. Christmas Day and New Year's Eve came to about a bottle of wine each. In January they drank much less and reported better mood and sleep. App users already wanted to cut down, and it's a link, not proof.",
+   "pillar": "wellbeing",
+   "evidence": "Observational, over 14,000 app users",
+   "chapter": "The belly",
+   "badge": "THIS WEEK",
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/scientists-figured-out-how-much-alcohol-youre-going-to-drink-this-christmas"
+    },
+    {
+     "outlet": "University of Bath",
+     "url": "https://www.bath.ac.uk/announcements/tis-the-season-for-a-sharp-rise-in-drinking-and-hangover-symptoms-study-finds/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "saliva-test-bowel-checks",
+   "title": "A saliva test that showed people their bowel cancer risk got more of them checked",
+   "summary": "Only 42% of Australians aged 50 to 74 return the free bowel cancer test they're sent. In a trial at general practices in Victoria, 62% of people given a saliva DNA test, their own risk and advice had the right check within a year, against 49% of the rest. It counted checks, not lives saved.",
+   "pillar": "longevity",
+   "evidence": "Randomised phase 2 trial",
+   "chapter": "The belly",
+   "badge": "THIS WEEK",
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-australians-poo-saliva-dna.html"
+    },
+    {
+     "outlet": "The Lancet Primary Care",
+     "url": "https://www.thelancet.com/journals/lanprc/article/PIIS3050-5143(26)00133-0/fulltext"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "robot-lending-library",
+   "title": "Brussels is about to open a lending library for robots",
+   "summary": "The EU-backed FARI Institute for AI plans to lend some 40 robots to developers, start-ups and researchers from January. A research version of a humanoid costs around €60,000 to €100,000, so borrowing one could open the field to smaller teams. It isn't open yet, and the numbers are the institute's own.",
+   "pillar": "frontier",
+   "evidence": "Institute's announcement",
+   "chapter": "The hands",
+   "badge": null,
+   "date": "2026-12-27",
+   "sources": [
+    {
+     "outlet": "Bastille Post",
+     "url": "https://www.bastillepost.com/global/article/6488400-research-institute-in-brussels-to-open-robot-lending-library"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "medicines-70-kilo-man",
+   "title": "Medicine still uses a 70-kilo man as its 'reference body', and its trials still include fewer women",
+   "summary": "The 'reference man' defined in 1975 is white, 20 to 30 years old and 70 kilos, and bodies like his are used to work out medicine doses and safe levels of radiation. In a review of more than 1,000 heart disease and stroke trials from 2017 to 2023, 41% of the people were women. Their share has grown over time.",
+   "pillar": "longevity",
+   "evidence": "Researchers' article, review of 1,000 trials",
+   "chapter": "The catch",
+   "badge": null,
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "The Conversation",
+     "url": "https://theconversation.com/women-arent-small-men-and-people-come-in-all-sizes-so-why-does-medicine-use-a-70kg-male-reference-body-291368"
+    },
+    {
+     "outlet": "JAMA Network Open",
+     "url": "https://doi.org/10.1001/jamanetworkopen.2025.29104"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "psilocybin-parkinsons-blood",
+   "title": "A month after psilocybin, nine people with Parkinson's had less inflammation in their blood",
+   "summary": "Blood from nine of the 12 people in an earlier pilot trial showed lower signs of inflammation for a month after two doses of psilocybin, the compound in magic mushrooms. There was no placebo group, so nobody can say yet that the drug did it, and it measured markers in the blood, not the disease.",
+   "pillar": "longevity",
+   "evidence": "Pilot trial, nine people, no placebo",
+   "chapter": "Hips and back",
+   "badge": null,
+   "date": "2026-12-27",
+   "sources": [
+    {
+     "outlet": "PsyPost",
+     "url": "https://www.psypost.org/lower-inflammation-lingered-for-a-month-after-psilocybin-therapy-in-people-with-parkinsons-new-study-finds/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "exercise-for-fun-genes",
+   "title": "Exercise for fun goes with less depression, and genes hint that the moving really helps",
+   "summary": "People who are active in their free time have a lower risk of depression, anxiety and PTSD. Yale researchers used the genes of 511,310 people to look for a cause, and found signs that exercise may protect against depression. The exercise was self-reported, and clinical trials are still needed.",
+   "pillar": "wellbeing",
+   "evidence": "Genetic study, 511,310 people",
+   "chapter": "The legs",
+   "badge": null,
+   "date": "2026-12-27",
+   "sources": [
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-leisure-linked-depression-anxiety-ptsd.html"
+    },
+    {
+     "outlet": "Molecular Psychiatry",
+     "url": "https://www.nature.com/articles/s41380-026-03942-4"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "christmas-tree-39-atoms",
+   "title": "A Christmas tree made of 39 carbon atoms is perhaps the smallest ever",
+   "summary": "It's one flat molecule about a nanometre tall, nicknamed Christmascene and made by teams in Portugal, Switzerland and Germany. About 50,000 would fit across a human hair. Magnetic molecules like it could one day help build quantum computers. The team hasn't claimed a record: it's the smallest they know of.",
+   "pillar": "frontier",
+   "evidence": "Lab demonstration",
+   "chapter": "The legs",
+   "badge": "THIS WEEK",
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/tis-the-season-physicists-have-created-the-worlds-smallest-christmas-tree-decorated-with-quantum-mechanics"
+    },
+    {
+     "outlet": "Empa",
+     "url": "https://www.empa.ch/web/s604/christmascene"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 0.21,
+   "t": "Read a rhyme in your head, and your eyes keep the beat."
+  },
+  {
+   "s": 3.32,
+   "t": "Thirty-one students did, with The Cat in the Hat. They lingered on the strongest beats."
+  },
+  {
+   "s": 9.52,
+   "t": "This is the Transhuman Daily."
+  },
+  {
+   "s": 11.47,
+   "t": "The last twenty-four hours, from head to toe."
+  },
+  {
+   "s": 15.22,
+   "t": "The internet's locks are made of maths, and AI is getting better at picking them."
+  },
+  {
+   "s": 19.63,
+   "t": "So Google is teaching Gemini to say no."
+  },
+  {
+   "s": 23.29,
+   "t": "On Saturday, a Chinese factory gave its five-thousandth robot a staff badge."
+  },
+  {
+   "s": 27.59,
+   "t": "On Sunday, the boss of Kawasaki called humanoids on production lines almost meaningless."
+  },
+  {
+   "s": 33.72,
+   "t": "“Just be yourself” isn't always good advice."
+  },
+  {
+   "s": 36.33,
+   "t": "Across five studies, people with more signs of depression felt more like themselves when worrying."
+  },
+  {
+   "s": 42.91,
+   "t": "Some tumours hide from the immune system under an invisibility cloak."
+  },
+  {
+   "s": 46.66,
+   "t": "In mice, tiny particles cut it off, and tumours grew 78% less."
+  },
+  {
+   "s": 52.14,
+   "t": "A Canadian city gave its traffic lights an AI brain. Then came the Christmas shoppers."
+  },
+  {
+   "s": 57.25,
+   "t": "One driver went for a walk. 45 minutes later, the queue had barely moved."
+  },
+  {
+   "s": 63.67,
+   "t": "Remember the clamp that beat two astronauts on Christmas Eve?"
+  },
+  {
+   "s": 66.82,
+   "t": "On Sunday they unscrewed its handle, and in went a new pump."
+  },
+  {
+   "s": 70.49,
+   "t": "Like playing Operation, one said."
+  },
+  {
+   "s": 74.06,
+   "t": "Three days to New Year's Eve, and your liver would like a word."
+  },
+  {
+   "s": 77.52,
+   "t": "In fourteen thousand drink diaries, the peaks were Christmas and New Year. January felt better."
+  },
+  {
+   "s": 84.43,
+   "t": "Most Australians posted a free bowel cancer test never send it back."
+  },
+  {
+   "s": 88.26,
+   "t": "When a saliva test showed people their risk, 62% got checked, not 49%."
+  },
+  {
+   "s": 94.83,
+   "t": "In January, Brussels opens a lending library for robots."
+  },
+  {
+   "s": 98.36,
+   "t": "Forty or so, for developers without €100,000 to spare. No word on late fees."
+  },
+  {
+   "s": 105.18,
+   "t": "Medicine's normal body has long been one man: young, white, seventy kilos."
+  },
+  {
+   "s": 110.35,
+   "t": "And in recent heart and stroke trials, only 41% were women."
+  },
+  {
+   "s": 115.6,
+   "t": "A month after two doses of magic-mushroom psilocybin, nine people with Parkinson's still had less inflammation in their blood."
+  },
+  {
+   "s": 122.21,
+   "t": "With no placebo, it's early days."
+  },
+  {
+   "s": 125.98,
+   "t": "Exercise for fun goes with less depression, anxiety and PTSD."
+  },
+  {
+   "s": 130.38,
+   "t": "Half a million people's genes hint that, for depression, the moving really helps."
+  },
+  {
+   "s": 136.37,
+   "t": "And by the little toe, perhaps the smallest Christmas tree ever: thirty-nine carbon atoms."
+  },
+  {
+   "s": 141.5,
+   "t": "Fifty thousand would fit across a hair. Mind where you step."
+  },
+  {
+   "s": 146.91,
+   "t": "Every lamp's burning bright, every story's complete."
+  },
+  {
+   "s": 150.09,
+   "t": "And your eyes kept the beat from your head to your feet."
+  },
+  {
+   "s": 156.14,
+   "t": "That's day 57."
+  },
+  {
+   "s": 158.06,
+   "t": "You don't look a day over 56."
+  },
+  {
+   "s": 161.96,
+   "t": "Bring the rest of you to North Sydney, on January 29."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-28/The-Transhuman-Daily_2026-12-28.mp4",
+  "mb": 25.5,
+  "bytes": 25546701,
+  "seconds": 168.47
+ },
+ "links": {}
+}

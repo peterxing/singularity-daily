@@ -1,8 +1,22 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-27T00:18:32+00:00",
- "episodes": 49,
+ "updated": "2026-12-27T23:20:19+00:00",
+ "episodes": 50,
  "links": [
+  {
+   "fid": "2026-3",
+   "key": "0bfb45572e",
+   "relation": "early",
+   "note": "UBTECH has now made 5,000 industrial robots, some of them on wheels. That counts robots built, not thousands at work on live lines, and Kawasaki's chief sees little point in putting them there.",
+   "ep": 57,
+   "on": "2026-12-28",
+   "date": "2026-12-27",
+   "story": "robot-5000-and-kawasaki",
+   "title": "UBTECH made its 5,000th robot, and Kawasaki's boss called humanoids on production lines 'almost meaningless'",
+   "pillar": "frontier",
+   "outlet": "TMC Insight",
+   "url": "https://insight.tmcnet.com/insight/humanoid-robots-face-a-factory-reality-check-kawasaki-ceo-says-b8c1f7"
+  },
   {
    "fid": "2031-4",
    "key": "b354838c73",
