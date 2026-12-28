@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T22:39:43+00:00",
- "latest": "2026-12-28",
+ "updated": "2026-12-28T22:16:05+00:00",
+ "latest": "2026-12-29",
  "site": "https://peterxing.com/",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "repo": "https://github.com/peterxing/singularity-daily",
@@ -18,8 +18,36 @@
   "price": "Free",
   "url": "https://www.eventbrite.com.au/e/ai-singularity-syndicate-monthly-meetup-tickets-2004177233055"
  },
- "data": "8ab2040846d5",
+ "data": "5128d1265d91",
  "episodes": [
+  {
+   "date": "2026-12-29",
+   "ep": 86,
+   "hook": "Don't forget the car.",
+   "day": "Tuesday 29 December 2026",
+   "stories": 16,
+   "forecasts": 6,
+   "links": {
+    "supports": 1,
+    "early": 3,
+    "challenges": 2
+   },
+   "titles": [
+    "South Korea's free national AI told someone to walk to the car wash",
+    "Google DeepMind researchers think poor teamwork may be why AI hasn't upended the economy",
+    "A tea shop staffed by robots opens in Shenzhen"
+   ],
+   "cover": "daily/media/2026-12-29/cover.webp",
+   "thumb": "daily/media/2026-12-29/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/media/2026-12-29/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-29/Singularity-Daily_2026-12-29.mp4",
+    "mb": 31.2,
+    "bytes": 31198758,
+    "seconds": 170.01
+   }
+  },
   {
    "date": "2026-12-28",
    "ep": 85,
@@ -208,7 +236,7 @@
    "cover": "daily/media/2026-12-22/cover.webp",
    "thumb": "daily/media/2026-12-22/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/media/2026-12-22/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-22/Singularity-Daily_2026-12-22.mp4",
     "mb": 72.1,

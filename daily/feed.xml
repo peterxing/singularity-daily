@@ -6,6 +6,22 @@
   <description>The last 24 hours in superintelligence in three minutes, every day, with every story mapped to the forecasts in The Hitchhiker's Guide to the Singularity.</description>
   <language>en-au</language>
   <item>
+   <title>EP.086 · Don&#x27;t forget the car.</title>
+   <link>https://peterxing.com/#/ep/2026-12-29</link>
+   <guid isPermaLink="false">singularity-daily-2026-12-29</guid>
+   <pubDate>Tue, 29 Dec 2026 06:00:00 +1100</pubDate>
+   <description>Don&#x27;t forget the car. 🧽
+
+The last 24h in superintelligence, in miniature:
+- An AI that said walk to the car wash
+- A data centre going to sea
+- Headphones you turn up by thinking
+- A hospital 400 km straight down
+
+Which room would you walk into?</description>
+   <enclosure url="https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-29/Singularity-Daily_2026-12-29.mp4" length="31198758" type="video/mp4"/>
+  </item>
+  <item>
    <title>EP.085 · Imagine the late fees.</title>
    <link>https://peterxing.com/#/ep/2026-12-28</link>
    <guid isPermaLink="false">singularity-daily-2026-12-28</guid>
@@ -935,23 +951,6 @@ The last 24h in superintelligence:
 
 Which one surprised you?</description>
    <enclosure url="https://github.com/peterxing/singularity-daily/releases/download/ep-2026-10-30/Singularity-Daily_2026-10-30.mp4" length="72941717" type="video/mp4"/>
-  </item>
-  <item>
-   <title>EP.025 · SHIELDS UP.</title>
-   <link>https://peterxing.com/#/ep/2026-10-29</link>
-   <guid isPermaLink="false">singularity-daily-2026-10-29</guid>
-   <pubDate>Thu, 29 Oct 2026 06:00:00 +1100</pubDate>
-   <description>SHIELDS UP 🛡
-
-The last 24h in AI:
-- Google&#x27;s strongest model goes to cyber defenders first
-- OpenAI opens an election war room
-- New York bans chatbots posing as kids&#x27; friends
-- SK Hynix&#x27;s $79B quarter
-- A used $60M AI supercomputer on eBay
-
-Which one surprised you?</description>
-   <enclosure url="https://github.com/peterxing/singularity-daily/releases/download/ep-2026-10-29/Singularity-Daily_2026-10-29.mp4" length="74570244" type="video/mp4"/>
   </item>
  </channel>
 </rss>

@@ -1,0 +1,593 @@
+{
+ "date": "2026-12-29",
+ "ep": 86,
+ "hook": "Don't forget the car.",
+ "day": "Tuesday 29 December 2026",
+ "chapters": [
+  "So close",
+  "Somewhere new",
+  "Law and money",
+  "The catch",
+  "What it's for"
+ ],
+ "window": "Window: the 24 hours to 07:57 AEDT, Tue 29 Dec 2026.",
+ "notes": [
+  "Reported, not confirmed: OpenAI's $13.5 billion (the Financial Times, citing people familiar with the matter). Allegations, not findings: the charges against Megaspeed, and what seven AI researchers say in their sworn statements, which OpenAI and Anthropic broadly dispute.",
+  "Caveats: the car wash answer is one case that South Korea's science ministry named itself; the service has since been given 102 more examples and told to re-read the question. DeepMind's researchers built a theory of how AI firms might compete, not an experiment. The floating data centre is California's Aikido, whose first full-size unit is planned for early 2027. The sensors in Victoria are on four trees, in a three-year trial, and report on past waterings. The American chip law starts on 1 January; the president had said on Christmas Eve that he would sign it. China's AI law is a draft on its first reading. Claude's hidden check ran on some accounts, could count key presses but not read them, and has been removed. Wyoming hasn't said that AI was used against it. Jake Schneider's headphone control is his own project, and his implant is experimental. The space station's medical assistant is a prototype that sometimes mishears.",
+  "One small thing: the first room starts in the middle. The why comes second."
+ ],
+ "post": {
+  "text": "Don't forget the car. 🧽\n\nThe last 24h in superintelligence, in miniature:\n- An AI that said walk to the car wash\n- A data centre going to sea\n- Headphones you turn up by thinking\n- A hospital 400 km straight down\n\nWhich room would you walk into?",
+  "alt": "The last day in superintelligence (29 Dec 2026) as a cabinet of 16 tiny lit rooms, filmed in one move: a girl in a yellow coat is scrubbed by a car wash while her car sits at home; two robots fight over a sofa; robots serve bubble tea; a data centre with a wind turbine puts to sea; a tree with a sensor round its trunk; fireworks over an unsigned bill; 81 sheets of a new law; servers stopped at a dock; a marshmallow over burning dollars; a safety gate held together with hairpins and tape; a small robot hiding under a cardboard box marked 'just a box'; soldiers with laptops; a man shouting at a robot; a man in a wheelchair turning up his headphones by thought; people floating in a space station; and a robot putting down its masterpiece to hand someone some soup. With captions and sources."
+ },
+ "ticker": [
+  "OpenAI wants a shared speed limit for AI, but researchers say the score it would use has blind spots",
+  "Amazon fixed its health assistant after researchers talked it into listing its own possible flaws, the Financial Times reports",
+  "France's Mistral says an intruder got into its coding sandboxes in early November, and told users some 50 days later",
+  "OpenAI missed its own sales targets for the quarter, the Financial Times reports, and hopes to list in the first half of 2027",
+  "AI traffic lights near Montréal were overwhelmed by Christmas shoppers, and the city has adjusted them",
+  "Google DeepMind has two new models it says could help power grids clear bottlenecks in a fraction of the time",
+  "WhatsApp is starting to roll out encryption built to survive quantum computers",
+  "Cargo thieves in Southern California are now after Nvidia chips, the Los Angeles Times reports",
+  "Xerox shares have more than doubled in six trading days, as hacking fears send people back to paper",
+  "US job cuts are down 41% so far this year, new data show",
+  "Massachusetts governor Maura Healey wants a pause in AI development: it 'scares the hell out of me'",
+  "Senator Bernie Sanders wants Congress to pause advanced AI and ban superintelligence",
+  "China's biggest state banks plan to spend 10 to 15% more on cybersecurity next year, Reuters reports",
+  "Nvidia's AI chips use 6 to 9% of the world's most advanced chipmaking capacity, Epoch AI estimates",
+  "Goldman Sachs expects AI spending to reach $1.4 trillion in 2027",
+  "US data centre permits jumped 83% in 2026, nearly half of them in Virginia",
+  "Samsung's next phone software will show whether AI has touched a photo",
+  "Sony Music Japan has taken down a Demon Slayer fan film made with AI",
+  "Tajikistan has declared 2027 its year of artificial intelligence",
+  "Apple has DJ mixes for New Year's Eve, made by humans"
+ ],
+ "sources": [
+  "SBS News",
+  "Reuters",
+  "The Decoder",
+  "36Kr",
+  "AFP",
+  "Türkiye Today",
+  "ABC Rural",
+  "AP",
+  "The Straits Times",
+  "Decrypt",
+  "Xinhua",
+  "Caixin Global",
+  "BBC",
+  "Financial Times",
+  "CNA",
+  "Cowboy State Daily",
+  "WyoFile",
+  "PRIMETIMER",
+  "NDTV Sports",
+  "Tesla North",
+  "The Canadian Press",
+  "GeekWire",
+  "The Economic Times"
+ ],
+ "scanned": 4436,
+ "stories": [
+  {
+   "id": "walk-to-the-car-wash",
+   "title": "South Korea's free national AI told someone to walk to the car wash",
+   "summary": "Asked whether to walk or drive 50 metres to wash a car, the government-backed 'AI for All' said walk, because it was close. The science ministry says it has since been given 102 extra examples and now rechecks a question's conditions before it answers.",
+   "chapter": "So close",
+   "badge": null,
+   "date": "2026-12-27",
+   "sources": [
+    {
+     "outlet": "SBS News",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008911403"
+    },
+    {
+     "outlet": "Reuters",
+     "url": "https://www.devdiscourse.com/article/international/4026034-south-korea-says-it-is-engaged-in-all-out-efforts-to-fix-errors-in-homegrown-ai-service"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "ai-bad-at-teamwork",
+   "title": "Google DeepMind researchers think poor teamwork may be why AI hasn't upended the economy",
+   "summary": "AI models now match or beat people at a growing number of tasks, but still struggle to coordinate. The researchers' theoretical model suggests that once they get good at it, company size, employment and wages could change abruptly.",
+   "chapter": "So close",
+   "badge": null,
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "The Decoder",
+     "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-3",
+     "key": "6933b6ff05",
+     "relation": "challenges",
+     "note": "Google DeepMind researchers say AI still struggles to work together, which could be why it hasn't upended the economy. It's a theoretical model."
+    }
+   ]
+  },
+  {
+   "id": "robot-tea-shop-shenzhen",
+   "title": "A tea shop staffed by robots opens in Shenzhen",
+   "summary": "UBTECH and Molly Tea opened it on 28 December. Robots greet customers and take orders, three robotic arms make the drinks, and a small desktop humanoid called Wukong performs and answers questions.",
+   "chapter": "Somewhere new",
+   "badge": null,
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "36Kr",
+     "url": "https://eu.36kr.com/en/p/4131369112790528"
+    },
+    {
+     "outlet": "BigGo Finance"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "data-centres-at-sea",
+   "title": "US startups want to put data centres out at sea, run on wind and waves",
+   "summary": "California's Aikido plans to put its first full-scale unit, with a wind turbine on it, off Norway in early 2027. Panthalassa, in Oregon, is testing a prototype powered by waves. There's no comprehensive study yet of what they do to marine life.",
+   "chapter": "Somewhere new",
+   "badge": null,
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "Türkiye Today",
+     "url": "https://www.turkiyetoday.com/business/us-startups-race-to-build-floating-data-centers-powered-by-wind-waves-3235386"
+    },
+    {
+     "outlet": "AFP"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "walnut-trees-tell-an-ai",
+   "title": "Walnut trees in Victoria are telling an AI how each watering went",
+   "summary": "Sensors on four walnut and hazelnut trees at Cowwarr measure changes in their trunks, too small to see, as they swell after a drink. An AI agent by CropNexus reads the figures and reports on how each watering went. It's a three-year trial.",
+   "chapter": "Somewhere new",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "ABC Rural",
+     "url": "https://www.abc.net.au/news/rural/2026-12-29/irrigators-hope-artificial-intelligence-big-water-saver/107434676"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "chip-law-unsigned",
+   "title": "Trump won't sign the AI chip export bill, but it becomes law on 1 January anyway",
+   "summary": "The Export Controls Modernization Act passed Congress unanimously, so it becomes law without him. It's meant to stop foreign adversaries, China above all, getting advanced US chips. On Thursday he had said he would sign it.",
+   "chapter": "Law and money",
+   "badge": null,
+   "date": "2026-12-27",
+   "sources": [
+    {
+     "outlet": "The Straits Times",
+     "url": "https://www.straitstimes.com/world/united-states/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him"
+    },
+    {
+     "outlet": "AP"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-4",
+     "key": "4266dad71f",
+     "relation": "supports",
+     "note": "The export package Congress passed unanimously, with its checks on where exported AI chips end up, becomes law on 1 January without the president's signature."
+    }
+   ]
+  },
+  {
+   "id": "china-ai-law-81-articles",
+   "title": "China's first comprehensive AI law gets its first reading",
+   "summary": "The draft, six chapters and 81 articles, went to the National People's Congress Standing Committee on Monday. It would hold companies legally responsible for failing to meet safety obligations, with different levels of oversight for different technology. Lawmakers have yet to approve it.",
+   "chapter": "Law and money",
+   "badge": null,
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "Decrypt",
+     "url": "https://decrypt.co/385708/china-ai-law-safety-liability-rules"
+    },
+    {
+     "outlet": "Xinhua",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/28/china039s-parliament-to-review-ai-bill-draft-submitted-on-monday-dec-28"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "singapore-megaspeed-576-servers",
+   "title": "Singapore charges Megaspeed over 576 servers worth about $162 million",
+   "summary": "It's accused of conspiring with another company, Aperia, to transfer the servers, with Nvidia chips in them, unlawfully to a third local firm, Superphi. The charges don't accuse Nvidia, and don't say the servers went to China.",
+   "chapter": "Law and money",
+   "badge": null,
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "Caixin Global",
+     "url": "https://www.caixinglobal.com/2026-12-28/singapore-charges-megaspeed-over-transfer-of-162-million-in-nvidia-chip-servers-102519900.html"
+    },
+    {
+     "outlet": "BBC"
+    },
+    {
+     "outlet": "CNBC"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "openai-burns-13-5-billion",
+   "title": "OpenAI burned $13.5 billion in a quarter and missed its own targets, the FT reports",
+   "summary": "The Financial Times, citing people familiar with the matter, says fourth-quarter results fell short of internal targets and revenue growth has slowed since the summer. OpenAI aims to list in the first half of 2027.",
+   "chapter": "Law and money",
+   "badge": "REPORTED",
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "Investing.com",
+     "url": "https://finance.yahoo.com/technology/ai/articles/openai-revenue-growth-slows-q4-054830540.html"
+    },
+    {
+     "outlet": "Financial Times"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2031-2",
+     "key": "6e83e1e459",
+     "relation": "challenges",
+     "note": "The FT reports that OpenAI fell short of its own targets last quarter and that its revenue growth has slowed since the summer."
+    }
+   ]
+  },
+  {
+   "id": "seven-researchers-sworn-statements",
+   "title": "Seven AI researchers allege under oath that the big labs cut corners on safety",
+   "summary": "Filed in four US states' lawsuit, they allege safety reviews were waived. One says Anthropic's CEO wrote that a standard was 'held together with bobby pins and duct tape'. OpenAI and Anthropic broadly dispute the claims, which Reuters couldn't verify.",
+   "chapter": "The catch",
+   "badge": null,
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "CNA",
+     "url": "https://www.channelnewsasia.com/business/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-documents-show-6740106"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2031-3",
+     "key": "e514b72403",
+     "relation": "early",
+     "note": "Sworn statements filed in four states' lawsuit allege that labs waived safety reviews. They're disputed claims in a court case, not a rule."
+    }
+   ]
+  },
+  {
+   "id": "claude-hidden-check-removed",
+   "title": "Anthropic removes a hidden check from Claude's desktop app",
+   "summary": "Independent developers found it in the Windows app. It could count keystrokes and mouse movements and check whether antivirus was running. Anthropic says it was a test on some accounts to catch people who resell access, didn't read chats, and is now off.",
+   "chapter": "The catch",
+   "badge": null,
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "Decrypt",
+     "url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic"
+    },
+    {
+     "outlet": "The Decoder"
+    },
+    {
+     "outlet": "BleepingComputer"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "wyoming-national-guard-on-call",
+   "title": "Wyoming puts the National Guard on call after four cyberattacks in a month",
+   "summary": "The state declared an emergency after incidents on 8, 9, 20 and 25 December. Governor Mark Gordon cites 'the rapid advancement of artificial intelligence and its use by bad actors'. The state hasn't said AI was used in its own attacks.",
+   "chapter": "The catch",
+   "badge": null,
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "Cowboy State Daily",
+     "url": "https://cowboystatedaily.com/2026/12/28/wyoming-declares-state-of-emergency-over-cyberattacks-puts-national-guard-on-call/"
+    },
+    {
+     "outlet": "WyoFile"
+    },
+    {
+     "outlet": "USA Today"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "shouting-at-chatbots",
+   "title": "Anthropic's boss and the streamer xQc disagree about abusing Claude",
+   "summary": "Dario Amodei criticised people who verbally abuse the company's AI. The streamer's answer: 'It's just code.'",
+   "chapter": "What it's for",
+   "badge": null,
+   "date": "2026-12-27",
+   "sources": [
+    {
+     "outlet": "NDTV Sports",
+     "url": "https://sports.ndtv.com/us/us-streamers/xqc-fires-back-at-anthropic-ceo-dario-amodei-after-his-comments-on-people-who-verbally-abuse-claude-ai-spark-debate-12521384"
+    },
+    {
+     "outlet": "PRIMETIMER"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2035-5",
+     "key": "a3c6b8de6e",
+     "relation": "early",
+     "note": "The head of a leading lab publicly criticised people who verbally abuse its AI. It's one boss's view, not law or company policy, and a star streamer disagrees."
+    }
+   ]
+  },
+  {
+   "id": "headphones-by-thought",
+   "title": "A man with ALS links his headphones to his brain implant in a day",
+   "summary": "Jake Schneider couldn't press the buttons on his Sony headphones. With an app built by Grok Bot, his Neuralink implant now controls their volume, noise cancelling and EQ. It's his own project, and the implant is experimental.",
+   "chapter": "What it's for",
+   "badge": null,
+   "date": "2026-12-27",
+   "sources": [
+    {
+     "outlet": "Tesla North",
+     "url": "https://teslanorth.com/2026/12/28/neuralink-jake-schneider-sony-headphones-grok-bot/"
+    },
+    {
+     "outlet": "Jake Schneider on X"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2035-7",
+     "key": "ca504892b2",
+     "relation": "early",
+     "note": "One man with ALS set his experimental Neuralink implant to run his headphones in about a day: simple commands, going one way, for one person."
+    }
+   ]
+  },
+  {
+   "id": "space-station-ai-medic",
+   "title": "An astronaut is testing an AI medic that talks on the space station",
+   "summary": "Canadian astronaut Jeremy Kutryk is trying ADAMS, built by Paratus Medical in Montreal, over six months. It answers out loud on drug doses and vital signs, and talks him through an ultrasound. It's a prototype, and it still sometimes mishears.",
+   "chapter": "What it's for",
+   "badge": null,
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "CP24",
+     "url": "https://www.cp24.com/news/canada/2026/12/28/behind-the-montreal-company-testing-medical-technology-in-space/"
+    },
+    {
+     "outlet": "The Canadian Press"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "better-off-nadella-essay",
+   "title": "Satya Nadella wonders whether AI will actually leave people better off",
+   "summary": "In an essay, Microsoft's CEO notes that the decade of the Mona Lisa and Michelangelo's David was one of plague and bloodier wars. The aim, he says, should be 'to improve the lives of the people who are here now', not only to make things future generations marvel at.",
+   "chapter": "What it's for",
+   "badge": null,
+   "date": "2026-12-27",
+   "sources": [
+    {
+     "outlet": "GeekWire",
+     "url": "https://www.geekwire.com/2026/satya-nadellas-unease-about-ai-microsoft-ceo-openly-wonders-if-people-will-be-better-off/"
+    },
+    {
+     "outlet": "The Economic Times",
+     "url": "https://economictimes.indiatimes.com/tech/tech-bytes/more-capable-ai-models-alone-wont-build-better-societies-says-microsofts-nadella/articleshow/137095915.cms"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 0.29,
+   "t": "She's at the car wash. The car's at home."
+  },
+  {
+   "s": 3.28,
+   "t": "South Korea's free AI was asked, walk or drive? It said walk."
+  },
+  {
+   "s": 7.37,
+   "t": "It's had extra lessons since."
+  },
+  {
+   "s": 10.37,
+   "t": "This is the Singularity Daily."
+  },
+  {
+   "s": 12.4,
+   "t": "The last twenty-four hours, in miniature."
+  },
+  {
+   "s": 15.85,
+   "t": "One AI can be brilliant. Two can be a problem."
+  },
+  {
+   "s": 18.95,
+   "t": "They're so bad at teamwork, says Google DeepMind, it may be saving our jobs."
+  },
+  {
+   "s": 23.62,
+   "t": "A tea shop opened in Shenzhen yesterday, with robots for staff."
+  },
+  {
+   "s": 27.57,
+   "t": "They do everything but drink it."
+  },
+  {
+   "s": 30.29,
+   "t": "Not everyone wants a data centre next door. So this one's going to sea."
+  },
+  {
+   "s": 34.58,
+   "t": "Wind runs it, water cools it, and it's off to Norway next year."
+  },
+  {
+   "s": 39.18,
+   "t": "In Victoria, walnut trees are telling an AI how their last drink went."
+  },
+  {
+   "s": 43.57,
+   "t": "They swell by less than you can see. The sensor spots it."
+  },
+  {
+   "s": 48.07,
+   "t": "On New Year's Day, a new American law keeps the best chips out of China."
+  },
+  {
+   "s": 51.96,
+   "t": "The president won't sign it. It's happening anyway."
+  },
+  {
+   "s": 55.85,
+   "t": "And China's first big AI law got its first reading yesterday. All 81 articles."
+  },
+  {
+   "s": 61.31,
+   "t": "Unsafe AI would be the company's problem."
+  },
+  {
+   "s": 64.73,
+   "t": "576 servers, worth $162 million."
+  },
+  {
+   "s": 69.55,
+   "t": "Singapore says they were moved illegally, and has charged a firm called Megaspeed."
+  },
+  {
+   "s": 74.74,
+   "t": "Cold night. Luckily, OpenAI's burning money."
+  },
+  {
+   "s": 77.95,
+   "t": "$13.5 billion in three months, says the Financial Times."
+  },
+  {
+   "s": 82.28,
+   "t": "That's a lot of marshmallows."
+  },
+  {
+   "s": 84.75,
+   "t": "The catch? Seven AI researchers swear big labs cut corners on safety."
+  },
+  {
+   "s": 89.33,
+   "t": "One says Anthropic's boss wrote about a rule held together with bobby pins and duct tape."
+  },
+  {
+   "s": 93.83,
+   "t": "The labs disagree."
+  },
+  {
+   "s": 95.85,
+   "t": "Claude's desktop app had a hidden helper, counting people's clicks."
+  },
+  {
+   "s": 99.78,
+   "t": "Anthropic says it was hunting account resellers. It's off now."
+  },
+  {
+   "s": 104.74,
+   "t": "Wyoming's been hacked four times this month, once on Christmas Day."
+  },
+  {
+   "s": 108.56,
+   "t": "With AI helping hackers everywhere, the National Guard's on call. Bring a laptop."
+  },
+  {
+   "s": 114.75,
+   "t": "Some people shout abuse at their chatbots. Anthropic's boss isn't impressed."
+  },
+  {
+   "s": 119.48,
+   "t": "One streamer says it's just code. Say sorry anyway."
+  },
+  {
+   "s": 123.63,
+   "t": "Jake has A.L.S., and couldn't press the buttons on his headphones."
+  },
+  {
+   "s": 127.25,
+   "t": "In one day, he linked them to his brain implant."
+  },
+  {
+   "s": 129.97,
+   "t": "Now he just thinks, louder."
+  },
+  {
+   "s": 132.52,
+   "t": "On the space station, the nearest hospital's four hundred kilometres away. Straight down."
+  },
+  {
+   "s": 137.84,
+   "t": "So a Canadian astronaut's testing an AI medic that talks."
+  },
+  {
+   "s": 142.52,
+   "t": "The Mona Lisa was painted in a terrible time to be alive."
+  },
+  {
+   "s": 146.01,
+   "t": "So Microsoft's boss has a question. Will AI leave people better off?"
+  },
+  {
+   "s": 151.56,
+   "t": "So ask the machines anything you like. Just don't forget the car."
+  },
+  {
+   "s": 158.24,
+   "t": "That's day 86."
+  },
+  {
+   "s": 160.19,
+   "t": "Tomorrow's is still empty."
+  },
+  {
+   "s": 163.84,
+   "t": "Until then, play the futures, at peterxing.com/play."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-29/Singularity-Daily_2026-12-29.mp4",
+  "mb": 31.2,
+  "bytes": 31198758,
+  "seconds": 170.01
+ },
+ "host": null
+}
