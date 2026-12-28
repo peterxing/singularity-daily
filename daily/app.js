@@ -2321,8 +2321,8 @@
     buildFilters();
     if (window.SDAtlas) atlas = window.SDAtlas({ h, outLink, labCites, calm });
     if (window.SDFront) {
-      front = window.SDFront({ state, h, $, MEDIA, MONTHS, REL, VERDICT, clip, short, pad3, shortDay, longDay, daysBetween, when, odds, windowText, domainName, isDue, verdictOf, liveItems,
-        trackerFor, forecastHref, itemEp, relPill, verdictPill, singularityForecast, bfmt, prBar, prNum, calm, guide, ensureGuide, labList, atlasLab });
+      front = window.SDFront({ state, h, $, MEDIA, MONTHS, REL, VERDICT, clip, short, pad3, shortDay, longDay, daysBetween, when, odds, windowText, domainName, resolve, isDue, verdictOf, liveItems,
+        trackerFor, forecastHref, itemEp, relPill, verdictPill, oddsMark, singularityForecast, bfmt, prBar, prNum, calm, guide, ensureGuide, labList, atlasLab });
     }
     renderAll();
     watchGuide();

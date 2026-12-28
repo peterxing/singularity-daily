@@ -1,11 +1,11 @@
 'use strict';
 /* The front page (#/), since 22 Dec 2026: the Horizon (every forecast in the Guide, by its best-guess month and its odds), today's
-   headlines, and where everything else on the site stands, each part a link into its own page. app.js calls SDFront once with its
+   news and the forecasts it bears on, and where everything else on the site stands, each part a link into its own page. app.js calls SDFront once with its
    state and helpers, then render() whenever the data changes, episode() when an episode loads, book() when the Guide's chapters
    arrive and shown(view) when the reader moves between pages. */
 window.SDFront = x => {
-  const { state, h, $, MEDIA, MONTHS, REL, VERDICT, clip, short, pad3, longDay, daysBetween, when, odds, windowText, domainName, isDue, verdictOf, liveItems, trackerFor,
-    forecastHref, verdictPill, singularityForecast, bfmt, prBar, prNum, calm, guide, labList, atlasLab } = x;
+  const { state, h, $, MEDIA, MONTHS, REL, VERDICT, clip, short, pad3, longDay, daysBetween, when, odds, windowText, domainName, resolve, isDue, verdictOf, liveItems, trackerFor,
+    forecastHref, relPill, verdictPill, oddsMark, singularityForecast, bfmt, prBar, prNum, calm, guide, labList, atlasLab } = x;
   const NS = 'http://www.w3.org/2000/svg';
   const s = (tag, attrs, ...kids) => {
     const el = document.createElementNS(NS, tag);
@@ -215,26 +215,52 @@ window.SDFront = x => {
     if ($('hzStage').clientWidth) { drawHorizon(!hz.drawn); hz.drawn = true; }
   }
 
-  // ------------------------------------------------------------------ today's headlines
+  // ------------------------------------------------------------------ today's news, held against the book
+  // The lead story and, beside it, each forecast the day's news bears on, soonest first, with those stories and how each bears on it.
+  // The lead's own forecast goes under the lead, and so do headlines that bear on none, for as long as the forecasts beside them run.
+  const HELD = 6, SAID = 3; // forecasts at most, and stories to each; the link has the rest
+  let spare = [];
   function heads() {
     const c = state.current;
     if (!c) return;
-    const { ep, date } = c, list = ep.stories;
-    const rels = st => {
-      const n = {};
-      (st.predictions || []).forEach(l => { n[l.relation] = (n[l.relation] || 0) + 1; });
-      return Object.keys(REL).filter(k => n[k]).map(k => h('span', { class: `mk ${k}`, title: `${REL[k].label} on ${plural(n[k], 'forecast', 'forecasts')}`, text: REL[k].icon.repeat(n[k]) }));
-    };
-    const item = (st, lead) => h('a', { class: `fp-head${lead ? ' lead' : ''}`, href: `#/ep/${date}/${st.id}` },
+    const { ep, date } = c, list = ep.stories, lead = list[0], held = new Map();
+    list.forEach(st => (st.predictions || []).forEach(l => {
+      const p = REL[l.relation] && resolve(l);
+      if (!p) return;
+      if (!held.has(p.id)) held.set(p.id, { p, news: [] });
+      held.get(p.id).news.push({ st, rel: l.relation });
+    }));
+    const outlet = st => ((st.sources || [])[0] || {}).outlet || '', link = st => `#/ep/${date}/${st.id}`;
+    const item = st => h('a', { class: `fp-head${st === lead ? ' lead' : ''}`, href: link(st) },
       h('span', { class: 'c', text: sentence(st.chapter || 'Also') }),
       h('span', { class: 't', text: st.title }),
-      lead && st.summary ? h('span', { class: 's', text: st.summary }) : null,
-      h('span', { class: 'm' }, ((st.sources || [])[0] || {}).outlet || '', rels(st)));
-    // the lead, then the stories that move a forecast, then the rest in the show's order
-    const rest = list.slice(1).map((st, i) => ({ st, i, k: (st.predictions || []).length ? 0 : 1 })).sort((a, b) => a.k - b.k || a.i - b.i).map(o => o.st);
-    const shown = rest.slice(0, 6);
-    $('fpHeads').replaceChildren(item(list[0], true), h('div', { class: 'fp-list' }, shown.map(st => item(st))),
-      h('a', { class: 'more-link', href: '#/stories', text: `All ${list.length} stories, with their sources and the forecasts they touch` }));
+      st === lead && st.summary ? h('span', { class: 's', text: st.summary }) : null,
+      h('span', { class: 'm', text: outlet(st) }));
+    const story = ({ st, rel }) => h('li', null, h('a', { href: link(st) },
+      h('span', { class: `mk ${rel}`, 'aria-hidden': 'true', text: REL[rel].icon }),
+      h('span', { class: 't', text: st.title }),
+      h('span', { class: 'm' }, h('b', { text: REL[rel].label }), outlet(st) ? ` \u00b7 ${outlet(st)}` : null)));
+    const forecast = ({ p, news }) => {
+      const own = news.find(o => o.st === lead), rest = news.filter(o => o !== own).slice(0, SAID), far = p.kind === 'horizon';
+      return h('div', { class: 'fp-fc' },
+        h('a', { class: 'f', href: forecastHref(p) },
+          h('span', { class: 'o' }, oddsMark(chance(p), far ? `${p.cond}% if what it depends on arrives first` : `The Guide\u2019s odds: ${p.prob}%`), h('span', { class: 'w', text: when(p) }),
+            own ? relPill(own.rel) : null, isDue(p) ? verdictPill(verdictOf(p)) : null),
+          h('span', { class: 't' }, p.t, far ? h('small', { text: 'conditional' }) : null)),
+        rest.length ? h('ul', null, rest.map(story)) : null);
+    };
+    const all = [...held.values()], about = (o, st) => o.news.some(k => k.st === st), mine = all.filter(o => about(o, lead));
+    const beside = all.filter(o => !about(o, lead)).slice(0, HELD).sort((a, b) => at(a.p) - at(b.p)), n = beside.length;
+    spare = list.filter(st => st !== lead && !all.some(o => about(o, st))).map(item);
+    const quiet = spare.splice(0, n > 2 ? 0 : n ? 2 : 4 + 2 * mine.length); // a day with few forecasts has headlines in their place
+    $('fpHeads').replaceChildren(h('div', { class: 'fp-news' }, item(lead), mine.map(forecast)),
+      h('div', { class: `fp-held${n === 1 ? ' one' : n % 2 ? ' odd' : ''}` }, n ? h('h2', { class: 'k', text: 'Forecasts in today\u2019s news' }) : null, beside.map(forecast), quiet,
+        h('a', { class: 'more-link', href: '#/stories', text: `All ${list.length} stories, with their sources and the forecasts they touch` })));
+    fillUnder();
+  }
+  function fillUnder() {
+    const [news, held] = $('fpHeads').children, end = el => el.lastElementChild.getBoundingClientRect().bottom;
+    while (news && spare.length && held.offsetLeft > news.offsetLeft && end(held) - end(news) > 140) news.append(spare.shift());
   }
 
   // ------------------------------------------------------------------ where the forecasts stand
@@ -315,6 +341,10 @@ window.SDFront = x => {
     },
     episode: heads,
     book,
-    shown(view) { if (view === 'front' && hz.drawn && $('hzStage').clientWidth !== hz.w) drawHorizon(false); },
+    shown(view) {
+      if (view !== 'front') return;
+      if (hz.drawn && $('hzStage').clientWidth !== hz.w) drawHorizon(false);
+      fillUnder();
+    },
   };
 };

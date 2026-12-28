@@ -36,7 +36,7 @@
     v.load(); menu(true); show(-1);
   });
   v.addEventListener('playing', function () { note.hidden = true; });
-  v.addEventListener('error', function () { note.hidden = false; });
+  v.addEventListener('error', function () { note.hidden = false; doors.hidden = true; }); // no film, so nothing to press: the note takes the button's place
 
   // the room that's on
   var rooms = all('.room, .eve').map(function (r) { return { el: r, t: Number(r.querySelector('.rp').dataset.t) }; }), last = -1;

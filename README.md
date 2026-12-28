@@ -275,6 +275,12 @@ reader's own browser as `sd-edition`). A new colour goes there or not at all.
 had. The grid bends around the Guide's best guess for superintelligence, but the dots never move, so the chart stays true. Its
 labels take whichever spot hides the fewest dots, or go unsaid.
 
+**Today's news** on the front page is held against the book (`heads` in `daily/front.js`). Beside the lead story comes each forecast
+the day's stories bear on, soonest first: its odds and its month over a gauge, the whole claim, then those stories and how each one
+bears on it. Before 28 December the headlines carried marks that nothing explained, and the forecasts were a list under the player,
+cut off mid-word; the episode's own page still has that list. Headlines that bear on no forecast go under the lead, for as long as
+the forecasts beside them run, and take the forecasts' place on a day with few.
+
 **Benchmarks on a phone** are rows, as the forecasts are: the best score over the climb to it, the way odds sit over their gauge, then
 the test and who leads it. Tapping a row opens the rest of its card (`foldBench` in `daily/app.js`), and so does a link to that
 benchmark (`#/benchmarks/gpqa`). As full cards, the thirteen of them took seven screens, and the models table came after that.
