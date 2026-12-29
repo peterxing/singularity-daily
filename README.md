@@ -281,6 +281,13 @@ bears on it. Before 28 December the headlines carried marks that nothing explain
 cut off mid-word; the episode's own page still has that list. Headlines that bear on no forecast go under the lead, for as long as
 the forecasts beside them run, and take the forecasts' place on a day with few.
 
+**The shows' players** are their posters, whole, until they're played: a tab in the corner says how long the episode runs, pressing
+anywhere on the poster plays it, and that's when the browser's own controls come in (`sdPoster` in `daily/app.js`, which the other two
+shows use as well). Before 29 December those controls were there from the start, printed across the foot of the poster, where its
+title, the show's name and the date are. The tab is at the top right because no poster so far has its title there; a button in the
+middle, the usual place, sits on the titles of most of the older ones. A player that's been started is left alone when the page
+checks for new data.
+
 **Benchmarks on a phone** are rows, as the forecasts are: the best score over the climb to it, the way odds sit over their gauge, then
 the test and who leads it. Tapping a row opens the rest of its card (`foldBench` in `daily/app.js`), and so does a link to that
 benchmark (`#/benchmarks/gpqa`). As full cards, the thirteen of them took seven screens, and the models table came after that.

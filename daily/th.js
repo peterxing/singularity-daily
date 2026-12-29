@@ -23,7 +23,7 @@
     challenges: { label: 'Evidence against', icon: '\u25bc' },
   };
   const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-  const state = { index: null, preds: null, byId: new Map(), byKey: new Map(), episodes: new Map(), current: null, lastSync: 0, filter: 'all' };
+  const state = { index: null, preds: null, byId: new Map(), byKey: new Map(), episodes: new Map(), current: null, lastSync: 0, filter: 'all', poster: null };
 
   const $ = id => document.getElementById(id);
   function h(tag, attrs, ...kids) {
@@ -127,11 +127,13 @@
 
   function setupVideo(entry) {
     const v = $('thVideo'), note = $('thPlayerNote'), player = $('thPlayer'), play = $('thPlay');
+    const vid = entry.video, url = vid ? (vid.pages ? MEDIA + vid.file : vid.release) : '';
+    if (url && v.controls && !v.error && v.getAttribute('src') === url) return; // it's been started, and only the page's data is new: leave it where it is
     v.pause();
     v.removeAttribute('src');
     note.hidden = true;
+    if (state.poster) state.poster(vid ? entry : null);
     player.querySelectorAll('.poster-img').forEach(n => n.remove());
-    const vid = entry.video;
     const cover = entry.cover ? MEDIA + entry.cover : '';
     if (!vid) {
       player.classList.add('no-video');
@@ -146,7 +148,7 @@
     player.classList.remove('no-video');
     play.disabled = false;
     if (cover) v.poster = cover; else v.removeAttribute('poster');
-    v.src = vid.pages ? MEDIA + vid.file : vid.release; // a plain src plays most dependably on iOS Safari
+    v.src = url; // a plain src plays most dependably on iOS Safari
     v.load();
   }
 
@@ -297,6 +299,7 @@
   }
 
   function wire() {
+    if (window.sdPoster) state.poster = window.sdPoster($('thVideo')); // app.js: until it's played, the player is its poster, whole
     $('thPlay').addEventListener('click', () => {
       const v = $('thVideo');
       $('thPlayer').scrollIntoView({ block: 'nearest' });

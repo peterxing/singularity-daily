@@ -29,7 +29,7 @@
     score: { tests: {}, due: [], soon: [] }, dueIds: new Set(), revs: { items: [] }, weekly: { items: [] },
     current: null, lastSync: 0, filters: { q: '', domain: 'all', rel: 'all', view: 'year', who: 'all' },
     sdTracker: null, th: null, fc: null, fcById: new Map(), people: new Map(), paths: null, bench: null, mk: null, mkById: new Map(), pr: null,
-    prMonth: null, prShow: null, labIds: [], labShow: null,
+    prMonth: null, prShow: null, labIds: [], labShow: null, poster: null,
   };
   let front = null; // the front page (front.js)
   let atlas = null; // the Hypothesis Atlas (atlas.js)
@@ -455,14 +455,35 @@
     setupVideo(entry, ep);
   }
 
+  // Until it's played, a show's player is its poster, whole: the browser's own controls would be printed across the poster's title,
+  // so they come in when it starts. A tab in the corner says how long it runs, and pressing anywhere on the poster plays it. The
+  // other two shows' players do the same (th.js, edu.js).
+  window.sdPoster = v => {
+    const start = () => { b.hidden = true; v.controls = true; };
+    const time = h('b'), b = h('button', { type: 'button', class: 'player-go', hidden: true, onclick: () => { start(); v.play().catch(() => {}); v.focus({ preventScroll: true }); } }, time);
+    v.controls = false;
+    v.after(b);
+    v.addEventListener('play', start); // the Play button and the transcript's times start it too
+    v.addEventListener('error', () => { if (v.getAttribute('src')) b.hidden = true; }); // the note takes the poster's place
+    return entry => { // the episode that's now in the player, or null when there's no video to play
+      b.hidden = !entry;
+      v.controls = false;
+      if (!entry) return;
+      time.textContent = entry.video.seconds ? mmss(entry.video.seconds) : 'Play';
+      b.setAttribute('aria-label', `Play episode ${entry.ep}${entry.hook ? `: ${entry.hook}` : ''} ${time.textContent}`);
+    };
+  };
+
   function setupVideo(entry, ep) {
     const v = $('video'), note = $('playerNote'), player = $('player'), dl = $('btnDownload'), play = $('btnPlay');
+    const vid = entry.video, url = vid ? (vid.pages ? MEDIA + vid.file : vid.release) : '';
+    if (url && v.controls && !v.error && v.getAttribute('src') === url) return; // it's been started, and only the page's data is new: leave it where it is
     v.pause();
     v.removeAttribute('src');
     v.replaceChildren();
     player.querySelectorAll('.poster-img').forEach(n => n.remove());
     note.hidden = true;
-    const vid = entry.video;
+    state.poster(vid ? entry : null);
     const cover = entry.cover ? MEDIA + entry.cover : '';
     if (!vid) {
       player.classList.add('no-video');
@@ -481,7 +502,6 @@
     if (cover) v.poster = cover; else v.removeAttribute('poster');
     // A plain src (no <source> children injected by script, no cross-origin <track>) is the most dependable way to
     // play on iOS Safari. The episode's captions are burned into the picture, and the transcript is below.
-    const url = vid.pages ? MEDIA + vid.file : vid.release;
     v.src = url;
     v.load();
     dl.hidden = false;
@@ -2275,6 +2295,7 @@
   }
 
   function wireStatic() {
+    state.poster = window.sdPoster($('video'));
     $('btnPlay').addEventListener('click', () => {
       const v = $('video');
       $('player').scrollIntoView({ block: 'nearest' });

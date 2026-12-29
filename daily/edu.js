@@ -10,7 +10,7 @@
   const sameAsPages = host.endsWith('github.io') || host === 'localhost' || host === '127.0.0.1' || location.protocol === 'file:';
   const MEDIA = sameAsPages ? '' : PAGES; // video and images come straight from GitHub Pages, as on the rest of the page
   const SYNC_MS = 10 * 60 * 1000;
-  const state = { index: null, episodes: new Map(), current: null, lastSync: 0, onlyEdu: false };
+  const state = { index: null, episodes: new Map(), current: null, lastSync: 0, onlyEdu: false, poster: null };
 
   const $ = id => document.getElementById(id);
   function h(tag, attrs, ...kids) {
@@ -92,11 +92,13 @@
 
   function setupVideo(entry) {
     const v = $('eduVideo'), note = $('eduPlayerNote'), player = $('eduPlayer'), play = $('eduPlay');
+    const vid = entry.video, url = vid ? (vid.pages ? MEDIA + vid.file : vid.release) : '';
+    if (url && v.controls && !v.error && v.getAttribute('src') === url) return; // it's been started, and only the page's data is new: leave it where it is
     v.pause();
     v.removeAttribute('src');
     note.hidden = true;
+    if (state.poster) state.poster(vid ? entry : null);
     player.querySelectorAll('.poster-img').forEach(n => n.remove());
-    const vid = entry.video;
     const cover = entry.cover ? MEDIA + entry.cover : '';
     if (!vid) {
       player.classList.add('no-video');
@@ -111,7 +113,7 @@
     player.classList.remove('no-video');
     play.disabled = false;
     if (cover) v.poster = cover; else v.removeAttribute('poster');
-    v.src = vid.pages ? MEDIA + vid.file : vid.release; // a plain src plays most dependably on iOS Safari
+    v.src = url; // a plain src plays most dependably on iOS Safari
     v.load();
   }
 
@@ -243,6 +245,7 @@
   }
 
   function wire() {
+    if (window.sdPoster) state.poster = window.sdPoster($('eduVideo')); // app.js: until it's played, the player is its poster, whole
     $('eduPlay').addEventListener('click', () => {
       const v = $('eduVideo');
       $('eduPlayer').scrollIntoView({ block: 'nearest' });
