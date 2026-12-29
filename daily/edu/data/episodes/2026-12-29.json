@@ -1,0 +1,550 @@
+{
+ "show": "Microsoft for Education Daily",
+ "name": "Microsoft for Education Daily",
+ "date": "2026-12-29",
+ "ep": 64,
+ "hook": "Keep a spare.",
+ "day": "Tuesday 29 December 2026",
+ "note": "",
+ "tldr": "Antwerp built a spare online classroom in SharePoint in a weekend, OneNote flashcards are due in January, and tonight's job is to back up your phone.",
+ "chapters": [
+  "The classroom",
+  "The front desk",
+  "The staff room",
+  "The history room",
+  "The French room",
+  "The IT desk",
+  "Lost property",
+  "Teacher training",
+  "The library",
+  "The canteen",
+  "The exams office",
+  "The computer lab",
+  "School radio",
+  "The gym",
+  "Home time"
+ ],
+ "window": "Window: the 24 hours to 11:45 AEDT, Tue 29 Dec 2026 (Monday 28 Dec in the US), plus a few dates worth knowing.",
+ "notes": [
+  "Due in January, not out yet: OneNote's flashcards, both Outlook changes and Copilot Studio's pronunciations. Copilot's audio from OneNote pages is still rolling out, and needs a Copilot licence.",
+  "Blackboard isn't a Microsoft product. It says a small number of universities affected by the incident were still offline when we checked.",
+  "The hidden Windows settings page is reported, not announced. Loughborough, the castles and the canteen are our own examples."
+ ],
+ "post": {
+  "text": "Keep a spare. 🏫\n\nThe last 24h at Microsoft for education, one classroom at a time:\n- Antwerp built a spare classroom in SharePoint in a weekend\n- OneNote flashcards, due in January\n- New phone? Your school login won't copy itself\n- Excel's world final: no AI allowed",
+  "alt": "Microsoft news for education (29 Dec 2026) as a toy school with its front off, one tiny lit room for each story: a spare classroom being built on wheels, five copies of the same castle lesson, a letter and an envelope with a red seal each, a bookcase that swings open on a wall of switches, two penguins in a window, musical chairs with laptops, and a year of photos pegged on a line at home time."
+ },
+ "ticker": [
+  "BLACKBOARD: BACK FOR EVERYONE EXCEPT THE SMALL NUMBER OF UNIVERSITIES HIT BY THE INCIDENT, IT SAYS",
+  "UNIVERSITY OF ANTWERP: NO STUDENT OR LECTURER DATA WAS STOLEN, AND EVERYTHING HAS BEEN TESTED",
+  "BLACKBOARD AND MICROSOFT ENTRA: CHOOSE 'SIGN SAML RESPONSE AND ASSERTION' UNDER SIGNING OPTION",
+  "GOT A MESSAGE ABOUT BLACKBOARD ASKING FOR YOUR PASSWORD? IT'S A FAKE",
+  "UNIVERSITY OF ARIZONA: WINTER CLASSES ARE DELAYED AND MOST SYSTEMS ARE STILL OFF, MICROSOFT 365 INCLUDED",
+  "NHK GAKUEN HIGH SCHOOL, JAPAN: NAMES AND MICROSOFT 365 IDS OF 5,114 STUDENTS AND TEACHERS MAY HAVE LEAKED",
+  "LEARNING ZONE CLOSES ON 15 JANUARY: EXPORT YOUR LESSONS BEFORE THEN",
+  "FREE WEBINARS FOR SCHOOL STAFF ON COPILOT IN WORD, EXCEL AND POWERPOINT START AGAIN ON 5 JANUARY",
+  "MICROSOFT CLASSROOM: A PREVIEW IS PLANNED FOR EARLY 2027. SCHOOL IT CAN SIGN UP AT AKA.MS/CLASSROOMPREVIEW",
+  "AUTHENTICATOR ON ANDROID: SETTINGS, GOOGLE, BACKUP, AND CHECK 'OTHER DEVICE DATA' IS ON",
+  "AUTHENTICATOR: AN IPHONE BACKUP CAN'T BE RESTORED ON ANDROID, OR THE OTHER WAY ROUND",
+  "SIGN-IN CODES BY TEXT OR PHONE CALL RETIRE ON 1 FEBRUARY: MOVE TO THE APP OR A PASSKEY",
+  "SCANNERS AND PHOTOCOPIERS THAT EMAIL: EXCHANGE STARTS SWITCHING OFF THEIR OLD SIGN-IN FROM LATE JANUARY",
+  "WINDOWS SERVER 2016 LEAVES SUPPORT IN TWO WEEKS",
+  "MICROSOFT 365: TARGETED RELEASE RETIRES IN JANUARY. CHECK YOUR SCHOOL'S RELEASE PREFERENCES",
+  "SCHOOL WEBSITE ON PHP 8.2? ITS SECURITY FIXES STOP ON THURSDAY",
+  "OUTLOOK ON THE PHONE, DUE IN JANUARY: PRESS AND HOLD TO EDIT, COPY OR ANSWER A CALENDAR EVENT",
+  "EDGE, DUE IN MARCH: RIGHT-CLICK A SIGN-IN BOX TO PICK A SAVED PASSWORD",
+  "AZURE SQL: A GUIDED MOVE FROM SQL SERVER TO HYPERSCALE IS IN PREVIEW, FOR UNIVERSITY DATA TEAMS",
+  "AZURE LINUX ON WINDOWS NEEDS WSL 2, AND NO AZURE SUBSCRIPTION",
+  "THE HIDDEN SETTINGS PAGE SEEMS TO DATE FROM WINDOWS 8.1, IN 2013",
+  "EXCEL WORLD CHAMPIONSHIP 2026: WON BY ZHANG YUNYI OF CHINA, WITH LESS THAN A MINUTE LEFT",
+  "ONEDRIVE'S 2026 REWIND: ON THE PHONE APPS, THE WEB AND THE NEW WINDOWS PHOTOS APP, FOR PERSONAL ACCOUNTS"
+ ],
+ "sources": [
+  "University of Antwerp",
+  "Blackboard",
+  "CASRAI",
+  "SecurityWeek",
+  "Microsoft Learn",
+  "Microsoft 365 Message Center",
+  "EdTech Magazine",
+  "Microsoft 365 Roadmap",
+  "Microsoft Education Tech Community",
+  "Microsoft Support",
+  "Neowin",
+  "GitHub Blog",
+  "WinFuture",
+  "How-To Geek",
+  "Laughing Squid",
+  "Microsoft OneDrive Blog",
+  "The Record",
+  "php.net"
+ ],
+ "scanned": 1604,
+ "stories": [
+  {
+   "id": "antwerp-spare-classroom",
+   "title": "The University of Antwerp built a spare online classroom in SharePoint over a weekend",
+   "summary": "With Blackboard offline and January exams close, lecturers began putting their course materials on a temporary SharePoint site. The university says Blackboard is back and fully tested, and that no data was stolen. The SharePoint site stays as a backup until the exams end.",
+   "for": "Universities, and anyone who teaches on one platform",
+   "status": "Blackboard is back; the spare stays",
+   "edu": true,
+   "chapter": "The classroom",
+   "badge": null,
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "University of Antwerp",
+     "url": "https://www.uantwerpen.be/nl/overuantwerpen/pers/persberichten-nieuws/2026/blackboard-update/"
+    },
+    {
+     "outlet": "Blackboard",
+     "url": "https://status.blackboard.com/"
+    }
+   ]
+  },
+  {
+   "id": "copilot-studio-pronunciations",
+   "title": "You should be able to teach Copilot Studio's voice agents to say tricky names from late January",
+   "summary": "Type how a word sounds, or use phonetic symbols, press play to hear it, then train and publish: up to 2,500 words for each language. It's in preview today. Loughborough, an English university town that everybody mispronounces, is our own example; we aren't saying its university uses this.",
+   "for": "Whoever runs a school or campus phone line",
+   "status": "Preview, due 29 January 2027",
+   "edu": false,
+   "chapter": "The front desk",
+   "badge": null,
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/voice-custom-pronunciation"
+    },
+    {
+     "outlet": "Microsoft 365 Message Center",
+     "url": "https://mc.merill.net/message/MC1609301"
+    }
+   ]
+  },
+  {
+   "id": "is-ai-saving-teachers-time",
+   "title": "Is AI really saving teachers time? Look at when the marks go in, says EdTech Magazine",
+   "summary": "Compare the time stamps on marks and assignments before and after a school starts using AI tools, Copilot among them: fewer out of hours is a good sign. It also suggests a short anonymous survey, and asking what the saved time is used for. It's advice, not a study.",
+   "for": "School leaders and teachers",
+   "status": "Advice",
+   "edu": true,
+   "chapter": "The staff room",
+   "badge": null,
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "EdTech Magazine",
+     "url": "https://edtechmagazine.com/k12/article/2026/12/ai-saving-teachers-time-heres-how-k-12-districts-can-tell"
+    }
+   ]
+  },
+  {
+   "id": "outlook-copy-an-event",
+   "title": "Outlook on phones should let you press and hold a calendar event to copy it",
+   "summary": "Press and hold an event in the calendar, then pick from a menu: edit it, duplicate it, answer the invitation and more. It's in development for iPhone and Android. The teacher with the same lesson five times a week is our own example.",
+   "for": "Teachers, and anyone who lives by a calendar",
+   "status": "Due January 2027",
+   "edu": false,
+   "chapter": "The history room",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582580"
+    }
+   ]
+  },
+  {
+   "id": "onenote-flashcards",
+   "title": "Flashcards, fill-in-the-blanks and matching games are coming to OneNote's Insert ribbon",
+   "summary": "Learning Activities is due to roll out in OneNote in January, so you can make an activity and put it straight on the page, or add one you've already made, without leaving OneNote. Microsoft announced it on 8 December. The French card is our own.",
+   "for": "Teachers who use OneNote",
+   "status": "Due January 2027",
+   "edu": true,
+   "chapter": "The French room",
+   "badge": null,
+   "date": "2026-12-08",
+   "sources": [
+    {
+     "outlet": "Microsoft Education Tech Community",
+     "url": "https://techcommunity.microsoft.com/blog/educationblog/whats-new-in-microsoft-edu---december-2026/4576019"
+    }
+   ]
+  },
+  {
+   "id": "blackboard-entra-signing",
+   "title": "Universities on Blackboard may need to change one Microsoft Entra setting so people can log in",
+   "summary": "Blackboard now needs both the SAML response and the assertion signed. Entra signs just the assertion for most apps: in the app's single sign-on page, Signing Option has 'Sign SAML response and assertion'. It's only for universities that use SAML single sign-on, and Blackboard's own instructions come first.",
+   "for": "University IT",
+   "status": "Needed now",
+   "edu": true,
+   "chapter": "The IT desk",
+   "badge": null,
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/certificate-signing-options"
+    },
+    {
+     "outlet": "Blackboard",
+     "url": "https://www.blackboard.com/outage-updates"
+    }
+   ]
+  },
+  {
+   "id": "authenticator-new-phone",
+   "title": "Got a new phone? Microsoft Authenticator won't move your school login for you",
+   "summary": "Work and school logins aren't backed up: only the account's name is saved, so you sign in and register again on the new phone. Our advice is to keep the old one until that works. From January, backup on Android uses Google instead of a Microsoft personal account, as announced in October.",
+   "for": "Everyone with a school login, and school IT",
+   "status": "How-to; Android changes in January",
+   "edu": false,
+   "chapter": "Lost property",
+   "badge": null,
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "Microsoft Support",
+     "url": "https://support.microsoft.com/en-us/authenticator/back-up-your-accounts-in-microsoft-authenticator"
+    },
+    {
+     "outlet": "Neowin",
+     "url": "https://www.neowin.net/news/microsoft-authenticator-set-to-remove-native-backups-in-2027/"
+    }
+   ]
+  },
+  {
+   "id": "github-dns-shadow",
+   "title": "GitHub tried its new internal phone book on real questions before anyone relied on it",
+   "summary": "GitHub rebuilt the DNS its own machines use to find each other. Real queries were copied to the new system and the answers compared, while the old one kept doing the job. It's a good case study for a networking class; the phone book and the student teacher are our comparisons.",
+   "for": "Computing teachers and campus IT",
+   "status": "Engineering story",
+   "edu": false,
+   "chapter": "Teacher training",
+   "badge": null,
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "GitHub Blog",
+     "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/"
+    }
+   ]
+  },
+  {
+   "id": "windows-hidden-settings-page",
+   "title": "A tester has found a hidden page with nearly every Windows 11 setting on it",
+   "summary": "It's in a test build, and only opens with an unofficial script that changes the Settings app while it's running. It's probably an old testing tool: Windows 8.1 had almost the same page in 2013. Microsoft hasn't announced it, and it isn't something to try on a school computer.",
+   "for": "Windows fans and computing classes",
+   "status": "Reported, not announced",
+   "edu": false,
+   "chapter": "The library",
+   "badge": "REPORTED",
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "WinFuture",
+     "url": "https://winfuture.de/news,163576.html"
+    },
+    {
+     "outlet": "TechSpot",
+     "url": "https://www.techspot.com/news/115121-windows-11-has-hidden-god-mode-puts-almost.html"
+    }
+   ]
+  },
+  {
+   "id": "hold-microsoft-365-changes",
+   "title": "School IT can hold big Microsoft 365 changes back for about a month, and let a few staff try them first",
+   "summary": "Deferred release delays eligible major updates to Copilot, Teams, OneDrive, SharePoint, Outlook on the web and more by about 30 days. Everything else arrives as usual. The older way to pick testers, Targeted release, retires in January. The canteen and the exams are our own example.",
+   "for": "School and university IT",
+   "status": "Available now",
+   "edu": false,
+   "chapter": "The canteen",
+   "badge": null,
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/microsoft-365/change-management/configure-release-options"
+    },
+    {
+     "outlet": "Microsoft Learn, on Targeted release",
+     "url": "https://learn.microsoft.com/en-us/microsoft-365/change-management/targeted-release-retirement"
+    }
+   ]
+  },
+  {
+   "id": "outlook-one-column",
+   "title": "Outlook should let you select just one column of a table in an email",
+   "summary": "In Outlook on the web and the new Outlook for Windows, your mouse should be able to pick one column, or part of one, instead of a row or the whole table. It's in development. The class list is our own example.",
+   "for": "Exams officers, and anyone sent tables by email",
+   "status": "Due January 2027",
+   "edu": false,
+   "chapter": "The exams office",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583235"
+    }
+   ]
+  },
+  {
+   "id": "azure-linux-on-windows",
+   "title": "Microsoft's own Linux now runs inside Windows, next to Ubuntu and Debian",
+   "summary": "Azure Linux 4 works in the Windows Subsystem for Linux on Windows 11, and on Windows 10 22H2, with no Azure subscription. It's built for servers, so there's no desktop, and Microsoft gives it best-effort support. Computing classes are our own example.",
+   "for": "Computing students and teachers",
+   "status": "Available now",
+   "edu": false,
+   "chapter": "The computer lab",
+   "badge": null,
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/azure/azure-linux/get-started-windows-subsystem-for-linux"
+    },
+    {
+     "outlet": "How-To Geek",
+     "url": "https://www.howtogeek.com/wsl-now-installs-microsofts-own-linux-distro-on-windows-11/"
+    }
+   ]
+  },
+  {
+   "id": "copilot-audio-from-onenote",
+   "title": "Copilot can make an audio overview from OneNote pages, and split long ones into episodes",
+   "summary": "Audio Overview in Copilot notebooks can now use OneNote and Loop pages, emails, Teams meetings and chats. It's due to reach everyone by mid-January, and needs a Microsoft Copilot licence and a work or school account. 'Podcast' is our word for it.",
+   "for": "Students and staff with a Copilot licence",
+   "status": "Rolling out",
+   "edu": false,
+   "chapter": "School radio",
+   "badge": null,
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "outlet": "Microsoft Support",
+     "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/get-an-audio-overview-of-your-microsoft-365-copilot-notebook"
+    },
+    {
+     "outlet": "Microsoft 365 Message Center",
+     "url": "https://mc.merill.net/message/MC1492959"
+    }
+   ]
+  },
+  {
+   "id": "excel-world-championship-film",
+   "title": "No AI allowed: a new film goes inside the Microsoft Excel World Championship",
+   "summary": "Each round is a seven-step puzzle built in Excel, and in the later rounds one player goes out every five minutes. Zhang Yunyi of China won the 2026 title with less than a minute to go. University students have a competition of their own. Musical chairs is our comparison.",
+   "for": "Maths and computing classes, and spreadsheet fans",
+   "status": "Out now",
+   "edu": false,
+   "chapter": "The gym",
+   "badge": null,
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "Laughing Squid",
+     "url": "https://laughingsquid.com/microsoft-excel-world-championship/"
+    }
+   ]
+  },
+  {
+   "id": "onedrive-2026-rewind",
+   "title": "OneDrive's 2026 Rewind turns your own photos into a look back at the year",
+   "summary": "It's for personal OneDrive photo collections that meet its requirements, not school accounts. You get a notification when yours is ready, on the phone apps, the web and the new Photos app in Windows 11. Hide any photo you don't want: the originals aren't changed or deleted.",
+   "for": "Everyone, with a personal account",
+   "status": "Available now to eligible users",
+   "edu": false,
+   "chapter": "Home time",
+   "badge": null,
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "Microsoft OneDrive Blog",
+     "url": "https://techcommunity.microsoft.com/blog/onedriveblog/look-back-at-your-year-with-onedrives-2026-rewind/4585647"
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 0.2,
+   "t": "This university built a spare classroom in a weekend."
+  },
+  {
+   "s": 3.19,
+   "t": "Blackboard was down, so lecturers in Antwerp put their notes on SharePoint."
+  },
+  {
+   "s": 7.57,
+   "t": "It's back now. They're keeping the spare."
+  },
+  {
+   "s": 11.66,
+   "t": "This is Microsoft for Education Daily."
+  },
+  {
+   "s": 14.01,
+   "t": "What's new, one classroom at a time."
+  },
+  {
+   "s": 17.79,
+   "t": "Imagine your school's phone robot says Loughborough."
+  },
+  {
+   "s": 20.74,
+   "t": "From late January, Copilot Studio should let you teach it to say Loughborough."
+  },
+  {
+   "s": 26.07,
+   "t": "Is AI saving teachers time? EdTech Magazine's tip: look at when the marks go in."
+  },
+  {
+   "s": 31.02,
+   "t": "Fewer at midnight is a good sign."
+  },
+  {
+   "s": 34.34,
+   "t": "Teaching the same lesson five times this week?"
+  },
+  {
+   "s": 36.79,
+   "t": "In January, Outlook on your phone should let you press, hold and copy it."
+  },
+  {
+   "s": 41.02,
+   "t": "Not the teacher, sadly."
+  },
+  {
+   "s": 43.66,
+   "t": "In January, you should be able to make flashcards without leaving OneNote."
+  },
+  {
+   "s": 47.56,
+   "t": "Quick: what's the French for at last?"
+  },
+  {
+   "s": 50.89,
+   "t": "Blackboard now wants university logins signed twice: on the letter, and on the envelope."
+  },
+  {
+   "s": 56.05,
+   "t": "Microsoft Entra usually signs just the letter. I.T., there's a setting for that."
+  },
+  {
+   "s": 62.27,
+   "t": "New phone for Christmas? Don't wipe the old one yet."
+  },
+  {
+   "s": 65.39,
+   "t": "Authenticator won't copy your school login."
+  },
+  {
+   "s": 67.81,
+   "t": "And from January, on Android, it backs up the rest with Google."
+  },
+  {
+   "s": 72.62,
+   "t": "GitHub's computers have a new phone book, and it started out like a student teacher."
+  },
+  {
+   "s": 76.95,
+   "t": "It sat at the back, answering real questions, till it got them right."
+  },
+  {
+   "s": 81.92,
+   "t": "A Windows fan has found a secret room, with nearly every setting on one page."
+  },
+  {
+   "s": 86.44,
+   "t": "It takes a hack to get in. So look, don't touch."
+  },
+  {
+   "s": 91.23,
+   "t": "Nobody wants a new button in Teams halfway through exams."
+  },
+  {
+   "s": 94.42,
+   "t": "So I.T. can let a few staff taste it first, and keep everyone else waiting about a month."
+  },
+  {
+   "s": 100.55,
+   "t": "Ever tried to copy just the names from a table in an email?"
+  },
+  {
+   "s": 103.35,
+   "t": "In January, Outlook should let you take one column, and leave the rest."
+  },
+  {
+   "s": 108.82,
+   "t": "Students can run Linux inside Windows. That's the penguin."
+  },
+  {
+   "s": 112.59,
+   "t": "Now there's one that Microsoft makes itself. They didn't always get on."
+  },
+  {
+   "s": 118.14,
+   "t": "Can't face your notes again?"
+  },
+  {
+   "s": 119.67,
+   "t": "With a Copilot licence, OneNote pages can become a podcast."
+  },
+  {
+   "s": 123.47,
+   "t": "Long ones come in episodes."
+  },
+  {
+   "s": 126.41,
+   "t": "At the Excel World Championship, AI isn't allowed, and in later rounds someone's out every five minutes."
+  },
+  {
+   "s": 132.53,
+   "t": "It's musical chairs, with spreadsheets."
+  },
+  {
+   "s": 135.72,
+   "t": "If your photos live in your own OneDrive, there may be a little film of your year waiting."
+  },
+  {
+   "s": 140.14,
+   "t": "You can take out the one where you blinked."
+  },
+  {
+   "s": 143.12,
+   "t": "Something's bound to break next year."
+  },
+  {
+   "s": 144.94,
+   "t": "Keep a spare."
+  },
+  {
+   "s": 148.29,
+   "t": "That's day 64."
+  },
+  {
+   "s": 150.04,
+   "t": "Class dismissed."
+  },
+  {
+   "s": 153.52,
+   "t": "Tonight's homework? Back up your phone."
+  },
+  {
+   "s": 155.83,
+   "t": "See you in the morning."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-29/Microsoft-for-Education-Daily_2026-12-29.mp4",
+  "mb": 22.6,
+  "bytes": 22561178,
+  "seconds": 159.32
+ },
+ "links": {}
+}

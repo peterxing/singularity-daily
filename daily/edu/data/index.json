@@ -1,13 +1,37 @@
 {
  "show": "Microsoft for Education Daily",
- "updated": "2026-12-27T23:32:00+00:00",
- "latest": "2026-12-28",
+ "updated": "2026-12-29T02:28:32+00:00",
+ "latest": "2026-12-29",
  "site": "https://peterxing.com/",
  "section": "https://peterxing.com/#/education",
  "share": "https://peterxing.com/daily/education",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2026-12-29",
+   "ep": 64,
+   "hook": "Keep a spare.",
+   "day": "Tuesday 29 December 2026",
+   "name": "Microsoft for Education Daily",
+   "stories": 15,
+   "edu": 4,
+   "titles": [
+    "The University of Antwerp built a spare online classroom in SharePoint over a weekend",
+    "You should be able to teach Copilot Studio's voice agents to say tricky names from late January",
+    "Is AI really saving teachers time? Look at when the marks go in, says EdTech Magazine"
+   ],
+   "cover": "daily/edu/media/2026-12-29/cover.webp",
+   "thumb": "daily/edu/media/2026-12-29/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/edu/media/2026-12-29/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-29/Microsoft-for-Education-Daily_2026-12-29.mp4",
+    "mb": 22.6,
+    "bytes": 22561178,
+    "seconds": 159.32
+   }
+  },
   {
    "date": "2026-12-28",
    "ep": 63,
@@ -72,7 +96,7 @@
    "cover": "daily/edu/media/2026-12-26/cover.webp",
    "thumb": "daily/edu/media/2026-12-26/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/edu/media/2026-12-26/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-26/Microsoft-for-Education-Daily_2026-12-26.mp4",
     "mb": 21.3,
