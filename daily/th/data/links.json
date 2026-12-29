@@ -1,8 +1,22 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-27T23:20:19+00:00",
- "episodes": 50,
+ "updated": "2026-12-29T01:55:45+00:00",
+ "episodes": 51,
  "links": [
+  {
+   "fid": "2040-3",
+   "key": "45234477ef",
+   "relation": "early",
+   "note": "Someone wearing a headset that reads brain signals from outside the head is due to direct a humanoid at CES. It's an announced demo, with no results and no details of which commands it understands.",
+   "ep": 58,
+   "on": "2026-12-29",
+   "date": "2026-12-28",
+   "story": "mind-steered-robot",
+   "title": "Somebody plans to steer a humanoid robot just by thinking, on stage in Las Vegas next week",
+   "pillar": "intelligence",
+   "outlet": "Emotiv",
+   "url": "https://www.prnewswire.com/news-releases/emotiv-and-donut-robotics-to-debut-brain-controlled-humanoid-robot-at-ces-2027-302975540.html"
+  },
   {
    "fid": "2026-3",
    "key": "0bfb45572e",

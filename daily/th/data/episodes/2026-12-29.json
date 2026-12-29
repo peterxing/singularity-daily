@@ -1,0 +1,511 @@
+{
+ "show": "The Transhuman Daily",
+ "date": "2026-12-29",
+ "ep": 58,
+ "hook": "Don't think of doughnuts.",
+ "day": "Tuesday 29 December 2026",
+ "note": "",
+ "tldr": "Don't think of doughnuts. A robot steered by thought, a blood test that makes Alzheimer's diagnoses surer, insulin-making cells in disguise, and a Mars rover that won't stop.",
+ "chapters": [
+  "The head",
+  "The heart",
+  "Arm and hand",
+  "The belly",
+  "The other hand",
+  "The hips",
+  "The legs"
+ ],
+ "window": "Window: the 24 hours to 11:00 AEDT, Tue 29 Dec 2026. From earlier this week: Curiosity's record on Mars (23 Dec).",
+ "notes": [
+  "Evidence: the brain passport and the longer lives on semaglutide are both in mice, and no trial has tested whether these drugs slow ageing in healthy people. The blood test is for people who already have symptoms.",
+  "The scrolling and breathing studies are small, and show what went together or what happened in one test, not a treatment. The mind-steered robot is its makers' plan for next week, and the diabetes trial has only just opened.",
+  "The Japanese study of university and health came out online in November, and ScienceAlert reported it on 28 December. 'Token envy' is a prediction, not a finding."
+ ],
+ "post": {
+  "text": "Don't think of doughnuts. 🍩\n\nThe last 24h in transhumanism, from head to toe:\n- A robot you steer by thinking, due on stage next week\n- A blood test that lifts Alzheimer's diagnosis from 65% to 93%\n- Insulin-making cells in disguise, now in a trial",
+  "alt": "The last day in transhumanism (29 Dec 2026) as a giant toy person, half human and half machine, with a tiny lit room for each story: a woman in a headset steering a robot that runs after a doughnut, a zebra a robot can't name, red lanterns for clear-minded years, two leaping dolphins, a cell in a false nose, a horse on fire and a Mars rover taking a selfie."
+ },
+ "ticker": [
+  "THE MIND-STEERED ROBOT'S MAKER IS CALLED DONUT ROBOTICS; ITS HUMANOID, CINNAMON 2, IS DUE ON STAGE AT CES ON 6 AND 7 JANUARY",
+  "ANTHROPIC PUBLISHED ITS OWN WORD-GUESSING SCORES LESS THAN TWO WEEKS AFTER OPENAI SUGGESTED USING THEM AS A LIMIT",
+  "CSIRO IS BUILDING AN AI AGRONOMIST WITH AUSTRALIAN GRAIN GROWERS, AND WANTS TO KEEP MOST OF IT OPEN SOURCE",
+  "THE DOLPHIN GAME: PAIRS SCORED 0.34 AFTER A 15-MINUTE BREATHING RECORDING, AND 0.20 AFTER SITTING QUIETLY",
+  "UTAH'S NEW ALZHEIMER'S DRUG IS BASED ON PACLITAXEL, BEST KNOWN FOR TREATING CANCER",
+  "WHEN THE DOCTOR AND THE BLOOD TEST BOTH RULED OUT ALZHEIMER'S, THEY WERE RIGHT FOR 399 OF 400 PATIENTS",
+  "PHONE CALLS WENT WITH A SLIGHTLY LOWER MOOD IN 266 YOUNG DOCTORS, AND THE RESEARCHERS DIDN'T EXPECT IT",
+  "NEW YEAR'S RESOLUTIONS TO START SOMETHING LASTED A LITTLE BETTER THAN ONES TO STOP: 61% AGAINST 56%",
+  "SWEDEN'S RESOLUTION RESEARCHERS WILL TEST AN AI COACH IN 2027",
+  "OLD MICE ON SEMAGLUTIDE LIVED A MEDIAN OF 834 DAYS, AGAINST 742 WITHOUT IT",
+  "SANA'S TRIAL OF GENE-EDITED INSULIN-MAKING CELLS WILL TAKE ABOUT 12 ADULTS WITH TYPE 1 DIABETES",
+  "AN EARLIER VERSION OF SANA'S CELLS WENT ON MAKING INSULIN FOR AT LEAST 14 MONTHS IN ONE PERSON",
+  "MENTIONS OF AI IN EIGHT BUSINESS PUBLICATIONS ROSE 774% BETWEEN 2021 AND MID-2026",
+  "US: THE SHARE OF LIFE AFTER 50 SPENT FREE OF DEMENTIA ROSE FROM 82% TO 89% FOR WOMEN BETWEEN 2004 AND 2018, AND FROM 87% TO 95% FOR MEN",
+  "2026 IS A FIRE HORSE YEAR TOO, AND THIS TIME JAPAN'S BIRTHS DON'T SEEM TO HAVE FALLEN",
+  "CURIOSITY'S SELFIE IS MADE OF 57 PICTURES TAKEN BY THE CAMERA ON ITS ARM, ITS FIRST IN FIVE YEARS",
+  "THE MARS ROCK THAT LOOKED LIKE A JELLY DOUGHNUT, IN 2014, HAD PROBABLY BEEN FLIPPED OVER BY OPPORTUNITY'S OWN WHEEL",
+  "TONIGHT AT 11:30PM SYDNEY TIME: THE SPACEWALK TO CONNECT THE SPACE STATION'S NEW COOLING PUMP",
+  "26 US COLLEGES: STUDENTS OFFERED A THERAPY APP WITH A HUMAN COACH HAD FEWER MENTAL HEALTH DISORDERS TWO YEARS LATER, IN A TRIAL OF 6,205",
+  "PENN STATE: THE MINERAL SELENIUM HELPS SWITCH OFF GUT INFLAMMATION, IN MICE AND HUMAN CELLS",
+  "BERKELEY SCANNED SIX PEOPLE DRIVING ROUND A VIRTUAL CITY AND FOUND 11 BRAIN REGIONS THAT HELP US FIND OUR WAY",
+  "GOOGLE DEEPMIND RESEARCHERS: AI IS STILL BAD AT WORKING IN TEAMS, WHICH MAY BE WHY IT HASN'T TAKEN MORE JOBS",
+  "CHINA'S AGIBOT SAYS IT WILL UNVEIL A ROBOT POP IDOL, NORA, TODAY",
+  "TRUMP WON'T SIGN THE US CHIP EXPORT BILL, BUT WILL LET IT BECOME LAW, THE VERGE REPORTS",
+  "ANTHROPIC SWITCHED OFF A HIDDEN DEVICE CHECK IN ITS CLAUDE DESKTOP APP AFTER RESEARCHERS FOUND IT"
+ ],
+ "sources": [
+  "Emotiv",
+  "Donut Robotics",
+  "TechCrunch",
+  "University of Utah",
+  "Fight Aging!",
+  "Alzheimer's & Dementia",
+  "PsyPost",
+  "WashU Medicine",
+  "JAMA Neurology",
+  "JAMA Network Open",
+  "CRISPR Medicine News",
+  "The Guardian",
+  "NPR",
+  "The Conversation",
+  "University of Sydney",
+  "ABC Rural",
+  "Neuroscience News",
+  "Stockholm University",
+  "PLOS One",
+  "ScienceAlert",
+  "Waseda University",
+  "NASA",
+  "Phys.org",
+  "The Register",
+  "NBC News",
+  "The Planetary Society",
+  "ScienceDaily",
+  "UC Berkeley",
+  "The Decoder",
+  "Global Times",
+  "The Verge",
+  "Tom's Hardware"
+ ],
+ "scanned": 1523,
+ "stories": [
+  {
+   "id": "mind-steered-robot",
+   "title": "Somebody plans to steer a humanoid robot just by thinking, on stage in Las Vegas next week",
+   "summary": "At the CES tech show on 6 and 7 January, someone in an Emotiv headset is due to direct Donut Robotics' humanoid with no voice, joystick or touchscreen. The headset reads brain signals from outside the head. The makers hope people who are bedridden could one day work through a robot. It's their announcement: nobody has seen it yet.",
+   "pillar": "intelligence",
+   "evidence": "Company announcement of a demo",
+   "chapter": "The head",
+   "badge": null,
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "Emotiv",
+     "url": "https://www.prnewswire.com/news-releases/emotiv-and-donut-robotics-to-debut-brain-controlled-humanoid-robot-at-ces-2027-302975540.html"
+    },
+    {
+     "outlet": "Unite.AI",
+     "url": "https://www.unite.ai/emotiv-plans-brain-controlled-humanoid-demonstration-at-ces/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2040-3",
+     "key": "45234477ef",
+     "relation": "early",
+     "note": "Someone wearing a headset that reads brain signals from outside the head is due to direct a humanoid at CES. It's an announced demo, with no results and no details of which commands it understands."
+    }
+   ]
+  },
+  {
+   "id": "ai-speed-limit-zebra",
+   "title": "A proposed speed limit for AI has blind spots, researchers say",
+   "summary": "OpenAI's chief scientist suggested AI companies agree limits based on how well a model guesses the next word. Researchers say that score can mislead: an AI that refused to type the letter Z would miss every zebra, look weak and could still be very smart. The zebra AI is a thought experiment, not something a company has built.",
+   "pillar": "intelligence",
+   "evidence": "A proposal, and researchers' critique",
+   "chapter": "The head",
+   "badge": null,
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "alzheimers-drug-passport",
+   "title": "An experimental Alzheimer's drug got a 'molecular passport' into the brain, in mice",
+   "summary": "The brain keeps most drugs out. University of Utah Health scientists attached a peptide that acts like a passport to a drug based on the cancer medicine paclitaxel. In mice, more of it reached the brain, and in a mouse model of Alzheimer's it eased inflammation and brought a memory task back to healthy levels. It hasn't been tested in people.",
+   "pillar": "longevity",
+   "evidence": "Mouse study",
+   "chapter": "The head",
+   "badge": "IN MICE",
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "University of Utah",
+     "url": "https://attheu.utah.edu/health-medicine/new-design-helps-experimental-dementia-treatment-reach-the-brain/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "more-clear-minded-years",
+   "title": "In China and the US, people are living more of later life without dementia",
+   "summary": "A 65-year-old woman in China can expect about 15 years with a clear mind, nearly three more than a decade earlier, while years with impairment stayed about the same. In the US, the share of life after 50 spent free of dementia rose from 82% to 89% for women and from 87% to 95% for men. These are averages worked out from surveys.",
+   "pillar": "longevity",
+   "evidence": "Two survey studies, China and the US",
+   "chapter": "The heart",
+   "badge": null,
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "Fight Aging!",
+     "url": "https://www.fightaging.org/archives/2026/12/the-length-of-later-life-spent-free-from-dementia-is-increasing/"
+    },
+    {
+     "outlet": "Alzheimer's & Dementia",
+     "url": "https://doi.org/10.1002/alz71970_009711"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "breathing-in-sync",
+   "title": "After 15 minutes of mindfulness, pairs of strangers got in sync more often",
+   "summary": "At Shenzhen University, 88 students played a game in pairs: press a key at the same moment and two dolphins catch a ball. Those who had just heard a 15-minute recording about noticing their breath and body scored 0.34 for working together, against 0.20 after sitting quietly. It's one small study, so it needs repeating.",
+   "pillar": "wellbeing",
+   "evidence": "Small study, 88 students",
+   "chapter": "The heart",
+   "badge": null,
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "PsyPost",
+     "url": "https://www.psypost.org/fifteen-minutes-of-mindfulness-may-boost-teamwork-and-brain-responses-to-feedback/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "alzheimers-blood-test-93",
+   "title": "A blood test makes doctors' Alzheimer's diagnoses far more accurate",
+   "summary": "In 1,194 patients at Swedish clinics, doctors who suspected Alzheimer's were right 65% of the time. When the PrecivityAD2 blood test was also positive, that rose to 93%. The usual ways to be sure are a brain scan or a spinal tap. About one in five get an in-between result, and it's only for people who already have symptoms.",
+   "pillar": "longevity",
+   "evidence": "Peer-reviewed study, over 3,300 people",
+   "chapter": "Arm and hand",
+   "badge": null,
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "WashU Medicine",
+     "url": "https://medicine.washu.edu/news/fda-cleared-blood-test-helped-improve-accuracy-of-alzheimers-diagnosis/"
+    },
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-fda-blood-accuracy-alzheimer-diagnosis.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "scrolling-and-yesterday",
+   "title": "Whether scrolling goes with a lower mood may depend on the day before",
+   "summary": "The phones of 266 first-year doctors showed that after an average or bad day, more social media than usual went with a lower mood. After an unusually good day it went with a better one, but those were only 2.9% of days. Phone calls went with a slightly lower mood too. It shows links, not causes, in one busy group.",
+   "pillar": "wellbeing",
+   "evidence": "Observational, 266 young doctors",
+   "chapter": "Arm and hand",
+   "badge": null,
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "PsyPost",
+     "url": "https://www.psypost.org/does-social-media-go-with-a-worse-mood-iphone-tracking-suggests-it-depends-on-how-you-felt-yesterday/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "insulin-cells-in-disguise",
+   "title": "A trial opens of insulin-making cells that are gene-edited to hide from the immune system",
+   "summary": "In type 1 diabetes the immune system destroys the cells that make insulin. Sana Biotechnology has opened a US trial of a single transplant of replacements, grown from stem cells and edited so the immune system leaves them alone, in about 12 adults. An earlier version made insulin for at least 14 months in one person. No results yet.",
+   "pillar": "longevity",
+   "evidence": "Phase 1/2 trial just opened, about 12 adults",
+   "chapter": "The belly",
+   "badge": null,
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "CRISPR Medicine News",
+     "url": "https://crisprmedicinenews.com/news/sana-opens-trial-of-gene-edited-pancreatic-islets/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "ozempic-drug-old-mice",
+   "title": "The drug in Ozempic helped healthy old mice live about three months longer; in people, nobody knows",
+   "summary": "Healthy mice given semaglutide from 20 months old lived a median of 834 days, against 742 without it, in a September study in Nature. It's one reason scientists are asking if such drugs could slow ageing itself. No trial has tested that in healthy people, and one expert says there isn't enough evidence to recommend them for it.",
+   "pillar": "longevity",
+   "evidence": "Mouse study",
+   "chapter": "The belly",
+   "badge": "IN MICE",
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "token-envy",
+   "title": "Two University of Sydney academics predict 'token envy' at work in 2027",
+   "summary": "AI is increasingly charged by the token, a small chunk of text, so companies are deciding who gets the most powerful model and who gets the cheap one. Sandra Peter and Kai Riemer call the resentment 'token envy', and expect weird new workplace conversations, even token bartering. It's a prediction, not a finding.",
+   "pillar": "intelligence",
+   "evidence": "Experts' prediction",
+   "chapter": "The other hand",
+   "badge": null,
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "The Conversation",
+     "url": "https://theconversation.com/ai-reached-new-heights-last-year-here-are-4-expert-predictions-for-what-will-happen-in-2027-297501"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "trees-that-wear-belts",
+   "title": "Nut trees in Victoria wear sensors that feel them swell, and an AI reports on the watering",
+   "summary": "Four walnut and hazelnut trees on a farm near Cowwarr wear sensors that pick up changes in the trunk too small to see, through the day and after watering. An AI turns the readings into reports on how past watering went; advice on the next one is the goal. It's one farm, and there's no figure yet for the water it saves.",
+   "pillar": "frontier",
+   "evidence": "Three-year farm trial, four trees",
+   "chapter": "The hips",
+   "badge": null,
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "ABC Rural",
+     "url": "https://www.abc.net.au/news/rural/2026-12-29/irrigators-hope-artificial-intelligence-big-water-saver/107434676"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "resolutions-that-last",
+   "title": "Six in ten people said they were still mostly keeping their New Year's resolution a year later",
+   "summary": "In a Stockholm University study of 554 adults in Sweden, 59% of those who answered the last survey were still largely sticking to it after 12 months. Starting something went slightly better than giving something up: 61% against 56%. People rated themselves, and those who stopped answering aren't counted, so the true figure may be lower.",
+   "pillar": "wellbeing",
+   "evidence": "Peer-reviewed study, 554 adults",
+   "chapter": "The hips",
+   "badge": null,
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "Neuroscience News",
+     "url": "https://neurosciencenews.com/new-years-resolutions-persistence-psychology-32517/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "fire-horse-and-smoking",
+   "title": "How an unlucky horse helped some Japanese students, and their health",
+   "summary": "In 1966 a superstition about the Year of the Fire Horse cut births in Japan by about 25%. People born just after, in the same school year, faced less competition for university and were more likely to go. Waseda University found that going cut the chance of ever having smoked by 13 percentage points, and raised cancer screening.",
+   "pillar": "wellbeing",
+   "evidence": "Natural experiment in national survey data",
+   "chapter": "The legs",
+   "badge": null,
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/a-superstition-saw-births-in-japan-plummet-in-1966-with-a-strange-impact-decades-later"
+    },
+    {
+     "outlet": "Waseda University",
+     "url": "https://www.waseda.jp/top/en/news/90402"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "curiosity-longest-working",
+   "title": "Curiosity is now the longest-working machine on the surface of Mars",
+   "summary": "On 23 December NASA's rover reached 5,112 Martian days at work, one more than Opportunity managed, and marked it with a selfie, its first in five years. It landed in 2012. Opportunity was the rover that found a rock like a jelly doughnut in 2014. Some spacecraft in orbit around Mars have worked for longer.",
+   "pillar": "frontier",
+   "evidence": "NASA mission record",
+   "chapter": "The legs",
+   "badge": "THIS WEEK",
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Phys.org",
+     "url": "https://phys.org/news/2026-12-nasa-curiosity-mars-rover-longest.html"
+    },
+    {
+     "outlet": "The Register",
+     "url": "https://www.theregister.com/science/2026/12/24/curiosity-rover-breaks-opportunitys-record-for-longest-operating-mars-surface-mission/5318410"
+    },
+    {
+     "outlet": "NBC News",
+     "url": "https://www.nbcnews.com/science/science-news/mysterious-mars-rock-looks-jelly-doughnut-defies-explanation-flna2D11972899"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 0.21,
+   "t": "Next week in Las Vegas, somebody plans to steer a robot just by thinking."
+  },
+  {
+   "s": 4.51,
+   "t": "So whatever you do, don't think about doughnuts."
+  },
+  {
+   "s": 8.37,
+   "t": "This is the Transhuman Daily."
+  },
+  {
+   "s": 10.32,
+   "t": "The last twenty-four hours, from head to toe."
+  },
+  {
+   "s": 14.06,
+   "t": "OpenAI's top scientist wants a speed limit for AI: how well it guesses the next word."
+  },
+  {
+   "s": 19.17,
+   "t": "But a genius that never typed a Z would miss every zebra, and look slow."
+  },
+  {
+   "s": 24.44,
+   "t": "Your brain has border control, and most drugs never get in."
+  },
+  {
+   "s": 28.0,
+   "t": "So Utah scientists gave an Alzheimer's drug a passport, and in mice, it helped them remember."
+  },
+  {
+   "s": 34.83,
+   "t": "In China, women of sixty-five can now expect about fifteen years with a clear mind."
+  },
+  {
+   "s": 39.54,
+   "t": "Nearly three more than a decade before, and no extra foggy ones."
+  },
+  {
+   "s": 45.22,
+   "t": "Two strangers each steer a dolphin, and have to jump at the same moment."
+  },
+  {
+   "s": 49.15,
+   "t": "After fifteen minutes of noticing their breath, they managed it more often."
+  },
+  {
+   "s": 54.44,
+   "t": "When Swedish doctors suspected Alzheimer's, they were right about two times in three."
+  },
+  {
+   "s": 58.88,
+   "t": "When a blood test agreed, it was 93%. Second opinions help."
+  },
+  {
+   "s": 64.83,
+   "t": "Does scrolling drag you down? That may depend on yesterday."
+  },
+  {
+   "s": 68.72,
+   "t": "In young doctors, it went with a lower mood, unless they'd just had a really good day."
+  },
+  {
+   "s": 74.06,
+   "t": "In type 1 diabetes, the body's own guards attack the cells that make insulin."
+  },
+  {
+   "s": 78.62,
+   "t": "A new US trial sends in replacements in disguise, gene-edited to slip past."
+  },
+  {
+   "s": 84.44,
+   "t": "Healthy old mice on the drug in Ozempic lived about three months longer, which is ages for a mouse."
+  },
+  {
+   "s": 89.73,
+   "t": "In healthy people? Nobody's tested that yet."
+  },
+  {
+   "s": 93.67,
+   "t": "AI is charged by the token now, so bosses are choosing who gets the good one."
+  },
+  {
+   "s": 98.12,
+   "t": "Sydney academics predict token envy in 2027, and even bartering."
+  },
+  {
+   "s": 104.06,
+   "t": "Four nut trees in Victoria wear belts that feel their trunks swell after a drink."
+  },
+  {
+   "s": 108.11,
+   "t": "An AI tells the farmer how the watering went. After Christmas, we know the feeling."
+  },
+  {
+   "s": 114.45,
+   "t": "Six in ten people in a Swedish study said they'd mostly kept their New Year's resolution all year."
+  },
+  {
+   "s": 119.41,
+   "t": "Starting something stuck a little better than giving something up."
+  },
+  {
+   "s": 123.67,
+   "t": "In 1966, a superstition about a fiery horse cut Japan's births by a quarter."
+  },
+  {
+   "s": 128.78,
+   "t": "That left more room at university, and those who got in were less likely to smoke."
+  },
+  {
+   "s": 134.06,
+   "t": "On Mars, the Curiosity rover is now the longest-working machine on the surface."
+  },
+  {
+   "s": 138.55,
+   "t": "It took the record from Opportunity, which once found a rock that looked like a doughnut. Sorry."
+  },
+  {
+   "s": 144.61,
+   "t": "So, did you manage not to think about doughnuts?"
+  },
+  {
+   "s": 147.58,
+   "t": "Nobody ever does."
+  },
+  {
+   "s": 151.53,
+   "t": "That's day 58."
+  },
+  {
+   "s": 153.31,
+   "t": "You don't look a day over 57."
+  },
+  {
+   "s": 157.35,
+   "t": "Bring the rest of you to North Sydney, on January 29."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-29/The-Transhuman-Daily_2026-12-29.mp4",
+  "mb": 23.8,
+  "bytes": 23847283,
+  "seconds": 163.86
+ },
+ "links": {}
+}
