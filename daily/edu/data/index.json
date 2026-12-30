@@ -1,13 +1,37 @@
 {
  "show": "Microsoft for Education Daily",
- "updated": "2026-12-29T02:28:32+00:00",
- "latest": "2026-12-29",
+ "updated": "2026-12-30T00:40:07+00:00",
+ "latest": "2026-12-30",
  "site": "https://peterxing.com/",
  "section": "https://peterxing.com/#/education",
  "share": "https://peterxing.com/daily/education",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2026-12-30",
+   "ep": 65,
+   "hook": "Spell it out.",
+   "day": "Wednesday 30 December 2026",
+   "name": "Microsoft for Education Daily",
+   "stories": 15,
+   "edu": 4,
+   "titles": [
+    "A six-year-old finished his school's phonics chart early, and his mum thanks Minecraft",
+    "Someone anonymous has posted a claimed proof of a big part of the Langlands program on GitHub",
+    "Asked to undo its own change an hour later, an AI coder just said yes, Microsoft's researchers found"
+   ],
+   "cover": "daily/edu/media/2026-12-30/cover.webp",
+   "thumb": "daily/edu/media/2026-12-30/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/edu/media/2026-12-30/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-30/Microsoft-for-Education-Daily_2026-12-30.mp4",
+    "mb": 23.3,
+    "bytes": 23332934,
+    "seconds": 166.57
+   }
+  },
   {
    "date": "2026-12-29",
    "ep": 64,
@@ -72,7 +96,7 @@
    "cover": "daily/edu/media/2026-12-27/cover.webp",
    "thumb": "daily/edu/media/2026-12-27/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/edu/media/2026-12-27/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-27/Microsoft-for-Education-Daily_2026-12-27.mp4",
     "mb": 21.8,

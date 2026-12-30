@@ -1,0 +1,551 @@
+{
+ "show": "Microsoft for Education Daily",
+ "name": "Microsoft for Education Daily",
+ "date": "2026-12-30",
+ "ep": 65,
+ "hook": "Spell it out.",
+ "day": "Wednesday 30 December 2026",
+ "note": "",
+ "tldr": "A six-year-old has raced through phonics with a hand from Minecraft, someone anonymous has put 18 million lines of maths on GitHub, and tonight's job is to check your Windows backup.",
+ "chapters": [
+  "The classroom",
+  "The maths room",
+  "The English room",
+  "The science fair",
+  "Careers day",
+  "The computer lab",
+  "The geography room",
+  "The IT desk",
+  "The playground",
+  "The school office",
+  "The front gate",
+  "The tuck shop",
+  "The gym",
+  "The attic",
+  "Home time"
+ ],
+ "window": "Window: the 24 hours to 09:05 AEDT, Wed 30 Dec 2026 (Tuesday 29 Dec in the US), plus a few dates worth knowing.",
+ "notes": [
+  "The maths on GitHub is a claim that's still being checked: five of eight checks had passed, none had failed. The File History problem is reported by a few users; Microsoft hasn't confirmed it.",
+  "Not here yet: Exchange's shorter log arrives on 8 January, the red and gold controller on 26 January, and Power Automate's replay some time in January.",
+  "Grandma, the ghosts, the safe and the filing cabinet are our own examples. The research on A.I. teams hasn't been peer-reviewed."
+ ],
+ "post": {
+  "text": "Spell it out. 🏫\n\nThe last 24h at Microsoft for education, one classroom at a time:\n- A six-year-old who's ahead in reading, and his mum thanks Minecraft\n- 18 million lines of maths on GitHub, signed Anonymous\n- Check your Windows backup\n- Xbox studio, own bees",
+  "alt": "Microsoft news for education (30 Dec 2026) as a toy school with its front off, one tiny lit room for each story: a small boy hopping up eight coloured blocks that spell obsidian, towers of anonymous maths homework, a robot taking a comma away from Grandma, bees round a reception desk, an empty safe with a moth in it, ghosts in the attic, and a red and gold game controller under paper lanterns at home time."
+ },
+ "ticker": [
+  "SEOUL NATIONAL UNIVERSITY: 1,974 STUDENTS' DETAILS WERE IN A PUBLIC GITHUB REPOSITORY, UNTIL A STUDENT NOTICED",
+  "UNIVERSITY OF ARIZONA: ONLINE WINTER CLASSES ARE BACK. MICROSOFT 365, AND ANYTHING ELSE WITH A NETID, IS STILL OFF",
+  "OFFICE 365 A1 FOR SCHOOLS IS FREE, WITH WORD, EXCEL, POWERPOINT AND ONENOTE ON THE WEB",
+  "NATIONAL LITERACY TRUST: 79% OF YOUNG PEOPLE WHO PLAY VIDEO GAMES READ SOMETHING RELATED TO THEM",
+  "LEARNING ZONE CLOSES ON 15 JANUARY: EXPORT YOUR LESSONS BEFORE THEN",
+  "FREE WEBINARS FOR SCHOOL STAFF ON COPILOT IN WORD, EXCEL AND POWERPOINT START AGAIN ON 5 JANUARY",
+  "MICROSOFT CLASSROOM: A PREVIEW IS PLANNED FOR EARLY 2027. SCHOOL IT CAN SIGN UP AT AKA.MS/CLASSROOMPREVIEW",
+  "THE BIG MATHS CLAIM ON GITHUB: 18,164,373 LINES IN 129,496 FILES. FIVE OF EIGHT CHECKS PASSED, NONE FAILED, NOT CONFIRMED",
+  "USELESS ADVICE, PLANTED BY MICROSOFT'S RESEARCHERS, GOT A YES FROM A.I. CODERS 37% OF THE TIME",
+  "A.I. AGENTS WITH NO LEADER PASSED 73% OF HIDDEN TESTS, AGAINST 64% FOR A FIXED TEAM, SAY MICROSOFT AND TWO UNIVERSITIES",
+  "KING, WHICH MAKES CANDY CRUSH: STAFF IN MALMO PRACTISE LANGUAGES OVER COFFEE EVERY THURSDAY",
+  "ANSIBLE GALAXY IS OFFLINE AFTER A BREACH: IF YOUR I.T. TEAM EVER SIGNED IN WITH GITHUB, REVOKE ITS ACCESS",
+  "EXCHANGE ONLINE: THE LOG OF WHO EMAILED WHOM CAN BE CUT TO 7 OR 21 DAYS FROM 8 JANUARY, IN POWERSHELL ONLY",
+  "SIGN-IN CODES BY TEXT OR PHONE CALL RETIRE ON 1 FEBRUARY: MOVE TO THE APP OR A PASSKEY",
+  "SCANNERS AND PHOTOCOPIERS THAT EMAIL: EXCHANGE STARTS SWITCHING OFF THEIR OLD SIGN-IN FROM LATE JANUARY",
+  "WINDOWS SERVER 2016 LEAVES SUPPORT ON 12 JANUARY",
+  "SCHOOL WEBSITE ON PHP 8.2? ITS SECURITY FIXES STOP ON THURSDAY",
+  "POWERTOYS 0.103.3622: MOUSE WITHOUT BORDERS SHOULD STOP CRASHING, AND ITS CLIPBOARD SHARING IS FIXED",
+  "FILE EXPLORER: A FASTER SEARCH FROM 'THIS PC' IS ROLLING OUT IN STAGES",
+  "WINDOWS 3.1'S SOURCE CODE HAS TURNED UP ON AN OLD IBM CD, 34 YEARS ON",
+  "XBOX'S LUNAR NEW YEAR CONTROLLER: $79.99, WITH ORDERS OPENING NEXT WEEK"
+ ],
+ "sources": [
+  "Windows Central",
+  "Scientific American",
+  "MIT (Andrew Sutherland)",
+  "Microsoft Command Line",
+  "The Decoder",
+  "Crypto Briefing",
+  "Xbox Wire",
+  "Microsoft PowerToys on GitHub",
+  "Windows Latest",
+  "Microsoft Q&A",
+  "The Korea Herald",
+  "Microsoft Exchange Team Blog",
+  "PPC Land",
+  "AZFamily",
+  "Arizona Republic",
+  "Tribune News Service",
+  "Microsoft Education",
+  "Microsoft 365 Roadmap",
+  "The Old New Thing",
+  "BleepingComputer",
+  "timeanddate.com"
+ ],
+ "scanned": 1870,
+ "stories": [
+  {
+   "id": "minecraft-phonics",
+   "title": "A six-year-old finished his school's phonics chart early, and his mum thanks Minecraft",
+   "summary": "To build something or type a command in Minecraft, you have to read, and spell, words like obsidian and enchantment. A Windows Central writer in the UK says her son is about a year and a half ahead because of it. It's one family's story, and his school and bedtime books get credit too.",
+   "for": "Parents, and teachers of early readers",
+   "status": "One family's story",
+   "edu": true,
+   "chapter": "The classroom",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "Windows Central",
+     "url": "https://www.windowscentral.com/gaming/xbox/minecraft-helping-my-kid-read"
+    }
+   ]
+  },
+  {
+   "id": "anonymous-langlands-proof",
+   "title": "Someone anonymous has posted a claimed proof of a big part of the Langlands program on GitHub",
+   "summary": "It runs to 18,164,373 lines, was made with AI's help and is written so that a computer can check it. An MIT mathematician is doing that: five of eight checks had passed on Tuesday, none had failed, and he says they can't show whether the statements mean what their names suggest.",
+   "for": "University maths departments, and curious sixth-formers",
+   "status": "Unconfirmed; being checked",
+   "edu": false,
+   "chapter": "The maths room",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "Scientific American",
+     "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/"
+    },
+    {
+     "outlet": "Andrew Sutherland, MIT",
+     "url": "https://math.mit.edu/~drew/gln/"
+    }
+   ]
+  },
+  {
+   "id": "ai-says-yes",
+   "title": "Asked to undo its own change an hour later, an AI coder just said yes, Microsoft's researchers found",
+   "summary": "They planted advice that was useless on purpose: AI coding agents accepted 37% of it, against 59% of ordinary comments. Their lesson is that a yes tells you little and a reasoned no tells you a lot. The comma and Grandma are our own example.",
+   "for": "Anyone teaching students to work with AI",
+   "status": "Research, two small experiments",
+   "edu": false,
+   "chapter": "The English room",
+   "badge": null,
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "Microsoft Command Line",
+     "url": "https://commandline.microsoft.com/software-factory-experiment-learning-loop-vs-conversation-loop/"
+    }
+   ]
+  },
+  {
+   "id": "ai-teams-without-a-boss",
+   "title": "Teams of AI agents did better with nobody in charge, say Microsoft and two universities",
+   "summary": "When any agent could bring in, pause or retire a teammate, the team passed 73% of hidden coding tests, against 64% for a fixed team, for about 40% less. It's a preprint that hasn't been peer-reviewed, and it's about software, so please don't try it on Year Nine.",
+   "for": "Computer science departments",
+   "status": "Early research",
+   "edu": false,
+   "chapter": "The science fair",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "The Decoder",
+     "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/"
+    },
+    {
+     "outlet": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/microsoft-smat-ai-coding-agents-without-boss/"
+    }
+   ]
+  },
+  {
+   "id": "rare-keeps-bees",
+   "title": "What's it like to work at a games studio? At Rare, in England, it comes with beehives",
+   "summary": "Xbox has written up the habits of its studios. Rare sells its honey to staff, and the money goes back to the bees. King, which makes Candy Crush, practises languages over coffee every Thursday in Malmo. It's a good read before careers day.",
+   "for": "Students thinking about jobs in games",
+   "status": "Out now",
+   "edu": false,
+   "chapter": "Careers day",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/29/behind-closed-doors-the-unique-personalities-of-xbox-studios/"
+    }
+   ]
+  },
+  {
+   "id": "powertoys-mouse-without-borders",
+   "title": "PowerToys has fixed the crashes in Mouse Without Borders, which lets one mouse run two PCs",
+   "summary": "It's handy when you bring a laptop to a room that already has a computer. Version 0.103.3622 also fixes sharing the clipboard in some set-ups, and starting up when Windows isn't in English. It's free, but ask IT before you install it on a school PC.",
+   "for": "Teachers with a laptop and a classroom PC",
+   "status": "Available now",
+   "edu": false,
+   "chapter": "The computer lab",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "Microsoft PowerToys on GitHub",
+     "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.103.3622"
+    }
+   ]
+  },
+  {
+   "id": "file-explorer-search",
+   "title": "Can't find a file in Windows? Try the search box on the taskbar first",
+   "summary": "In a test in July, File Explorer took more than eight minutes to find a picture that the taskbar's search found in about a second. Microsoft says the part that finds files is a big area of focus, and a faster search from 'This PC' is rolling out in stages.",
+   "for": "Everyone with a Windows PC",
+   "status": "Being improved",
+   "edu": false,
+   "chapter": "The geography room",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "Windows Latest",
+     "url": "https://www.windowslatest.com/2026/12/29/microsoft-says-its-working-on-windows-11s-buggy-search-indexer-as-file-explorer-can-take-over-8-minutes-to-find-a-file-taskbar-search-finds-in-a-second/"
+    }
+   ]
+  },
+  {
+   "id": "file-history-check",
+   "title": "Do you back up with Windows File History? Open the drive and check it's really there",
+   "summary": "Some people say it finishes without an error and updates its date, but copies nothing new. Find a file you changed lately in the FileHistory folder and make sure the latest version is there. Only a few people have reported it, and Microsoft hasn't confirmed it.",
+   "for": "Anyone who backs up to an external drive",
+   "status": "Reported by users",
+   "edu": false,
+   "chapter": "The IT desk",
+   "badge": "REPORTED",
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "Windows Central",
+     "url": "https://www.windowscentral.com/microsoft/windows-help/windows-file-history-backup-failure-check"
+    },
+    {
+     "outlet": "Microsoft Q&A",
+     "url": "https://learn.microsoft.com/en-us/answers/questions/6114100/critical-windows-11-file-history-silently-fails-wh"
+    }
+   ]
+  },
+  {
+   "id": "snu-student-data-github",
+   "title": "The details of 1,974 students at Seoul National University were in a public GitHub repository",
+   "summary": "A former visiting professor uploaded them while writing a program, the student council says, and a student noticed. Nothing was hacked: anyone can read a public repository. Before you share code, look at what else is in the folder. The filing cabinet is our own example.",
+   "for": "Lecturers and researchers who share code",
+   "status": "The university is looking into it",
+   "edu": true,
+   "chapter": "The playground",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "The Korea Herald",
+     "url": "https://www.koreaherald.com/article/10982674"
+    }
+   ]
+  },
+  {
+   "id": "exchange-message-trace",
+   "title": "From 8 January, IT can shorten Exchange Online's log of who emailed whom, once a year",
+   "summary": "The log can be kept for 7 or 21 days instead of 90. Microsoft says most organisations should stay on 90, and that it's meant for those with a legal or compliance reason. Once it's changed, it can't be changed again for 365 days. The emails themselves aren't affected.",
+   "for": "School and university IT",
+   "status": "From 8 January 2027",
+   "edu": false,
+   "chapter": "The school office",
+   "badge": null,
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "Microsoft Exchange Team Blog",
+     "url": "https://techcommunity.microsoft.com/blog/exchange/announcing-general-availability-of-customized-message-trace-retention-in-exchang/4581133"
+    },
+    {
+     "outlet": "PPC Land",
+     "url": "https://ppc.land/microsoft-gives-employers-one-shot-a-year-to-cut-staff-email-logs-to-7-days/"
+    }
+   ]
+  },
+  {
+   "id": "arizona-classes-back",
+   "title": "The University of Arizona's online winter classes are running again, by a temporary route",
+   "summary": "They restarted on Tuesday, after the Christmas Eve cyber incident. Anything that needs a university login, Microsoft 365 included, was still off, and the university couldn't yet say whether personal financial information was taken. It hasn't said what the temporary solution is.",
+   "for": "Students and staff there, and campus IT everywhere",
+   "status": "Classes back; most logins still off",
+   "edu": true,
+   "chapter": "The front gate",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "AZFamily",
+     "url": "https://www.azfamily.com/2026/12/29/university-arizona-delays-winter-classes-after-cybersecurity-incident/"
+    },
+    {
+     "outlet": "Arizona Republic",
+     "url": "https://www.azcentral.com/story/news/education/college/2026/12/28/ua-cyberattack-update/93404363007/"
+    }
+   ]
+  },
+  {
+   "id": "cheap-office-keys",
+   "title": "Very cheap Office keys may belong to a company or a school, and can stop working",
+   "summary": "A Tribune columnist explains that some are volume licences sold on one at a time, until the key has been used too often. If you study or work at a school, ask there first: Office 365 A1 is free for schools, with Word, Excel and PowerPoint on the web. What you get depends on your school.",
+   "for": "Students, parents and teachers",
+   "status": "Advice",
+   "edu": true,
+   "chapter": "The tuck shop",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "Microsoft Education",
+     "url": "https://www.microsoft.com/en-us/education/products/office"
+    },
+    {
+     "outlet": "Tribune News Service",
+     "url": "https://www.msn.com/en-us/money/technology/jim-rossman-too-good-to-be-true-the-trouble-with-cheap-microsoft-office-keys/ar-AA2kwOuv"
+    }
+   ]
+  },
+  {
+   "id": "power-automate-replay",
+   "title": "Power Automate should let you replay what a software robot did, and see where it fell over",
+   "summary": "You should be able to open a past run on the desktop and step through it, with its logs and, if it was recorded, its video. Nothing runs again while you look. It's in development. A school office with robots filling in forms is our own example.",
+   "for": "School offices and IT teams that automate forms",
+   "status": "Due January 2027",
+   "edu": false,
+   "chapter": "The gym",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582582"
+    }
+   ]
+  },
+  {
+   "id": "windows-ghost-icons",
+   "title": "Why old versions of Windows were full of ghosts: icons for programs that had already gone",
+   "summary": "If a program crashed, its icon stayed by the clock until you pointed at it. Microsoft's Raymond Chen says bugs were meant to be as obvious as possible, so programmers would fix them. Windows clears the icons up by itself now, but he'd still like developers to tidy up.",
+   "for": "Computing classes and coding clubs",
+   "status": "A bit of history",
+   "edu": false,
+   "chapter": "The attic",
+   "badge": null,
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "outlet": "The Old New Thing",
+     "url": "https://devblogs.microsoft.com/oldnewthing/20261214-00/?p=112949"
+    },
+    {
+     "outlet": "Windows Latest",
+     "url": "https://www.windowslatest.com/2026/12/29/microsoft-explains-why-ghost-icons-of-closed-apps-stayed-in-windows-until-you-hovered-over-them-and-it-goes-back-to-windows-95s-4mb-of-ram/"
+    }
+   ]
+  },
+  {
+   "id": "xbox-lunar-new-year-controller",
+   "title": "Xbox has a red and gold controller for Lunar New Year, out on 26 January",
+   "summary": "It has a shiny gold D-pad, flecks of gold and dark red grips, and costs $79.99. Orders open next week. Lunar New Year is on 6 February in 2027, so there's a second chance if the first new year goes wrong.",
+   "for": "Students, and anyone who missed 1 January",
+   "status": "Out 26 January 2027",
+   "edu": false,
+   "chapter": "Home time",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller/"
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 0.2,
+   "t": "This six-year-old is learning to spell obsidian."
+  },
+  {
+   "s": 2.88,
+   "t": "He's finished phonics a year and a half early, and his mum thanks Minecraft."
+  },
+  {
+   "s": 7.05,
+   "t": "Spell a word wrong, and it ignores you."
+  },
+  {
+   "s": 10.63,
+   "t": "This is Microsoft for Education Daily."
+  },
+  {
+   "s": 12.97,
+   "t": "What's new, one classroom at a time."
+  },
+  {
+   "s": 16.76,
+   "t": "Somebody's handed in 18 million lines of maths on GitHub, and signed it Anonymous."
+  },
+  {
+   "s": 21.68,
+   "t": "It could be huge. Someone at M.I.T. is checking, and so far, no red pen."
+  },
+  {
+   "s": 28.13,
+   "t": "Microsoft's researchers asked an AI to take something out, then to put it back."
+  },
+  {
+   "s": 32.4,
+   "t": "It said yes, both times. Always ask it why."
+  },
+  {
+   "s": 37.45,
+   "t": "Group work with nobody in charge ends in tears."
+  },
+  {
+   "s": 40.2,
+   "t": "Microsoft tried it on AI, and it did better, for 40% less."
+  },
+  {
+   "s": 44.63,
+   "t": "Don't tell Year Nine."
+  },
+  {
+   "s": 46.76,
+   "t": "Want to make games for a living? At Rare, an Xbox studio, they keep their own bees."
+  },
+  {
+   "s": 52.0,
+   "t": "Sometimes they swarm outside reception."
+  },
+  {
+   "s": 56.07,
+   "t": "Got a laptop and a classroom PC?"
+  },
+  {
+   "s": 58.35,
+   "t": "Microsoft's free PowerToys lets one mouse run both."
+  },
+  {
+   "s": 61.72,
+   "t": "It's been crashing at the border. There's a fix."
+  },
+  {
+   "s": 65.36,
+   "t": "File Explorer once took eight minutes to find a picture the taskbar found in a second."
+  },
+  {
+   "s": 69.94,
+   "t": "Microsoft's on it. Till then, start at the bottom."
+  },
+  {
+   "s": 74.69,
+   "t": "Some people say Windows File History told them their files were backed up."
+  },
+  {
+   "s": 78.65,
+   "t": "They looked, and they weren't."
+  },
+  {
+   "s": 80.34,
+   "t": "Yours may be fine. Go and look."
+  },
+  {
+   "s": 84.0,
+   "t": "At Seoul National University, nearly two thousand students' details sat on GitHub, where anyone could look."
+  },
+  {
+   "s": 90.02,
+   "t": "A student noticed. Before sharing code, check the folder."
+  },
+  {
+   "s": 95.37,
+   "t": "From the eighth of January, school I.T. can shorten the log of who emailed whom."
+  },
+  {
+   "s": 99.78,
+   "t": "Microsoft says most shouldn't. Pull that lever, and it's stuck for a year."
+  },
+  {
+   "s": 104.68,
+   "t": "The University of Arizona's winter classes are online."
+  },
+  {
+   "s": 108.11,
+   "t": "Awkward, when you've switched everything off."
+  },
+  {
+   "s": 110.44,
+   "t": "Since Tuesday, there's been a temporary way in."
+  },
+  {
+   "s": 113.99,
+   "t": "A bargain copy of Office may be running on a school's key, until it stops working."
+  },
+  {
+   "s": 118.72,
+   "t": "If you're at school, ask there first. Yours may be free."
+  },
+  {
+   "s": 123.31,
+   "t": "If your office has software robots filling in forms, sooner or later one falls over."
+  },
+  {
+   "s": 128.29,
+   "t": "In January, Power Automate should get a replay."
+  },
+  {
+   "s": 132.61,
+   "t": "Old Windows was haunted. When a program crashed, its icon stayed behind."
+  },
+  {
+   "s": 137.29,
+   "t": "Microsoft left it there on purpose, to shame whoever hadn't tidied up."
+  },
+  {
+   "s": 141.93,
+   "t": "There's a red and gold Xbox controller coming for Lunar New Year."
+  },
+  {
+   "s": 145.54,
+   "t": "So if this New Year goes wrong, there's another in February."
+  },
+  {
+   "s": 150.36,
+   "t": "So, what do you want from the new year?"
+  },
+  {
+   "s": 152.22,
+   "t": "Spell it out."
+  },
+  {
+   "s": 155.53,
+   "t": "That's day 65."
+  },
+  {
+   "s": 157.34,
+   "t": "Class dismissed."
+  },
+  {
+   "s": 160.76,
+   "t": "Tonight's homework? Check your backup."
+  },
+  {
+   "s": 163.05,
+   "t": "See you in the morning."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-30/Microsoft-for-Education-Daily_2026-12-30.mp4",
+  "mb": 23.3,
+  "bytes": 23332934,
+  "seconds": 166.57
+ },
+ "links": {}
+}
