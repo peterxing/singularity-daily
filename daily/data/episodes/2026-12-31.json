@@ -1,0 +1,603 @@
+{
+ "date": "2026-12-31",
+ "ep": 88,
+ "hook": "Keep the smile.",
+ "day": "Thursday 31 December 2026",
+ "chapters": [
+  "Party people",
+  "On the road",
+  "On the record",
+  "The catch",
+  "Good company"
+ ],
+ "window": "Window: the 24 hours to 07:51 AEDT, Thu 31 Dec 2026.",
+ "notes": [
+  "Reported, not confirmed: that SpaceX's engineers trained Grok on Claude's answers for more than a year (The New York Times, citing more than a dozen current and former employees). Elon Musk calls the paper's reporting 'half-truths and outright lies', says a 'microscopic number' of examples is irrelevant, and says he cut Anthropic off, not the other way round.",
+  "Caveats: the Mona Lisa's 500 outfits are Alibaba's own demo. The robot girl group hasn't been seen on stage yet. The Spotify figures cover 18 AI artists, counted by a site that campaigns for human-made music; they leave out the biggest of all, which is down about 20%. Elon Musk has until midnight to finish his film. Pets can't ride in a Tesla robotaxi yet, there's no date, and the horse is our joke. Gemini drove round cones in a car park, in 26 to 49 minutes, and nobody says it's ready for the road. California's law covers big companies, in business hours, and the 15 minutes is a good-faith effort, not a promise. Meta bought the books in 2025; the court papers are new, and it says scanning books you've bought is legal. The Welsh data centre has no planning application yet, and the harm is the sanctuary's warning. France says it switches off certain services, for a while, when it finds an attack. The AI inside Super Mario is a very small network, first run in an emulator. South Korea's money goes to the firm, in a pilot for about 1,000 people aged 34 or under. Nick Card began his 84 sessions with Casey Harrell in 2023, and the implant is experimental.",
+  "One small thing: there's a clock in every room, and it gets later as you go."
+ ],
+ "post": {
+  "text": "Keep the smile. 🎆\n\nThe last 24h in superintelligence, in miniature:\n- The Mona Lisa tries on 500 outfits\n- A robotaxi rings about a dog\n- Monkeys may get a giant neighbour\n- A man who hopes a machine takes his job\n\nWhat are you wearing tonight?",
+  "alt": "The last day in superintelligence (31 Dec 2026) as a cabinet of 16 tiny lit rooms, filmed in one move, with a clock in each that creeps towards midnight: the Mona Lisa changes outfit again and again and keeps her smile; three robots dance for a crowd of human fans; robot singers play to an emptying park; a bearded robot sits in a tiny boat on a film set; a dog and then a horse take a robotaxi; a car stops to think among traffic cones; a person waits behind glass under a sign that says In case of chatbot; one robot copies another's homework; robot politicians heckle a nervous boss; a blade drops towards a big red book while a librarian covers her eyes; monkeys look up at a giant data centre; someone presses a big red off switch and a printer comes back to life; a brain pops out of a block in a pixel video game; young people run in for their first day at work; one plane warns another about a bump; and a man who can hardly speak gets the word hello up on a screen as fireworks go off outside. With captions and sources."
+ },
+ "ticker": [
+  "Google calls the theft of its Gemini code 'material' in a filing to America's markets regulator, and won't say whether the models themselves were taken",
+  "Anthropic saw break-in attempts around the same time as Google's breach, a source tells Reuters. They failed",
+  "Two Xiaomi robots folded 3,294 boxes in 20 hours at its car factory: about one every 22 seconds",
+  "Hyundai is weighing up another $750 million for Boston Dynamics, Hankyung reports",
+  "AgiBot's new robot, NORA, plays the piano and pulls more than 30 facial expressions",
+  "An investor lawsuit claims an Nvidia inspector was 'paid off' so that smuggled chips would pass",
+  "Google expects to make as many AI chips as Nvidia sells in 2027, Reuters reports",
+  "Spain has arrested a man suspected of an AI-powered attack on its traffic authority",
+  "India has asked its banks to rehearse for AI-powered cyberattacks, Reuters reports",
+  "Cyberattacks on Asian banks led to $20 million in unauthorised transfers, says CNBC",
+  "The OpenAI Foundation has pledged its first $1 billion in grants ahead of schedule, says the Financial Times",
+  "Fujifilm plans to put real-time AI diagnosis into its medical imaging",
+  "South Korea is turning to AI as its army runs short of recruits",
+  "NRG Energy plans a $3.2 billion gas power plant for one data centre, says The Wall Street Journal",
+  "A judge has paused a tax break for Oracle and OpenAI's $43 billion data centre in Michigan",
+  "One in three employers plans to hire more beginners in 2027, Fortune reports",
+  "Shanghai wants 20,000 robots at real work. It hasn't said what counts",
+  "Moonshot AI has launched a set of Kimi tools for life scientists, with the model's weights open to all",
+  "Alibaba's new Qwen voice models were partly trained on its own chips",
+  "The Guardian's list of 2026's dumbest AI moments includes a robot kicking a child",
+  "A US bill would ask for ID before you can download an open AI model"
+ ],
+ "sources": [
+  "THE DECODER",
+  "The Next Web",
+  "Seoul Economic Daily",
+  "Maeil Business Newspaper",
+  "TechRadar",
+  "Soulless Music",
+  "Business Insider",
+  "TechCrunch",
+  "Tesla North",
+  "Axios",
+  "Newsweek",
+  "The New York Times",
+  "Reuters",
+  "Politico",
+  "The Wall Street Journal",
+  "Gadget Review",
+  "Nation.Cymru",
+  "The Economic Times",
+  "Tom's Hardware",
+  "The Guardian",
+  "MIT Technology Review",
+  "CNBC",
+  "Financial Times",
+  "Fortune"
+ ],
+ "scanned": 5055,
+ "stories": [
+  {
+   "id": "mona-lisa-500-outfits",
+   "title": "Alibaba's new image AI dresses the Mona Lisa in 500 outfits and keeps her smile",
+   "summary": "In a demo of Qwen-Image-3.5, the Mona Lisa changes clothes 500 times without losing her smile or moving her folded hands. Alibaba says the model keeps fine detail through hundreds of edits.",
+   "chapter": "Party people",
+   "badge": null,
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "THE DECODER",
+     "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/"
+    },
+    {
+     "outlet": "The Next Web"
+    },
+    {
+     "outlet": "The Defiant"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "robot-girl-group",
+   "title": "South Korea's newest girl group is three humanoid robots, and it debuts next week",
+   "summary": "Aurora Soul, from G-Dragon's agency Galaxy Corporation, has its first showcase at CES in Las Vegas on 8 January. The company calls it the world's first humanoid robot girl group; it hasn't been seen on stage yet.",
+   "chapter": "Party people",
+   "badge": null,
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/business/2026/12/30/after-k-pop-robot-pop-robot-girl-group-to-debut-at-ces"
+    },
+    {
+     "outlet": "Maeil Business Newspaper"
+    },
+    {
+     "outlet": "The Chosun Ilbo"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "ai-singers-lose-listeners",
+   "title": "Spotify's biggest AI artists have lost two thirds of their listeners since June, by one count",
+   "summary": "Eighteen AI artists tracked by Soulless Music, a site that campaigns for human-made music, fell from 14.3 million monthly listeners to 4.9 million. The count leaves out the biggest AI artist, who is down 20%.",
+   "chapter": "Party people",
+   "badge": null,
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "TechRadar",
+     "url": "https://www.techradar.com/audio/spotify/like-nails-on-a-chalkboard-the-biggest-ai-artists-on-spotify-have-lost-two-thirds-of-their-listeners-in-the-last-6-months"
+    },
+    {
+     "outlet": "Soulless Music"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "musk-ai-odyssey",
+   "title": "Elon Musk promised a full-length AI Odyssey by the end of 2026. So far it's seven minutes",
+   "summary": "In July Musk said Grok Imagine would make a full-length film of The Odyssey before the year ended. A clip of about seven minutes came out in October as episode one, and no full version had appeared by 30 December.",
+   "chapter": "Party people",
+   "badge": null,
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "Business Insider",
+     "url": "https://www.businessinsider.com/elon-musk-promised-full-length-ai-version-the-odyssey-2026-12"
+    },
+    {
+     "outlet": "TechCrunch"
+    },
+    {
+     "outlet": "Gadget Review"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "cybercab-any-pet",
+   "title": "Elon Musk says Tesla's Cybercab will let people travel with their pets",
+   "summary": "He was answering a rider in Austin whose robotaxi's support line rang to check that her dog, Champ, was a service dog. There's no date for the change, and on Wednesday Tesla's support page still said no pets.",
+   "chapter": "On the road",
+   "badge": null,
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "Tesla North",
+     "url": "https://teslanorth.com/2026/12/30/tesla-cybercab-pets-allowed-terms-musk/"
+    },
+    {
+     "outlet": "Basenor"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "chatbots-drive-cones",
+   "title": "General-purpose AI models steered a real car round a course of cones, slowly",
+   "summary": "Google's Gemini 4 Carbon and OpenAI's GPT-6 Astra got perfect scores on closed-course tests with no driving training. In a second round Gemini took 26 to 49 minutes where people take about three, often stopping to think.",
+   "chapter": "On the road",
+   "badge": null,
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "Axios",
+     "url": "https://www.axios.com/2026/12/30/ai-language-models-drive-car-test"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2032-1",
+     "key": "c133f89242",
+     "relation": "early",
+     "note": "With no driving training, general-purpose AI models steered a real car round a closed course, but one took up to 49 minutes where people take about three."
+    }
+   ]
+  },
+  {
+   "id": "california-right-to-a-human",
+   "title": "From 1 January, Californians can ask big companies for a human instead of a chatbot",
+   "summary": "A new law makes businesses with more than $500 million in annual revenue offer a simple way to reach a person by chat or phone. In business hours, they must make a good-faith effort to connect customers within 15 minutes.",
+   "chapter": "On the record",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "Newsweek",
+     "url": "https://www.newsweek.com/new-california-law-lets-customers-bypass-ai-chatbots-what-to-know-12893436"
+    },
+    {
+     "outlet": "Ars Technica"
+    },
+    {
+     "outlet": "FOX 5 San Diego"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "grok-trained-on-claude",
+   "title": "Grok's makers used Claude's answers to train it, The New York Times reports",
+   "summary": "SpaceX engineers reportedly used Anthropic's models for more than a year to train Grok, against Anthropic's terms. Elon Musk says a \"microscopic number\" of examples is irrelevant, and calls the paper's reporting \"half-truths and outright lies\".",
+   "chapter": "On the record",
+   "badge": "REPORTED",
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+    },
+    {
+     "outlet": "Reuters"
+    },
+    {
+     "outlet": "The Straits Times"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "bots-play-congress",
+   "title": "Lobbyists are using bots that play members of Congress, so bosses can practise",
+   "summary": "The bots are trained on lawmakers' voice recordings, social media posts and public documents, and stage mock hearings for executives who face oversight hearings next year. The law firm Holland & Knight has a licence for one platform.",
+   "chapter": "On the record",
+   "badge": null,
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "Politico",
+     "url": "https://finance.yahoo.com/technology/ai/articles/bots-changing-washington-influence-game-170000018.html"
+    },
+    {
+     "outlet": "Newsmax"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2039-0",
+     "key": "4c1548b172",
+     "relation": "early",
+     "note": "Executives are rehearsing for Congress against bots that play the politicians, and one large US law firm has a licence for the software."
+    }
+   ]
+  },
+  {
+   "id": "meta-books-spines",
+   "title": "Meta bought about 2.4 million books to teach its AI, and sliced off spines to scan them",
+   "summary": "Court filings show Meta had scanned 1.23 million of the books by late October 2025, and that slicing off the spines was the most efficient way in. A judge ruled in June 2025 that scanning books you've bought is fair use.",
+   "chapter": "The catch",
+   "badge": null,
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "The Wall Street Journal",
+     "url": "https://www.wsj.com/tech/ai/meta-book-scanning-piracy-ai-models-5c354cc4"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "welsh-monkeys-data-centre",
+   "title": "A giant data centre is planned near a monkey sanctuary in Wales",
+   "summary": "The proposal is for up to 350 megawatts on a former opencast coal site near Caehopkin. The Wales Ape and Monkey Sanctuary, home to more than 200 animals, warns of a \"catastrophic effect\"; no planning application has been made yet.",
+   "chapter": "The catch",
+   "badge": null,
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "Gadget Review",
+     "url": "https://www.gadgetreview.com/monkey-sanctuary-fights-giant-ai-data-center-planned-next-door-warning-200-animals-could-be-at-risk"
+    },
+    {
+     "outlet": "Nation.Cymru"
+    },
+    {
+     "outlet": "Swansea Bay News"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-5",
+     "key": "1e2c8f439a",
+     "relation": "early",
+     "note": "A sanctuary is backing a petition to the Welsh Parliament for stronger planning safeguards over one proposed data centre of up to 350 megawatts."
+    }
+   ]
+  },
+  {
+   "id": "france-ai-cyberattacks",
+   "title": "France says AI is fuelling an unprecedented wave of cyberattacks",
+   "summary": "Prime Minister Sébastien Lecornu said France won't hesitate to suspend certain digital services for a while when it detects an attack, until the holes are fixed. The lower house of parliament's website was still down on Wednesday.",
+   "chapter": "The catch",
+   "badge": null,
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "The Economic Times",
+     "url": "https://economictimes.indiatimes.com/news/international/world-news/wont-hesitate-france-may-shut-down-digital-services-to-tackle-unprecedented-ai-powered-cyberattacks/articleshow/137177923.cms"
+    },
+    {
+     "outlet": "Reuters"
+    },
+    {
+     "outlet": "Bloomberg"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "super-mario-neural-network",
+   "title": "A tiny neural network now plays level one inside 1985's Super Mario Bros.",
+   "summary": "Hobbyists slip code into the game's memory using nothing but controller inputs. One of them loaded a four-input network that plays World 1-1 by itself; the console has 2,048 bytes of memory, and it was first run in an emulator.",
+   "chapter": "Good company",
+   "badge": "THIS WEEK",
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "Gadget Review",
+     "url": "https://www.gadgetreview.com/hobbyists-are-running-neural-networks-inside-super-mario-bros"
+    },
+    {
+     "outlet": "Tom's Hardware"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "korea-first-ai-jobs",
+   "title": "South Korea will pay firms up to $40,000 to give a young person a job in AI",
+   "summary": "A pilot will pay up to 2.25 million won ($1,690) a month, for up to two years, for each of about 1,000 people aged 34 or under who are out of work and have finished an approved AI course. They start at 500 firms in May.",
+   "chapter": "Good company",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "Business Insider",
+     "url": "https://www.businessinsider.com/south-korea-offering-money-young-people-first-ai-job-2026-12"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "turbulence-nowcast",
+   "title": "Cockpit tablets feel the bumps, and an AI warns other planes about them",
+   "summary": "SkyPath measures turbulence with the motion sensors in pilots' tablets, shares it in real time and feeds it to a machine learning system that maps where more is probable. It can't promise a smooth flight.",
+   "chapter": "Good company",
+   "badge": null,
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/news/2026/dec/30/how-ai-could-make-our-flights-less-turbulent-navier-stokes"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "brain-implant-trainer",
+   "title": "Meet the man whose job is teaching a brain implant to turn signals into words",
+   "summary": "Nicholas Card of UC Davis spent 84 sessions training an algorithm to turn signals from Casey Harrell's brain into speech, which ALS had greatly impaired. The sessions began in 2023, and the implant is experimental.",
+   "chapter": "Good company",
+   "badge": null,
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "MIT Technology Review",
+     "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2035-7",
+     "key": "ca504892b2",
+     "relation": "early",
+     "note": "After 84 training sessions, an implant turns one man's brain signals into words; it's experimental, and the goal is one that works without a team of engineers."
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 0.3,
+   "t": "It's New Year's Eve, and the Mona Lisa can't decide what to wear."
+  },
+  {
+   "s": 4.0,
+   "t": "Alibaba's AI has dressed her five hundred times."
+  },
+  {
+   "s": 7.12,
+   "t": "Same smile."
+  },
+  {
+   "s": 9.26,
+   "t": "This is the Singularity Daily."
+  },
+  {
+   "s": 11.29,
+   "t": "The last twenty-four hours, in miniature."
+  },
+  {
+   "s": 14.74,
+   "t": "South Korea's newest girl group plays its first show next week."
+  },
+  {
+   "s": 18.21,
+   "t": "All three are robots."
+  },
+  {
+   "s": 19.68,
+   "t": "The fans are real."
+  },
+  {
+   "s": 22.52,
+   "t": "By one count, Spotify's biggest AI singers have lost two thirds of their listeners since June."
+  },
+  {
+   "s": 28.03,
+   "t": "Maybe we like singers who breathe."
+  },
+  {
+   "s": 31.4,
+   "t": "Elon Musk promised a full-length AI Odyssey by the end of the year."
+  },
+  {
+   "s": 35.1,
+   "t": "That's tonight. So far, it's seven minutes."
+  },
+  {
+   "s": 37.99,
+   "t": "Odysseus did take ten years."
+  },
+  {
+   "s": 41.41,
+   "t": "Champ got into a robotaxi, and someone rang to check he was a service dog."
+  },
+  {
+   "s": 45.59,
+   "t": "Now Elon Musk says he'll let any pet ride."
+  },
+  {
+   "s": 48.23,
+   "t": "Any pet."
+  },
+  {
+   "s": 50.28,
+   "t": "Google's Gemini drove a real car round some cones. Perfect score."
+  },
+  {
+   "s": 54.63,
+   "t": "It just kept stopping to think."
+  },
+  {
+   "s": 56.42,
+   "t": "We'd take three minutes. It took up to forty-nine."
+  },
+  {
+   "s": 60.3,
+   "t": "From tomorrow in California, you can ask a big company for a human."
+  },
+  {
+   "s": 64.1,
+   "t": "It has to try to find one in fifteen minutes."
+  },
+  {
+   "s": 68.08,
+   "t": "Grok's been copying Claude's homework, says the New York Times."
+  },
+  {
+   "s": 71.67,
+   "t": "A hundred thousand answers' worth."
+  },
+  {
+   "s": 73.81,
+   "t": "Elon Musk calls that microscopic."
+  },
+  {
+   "s": 76.96,
+   "t": "Nervous about facing Congress?"
+  },
+  {
+   "s": 78.92,
+   "t": "Lobbyists now have bots that play the politicians, so bosses can practise."
+  },
+  {
+   "s": 83.0,
+   "t": "Finally, a chatbot that's meant to be rude."
+  },
+  {
+   "s": 86.96,
+   "t": "Meta bought nearly two and a half million books to teach its AI."
+  },
+  {
+   "s": 90.45,
+   "t": "The quickest way in? Chop off the spines."
+  },
+  {
+   "s": 93.26,
+   "t": "Librarians, look away."
+  },
+  {
+   "s": 95.86,
+   "t": "The catch? In Wales, there's a plan for a giant data centre near a monkey sanctuary."
+  },
+  {
+   "s": 100.94,
+   "t": "Has anyone asked the neighbours? All two hundred of them."
+  },
+  {
+   "s": 105.84,
+   "t": "France says AI's helping hackers hit it harder than ever."
+  },
+  {
+   "s": 109.11,
+   "t": "Its plan is to turn things off, and on again."
+  },
+  {
+   "s": 111.72,
+   "t": "Works on my printer."
+  },
+  {
+   "s": 114.74,
+   "t": "There's now a tiny AI inside the original Super Mario."
+  },
+  {
+   "s": 117.99,
+   "t": "It plays level one by itself, in less memory than this script."
+  },
+  {
+   "s": 122.52,
+   "t": "South Korea will pay firms up to forty thousand dollars to give a young person a job in AI."
+  },
+  {
+   "s": 127.57,
+   "t": "The first thousand start in May."
+  },
+  {
+   "s": 130.29,
+   "t": "When a plane hits a bump, the tablets in its cockpit feel it."
+  },
+  {
+   "s": 133.72,
+   "t": "Now an AI warns the next plane, so it can go round."
+  },
+  {
+   "s": 138.07,
+   "t": "Casey has A.L.S., and can hardly speak."
+  },
+  {
+   "s": 140.68,
+   "t": "Over eighty-four sessions, Nick taught a computer to read his brain, word by word."
+  },
+  {
+   "s": 144.96,
+   "t": "Nick hopes a machine will take his job."
+  },
+  {
+   "s": 148.23,
+   "t": "So wear whatever you like tonight. Just keep the smile."
+  },
+  {
+   "s": 151.67,
+   "t": "Happy New Year."
+  },
+  {
+   "s": 156.01,
+   "t": "That's day 88."
+  },
+  {
+   "s": 157.85,
+   "t": "Tomorrow's is still empty."
+  },
+  {
+   "s": 161.62,
+   "t": "Until then, play the futures, at peterxing.com/play."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-31/Singularity-Daily_2026-12-31.mp4",
+  "mb": 32.7,
+  "bytes": 32744020,
+  "seconds": 167.79
+ },
+ "host": null
+}
