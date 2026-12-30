@@ -502,11 +502,59 @@ a.fp-col:hover .t { color: var(--orange); }
 .basis p { max-width: 92ch; margin: 0; padding-bottom: 18px; font-size: 15.5px; color: var(--dim); }
 
 /* ================================================================== which path are we on? */
-.paths-lead { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 6fr); gap: 8px var(--gap); align-items: end; padding: clamp(22px, 3vw, 40px) 0; border-block: 3px solid var(--cool); }
+.paths-lead { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px var(--gap); padding: clamp(22px, 2.4vw, 34px) 0 clamp(22px, 3vw, 40px); border-block: 3px solid var(--cool); }
 .paths-lead .k { grid-column: 1 / -1; font-weight: 600; color: var(--cool); }
-.paths-lead h3 { grid-row: 2 / span 2; margin: 0; align-self: start; font: 400 clamp(40px, 5.6vw, 86px)/0.92 var(--display); text-transform: uppercase; color: var(--white); }
+.paths-lead h3 { grid-column: 1 / -1; margin: 0; font: 400 clamp(40px, 5.6vw, 86px)/0.92 var(--display); text-transform: uppercase; color: var(--white); }
 .paths-lead p { margin: 0; font-size: 17px; }
 .paths-lead .note { font: 400 19px/1.45 var(--serif); }
+/* the map of the paths (drawPaths in app.js, which places everything): across a wide screen, down a narrower one */
+.pm { position: relative; grid-column: 1 / -1; margin: 20px 0 24px; }
+.pm-stage { position: relative; }
+.pm-stage > :not(svg) { position: absolute; }
+.pm-svg { display: block; overflow: visible; pointer-events: none; }
+.pm-svg path { fill: none; }
+.pm-gate { stroke: var(--line); }
+.pm-from { stroke: var(--fill); stroke-width: 4; }
+.pm-line { stroke: var(--line-2); stroke-linejoin: round; transition: opacity 0.15s, stroke 0.15s; }
+.pm-line.lead { stroke: var(--cool); }
+.pm-svg.in .pm-line { animation: pm-run 1.4s cubic-bezier(0.45, 0, 0.25, 1) backwards; }
+@keyframes pm-run { from { stroke-dasharray: 1 1; stroke-dashoffset: 1; } to { stroke-dasharray: 1 1; stroke-dashoffset: 0; } }
+.pm-hit { stroke: transparent; pointer-events: stroke; cursor: pointer; }
+.pm-now { font-weight: 650; font-size: 14.5px; line-height: 1.3; color: var(--orange); }
+.pm-q { font-weight: 650; font-size: 15px; line-height: 1.3; color: var(--white); text-decoration: none; text-wrap: balance; }
+.pm-a { font-size: 14.5px; line-height: 1.24; color: var(--dim); text-wrap: balance; pointer-events: none; transition: opacity 0.15s, color 0.15s; }
+.pm-a.is { font-weight: 700; color: var(--cool); }
+.pm .pm-note { margin-top: 12px; font-size: 14.5px; color: var(--faint); text-wrap: balance; }
+.pm-names { margin: 0; padding: 0; list-style: none; }
+.pm-names li { transition: opacity 0.15s; }
+.pm-names a { display: grid; grid-template-columns: 50px minmax(0, 1fr); align-items: center; color: var(--bone); text-decoration: none; }
+.pm-names b { font: 400 21px/1 var(--display); color: var(--dim); }
+.pm-names span { font: 500 17px/1.14 var(--serif); text-wrap: balance; }
+.pm.wide .pm-names .lead a { grid-template-columns: auto minmax(0, 1fr); gap: 12px; color: var(--white); }
+.pm-names .lead b { font-size: 40px; color: var(--cool); }
+.pm-names .lead span { font-size: 21px; }
+.pm.wide .pm-names li { position: absolute; right: 0; transform: translateY(-50%); }
+.pm.wide .pm-names i { display: none; }
+.pm.wide .pm-now, .pm.wide .pm-q { font-size: clamp(13.5px, 1.18vw, 15px); }
+.pm.on .pm-line:not(.lit), .pm.on .pm-a:not(.lit), .pm.on .pm-names li:not(.lit) { opacity: 0.35; }
+.pm-line.lit:not(.lead) { stroke: var(--white); }
+.pm-a.lit:not(.is), .pm-names .lit a { color: var(--white); }
+.pm-names .lit::after { content: '\2193'; position: absolute; right: 0; top: 50%; transform: translateY(-50%); color: var(--orange); pointer-events: none; } /* its card is further down */
+.pm.tall .pm-q { display: flex; align-items: center; font-size: clamp(11.9px, 3.3vw, 15px); line-height: 1.22; }
+.pm.tall .pm-a { display: grid; place-items: center; padding: 0 1.6vw; text-align: center; font-size: clamp(11.9px, 3.3vw, 15px); line-height: 1.22; } /* on a phone "about a year" just fits a line, and "2028 to 2032" just doesn't, so it never runs into "2033 or later" */
+.pm.tall .pm-note { margin: 16px 0 12px; }
+.pm.tall .pm-names li { position: relative; }
+.pm.tall .pm-names a { grid-template-columns: 24px 44px minmax(0, 1fr); gap: 0 12px; min-height: 40px; padding: 4px 0; border-top: 1px solid var(--line); }
+.pm.tall .pm-names i { background: var(--line-2); }
+.pm.tall .pm-names .lead i { background: var(--cool); }
+.pm.tall .pm-names .lit:not(.lead) i { background: var(--white); }
+.pm.tall .pm-names .lead b { font-size: 21px; }
+.pm.tall .pm-names .lead span { font-size: 17px; }
+.pm.beside { display: grid; grid-template: auto 1fr / 56% minmax(0, 1fr); gap: 0 28px; }
+.pm.beside .pm-stage { grid-row: 1 / span 2; }
+.pm.beside .pm-q, .pm.beside .pm-a { font-size: clamp(13px, 1.75vw, 15px); }
+.pm.beside .pm-a { padding: 0 5px; }
+.pm.beside .pm-note { margin-top: 0; }
 .dim { padding: 34px 0 30px; border-bottom: 1px solid var(--line-2); }
 .dim h3 { margin: 0; font: 400 clamp(26px, 2.8vw, 38px)/1 var(--display); text-transform: uppercase; color: var(--white); }
 .dim .q { margin: 8px 0 22px; font: 400 20px/1.35 var(--serif); }
@@ -525,6 +573,11 @@ a.fp-col:hover .t { color: var(--orange); }
 .st .desc { line-height: 1.45; }
 .st .vs { margin-top: auto; font-size: 14px; color: var(--faint); }
 .st .vs span:not(:last-child)::after { content: ', '; }
+@supports (grid-template-rows: subgrid) { @media (min-width: 761px) { /* side by side, the answers line up row by row, though only one has the evidence's line over it */
+  .states { row-gap: 7px; }
+  .st { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: subgrid; grid-row: span 7; }
+  .st .nm { grid-row: 2; } .st .pc { grid-row: 3; } .st .bar.prior { grid-row: 4; } .st .bar.post { grid-row: 5; } .st .desc { grid-row: 6; } .st .vs { grid-row: 7; margin-top: 4px; }
+} }
 .dim .why { max-width: 88ch; margin: 24px 0 0; }
 .dim .src { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 10px 0 0; font-size: 14.5px; }
 .path-list { margin: 0; padding: 0; list-style: none; }

@@ -755,6 +755,7 @@
     $('pathsLead').replaceChildren(
       h('span', { class: 'k mono', text: 'The path we appear to be on' }),
       h('h3', { text: top.name }),
+      pathsMap(),
       h('p', null, `${top.share_posterior}% of the named paths once today's evidence is in, against ${top.share_prior}% on the forecasters' odds alone`,
         second ? `; next comes ${second.name} at ${second.share_posterior}%` : '', '.', was != null ? ` A week ago: ${was}%.` : ''),
       h('p', { class: 'note', text: top.summary }));
@@ -762,6 +763,118 @@
     $('pathsDims').replaceChildren(...P.dimensions.map(dimCard));
     $('pathsList').replaceChildren(...P.paths.map((p, i) => pathCard(p, i, dims)));
     $('pathsMethod').textContent = curl(P.method);
+    pm.w = 0;
+    drawPaths();
+  }
+  const pathShare = v => (v >= 1 ? `${Math.round(v)}%` : '<1%');
+
+  // The map of the paths: each is a line from today through its answer to every question, as thick as its share once the evidence is
+  // in. On a wide screen the lines run across to their names; on a narrower one they run down through the answers, with the names in
+  // a list under them. Pointing at a line or a name follows that path alone and a click opens its card; on a touch screen the first
+  // tap does the one and the second the other.
+  const pm = { box: null, w: 0, on: null, drawn: false };
+  const TURNED = ['control']; // its answers go from safe to lost, the others' from fast to slow: turned round, the lines cross least
+  function pathsMap() {
+    if (pm.box) return pm.box;
+    const box = h('div', { class: 'pm', role: 'group', 'aria-label': 'The named paths, from today through the four questions' }), idOf = e => { const t = e.target.closest('[data-p]'); return t && t.dataset.p; };
+    let touch = false, wait = 0;
+    box.addEventListener('pointerdown', e => { touch = e.pointerType !== 'mouse'; });
+    box.addEventListener('pointerover', e => { if (e.pointerType === 'mouse') followPath(idOf(e)); });
+    box.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') followPath(null); });
+    box.addEventListener('focusin', e => { if (e.target.matches(':focus-visible')) followPath(idOf(e)); });
+    box.addEventListener('focusout', () => { if (!touch) followPath(null); });
+    box.addEventListener('click', e => {
+      const id = idOf(e), link = e.target.closest('a');
+      if (touch && (id ? id !== pm.on : !link)) { if (id) e.preventDefault(); followPath(id); }
+      else if (id && !link) box.querySelector(`a[data-p="${id}"]`).click();
+    });
+    new ResizeObserver(() => { clearTimeout(wait); wait = setTimeout(drawPaths, pm.w ? 120 : 0); }).observe(box);
+    pm.box = box;
+    return box;
+  }
+  function followPath(id) {
+    const box = pm.box, P = state.paths, p = id ? P.paths.find(x => x.id === id) : null;
+    if (pm.on === (p ? id : null)) return;
+    pm.on = p ? id : null;
+    box.classList.toggle('on', Boolean(p));
+    box.querySelectorAll('[data-p]').forEach(e => e.classList.toggle('lit', Boolean(p) && e.dataset.p === id));
+    box.querySelectorAll('[data-a]').forEach(e => e.classList.toggle('lit', Boolean(p) && p.states[e.dataset.q] === e.dataset.a));
+    const line = box.querySelector(`.pm-line[data-p="${p ? id : P.paths[0].id}"]`);
+    if (line) line.parentNode.append(line); // drawn over the others
+  }
+  function drawPaths() {
+    const P = state.paths, box = pm.box, w = box ? box.clientWidth : 0;
+    if (!P || !w || w === pm.w) return;
+    pm.w = w;
+    pm.on = null;
+    const wide = w >= 960, beside = !wide && w >= 620, mw = beside ? Math.round(w * 0.56) : w; // the lines run down anything narrower than a laptop, with the names beside them if there's room
+    const lead = P.paths[0], GAP = w > 1100 ? 2.5 : 2, thick = wide ? Math.min(0.5, w * 0.0004) : beside ? 0.34 : 0.3; // pixels to a percentage point
+    const asks = P.dimensions.map(d => ({ ...d, states: TURNED.includes(d.id) ? d.states.slice().reverse() : d.states })), n = asks.length, rows = Math.max(...asks.map(q => q.states.length));
+    // side by side in the order they end, the last question first, so the paths that end alike run together
+    const ways = P.paths.map(p => ({ p, w: Math.max(1.6, p.share_posterior * thick), at: asks.map(q => q.states.findIndex(s => s.id === p.states[q.id])) })).filter(y => !y.at.includes(-1))
+      .sort((a, b) => { for (let i = n - 1; i >= 0; i -= 1) if (a.at[i] !== b.at[i]) return a.at[i] - b.at[i]; return 0; });
+    const bundle = list => { // how far from its middle each line in it runs
+      const all = list.reduce((t, y) => t + y.w, 0) + GAP * Math.max(0, list.length - 1), off = new Map();
+      let to = -all / 2;
+      list.forEach(y => { off.set(y, to + y.w / 2); to += y.w + GAP; });
+      return { off, half: all / 2 };
+    };
+    const start = bundle(ways.slice().sort((a, b) => a.at[0] - b.at[0])), knots = asks.map((q, i) => q.states.map((s, r) => bundle(ways.filter(y => y.at[i] === r))));
+    // "along" is the way the lines run, across the page or down it; "over" is the other way, where a question's answers are side by side.
+    // A bend is long enough for the thickest bundle to go round it without its inner lines tangling
+    const names = wide ? Math.min(340, Math.max(280, w * 0.265)) : 0, side = wide ? 0 : Math.round(mw * 0.24), step = wide ? Math.min(114, Math.max(92, w * 0.09)) : (mw - side) / rows;
+    const flat = wide ? Math.min(92, w * 0.078) : step < 81 ? 54 : 42, from = wide ? 2 : 12, turn = wide ? (w - names - 12 - from - n * flat) / (n + 1) : Math.max(66, step * 0.74);
+    const along = i => from + turn + i * (flat + turn), over = r => (wide ? 100 : side + step / 2) + r * step, mid = over((rows - 1) / 2);
+    const ends = new Map(); // where each name goes on a wide screen: beside the answer its path ends on, as near as there's room
+    let y1 = 0;
+    for (let r = 0; r < rows; r += 1) {
+      const list = ways.filter(y => y.at[n - 1] === r), tall = y => (y.p === lead ? 54 : 32);
+      y1 = Math.max(y1, over(r) + 8 - list.reduce((t, y) => t + tall(y), 0) / 2);
+      list.forEach(y => { ends.set(y, y1 + tall(y) / 2); y1 += tall(y); });
+      y1 += 10;
+    }
+    const H = Math.round(wide ? Math.max(y1, over(rows - 1) + 50) : along(n - 1) + flat);
+    const dot = (a, o) => (wide ? `${a.toFixed(1)} ${o.toFixed(1)}` : `${o.toFixed(1)} ${a.toFixed(1)}`);
+    const bend = (a0, o0, d0, a1, o1, d1) => { // a bundle keeps its width round a bend: each line is the bend itself, moved sideways by its place
+      let d = '';
+      for (let i = 1; i <= 22; i += 1) {
+        const t = i / 22, u = 1 - t, k = 0.6, a = (a1 - a0) * (3 * u * u * t * k + 3 * u * t * t * (1 - k) + t * t * t), o = (o1 - o0) * (3 * u * t * t + t * t * t);
+        const da = (a1 - a0) * (3 * k * (u * u + t * t) + 6 * (1 - 2 * k) * u * t), dov = (o1 - o0) * 6 * u * t, l = Math.hypot(da, dov), off = d0 + (d1 - d0) * t;
+        d += `L${dot(a0 + a - dov / l * off, o0 + o + da / l * off)}`;
+      }
+      return d;
+    };
+    const route = y => {
+      let a = from, o = mid, off = start.off.get(y), d = `M${dot(a, o + off)}`;
+      y.at.forEach((r, i) => {
+        const next = knots[i][r].off.get(y);
+        d += bend(a, o, off, along(i), over(r), next);
+        a = along(i) + flat; o = over(r); off = next;
+        if (wide || i < n - 1) d += `${wide ? 'L' : 'M'}${dot(a, o + off)}`; // running down, a line stops for its answer's words, and for good at the last
+      });
+      return d + (wide ? bend(a, o, off, w - names - 10, ends.get(y), 0) : '');
+    };
+    const el = (tag, attrs, ...kids) => { const e = document.createElementNS('http://www.w3.org/2000/svg', tag); Object.entries(attrs).forEach(([k, v]) => e.setAttribute(k, v)); e.append(...kids); return e; };
+    const byShare = ways.slice().sort((a, b) => a.p.share_posterior - b.p.share_posterior).map(y => ({ y, d: route(y) }));
+    const svg = el('svg', { class: `pm-svg${pm.drawn || calm() ? '' : ' in'}`, width: mw, height: H, viewBox: `0 0 ${mw} ${H}`, 'aria-hidden': 'true' },
+      ...asks.map((q, i) => el('path', { class: 'pm-gate', d: wide ? `M${(along(i) - 11).toFixed(1)} 0V${H}` : `M0 ${Math.round(along(i)) + 0.5}H${mw}` })),
+      el('g', {}, ...byShare.map(({ y, d }) => el('path', { class: `pm-line${y.p === lead ? ' lead' : ''}`, 'data-p': y.p.id, d, 'stroke-width': y.w.toFixed(1), pathLength: 1 }))),
+      el('path', { class: 'pm-from', d: `M${dot(from, mid - start.half)}L${dot(from, mid + start.half)}` }),
+      ...byShare.slice().reverse().map(({ y, d }) => el('path', { class: 'pm-hit', 'data-p': y.p.id, d, 'stroke-width': Math.max(14, y.w).toFixed(1) })));
+    const put = (e, css) => { Object.entries(css).forEach(([k, v]) => { e.style[k] = typeof v === 'number' ? `${Math.round(v)}px` : v; }); return e; };
+    const stage = put(h('div', { class: 'pm-stage' }, svg, put(h('span', { class: 'pm-now', text: 'Today' }), { left: 0, top: wide ? 0 : 2 }),
+      asks.map((q, i) => [put(h('a', { class: 'pm-q', href: `#/paths/${q.id}`, text: q.name }), wide ? { left: along(i), top: 0 } : { left: 0, top: along(i), width: side - 8, height: flat }),
+        ...q.states.map((s, r) => { // its words sit over its lines, and on the last row under them, where no line crosses on its way down
+          const { half } = knots[i][r], under = r === rows - 1 && i < n - 1, is = q.reading.state === s.id;
+          return put(h('span', { class: `pm-a${is ? ' is' : ''}`, 'data-q': q.id, 'data-a': s.id }, s.name, is ? h('span', { class: 'sr-only', text: ' (the evidence now)' }) : null), !wide ? { left: side + r * step, top: along(i), width: step, height: flat }
+            : { left: along(i), maxWidth: flat + (under ? turn - 14 : turn * 0.42), ...(under ? { top: over(r) + half + 5 } : { bottom: H - over(r) + half + 6 }) });
+        })]).flat()), { height: H });
+    box.className = `pm ${wide ? 'wide' : beside ? 'tall beside' : 'tall'}`;
+    box.replaceChildren(stage,
+      h('p', { class: 'pm-note', text: 'Each line is one named path, as thick as its share once the evidence is in. Blue answers are where the evidence points now. Pick a path to follow it.' }),
+      h('ol', { class: 'pm-names' }, P.paths.map(p => ways.find(y => y.p === p)).filter(Boolean).map(y => put(h('li', { class: y.p === lead ? 'lead' : null, 'data-p': y.p.id },
+        h('a', { href: `#/paths/${y.p.id}`, 'data-p': y.p.id }, put(h('i'), { height: y.w }), h('b', { text: pathShare(y.p.share_posterior) }), h('span', { text: y.p.name }))), wide ? { top: ends.get(y), width: names } : {}))));
+    pm.drawn = true;
   }
   function dimCard(d) {
     const r = d.reading;
@@ -781,10 +894,9 @@
         : outLink(e.url, `${e.outlet}, ${dayMonthYear(e.date)} \u2197`)))) : null);
   }
   function pathCard(p, i, dims) {
-    const pc = v => (v >= 1 ? `${Math.round(v)}%` : '<1%');
     // 'leading', not 'top': .top is the sticky site header, and the most likely path's card used to inherit it
     return h('li', { class: `path${i === 0 ? ' leading' : ''}`, id: `path-${p.id}` },
-      h('div', { class: 'sh' }, pc(p.share_posterior), h('small', { class: 'mono', text: `forecasters alone ${pc(p.share_prior)}` })),
+      h('div', { class: 'sh' }, pathShare(p.share_posterior), h('small', { class: 'mono', text: `forecasters alone ${pathShare(p.share_prior)}` })),
       h('div', null,
         h('h3', { text: p.name }), h('p', { class: 'sum', text: p.summary }),
         h('div', { class: 'pills' }, Object.entries(p.states).map(([k, v]) => {
@@ -2089,6 +2201,7 @@
     else swap();
     document.title = VIEW_NAME[view] ? `${VIEW_NAME[view]} \u00b7 The Singularity Daily` : epTitle || document.title;
     if (front) front.shown(view);
+    drawPaths(); // it needs a width, which its page only has while it's shown
     return changed;
   }
 

@@ -288,6 +288,15 @@ title, the show's name and the date are. The tab is at the top right because no 
 middle, the usual place, sits on the titles of most of the older ones. A player that's been started is left alone when the page
 checks for new data.
 
+**The map of the paths** (`drawPaths` in `daily/app.js`) draws what Which path are we on? is about: each named path is a line from
+today through its answer to every question, as thick as its share once the evidence is in, with the one we appear to be on in blue.
+On a laptop or anything wider the lines run across to their names; on anything narrower they run down through the answers, with the
+names in a list. Lines that end alike run side by side, and the last question's answers go from lost to safe, the other way round
+from the page's own list, because that's how the lines cross least. Pointing at a path follows it alone and clicking it goes to its
+card; on a touch screen the first tap does the one and the second the other. Before 30 December a reader had to put each path
+together from rows of words. Under the map, a question's three answers line up row by row, though only one of them has the
+evidence's line over it.
+
 **Benchmarks on a phone** are rows, as the forecasts are: the best score over the climb to it, the way odds sit over their gauge, then
 the test and who leads it. Tapping a row opens the rest of its card (`foldBench` in `daily/app.js`), and so does a link to that
 benchmark (`#/benchmarks/gpqa`). As full cards, the thirteen of them took seven screens, and the models table came after that.
