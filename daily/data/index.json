@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T22:16:05+00:00",
- "latest": "2026-12-29",
+ "updated": "2026-12-30T06:52:34+00:00",
+ "latest": "2026-12-30",
  "site": "https://peterxing.com/",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "repo": "https://github.com/peterxing/singularity-daily",
@@ -18,8 +18,36 @@
   "price": "Free",
   "url": "https://www.eventbrite.com.au/e/ai-singularity-syndicate-monthly-meetup-tickets-2004177233055"
  },
- "data": "5128d1265d91",
+ "data": "fe51627c523f",
  "episodes": [
+  {
+   "date": "2026-12-30",
+   "ep": 87,
+   "hook": "Mind the vase.",
+   "day": "Wednesday 30 December 2026",
+   "stories": 16,
+   "forecasts": 5,
+   "links": {
+    "supports": 0,
+    "early": 6,
+    "challenges": 0
+   },
+   "titles": [
+    "A robot housekeeper in Norway does karate, and kicks a vase to pieces",
+    "South Korea's safety guide says a stopped humanoid should sit or lie down",
+    "Waymo pauses its Bay Area robotaxis until New Year's Day because of storms"
+   ],
+   "cover": "daily/media/2026-12-30/cover.webp",
+   "thumb": "daily/media/2026-12-30/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/media/2026-12-30/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-30/Singularity-Daily_2026-12-30.mp4",
+    "mb": 30.0,
+    "bytes": 29992202,
+    "seconds": 171.13
+   }
+  },
   {
    "date": "2026-12-29",
    "ep": 86,
@@ -208,7 +236,7 @@
    "cover": "daily/media/2026-12-23/cover.webp",
    "thumb": "daily/media/2026-12-23/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/media/2026-12-23/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-23/Singularity-Daily_2026-12-23.mp4",
     "mb": 71.2,

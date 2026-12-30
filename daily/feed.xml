@@ -6,6 +6,22 @@
   <description>The last 24 hours in superintelligence in three minutes, every day, with every story mapped to the forecasts in The Hitchhiker's Guide to the Singularity.</description>
   <language>en-au</language>
   <item>
+   <title>EP.087 · Mind the vase.</title>
+   <link>https://peterxing.com/#/ep/2026-12-30</link>
+   <guid isPermaLink="false">singularity-daily-2026-12-30</guid>
+   <pubDate>Wed, 30 Dec 2026 06:00:00 +1100</pubDate>
+   <description>Mind the vase. 🏺
+
+The last 24h in superintelligence, in miniature:
+- A robot housekeeper that knows karate
+- Robots told to sit
+- An enormous parcel for maths, from nobody
+- A noise in the head, turned down
+
+Which one made you laugh?</description>
+   <enclosure url="https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-30/Singularity-Daily_2026-12-30.mp4" length="29992202" type="video/mp4"/>
+  </item>
+  <item>
    <title>EP.086 · Don&#x27;t forget the car.</title>
    <link>https://peterxing.com/#/ep/2026-12-29</link>
    <guid isPermaLink="false">singularity-daily-2026-12-29</guid>
@@ -935,22 +951,6 @@ The last 24h in superintelligence:
 
 Which ones are tricks?</description>
    <enclosure url="https://github.com/peterxing/singularity-daily/releases/download/ep-2026-11-01/Singularity-Daily_2026-11-01.mp4" length="74833572" type="video/mp4"/>
-  </item>
-  <item>
-   <title>EP.026 · THE GAP IS CLOSING.</title>
-   <link>https://peterxing.com/#/ep/2026-10-30</link>
-   <guid isPermaLink="false">singularity-daily-2026-10-30</guid>
-   <pubDate>Fri, 30 Oct 2026 06:00:00 +1100</pubDate>
-   <description>THE GAP IS CLOSING 🏁
-
-The last 24h in superintelligence:
-- Mistral&#x27;s trillion-parameter model, free to download
-- China&#x27;s Iluvatar says its chip matches Nvidia&#x27;s H200
-- Canada buys into Cohere
-- Google&#x27;s parent sheds nearly $500B
-
-Which one surprised you?</description>
-   <enclosure url="https://github.com/peterxing/singularity-daily/releases/download/ep-2026-10-30/Singularity-Daily_2026-10-30.mp4" length="72941717" type="video/mp4"/>
   </item>
  </channel>
 </rss>

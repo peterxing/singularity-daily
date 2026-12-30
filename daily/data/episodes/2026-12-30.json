@@ -1,0 +1,623 @@
+{
+ "date": "2026-12-30",
+ "ep": 87,
+ "hook": "Mind the vase.",
+ "day": "Wednesday 30 December 2026",
+ "chapters": [
+  "House rules",
+  "The people in charge",
+  "The catch",
+  "New discoveries",
+  "Kinder machines"
+ ],
+ "window": "Window: the 24 hours to 15:25 AEDT, Wed 30 Dec 2026.",
+ "notes": [
+  "Reported, not confirmed: Oracle's loan of up to $15.7 billion for OpenAI's chips (The Information, citing people familiar with the matter; Reuters couldn't verify it). Oracle and Broadcom have each disclosed a loan of that size this month without naming the other.",
+  "Caveats: the karate was a programmed routine and a misjudged distance, on a prototype, and nobody was hurt. South Korea's robot safety guide is voluntary, and its call centre guidelines cover public agencies only. New Year's Day is when Waymo expects to be back, not a promise. The five AI bosses testify on 9 February; the seating plan is our joke. Meta's AI chief apologised for his language, not for his forecast. Carolyn Breeze stays at Scalare Partners as a part-time consultant for three months. Google hasn't said how much code was taken. The graduate job figures are one recruiter's, who also blames higher taxes. The proof isn't verified yet: five of eight checks had passed on Tuesday, with no errors found. First plasma is a first step, not fusion power. The Oxford tool predicts risk; it hasn't been shown to prevent heart attacks. The tinnitus treatment is experimental, and this is one patient's account. 1X's first robots have gone to friends and family of its team; everyone else has no date yet.",
+  "Peter, who makes the show, works for Microsoft, whose AI chief is in one of today's rooms.",
+  "One small thing: one room has weather, and it's still raining when the lights come up."
+ ],
+ "post": {
+  "text": "Mind the vase. 🏺\n\nThe last 24h in superintelligence, in miniature:\n- A robot housekeeper that knows karate\n- Robots told to sit\n- An enormous parcel for maths, from nobody\n- A noise in the head, turned down\n\nWhich one made you laugh?",
+  "alt": "The last day in superintelligence (30 Dec 2026) as a cabinet of 16 tiny lit rooms, filmed in one move: a robot in an apron and a karate headband kicks a vase of tulips to pieces; three robots learn to sit; a robotaxi waits out a storm under a roof while a girl in a yellow coat puts up an umbrella; a call centre hangs up on a robot; someone moves Elon's place card away from Sam's; a man and a robot push at a door marked PULL; silicon chips are served as party snacks; a boss's chair swings round to show a robot stroking a cat; a hacker works a photocopier on Christmas Eve; a robot in a bib eats job adverts; a robot has paid its own electricity bill; a tower of paper rises from an unsigned parcel; a fusion machine glows pink; a robot finds hidden sparks on a big red heart; a man with a noise in his head falls asleep; and a robot in a scarf dances beside the mended vase. With captions and sources."
+ },
+ "ticker": [
+  "Britain's financial watchdog warns people not to share their bank logins with AI agents",
+  "XPeng's boss says humanoid robots could become more profitable than its cars, TechCrunch reports",
+  "Ant Group's robot firm, Robbyant, has raised about $900 million",
+  "A Chinese robot watched over a 30-minute cancer treatment session, Interesting Engineering reports",
+  "An AI-designed drug shows early signs of working against ovarian cancer, its makers say",
+  "Oxford Drug Design has licensed an antibiotic programme in a $115 million deal",
+  "Australian farms are using AI to count berries and cut their power bills, the ABC reports",
+  "Estate agents in Wisconsin must now say when AI has altered a photo",
+  "MiniMax, a Chinese AI firm, is overhauling its security after AI systems repeatedly got past its defences",
+  "Moore Threads has unveiled a system of 256 AI chips, as China tries to close the computing gap",
+  "Huawei reports record sales and huge demand for its AI chips, according to Bloomberg",
+  "Some European firms are dropping American AI, Business Insider reports: 'They could pull the plug on us'",
+  "5.3 million threats aimed at Singapore's financial sector were blocked in 30 days, says one cybersecurity firm",
+  "An Anthropic staff member has apologised for Claude's hidden desktop test: 'That wasn't okay at all'",
+  "America's markets regulator asked Anthropic extensive questions about its computing deals before its share sale, The Information reports",
+  "Turkey's watchdog is stepping up its oversight of AI, with Google and Meta in its sights",
+  "TechCrunch expects AI to get cheaper to use, and pricier to build, in 2027",
+  "TSMC's record spending plans point to $1.4 trillion of AI investment in 2027, Fortune reports",
+  "The Washington Post calls 2026 the year that AI broke mathematics",
+  "The Boston Globe's predictions for 2027: no AGI, no cure for cancer, but plenty of hype"
+ ],
+ "sources": [
+  "KTVU",
+  "Gadget Review",
+  "ABC News",
+  "The Korea Times",
+  "The Next Web",
+  "Local News Matters",
+  "Palo Alto Online",
+  "Korea.net",
+  "Aju Press",
+  "CNBC",
+  "The New York Times",
+  "TheWrap",
+  "The Hollywood Reporter",
+  "The Information",
+  "Reuters",
+  "Business Insider",
+  "The Guardian",
+  "Sky News",
+  "BBC",
+  "The Business Times",
+  "ET Now",
+  "Scientific American",
+  "The Decoder",
+  "China Daily",
+  "University of Oxford",
+  "1X",
+  "Forbes"
+ ],
+ "scanned": 4980,
+ "stories": [
+  {
+   "id": "karate-robot-vase",
+   "title": "A robot housekeeper in Norway does karate, and kicks a vase to pieces",
+   "summary": "Proppy, a prototype humanoid in a living room in Bergen, was running a programmed karate routine when it kicked over a vase and fell down. He was \"standing too close to the furniture\", says his owner's girlfriend. Nobody was hurt: \"we just laughed so much\".",
+   "chapter": "House rules",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "KTVU",
+     "url": "https://www.ktvu.com/news/video-humanoid-housekeeper-robot-takes-out-vase-knocks-itself-ground"
+    },
+    {
+     "outlet": "Gadget Review"
+    },
+    {
+     "outlet": "ABC News"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "korea-robots-sit",
+   "title": "South Korea's safety guide says a stopped humanoid should sit or lie down",
+   "summary": "A new workplace guide from South Korea's labour and industry ministries says robots on legs must be able to settle into a stable pose, such as sitting or lying down, because stopping one can make it fall. The guide is voluntary.",
+   "chapter": "House rules",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "The Korea Times",
+     "url": "https://www.koreatimes.co.kr/southkorea/society/20261229/legged-humanoid-robots-must-sit-or-lie-down-when-stopped-new-safety-guide-says"
+    },
+    {
+     "outlet": "The Next Web"
+    },
+    {
+     "outlet": "The Korea Herald"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "waymo-rained-off",
+   "title": "Waymo pauses its Bay Area robotaxis until New Year's Day because of storms",
+   "summary": "Waymo stopped rides across the San Francisco Bay Area on Tuesday, with high winds, heavy rain and a risk of landslides forecast. It expects to resume on New Year's Day, when the weather should be better.",
+   "chapter": "House rules",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "Local News Matters",
+     "url": "https://localnewsmatters.org/2026/12/29/too-wet-for-waymo-robotaxi-service-pauses-bay-area-rides-until-new-years-day-amid-rain/"
+    },
+    {
+     "outlet": "Palo Alto Online"
+    },
+    {
+     "outlet": "NBC Bay Area"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "korea-agents-hang-up",
+   "title": "South Korea's public call centres may hang up on AI agents that won't behave",
+   "summary": "New guidelines let staff at public agencies end a call from a personal AI agent that doesn't say it's AI, is abusive, keeps calling or stays on the line too long. Weekly users of the big agent services rose from about 23,000 in October to 1.17 million in December.",
+   "chapter": "House rules",
+   "badge": null,
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "Korea.net",
+     "url": "https://www.korea.net/Government/Briefing-Room/Press-Releases/view?articleId=2020527&type=N&insttCode=A260117"
+    },
+    {
+     "outlet": "Aju Press"
+    },
+    {
+     "outlet": "MLex"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-0",
+     "key": "6578e05a7a",
+     "relation": "early",
+     "note": "Weekly users of South Korea's big personal AI agent services went from about 23,000 in October to 1.17 million in December."
+    }
+   ]
+  },
+  {
+   "id": "five-bosses-congress",
+   "title": "Amodei, Musk, Altman, Zuckerberg and Pichai agree to testify to Congress in February",
+   "summary": "The five AI chiefs have agreed to appear before the House Energy and Commerce Committee on 9 February 2027. Its incoming chair, Frank Pallone, wants \"strong, enforceable guardrails\".",
+   "chapter": "The people in charge",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+    },
+    {
+     "outlet": "The New York Times"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "meta-ai-chief-sorry",
+   "title": "Meta's AI chief apologises after a tape of him calling humans \"so stupid\"",
+   "summary": "The New York Times obtained audio of Alexandr Wang telling start-up founders at a private retreat last summer that \"humans are so stupid\", and using a slur. He apologised on Tuesday for his language, calling it \"totally dumb and wrong\".",
+   "chapter": "The people in charge",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "TheWrap",
+     "url": "https://www.thewrap.com/industry-news/tech/meta-ai-chief-alexandr-wang-apologizes-for-calling-humans-slur-stupid-at-tech-retreat/"
+    },
+    {
+     "outlet": "The New York Times"
+    },
+    {
+     "outlet": "Business Insider"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "oracle-jalapeno-loan",
+   "title": "Oracle is reportedly borrowing nearly $16 billion to buy OpenAI's Jalapeño chips",
+   "summary": "Oracle has arranged to borrow up to $15.7 billion from Broadcom to buy Jalapeño, OpenAI's first custom chip, The Information reports, citing people familiar with the matter. Reuters couldn't verify it.",
+   "chapter": "The people in charge",
+   "badge": "REPORTED",
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "Reuters, in The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/info-tech/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips/article71871244.ece"
+    },
+    {
+     "outlet": "The Information"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "scalare-shares-ceo-job",
+   "title": "An Australian investor splits its chief executive's job between four partners and AI",
+   "summary": "Scalare Partners says its chief executive, Carolyn Breeze, has resigned and won't be replaced immediately. Four partners and AI will share her duties; AI tools \"made it possible to have a smaller leadership team\", says its filing. It is also cutting costs.",
+   "chapter": "The people in charge",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "Business Insider",
+     "url": "https://www.businessinsider.com/ceo-ai-scalare-partners-australia-2026-12"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-3",
+     "key": "6933b6ff05",
+     "relation": "early",
+     "note": "One small Australian investor is sharing its boss's job between four partners and AI."
+    }
+   ]
+  },
+  {
+   "id": "gemini-code-stolen",
+   "title": "A hacker copied code from two of Google's Gemini models over Christmas",
+   "summary": "Google says someone broke into a testing environment on Christmas Eve and Christmas Day and stole copies of code from Gemini 4 Hydrogen and Gemini 4 Carbon. It has found no sign of tampering or of access to customer data. The FBI is investigating.",
+   "chapter": "The catch",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
+    },
+    {
+     "outlet": "Reuters"
+    },
+    {
+     "outlet": "Sky News"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "reed-graduate-jobs",
+   "title": "AI is devouring graduate jobs, says the boss of the British recruiter Reed",
+   "summary": "Graduate jobs advertised on Reed's website fell from 180,000 to 40,000 in four years, and its chief executive, James Reed, says jobs are being \"devoured\" by AI. It's one recruiter's figure, and he also blames higher taxes.",
+   "chapter": "The catch",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed"
+    },
+    {
+     "outlet": "The Business Times"
+    },
+    {
+     "outlet": "BBC"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2027-3",
+     "key": "6933b6ff05",
+     "relation": "early",
+     "note": "Graduate jobs on one UK recruiter's site fell from 180,000 to 40,000 in four years; its boss blames AI and taxes."
+    }
+   ]
+  },
+  {
+   "id": "suleyman-ban-paying-agents",
+   "title": "Microsoft's AI chief wants to ban AI agents that earn money and pay their own bills",
+   "summary": "In his predictions for 2027, Mustafa Suleyman says AI is on track to be far smarter than any human by the end of the year. Agents that can earn an income and pay their own bills would be harder to shut down, he says, and \"should simply be banned\".",
+   "chapter": "The catch",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "ET Now",
+     "url": "https://www.etnownews.com/technology/ai-predictions-2027-microsoft-ai-ceo-mustafa-suleyman-job-losses-automation-superintelligence-article-156739148"
+    },
+    {
+     "outlet": "Mustafa Suleyman on X"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "anonymous-langlands-proof",
+   "title": "An anonymous AI-assisted proof claims a big part of maths' grand unified theory",
+   "summary": "Someone who signed only \"anonymous\" has posted 18 million lines of code said to prove a major part of the Langlands program. An MIT mathematician checking it had passed five of eight checks by Tuesday and found no errors, but it isn't verified yet.",
+   "chapter": "New discoveries",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "Scientific American",
+     "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/"
+    },
+    {
+     "outlet": "The Decoder"
+    },
+    {
+     "outlet": "SiliconANGLE"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2037-0",
+     "key": "7413d2bddc",
+     "relation": "early",
+     "note": "A proof made with AI claims a major part of the Langlands program; five of eight checks had passed, with no errors found and the rest unfinished."
+    }
+   ]
+  },
+  {
+   "id": "novafusionx-first-plasma",
+   "title": "A Shanghai start-up lights the first plasma in its fusion machine",
+   "summary": "NovaFusionX says its first device, Nova-1, has achieved first plasma, an early step that produces no power. It wants compact reactors beside AI data centres and is aiming for a net energy gain in 2029.",
+   "chapter": "New discoveries",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "China Daily",
+     "url": "https://www.chinadaily.com.cn/a/202612/29/WS6b337ba1e4b03ebf851a507a.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "oxford-heart-scan-ai",
+   "title": "An Oxford AI spots hidden heart trouble in routine scans, years early",
+   "summary": "The tool finds inflammation around the heart's arteries that the human eye can't see, using basic CT scans. It was tested on scans from more than 19,000 patients followed for about seven years. It predicts risk; it hasn't been shown to prevent heart attacks.",
+   "chapter": "Kinder machines",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack"
+    },
+    {
+     "outlet": "University of Oxford"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "wuhan-tinnitus-pulses",
+   "title": "Brain signals and tiny pulses quieten an engineer's tinnitus, without surgery",
+   "summary": "At Zhongnan Hospital in Wuhan, electrodes on a Manchester engineer's scalp read his brain signals and doctors tailored electrical pulses to him. After eight sessions he says the noise is much quieter and he sleeps longer. It's one patient's account of an experimental treatment.",
+   "chapter": "Kinder machines",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "China Daily",
+     "url": "https://www.chinadaily.com.cn/a/202612/29/WS6b335f28e4b03ebf851a4fec.html"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2040-3",
+     "key": "45234477ef",
+     "relation": "early",
+     "note": "Electrodes on the scalp, with no surgery, read a patient's brain signals and guided the pulses sent back; it's a treatment, not yet a way to communicate."
+    }
+   ]
+  },
+  {
+   "id": "neo-first-deliveries",
+   "title": "1X delivers its first NEO home robots, to its team's friends and family",
+   "summary": "1X says its first home robots have gone to friends and family of its team who had pre-ordered, two days before its deadline. NEO costs $20,000 or $499 a month and now runs without remote operators. One owner has named his Carlton. Everyone else has no date yet.",
+   "chapter": "Kinder machines",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "Business Insider",
+     "url": "https://www.businessinsider.com/1x-shipping-household-neo-robot-to-friends-and-family-teleoperation-2026-12"
+    },
+    {
+     "outlet": "1X"
+    },
+    {
+     "outlet": "Forbes"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2032-1",
+     "key": "c133f89242",
+     "relation": "early",
+     "note": "The first general-purpose home robots 1X has sold are in homes and run without remote operators, for friends and family of its team only."
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 0.3,
+   "t": "This robot housekeeper in Norway knows karate."
+  },
+  {
+   "s": 3.02,
+   "t": "It was standing a bit too close to the vase."
+  },
+  {
+   "s": 5.42,
+   "t": "Nobody was hurt. They just laughed."
+  },
+  {
+   "s": 9.26,
+   "t": "This is the Singularity Daily."
+  },
+  {
+   "s": 11.29,
+   "t": "The last twenty-four hours, in miniature."
+  },
+  {
+   "s": 14.73,
+   "t": "Robots do fall over."
+  },
+  {
+   "s": 16.42,
+   "t": "So South Korea's new safety guide says a stopped one should sit. Or lie down."
+  },
+  {
+   "s": 21.12,
+   "t": "Good robot."
+  },
+  {
+   "s": 23.63,
+   "t": "In San Francisco, storms have sent Waymo's robotaxis home."
+  },
+  {
+   "s": 27.44,
+   "t": "It expects them back on New Year's Day. Bring an umbrella."
+  },
+  {
+   "s": 32.51,
+   "t": "People's AI agents have started phoning South Korea's public call centres."
+  },
+  {
+   "s": 36.89,
+   "t": "If one's rude, or won't stop ringing, staff can now hang up."
+  },
+  {
+   "s": 41.4,
+   "t": "Five AI bosses will face Congress together in February."
+  },
+  {
+   "s": 44.78,
+   "t": "Sam Altman and Elon Musk both said yes."
+  },
+  {
+   "s": 47.2,
+   "t": "Somebody has to do the seating plan."
+  },
+  {
+   "s": 50.3,
+   "t": "Meta's head of AI was caught on tape saying humans are so stupid."
+  },
+  {
+   "s": 53.99,
+   "t": "He's said sorry, and called his own words totally dumb."
+  },
+  {
+   "s": 58.07,
+   "t": "OpenAI's first chip is called Jalapeño."
+  },
+  {
+   "s": 60.77,
+   "t": "Oracle's reportedly borrowing nearly $16 billion to buy some."
+  },
+  {
+   "s": 64.78,
+   "t": "Dip not included."
+  },
+  {
+   "s": 66.96,
+   "t": "An Australian investor's boss is leaving."
+  },
+  {
+   "s": 69.43,
+   "t": "For now, four partners will share her job."
+  },
+  {
+   "s": 71.88,
+   "t": "With AI."
+  },
+  {
+   "s": 73.64,
+   "t": "The catch? On Christmas Eve, a hacker got into Google, and copied code from two of its AI models."
+  },
+  {
+   "s": 79.23,
+   "t": "The FBI's on the case."
+  },
+  {
+   "s": 82.52,
+   "t": "AI is devouring graduate jobs, says the boss of a British job site."
+  },
+  {
+   "s": 86.91,
+   "t": "Four years ago it had 180,000. Now it has 40,000."
+  },
+  {
+   "s": 92.52,
+   "t": "Microsoft's AI boss thinks it'll outsmart all of us within a year."
+  },
+  {
+   "s": 96.06,
+   "t": "He'd ban any that earns its own living. It'd be harder to switch off."
+  },
+  {
+   "s": 101.4,
+   "t": "Somebody's left maths an enormous parcel. It isn't signed."
+  },
+  {
+   "s": 105.3,
+   "t": "Inside are 18 million lines of code, said to crack one of its great problems."
+  },
+  {
+   "s": 109.78,
+   "t": "So far, nobody's found a mistake."
+  },
+  {
+   "s": 113.63,
+   "t": "A Shanghai start-up has switched on its first fusion machine."
+  },
+  {
+   "s": 116.91,
+   "t": "It wants to put them beside data centres."
+  },
+  {
+   "s": 119.25,
+   "t": "No power yet. Very pretty, though."
+  },
+  {
+   "s": 122.51,
+   "t": "An Oxford AI can spot trouble around the heart, years before an attack."
+  },
+  {
+   "s": 127.03,
+   "t": "It's there in an ordinary scan. We just can't see it."
+  },
+  {
+   "s": 131.4,
+   "t": "For months, an engineer from Manchester heard a noise, like a blade on glass."
+  },
+  {
+   "s": 136.01,
+   "t": "Doctors in Wuhan read his brain, and answered with tiny pulses."
+  },
+  {
+   "s": 140.19,
+   "t": "It's much quieter now."
+  },
+  {
+   "s": 142.51,
+   "t": "And the first Neo home robots have moved in, with friends and family of their makers."
+  },
+  {
+   "s": 146.73,
+   "t": "One's already got a scarf, some dance moves, and a name. Carlton."
+  },
+  {
+   "s": 152.67,
+   "t": "So welcome home, Carlton. Mind the vase."
+  },
+  {
+   "s": 158.24,
+   "t": "That's day 87."
+  },
+  {
+   "s": 160.14,
+   "t": "Tomorrow's is still empty."
+  },
+  {
+   "s": 163.83,
+   "t": "Until then, join us live in North Sydney, on January 29."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-30/Singularity-Daily_2026-12-30.mp4",
+  "mb": 30.0,
+  "bytes": 29992202,
+  "seconds": 171.13
+ },
+ "host": null
+}
