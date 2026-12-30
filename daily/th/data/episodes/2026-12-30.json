@@ -1,0 +1,510 @@
+{
+ "show": "The Transhuman Daily",
+ "date": "2026-12-30",
+ "ep": 59,
+ "hook": "Why am I here?",
+ "day": "Wednesday 30 December 2026",
+ "note": "",
+ "tldr": "Why am I here? Doorways that make us forget, heart cells that seem to remember a beat, germs in mittens, a wheelchair steered by a colour, and a robot that met a vase.",
+ "chapters": [
+  "The head",
+  "The heart",
+  "Arm and hand",
+  "The belly",
+  "The catch",
+  "The hips",
+  "The legs"
+ ],
+ "window": "Window: the 24 hours to 07:00 AEDT, Wed 30 Dec 2026. From earlier this week: the crab-shell jelly (24 Dec) and mittens for germs (23 Dec).",
+ "notes": [
+  "Evidence: the stomach-cancer vaccine is in mice, the heart-cell memory is in rabbit cells and not yet peer reviewed, and the purr is a mathematical model with no new tests on cats.",
+  "Small studies: 11 patients for the nerve implant, 68 young adults for the chatbot trial and 20 riders for the bike. None of it is advice.",
+  "The doorway story rounds up nine papers with mixed results, and none tested why we forget what we came in for. The two home robots are shown in a family's and a maker's own videos."
+ ],
+ "post": {
+  "text": "Why am I here?\n\nThe last 24h in transhumanism, from head to toe:\n- Doorways can make us forget what we're carrying\n- Rabbit heart cells may remember a beat\n- A wheelchair you steer with a colour\n- A robot housekeeper kicked a vase",
+  "alt": "The last day in transhumanism as a giant toy person, half human and half machine, with a tiny lit room for each story: a woman who has walked through a doorway and forgotten her parcel, a burglar stealing code from two sleeping robots, a cat on a jelly, a choir of hearts, germs in mittens and a robot running away from a broom."
+ },
+ "ticker": [
+  "JUST AFTER A DOORWAY, 54 STUDENTS WERE WRONG 14% OF THE TIME ABOUT THE BLOCK THEY WERE CARRYING, AGAINST 5% INSIDE ONE ROOM",
+  "FOUR DOORWAY EXPERIMENTS IN AUSTRALIA IN 2021 DIDN'T FIND THE USUAL KIND OF FORGETTING",
+  "GOOGLE SAYS IT FOUND NO SIGN THAT ITS MODELS WERE TAMPERED WITH OR THAT CUSTOMER DATA WAS SEEN",
+  "THE CRAB-SHELL JELLY: A TENTH OF A GRAM HELD UP FIVE KILOS, 50,000 TIMES ITS OWN WEIGHT",
+  "THE HEART CELLS' MEMORY SEEMS TO BE STORED CALCIUM: BLOCK THE PUMP THAT STORES IT, AND THE EFFECT GOES",
+  "SHOULDER ARTHRITIS WAS ONLY SLIGHTLY MORE COMMON IN SHOULDERS THAT HURT THAN IN SHOULDERS THAT DIDN'T, IN 601 FINNS",
+  "GROUP THERAPY AGAINST A CHATBOT: 80 YOUNG ADULTS STARTED THE SIX-WEEK TRIAL AND 68 FINISHED IT",
+  "THE CHATBOT DID NO BETTER ON LONELINESS THAN NO HELP AT ALL, BUT IT DID BETTER THAN THE GROUP ON SOCIAL ANXIETY",
+  "ABOUT A MILLION PEOPLE A YEAR GET STOMACH CANCER, AND MOST CASES ARE LINKED TO ONE BACTERIUM",
+  "MICE GIVEN GUT MICROBES FROM PATIENTS AFTER THEIR NERVE IMPLANT HAD MILDER SEIZURES THAN MICE GIVEN THE SAME PATIENTS' MICROBES FROM BEFORE",
+  "THE COLOUR-STEERED WHEELCHAIR'S BUILDER IS AN ART GRADUATE; AI HELPED HIM READ THE PAPERS AND WRITE THE CODE",
+  "HE HOPES TO SELL THE WHEELCHAIR FOR ABOUT US$7,500; IT HASN'T HAD FORMAL SAFETY TESTS YET",
+  "INSULIN RESISTANCE ROSE FASTEST FROM A YEAR AND A HALF BEFORE THE FINAL PERIOD TO TWO AND A HALF YEARS AFTER IT",
+  "1X SAYS ITS FIRST NEO HOME ROBOTS HAVE GONE TO FRIENDS AND FAMILY OF ITS TEAM",
+  "TWO OF THE 20 RIDERS COULDN'T PEDAL SIX METRES ON THEIR FIRST TRY BACK ON A NORMAL BIKE",
+  "ASTRONAUTS FINISHED INSTALLING THE SPACE STATION'S NEW COOLING PUMP ON THEIR THIRD SPACEWALK, NASA SAYS",
+  "MDMA THERAPY FOR DEPRESSION: 12 PEOPLE, NO PLACEBO, AND GAINS IN SELF-COMPASSION SIX MONTHS LATER",
+  "THE FIRST CRISPR TREATMENT THAT WORKS INSIDE THE BODY IS EXPECTED TO BE APPROVED SOON, NEW SCIENTIST REPORTS",
+  "SERINA SAYS 8 OF 12 PEOPLE WITH PARKINSON'S RESPONDED TO ONE INJECTION; THE STUDY IS TOO SMALL TO SHOW THAT IT WORKS",
+  "XPENG PLANS TO START MASS-PRODUCING ITS IRON HUMANOID IN JANUARY, AND EXPECTS ROBOTS TO OUT-EARN ITS CARS IN THREE TO FOUR YEARS",
+  "AI BOSSES INCLUDING SAM ALTMAN AND ELON MUSK HAVE BEEN CALLED TO TESTIFY TO THE US CONGRESS ON AI SAFETY IN FEBRUARY",
+  "ROBBYANT, ANT GROUP'S HUMANOID ROBOT COMPANY, HAS RAISED ABOUT US$900 MILLION, THE WALL STREET JOURNAL REPORTS",
+  "A NEW COATING LETS POWER LINES CARRY 18% MORE ELECTRICITY, NEW ATLAS REPORTS"
+ ],
+ "sources": [
+  "PsyPost",
+  "Memory & Cognition",
+  "BMC Psychology",
+  "Reuters",
+  "CNA",
+  "Google",
+  "Xinhua",
+  "Nature Synthesis",
+  "New Atlas",
+  "bioRxiv",
+  "ScienceAlert",
+  "Physical Review E",
+  "University of Sussex",
+  "Annals of Internal Medicine",
+  "Medical Xpress",
+  "University of Helsinki",
+  "ZME Science",
+  "Psychiatry Research",
+  "Umeå University",
+  "Science Translational Medicine",
+  "Gizmodo",
+  "Cell Host & Microbe",
+  "KTVU",
+  "Storyful",
+  "Interesting Engineering",
+  "Global Times",
+  "UCLA Health",
+  "JCI Insight",
+  "Humanoids Daily",
+  "1X",
+  "Scientific Reports",
+  "The Straits Times",
+  "New Scientist",
+  "TechCrunch",
+  "Longevity.Technology",
+  "CNBC",
+  "The Wall Street Journal"
+ ],
+ "scanned": 1715,
+ "stories": [
+  {
+   "id": "doorways-and-forgetting",
+   "title": "Doorways can make us forget what we're carrying, but the evidence is mixed",
+   "summary": "In a 2006 study, students who had just gone through a doorway were wrong about the block they were carrying 14% of the time, against 5% inside one room. Four Australian experiments in 2021 didn't find the usual kind of forgetting. None of the nine papers rounded up here tested why we forget what we came in for.",
+   "pillar": "intelligence",
+   "evidence": "Round-up of nine papers, mixed results",
+   "chapter": "The head",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "PsyPost",
+     "url": "https://www.psypost.org/walking-through-doorways-can-cause-forgetting-even-when-you-only-imagine-the-walk-with-your-eyes-shut-psychologists-found/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "gemini-code-theft",
+   "title": "A hacker stole code from two of Google's Gemini AI models over Christmas",
+   "summary": "Google says someone used a weakness involving an employee's login to get into a test system and take code from Gemini 4 Hydrogen and Gemini 4 Carbon on 24 and 25 December. It hasn't said how much was taken. It says there's no sign that the models were tampered with, or that customer or training data was seen.",
+   "pillar": "intelligence",
+   "evidence": "Google's own account",
+   "chapter": "The head",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "Reuters via CNA",
+     "url": "https://www.channelnewsasia.com/business/google-says-hacker-stole-code-two-gemini-ai-models-in-data-breach-6741601"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "crab-shell-silk-jelly",
+   "title": "A jelly made of crab shell and silk holds 50,000 times its own weight",
+   "summary": "A 0.1-gram sample, which weighs about as much as two drops of water, held up a 5-kilogram weight. A team led from Tsinghua combined fibres from crab shells with a protein from silkworm cocoons. The jelly can be made as soft as fat or as tough as the membrane round the heart. It's a lab test: nothing has been tried in people.",
+   "pillar": "frontier",
+   "evidence": "Peer-reviewed lab test of a material",
+   "chapter": "The heart",
+   "badge": "THIS WEEK",
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "outlet": "Xinhua via People's Daily Online",
+     "url": "https://en.people.cn/n3/2026/1224/c90000-20532516.html"
+    },
+    {
+     "outlet": "Interesting Engineering",
+     "url": "https://interestingengineering.com/innovation/chinese-team-develops-ultrastrong-hydrogel"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "heart-cells-remember-a-beat",
+   "title": "Heart pacemaker cells may keep a short memory of a beat, a study of rabbit cells suggests",
+   "summary": "Scientists at the US National Institute on Aging gave slow or silent pacemaker cells from rabbits a rhythmic current for 10 seconds. Nearly two thirds of the silent cells tested then fired at least twice more on their own. The memory seems to be stored calcium, and might help explain rhythm problems that come with age.",
+   "pillar": "longevity",
+   "evidence": "Preprint, 116 rabbit cells",
+   "chapter": "The heart",
+   "badge": "PREPRINT",
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "New Atlas",
+     "url": "https://newatlas.com/biology/heart-short-term-memory/"
+    },
+    {
+     "outlet": "bioRxiv",
+     "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774833v2"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "why-cats-keep-purring",
+   "title": "Why a cat keeps purring after you stop stroking it: two mathematicians have an idea",
+   "summary": "University of Sussex mathematicians modelled a cat's brain and voice box together. In the model a stroke sets off two brain signals, and the longer one keeps the voice box ready to vibrate after the hand has gone. Their own cat, Joy, inspired it. They ran no new tests on cats, so for now it's an idea to check.",
+   "pillar": "wellbeing",
+   "evidence": "Mathematical model, not tested in cats",
+   "chapter": "The heart",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/scientists-have-developed-a-mathematical-model-of-how-cats-purr"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "shoulder-arthritis-no-trouble",
+   "title": "Shoulder arthritis shows up on X-rays far more often than it causes trouble",
+   "summary": "Researchers X-rayed the shoulders of 601 adults in Finland aged 41 to 76. Nearly 39% had arthritis in the main joint of at least one shoulder, and 85% of the affected shoulders had no current symptoms. It was only slightly more common in shoulders that hurt, so what an X-ray shows may not be why a shoulder is sore.",
+   "pillar": "longevity",
+   "evidence": "Peer-reviewed study, 601 adults",
+   "chapter": "Arm and hand",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-shoulder-arthritis-rays-adults-pain.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "group-therapy-or-chatbot",
+   "title": "Group therapy beat an AI chatbot on loneliness, and the chatbot did better on sleep",
+   "summary": "In a six-week trial in China, 80 adults aged 18 to 25 with symptoms of depression or anxiety had group therapy, the Emohaa chatbot or neither, and 68 finished. The group did better on depression, general anxiety and loneliness; the chatbot did better on insomnia and social anxiety. It's one small trial of one chatbot.",
+   "pillar": "wellbeing",
+   "evidence": "Small randomised trial, 68 finished",
+   "chapter": "Arm and hand",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "ZME Science",
+     "url": "https://www.zmescience.com/medicine/mind-and-brain/traditional-group-therapy-vs-ai-therapy/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "stomach-germ-vaccine",
+   "title": "A vaccine that stops the stomach-cancer germ holding on protected mice",
+   "summary": "Most stomach cancers are linked to a bacterium, Helicobacter pylori, that holds on to the stomach lining with special proteins. A vaccine described by Umeå University raises antibodies that stop it holding on, and vaccinated mice were fully protected against stomach cancer in the experiment. It hasn't been tested in people.",
+   "pillar": "longevity",
+   "evidence": "Mouse study",
+   "chapter": "The belly",
+   "badge": "IN MICE",
+   "date": "2026-12-23",
+   "sources": [
+    {
+     "outlet": "Umeå University",
+     "url": "https://www.eurekalert.org/news-releases/1157184"
+    },
+    {
+     "outlet": "Gizmodo",
+     "url": "https://gizmodo.com/this-experimental-vaccine-may-stop-stomach-cancer-in-its-tracks-2000857211"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "nerve-implant-and-gut",
+   "title": "A nerve implant for epilepsy may work partly by changing gut bacteria",
+   "summary": "Eleven people whose medicines hadn't controlled their epilepsy had stimulators fitted to the vagus nerve, which links brain and gut. In six, seizures at least halved, and in those six the gut bacterium Akkermansia became more common. Tests in mice pointed the same way. It's a small study with no untreated group.",
+   "pillar": "wellbeing",
+   "evidence": "Study of 11 patients, plus mouse tests",
+   "chapter": "The belly",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "PsyPost",
+     "url": "https://www.psypost.org/vagus-nerve-stimulation-for-epilepsy-may-work-partly-by-reshaping-gut-bacteria/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "robot-housekeeper-vase",
+   "title": "A robot housekeeper in Norway karate-kicked a vase and fell over",
+   "summary": "In a living room in Bergen, the humanoid robot Proppy was doing a programmed move when it kicked a vase and toppled over. Nobody was hurt; the family checked, then laughed. It's one family's video, not a test, but it's a reminder that a furnished room is harder than a routine.",
+   "pillar": "frontier",
+   "evidence": "A family's own video",
+   "chapter": "The catch",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "KTVU FOX 2",
+     "url": "https://www.ktvu.com/news/video-humanoid-housekeeper-robot-takes-out-vase-knocks-itself-ground"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "colour-steered-wheelchair",
+   "title": "A paralysed man and his wife built a wheelchair you steer by picturing a colour",
+   "summary": "Picturing a particular colour makes a steady brain signal, which a headset reads with no surgery. Wang Ning and Huang Jinhua built the first prototype in 48 hours. It could only go straight, and turning took three months more. He hopes to sell it for about US$7,500. No formal safety testing has been reported.",
+   "pillar": "intelligence",
+   "evidence": "Prototype, reported by newspapers",
+   "chapter": "The hips",
+   "badge": null,
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "Interesting Engineering",
+     "url": "https://interestingengineering.com/innovation/brain-controlled-wheelchair-paralyzed-developer"
+    },
+    {
+     "outlet": "Global Times",
+     "url": "https://www.globaltimes.cn/page/202612/1377058.shtml"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2040-3",
+     "key": "45234477ef",
+     "relation": "early",
+     "note": "A home-built wheelchair is steered by brain signals that a headset reads without surgery. It's a prototype, and no formal safety testing has been reported."
+    }
+   ]
+  },
+  {
+   "id": "insulin-and-menopause",
+   "title": "Insulin resistance climbs fastest in the four years around the menopause",
+   "summary": "Insulin resistance, which can lead to type 2 diabetes, rose fastest from a year and a half before the final period to two and a half years after it, even allowing for changes in weight. The UCLA-led study used data from women followed across the US since the mid-1990s. How the menopause does it isn't known yet.",
+   "pillar": "longevity",
+   "evidence": "Peer-reviewed observational study",
+   "chapter": "The hips",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "UCLA Health via Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-insulin-resistance-transition-menopause.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "neo-salt-flats-run",
+   "title": "1X's home robot NEO ran for five minutes across Utah's salt flats",
+   "summary": "1X's boss posted a clip of 5 minutes 4 seconds with no visible cuts. The company hasn't given a speed or a distance, and says the run tested a new running controller on older hardware. The footage may be about three months old. On 29 December 1X said the first NEOs had gone to friends and family of its team.",
+   "pillar": "frontier",
+   "evidence": "The company's own video",
+   "chapter": "The legs",
+   "badge": null,
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "Humanoids Daily",
+     "url": "https://www.humanoidsdaily.com/news/1x-neo-five-minute-run-salt-flats"
+    },
+    {
+     "outlet": "Gadget Review",
+     "url": "https://www.gadgetreview.com/1x-neo-robot-runs-the-salt-flats-for-five-minutes"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "backwards-bike",
+   "title": "Five minutes on a bike that steers backwards made people briefly forget how to ride",
+   "summary": "At the Technical University of Munich, 20 adults practised for five minutes on a bike with reversed steering. Back on a normal one, two couldn't pedal six metres on their first try. It took the group about 10 minutes to get used to it again, and the skill was never fully lost.",
+   "pillar": "intelligence",
+   "evidence": "Small lab study, 20 adults",
+   "chapter": "The legs",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/scientists-made-people-temporarily-forget-how-to-ride-a-bike-in-just-5-minutes"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 0.2,
+   "t": "Walking through a doorway can make you forget what you're carrying."
+  },
+  {
+   "s": 3.27,
+   "t": "But in twenty years of tests, nobody's asked the big question: why am I here?"
+  },
+  {
+   "s": 8.37,
+   "t": "This is the Transhuman Daily."
+  },
+  {
+   "s": 10.32,
+   "t": "The last twenty-four hours, from head to toe."
+  },
+  {
+   "s": 14.06,
+   "t": "Over Christmas, a hacker got into Google and stole code from two of its Gemini AI models."
+  },
+  {
+   "s": 19.04,
+   "t": "The way in involved an employee's login. It so often does."
+  },
+  {
+   "s": 24.44,
+   "t": "Crab shells and silk make a jelly that can mimic your body's own tissues."
+  },
+  {
+   "s": 28.3,
+   "t": "A dab as light as two drops of water held up five kilos. That's one whole cat."
+  },
+  {
+   "s": 34.84,
+   "t": "Scientists gave some sleepy heart cells a beat for ten seconds."
+  },
+  {
+   "s": 38.41,
+   "t": "When it stopped, nearly two in three beat at least twice more, from memory."
+  },
+  {
+   "s": 44.05,
+   "t": "Why does a cat keep purring after you've stopped stroking it?"
+  },
+  {
+   "s": 47.0,
+   "t": "Its brain may leave the voice box running, say two mathematicians, inspired by their own cat, Joy."
+  },
+  {
+   "s": 54.45,
+   "t": "In Finland, shoulder X-rays found arthritis in nearly four in ten people over forty."
+  },
+  {
+   "s": 59.45,
+   "t": "But 85% of those shoulders gave no trouble at all."
+  },
+  {
+   "s": 63.68,
+   "t": "For six weeks, young adults in China tried group therapy or an AI chatbot."
+  },
+  {
+   "s": 68.34,
+   "t": "For loneliness, people won. For sleepless nights, the chatbot did."
+  },
+  {
+   "s": 74.06,
+   "t": "The germ behind most stomach cancer clings on with claws."
+  },
+  {
+   "s": 77.35,
+   "t": "A new vaccine gives it mittens. In mice, no grip meant no cancer."
+  },
+  {
+   "s": 83.29,
+   "t": "Eleven people with epilepsy had an implant on the nerve from brain to gut."
+  },
+  {
+   "s": 87.26,
+   "t": "Seizures at least halved in six, and one gut microbe bloomed."
+  },
+  {
+   "s": 92.52,
+   "t": "In Norway, a robot housekeeper was doing its karate kick, too close to the furniture."
+  },
+  {
+   "s": 97.33,
+   "t": "Down went the vase, down went the robot. Nobody was hurt, so everybody laughed."
+  },
+  {
+   "s": 104.06,
+   "t": "A paralysed man and his wife built a wheelchair you steer by picturing a colour."
+  },
+  {
+   "s": 108.08,
+   "t": "The first took 48 hours, and only went straight. Turning took three more months."
+  },
+  {
+   "s": 114.45,
+   "t": "For about four years around the menopause, insulin has to shout to be heard."
+  },
+  {
+   "s": 118.45,
+   "t": "That's when resistance to it climbs fastest, and it isn't just weight."
+  },
+  {
+   "s": 123.67,
+   "t": "NEO, a robot built for housework, ran for five minutes across the salt flats of Utah."
+  },
+  {
+   "s": 128.74,
+   "t": "Its maker hasn't said how far, how fast, or what it was running from."
+  },
+  {
+   "s": 134.06,
+   "t": "After five minutes on a bike that steers backwards, people forgot how to ride a normal one."
+  },
+  {
+   "s": 138.75,
+   "t": "About ten minutes later, it had all come back."
+  },
+  {
+   "s": 143.46,
+   "t": "So, why are we here?"
+  },
+  {
+   "s": 145.21,
+   "t": "You came in for your glasses. They're on your head."
+  },
+  {
+   "s": 151.53,
+   "t": "That's day 59."
+  },
+  {
+   "s": 153.37,
+   "t": "You don't look a day over 58."
+  },
+  {
+   "s": 157.35,
+   "t": "Bring the rest of you to North Sydney, on January 29."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-30/The-Transhuman-Daily_2026-12-30.mp4",
+  "mb": 22.4,
+  "bytes": 22420648,
+  "seconds": 163.86
+ },
+ "links": {}
+}

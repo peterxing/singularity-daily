@@ -1,13 +1,48 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-29T01:55:45+00:00",
- "latest": "2026-12-29",
+ "updated": "2026-12-30T00:33:42+00:00",
+ "latest": "2026-12-30",
  "site": "https://peterxing.com/",
  "section": "https://peterxing.com/#/transhuman",
  "share": "https://peterxing.com/daily/transhuman",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2026-12-30",
+   "ep": 59,
+   "hook": "Why am I here?",
+   "day": "Wednesday 30 December 2026",
+   "tldr": "Why am I here? Doorways that make us forget, heart cells that seem to remember a beat, germs in mittens, a wheelchair steered by a colour, and a robot that met a vase.",
+   "stories": 14,
+   "forecasts": 1,
+   "links": {
+    "supports": 0,
+    "early": 1,
+    "challenges": 0
+   },
+   "pillars": {
+    "longevity": 4,
+    "wellbeing": 3,
+    "intelligence": 4,
+    "frontier": 3
+   },
+   "titles": [
+    "Doorways can make us forget what we're carrying, but the evidence is mixed",
+    "A hacker stole code from two of Google's Gemini AI models over Christmas",
+    "A jelly made of crab shell and silk holds 50,000 times its own weight"
+   ],
+   "cover": "daily/th/media/2026-12-30/cover.webp",
+   "thumb": "daily/th/media/2026-12-30/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/th/media/2026-12-30/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-30/The-Transhuman-Daily_2026-12-30.mp4",
+    "mb": 22.4,
+    "bytes": 22420648,
+    "seconds": 163.86
+   }
+  },
   {
    "date": "2026-12-29",
    "ep": 58,
@@ -105,7 +140,7 @@
    "cover": "daily/th/media/2026-12-27/cover.webp",
    "thumb": "daily/th/media/2026-12-27/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/th/media/2026-12-27/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-27/The-Transhuman-Daily_2026-12-27.mp4",
     "mb": 23.8,

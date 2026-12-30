@@ -1,8 +1,22 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-29T01:55:45+00:00",
- "episodes": 51,
+ "updated": "2026-12-30T00:33:42+00:00",
+ "episodes": 52,
  "links": [
+  {
+   "fid": "2040-3",
+   "key": "45234477ef",
+   "relation": "early",
+   "note": "A home-built wheelchair is steered by brain signals that a headset reads without surgery. It's a prototype, and no formal safety testing has been reported.",
+   "ep": 59,
+   "on": "2026-12-30",
+   "date": "2026-12-28",
+   "story": "colour-steered-wheelchair",
+   "title": "A paralysed man and his wife built a wheelchair you steer by picturing a colour",
+   "pillar": "intelligence",
+   "outlet": "Interesting Engineering",
+   "url": "https://interestingengineering.com/innovation/brain-controlled-wheelchair-paralyzed-developer"
+  },
   {
    "fid": "2040-3",
    "key": "45234477ef",
