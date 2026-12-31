@@ -785,7 +785,7 @@
     box.addEventListener('focusout', () => { if (!touch) followPath(null); });
     box.addEventListener('click', e => {
       const id = idOf(e), link = e.target.closest('a');
-      if (touch && (id ? id !== pm.on : !link)) { if (id) e.preventDefault(); followPath(id); }
+      if (touch && (id ? id !== pm.on : !link)) { if (id) { e.preventDefault(); byLink = false; } followPath(id); }
       else if (id && !link) box.querySelector(`a[data-p="${id}"]`).click();
     });
     new ResizeObserver(() => { clearTimeout(wait); wait = setTimeout(drawPaths, pm.w ? 120 : 0); }).observe(box);
@@ -1127,15 +1127,75 @@
     return [
       h('div', { class: 'pr-tile total' },
         h('span', { class: 'big', text: prNum(t.solved) }),
-        h('p', { text: `of the ${prNum(t.problems)} problems on the famous lists below are solved, and ${prNum(t.claimed)} more have solutions being checked.` }),
-        prBar(t),
-        h('ul', { class: 'pr-legend' }, PR_ORDER.filter(s => t[s]).map(s => h('li', null, h('span', { class: `dot ${s}`, 'aria-hidden': 'true' }), `${prNum(t[s])} ${PR_SHORT[s]}`)))),
+        h('p', { text: `of the ${prNum(t.problems)} problems on the famous lists below are solved, and ${prNum(t.claimed)} more have solutions being checked.` })),
       mil ? h('a', { class: 'pr-tile mil', href: '#/solved/millennium' },
         h('span', { class: 'big', text: `${aiMil.length} of ${mil.count}` }),
         h('p', { text: `Millennium Prize Problems have AI-made proofs being checked${aiMil.length ? `: ${aiSaid}` : ''}. ${isAre(mil.tally.solved)} solved, and ${isAre(mil.tally.open)} open.` })) : null,
       A ? h('a', { class: 'pr-tile ai', href: '#/solved/ai' },
         h('span', { class: 'big', text: prNum(A.count) }),
         h('p', { text: `mathematical discoveries made with AI since July 2026, ${A.added ? `on Wikipedia\u2019s list and the famous lists below` : 'as Wikipedia lists them'}${cur ? `, ${cur.count} of them so far in ${LONG_MONTHS[Number(cur.month.slice(5, 7)) - 1]}` : ''}.` })) : null];
+  }
+  // Every one of those problems, under the tally, as a mark in its status's colour: a row for each list, its problems by number, and a
+  // field of dots for the Erdős problems, which the site only counts. Pointing at a number says which problem it is and a click goes to
+  // its place in the lists further down; on a touch screen the first tap does the one and the second the other.
+  function prField(P) {
+    const t = P.totals, E = P.lists.find(l => l.erdos), named = P.lists.filter(l => l.problems), marks = new Map();
+    const row = (l, field) => h('div', { class: 'pf-row' }, h('a', { class: 'pf-l', href: `#/solved/${l.id}`, text: l.short || l.name }), field,
+      h('p', { class: 'pf-n' }, h('b', { text: `${prNum(l.tally.solved)} of ${prNum(l.count)}` }), ` solved${/^\d{4}$/.test(l.posed) ? ` since ${l.posed}` : ''}`));
+    const mark = (l, p) => { // the lists below have all of this in words, so a keyboard and a screen reader go straight to them
+      const a = h('a', { class: `${p.status}${p.ai ? ' ai' : ''}`, href: `#/solved/${l.id}/${p.id}`, tabindex: '-1', text: p.n });
+      marks.set(a, p);
+      return a;
+    };
+    const card = h('div', { class: 'hz-card at-card', hidden: true });
+    const box = h('div', { class: 'pf', style: `--n:${Math.max(...named.map(l => l.count))}`, role: 'group', 'aria-label': 'Every problem on the famous lists, by its status' },
+      h('div', { class: 'pf-key' },
+        h('p', null, h('b', { text: `All ${prNum(t.problems)} problems. ` }), 'Pick a number to see its name.'),
+        h('ul', { class: 'pr-legend' }, PR_ORDER.filter(s => t[s]).map(s => h('li', null, h('span', { class: `dot ${s}`, 'aria-hidden': 'true' }), `${prNum(t[s])} ${PR_SHORT[s]}`)),
+          named.some(l => l.problems.some(p => p.ai)) ? h('li', { class: 'ai', text: 'AI took part' }) : null)),
+      named.map(l => row(l, h('div', { class: 'pf-m', 'aria-hidden': 'true' }, l.problems.map(p => mark(l, p))))),
+      E ? row(E, h('div', { class: 'pf-m all' },
+        h('a', { class: 'pf-e', href: `#/solved/${E.id}`, tabindex: '-1', 'aria-hidden': 'true', 'aria-label': E.name }, prDots(E, 82), prDots(E, 44)),
+        E.erdos.lean_open ? h('p', { class: 'pf-c' }, h('i', { class: 'dot lean', 'aria-hidden': 'true' }),
+          `${prNum(E.erdos.lean_open)} of the open ones have a computer-checked proof in Lean that no mathematician has digested yet.`) : null)) : null,
+      card);
+    let on = null, touch = false;
+    const say = a => {
+      if (on) on.classList.remove('on');
+      on = a;
+      card.hidden = !a;
+      if (!a) return;
+      const p = marks.get(a);
+      a.classList.add('on');
+      card.replaceChildren(h('small', null, h('span', { class: `dot ${p.status}`, 'aria-hidden': 'true' }), [PR_LABEL[p.status], p.when].filter(Boolean).join(' \u00b7 ')),
+        h('p', { class: 't' }, p.name, p.ai ? h('span', { class: 'ai-tag', text: 'AI' }) : null),
+        ...[p.who ? h('p', { class: 'e', text: p.who }) : null, touch ? h('a', { class: 'btn', href: a.getAttribute('href'), text: 'Open this problem' }) : null].filter(Boolean));
+      const b = box.getBoundingClientRect(), c = a.getBoundingClientRect(), over = c.top - card.offsetHeight - 10;
+      card.style.left = `${Math.max(0, Math.min(b.width - card.offsetWidth, c.left - b.left + (c.width - card.offsetWidth) / 2))}px`;
+      card.style.top = `${(over > 110 ? over : c.bottom + 10) - b.top}px`; // under its number if the bar along the top would cover it
+    };
+    box.addEventListener('pointerdown', e => { touch = e.pointerType !== 'mouse'; });
+    box.addEventListener('pointerover', e => { // between two numbers the card stays, so moving along a row doesn't blink
+      if (e.pointerType !== 'mouse' || e.target.matches('.pf-m:not(.all)')) return;
+      touch = false;
+      const a = e.target.closest('.pf-m > a');
+      if ((marks.has(a) ? a : null) !== on) say(marks.has(a) ? a : null);
+    });
+    box.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') say(null); });
+    box.addEventListener('click', e => {
+      const a = e.target.closest('.pf-m > a');
+      if (touch && marks.has(a) && a !== on) { e.preventDefault(); byLink = false; say(a); } else say(null);
+    });
+    return box;
+  }
+  /** The Erdős problems, a dot each, filled down one column after another: the solved, then the open ones with a proof no one has digested, then the rest. */
+  function prDots(E, across) {
+    const n = E.count, rows = Math.max(1, Math.round(n / across)), cols = Math.ceil(n / rows), done = E.tally.solved, lean = done + (E.erdos.lean_open || 0);
+    const el = (tag, attrs) => { const x = document.createElementNS('http://www.w3.org/2000/svg', tag); Object.entries(attrs).forEach(([k, v]) => x.setAttribute(k, v)); return x; };
+    const dots = (cls, from, to) => { let d = ''; for (let i = from; i < to; i += 1) d += `M${Math.floor(i / rows) + 0.5} ${i % rows + 0.5}h.01`; return el('path', { class: cls, d }); };
+    const svg = el('svg', { class: across > 60 ? 'wide' : 'slim', viewBox: `0 0 ${cols} ${rows}` });
+    svg.append(dots('open', lean, n), dots('lean', done, lean), dots('hole', done, n), dots('solved', 0, done));
+    return svg;
   }
   // The labs: interactive models of new physics papers, a glimpse of where physics is heading (Light Geometry since 13 Dec 2026; the
   // Chiral Lattice Lab and the de Sitter Lab since 22 Dec 2026), of big ideas about physics (the Ruliad Lab since 24 Dec 2026, The
@@ -1346,6 +1406,7 @@
     const labs = labList(), A = atlasLab();
     if (also) $('solvedAlsoT').textContent = `${aiMil ? `AI-made proofs of ${aiMil} of the seven Millennium Prize Problems are being checked. ` : ''}${labs.length ? `And ${labs.length === 1 ? 'one lab lets' : `${['two', 'three', 'four', 'five', 'six', 'seven', 'eight'][labs.length - 2] || labs.length} labs let`} you take physics apart by hand${A ? `, beside an atlas of ${A.atlas.count} untested ideas` : ''}:` : ''}`.trim();
     $('solvedHero').replaceChildren(...prHero(P).filter(Boolean));
+    $('solvedField').replaceChildren(prField(P));
     const light = $('solvedLight');
     light.hidden = !labs.length;
     if (labs.length && !light.querySelector('iframe')) light.replaceChildren(...prLabs(labs));
@@ -2300,7 +2361,13 @@
       if (state.labShow) state.labShow(parts[1] === 'light' ? 'light' : parts[1]);
       const A = atlas && atlasLab(), inAtlas = A && parts[1] === A.id;
       if (inAtlas) atlas.show(parts[2]);
-      el = $(`sl-${parts[1]}`) || (parts[1] === 'ai' ? $('solvedAiWrap') : inAtlas ? $('solvedAtlas') : state.labIds.includes(parts[1]) ? $('solvedLight') : null) || $('solved');
+      const one = $(`sp-${parts[1]}-${parts[2]}`); // one problem, opened where it stands in its list
+      if (one) {
+        const more = one.closest('details'), shut = one.querySelector('[aria-expanded="false"]');
+        if (more) more.open = true;
+        if (shut) shut.click();
+      }
+      el = one || $(`sl-${parts[1]}`) || (parts[1] === 'ai' ? $('solvedAiWrap') : inAtlas ? $('solvedAtlas') : state.labIds.includes(parts[1]) ? $('solvedLight') : null) || $('solved');
       if (el !== $('solved')) flash(el);
     }
     else if (parts[0] === 'members' && parts[1] === 'p' && parts[2]) el = await openMember(parts[2]);

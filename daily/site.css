@@ -812,7 +812,7 @@ a.fp-col:hover .t { color: var(--orange); }
 }
 
 /* ================================================================== problems solved */
-.pr-hero { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 4fr) minmax(0, 3fr); border-top: 3px solid var(--white); }
+.pr-hero { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr) minmax(0, 2fr); border-top: 3px solid var(--white); }
 .pr-tile { display: flex; flex-direction: column; gap: 14px; padding: 20px calc(var(--gap) / 1.6) 24px; color: var(--bone); text-decoration: none; min-width: 0; }
 .pr-tile:first-child { padding-left: 0; }
 .pr-tile + .pr-tile { border-left: 1px solid var(--line); }
@@ -826,6 +826,38 @@ a.pr-tile:hover p { color: var(--white); }
 .pr-bar .seg { flex-basis: 0; min-width: 3px; }
 .pr-legend { display: flex; flex-wrap: wrap; gap: 5px 18px; margin: 0; padding: 0; list-style: none; font-size: 14.5px; }
 .pr-legend li { display: inline-flex; align-items: center; gap: 7px; }
+.pr-legend .ai::before { content: ''; width: 14px; height: 3px; background: var(--fill); }
+/* every problem on the lists, in its status's colour (prField in app.js): the numbered ones by their number, the Erdős problems as dots */
+.pf { position: relative; border-top: 1px solid var(--line-2); }
+.pf-key { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 28px; padding: 13px 0; border-bottom: 1px solid var(--line); font-size: 14.5px; color: var(--dim); }
+.pf-key p { margin: 0; }
+.pf-row { display: grid; grid-template-columns: 184px minmax(0, 1fr) 190px; gap: 0 24px; align-items: center; padding: 11px 0; border-bottom: 1px solid var(--line); }
+.pf-row:nth-last-child(2) { border-bottom: 0; } /* the last one, before the card: the labs start with a line of their own */
+.pf-l { font: 400 25px/1 var(--display); text-transform: uppercase; text-decoration: none; }
+.pf-n { margin: 0; font-size: 14.5px; text-align: right; white-space: nowrap; color: var(--dim); }
+.pf-m { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 6px; max-width: calc(var(--n) * 38px); }
+.pf-m.all { display: block; max-width: none; }
+.pf-m > a { position: relative; display: grid; place-items: center; aspect-ratio: 1; border-radius: 50%; font: 650 13px/1 var(--sans); text-decoration: none; color: var(--on-mark); }
+.pf-m > .solved { background: var(--green); }
+.pf-m > .claimed { background: var(--amber); }
+.pf-m > .partly { background: var(--cool); }
+.pf-m > .open { box-shadow: inset 0 0 0 1.5px var(--faint); color: var(--dim); }
+.pf-m > .vague { box-shadow: inset 0 0 0 1px var(--line-2); color: var(--faint); }
+.pf-m > .ai::after { content: ''; position: absolute; left: 25%; right: 25%; bottom: -6px; height: 3px; background: var(--fill); }
+.pf-m > .on { outline: 2px solid var(--white); outline-offset: 2px; }
+.pf-m > .pf-e { display: block; aspect-ratio: auto; border-radius: 0; }
+.pf-e svg { display: block; width: 100%; }
+.pf-e .slim { display: none; }
+.pf-e path { fill: none; stroke-linecap: round; stroke-width: 0.64; }
+.pf-e .solved { stroke: var(--green); }
+.pf-e .open { stroke: var(--faint); }
+.pf-e .lean { stroke: var(--bone); }
+.pf-e .hole { stroke: var(--ink); stroke-width: 0.4; }
+.pf-c { margin: 10px 0 0; font-size: 14.5px; color: var(--dim); }
+.pf-c .dot { margin-right: 7px; box-shadow: inset 0 0 0 1.5px var(--bone); }
+.pf .hz-card small .dot { margin-right: 7px; }
+@media (max-width: 560px) { .pf-e .wide { display: none; } .pf-e .slim { display: block; } } /* fewer dots across, so each can still be seen */
+@media (max-width: 350px) { .pf-l { font-size: 21px; } .pf-n { font-size: 13px; } }
 .labs-head { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 6fr); gap: 10px var(--gap); align-items: start; margin: clamp(44px, 5vw, 72px) 0 26px; padding-top: 14px; border-top: 1px solid var(--line-2); }
 .labs-head .sub-h { margin: 0; padding: 0; border: 0; font-size: clamp(34px, 4.6vw, 66px); line-height: 0.95; }
 .labs-head .section-sub { margin: 0; }
@@ -1115,6 +1147,10 @@ html.reading { overflow: hidden; }
   .labs-tabs button[aria-selected="true"] { border-top-color: var(--fill); }
   .at-map { min-height: 450px; }
   .at-row { grid-template-columns: minmax(0, 1fr); gap: 6px; padding-top: 14px; }
+  .pf-row { grid-template-columns: 190px minmax(0, 1fr); gap: 5px 24px; }
+  .pf-l { align-self: end; }
+  .pf-m { grid-area: 1 / 2 / span 2 / auto; }
+  .pf-n { grid-area: 2 / 1; align-self: start; text-align: left; }
   .fp-labs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .fp-atlas { grid-column: 1 / -1; }
   .fp-week { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 0; }
@@ -1152,6 +1188,10 @@ html.reading { overflow: hidden; }
   .pr-hero { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .pr-hero .total { grid-column: 1 / -1; padding-right: 0; border-bottom: 1px solid var(--line); }
   .pr-hero .mil { padding-left: 0; border-left: 0; }
+  .pf-row { grid-template-columns: minmax(0, 1fr) auto; gap: 12px 14px; padding: 14px 0 16px; }
+  .pf-l, .pf-n { align-self: center; }
+  .pf-m { grid-area: 2 / 1 / auto / -1; }
+  .pf-n { grid-area: 1 / 2; }
   .pr-months { height: 220px; }
   .at-pane { grid-template-columns: minmax(0, 1fr); grid-template-areas: "frame" "head" "read" "under"; grid-template-rows: none; min-height: 880px; align-content: start; }
   .at-pane.running { grid-template-areas: "frame" "head" "read" "under"; grid-template-rows: none; row-gap: 0; }
@@ -1258,6 +1298,8 @@ html.reading { overflow: hidden; }
   .pr-hero { grid-template-columns: minmax(0, 1fr); }
   .pr-hero > * { padding-inline: 0 !important; border-left: 0 !important; }
   .pr-hero .ai { border-top: 1px solid var(--line); }
+  .pf-m { grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 11px 6px; max-width: 440px; }
+  .pf-m.all { max-width: none; }
   .pr-lists { grid-template-columns: minmax(0, 1fr); }
   .pr-p-row { grid-template-columns: 10px 20px minmax(0, 1fr); }
   .pr-p-row .pr-st { grid-column: 3; }

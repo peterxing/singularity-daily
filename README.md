@@ -69,7 +69,8 @@ Every address below opens its own part.
   Artificial Analysis takes deprecated models off its leaderboard (GPT-6.2 Astra on 11 December 2026), so the board shows
   the last score it published, marked "as of" that date, and a model it no longer lists keeps the context window and price
   it last listed (`benchmarks.py` keeps them in a ledger in `benchmarks.sources.json`).
-- **Problems solved** (`#/solved`, one list at `#/solved/<millennium|hilbert|smale|landau|erdos|strings2000>`, AI's
+- **Problems solved** (`#/solved`, one list at `#/solved/<millennium|hilbert|smale|landau|erdos|strings2000>`, one of its problems
+  at `#/solved/<list>/<problem>`, as in `#/solved/hilbert/riemann-and-primes`, AI's
   discoveries at `#/solved/ai`, one month's at `#/solved/ai/<yyyy-mm>`, a lab at
   `#/solved/<chiral-lattice|de-sitter-lab|ruliad-lab|shape-of-now|afterlight|light>`, the Hypothesis Atlas at
   `#/solved/hypothesis-atlas` and one of its studies at `#/solved/hypothesis-atlas/<number>`;
@@ -79,7 +80,8 @@ Every address below opens its own part.
   — the great open problems of mathematics and physics and how many are solved. First the tally across six
   famous lists (the Millennium Prize Problems, Hilbert's 23, Smale's 18, Landau's 4, the Erdős problems and the ten problems
   physics set itself at Strings 2000), how many Millennium problems have AI-made proofs being checked, and how many
-  mathematical discoveries AI has made since July 2026; then the labs (below), each loaded in place only when a reader asks
+  mathematical discoveries AI has made since July 2026, with every one of the problems drawn under it; then the labs (below), each
+  loaded in place only when a reader asks
   for it, and the Hypothesis Atlas's map of its studies; then each list with every problem's status (solved, claimed and being
   checked, partly solved, open or too vague to
   settle, as its keeper or the consensus Wikipedia records), who solved it, when, and the source; AI's discoveries month by
@@ -296,6 +298,15 @@ from the page's own list, because that's how the lines cross least. Pointing at 
 card; on a touch screen the first tap does the one and the second the other. Before 30 December a reader had to put each path
 together from rows of words. Under the map, a question's three answers line up row by row, though only one of them has the
 evidence's line over it.
+
+**Every problem, by number** (`prField` in `daily/app.js`) is what Problems solved's tally counts, drawn right under it: a row for each
+famous list, each of its problems by its number in its status's colour, with an orange line under it if AI took part, and the Erdős
+problems, which the site only counts, as a field of dots that fills from the left: the solved, then the open ones with a
+computer-checked proof no one has digested yet, then the rest. Pointing at a number says which problem it is, and clicking goes to
+its place in the lists further down, opened; on a touch screen the first tap does the one and a second the other. The numbers are
+kept from the Tab key and from screen readers, because those lists say all of it in words. Before 31 December the tally had one thin
+bar, which hid that nearly every solved problem is one of Erdős's, and the lists it speaks of came five screens later, or seven on a
+phone, after the labs.
 
 **Benchmarks on a phone** are rows, as the forecasts are: the best score over the climb to it, the way odds sit over their gauge, then
 the test and who leads it. Tapping a row opens the rest of its card (`foldBench` in `daily/app.js`), and so does a link to that
