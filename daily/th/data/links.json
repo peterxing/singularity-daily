@@ -1,8 +1,50 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-30T00:33:42+00:00",
- "episodes": 52,
+ "updated": "2026-12-31T01:25:55+00:00",
+ "episodes": 53,
  "links": [
+  {
+   "fid": "2026-3",
+   "key": "0bfb45572e",
+   "relation": "early",
+   "note": "Xiaomi says two humanoids folded crates by themselves for 20 hours at its car factory. That's a company test with two robots and one job, far short of thousands at work on live lines.",
+   "ep": 60,
+   "on": "2026-12-31",
+   "date": "2026-12-30",
+   "story": "xiaomi-robots-fold-boxes",
+   "title": "Two Xiaomi robots folded 3,294 factory boxes in 20 hours, the company says",
+   "pillar": "frontier",
+   "outlet": "EV",
+   "url": "https://eletric-vehicles.com/xiaomi/xiaomi-says-its-humanoid-robots-fold-3294-boxes-in-20-hour-run-at-ev-plant/"
+  },
+  {
+   "fid": "2031-3",
+   "key": "e514b72403",
+   "relation": "early",
+   "note": "Five US governors propose that companies building frontier AI disclose their risks and allow independent tests. That's outside review as a rule, but so far it's a proposal, not a requirement.",
+   "ep": 60,
+   "on": "2026-12-31",
+   "date": "2026-12-30",
+   "story": "governors-and-the-ai-plug",
+   "title": "Five US governors want states to be able to shut down a dangerous AI",
+   "pillar": "intelligence",
+   "outlet": "StateScoop",
+   "url": "https://statescoop.com/if-washington-wont-lead-states-must-five-governors-offer-framework-for-regulating-frontier-ai-development/"
+  },
+  {
+   "fid": "2037-0",
+   "key": "7413d2bddc",
+   "relation": "early",
+   "note": "A counting problem begun in 2004 moved on with what its paper calls substantial input from AI models. It's one result, in a preprint, and not a measured speedup.",
+   "ep": 60,
+   "on": "2026-12-31",
+   "date": "2026-12-29",
+   "story": "eleven-lego-bricks",
+   "title": "There are more than eight quintillion ways to join eleven LEGO bricks",
+   "pillar": "intelligence",
+   "outlet": "arXiv",
+   "url": "https://arxiv.org/abs/2611.06986"
+  },
   {
    "fid": "2040-3",
    "key": "45234477ef",

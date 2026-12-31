@@ -1,0 +1,569 @@
+{
+ "show": "The Transhuman Daily",
+ "date": "2026-12-31",
+ "ep": 60,
+ "hook": "Who's counting?",
+ "day": "Thursday 31 December 2026",
+ "note": "",
+ "tldr": "A New Year's countdown in true numbers: old age put off by ten years, eight quintillion ways to join eleven bricks, a five-governor tug at the plug, and one drop still to fall.",
+ "chapters": [
+  "The head",
+  "Arm and heart",
+  "The hands",
+  "The belly",
+  "The catch",
+  "The hips",
+  "The legs"
+ ],
+ "window": "Window: the 24 hours to 07:00 AEDT, Thu 31 Dec 2026. From earlier this week: Leqembi at home in China (28 Dec). The memory study came out on 17 November and is in the news again today.",
+ "notes": [
+  "Every number in today's countdown, from ten down to one, is a real one from its story.",
+  "Evidence: the silk pacemaker and the rich diet are in animals; the MDMA trial had 12 people and no placebo; the memory and partner studies are observational; the brick count is a preprint. None of it is advice.",
+  "The robot stories are their makers' own accounts. The governors' plan and Bahrain's four-day week are proposals, not law."
+ ],
+ "post": {
+  "text": "Who's counting?\n\nThe last 24h in transhumanism, from head to toe:\n- One generation has put off old age by about ten years\n- AI that argues with us gets us thinking\n- Home robots moved in, two days before the deadline\n- An experiment turning 100 still waits for one drop",
+  "alt": "The last day in transhumanism as a giant toy person, half human and half machine, with a tiny lit room for each story, and gold number balloons counting down from ten to one: a woman winning at memory cards, a brain lifting weights, a pig with a silk heart, eleven toy bricks, five people pulling a giant plug and one black drop that is about to fall."
+ },
+ "ticker": [
+  "THE MEMORY STUDY: ABOUT 219,000 PEOPLE IN EUROPE AND THE US, AND UP TO 30 YEARS OF TESTS",
+  "\"AGEING HAS BEEN POSTPONED BY ROUGHLY A DECADE\" BETWEEN GENERATIONS, SAYS THE STUDY'S LEADER, ANDERS FJELL",
+  "NOBODY HAS THE SAME DATA FOR AUSTRALIA, SO WE DON'T KNOW IF IT'S HAPPENING HERE, A GP LEADER TELLS THE ABC",
+  "A CHATBOT WITH NO INSTRUCTIONS WAS JUST AS QUICK TO AGREE WITH PEOPLE AS ONE TOLD TO, A STUDY OF 438 STUDENTS FOUND",
+  "XIAOMI'S TWO ROBOTS TOOK ABOUT 44 SECONDS A BOX EACH; THE VIDEO ALSO SHOWS ONE OF THEM GETTING STUCK",
+  "THE SILK PACEMAKER KEPT THREE PIGS' HEARTS GOING FOR 11 TO 28 DAYS, UNTIL THE STUDY STOPPED",
+  "BEFORE MDMA THERAPY, 8 OF 12 PEOPLE STRUGGLED TO NAME THEIR OWN FEELINGS; SIX MONTHS LATER, NONE DID",
+  "TWELVE LEGO BRICKS? 863,071,731,980,723,687,036 WAYS, SAY TWO OTHERS WHO KEPT COUNTING",
+  "THE BRICK PAPER THANKS AN AI, ANTHROPIC'S CLAUDE, FOR \"SUBSTANTIAL INPUT\"",
+  "LEQEMBI AT HOME STILL MEANS REGULAR BRAIN SCANS, TO CATCH SWELLING OR BLEEDING",
+  "THE GOVERNORS ALSO WANT AI COMPANIES TO PAY FOR INDEPENDENT SAFETY TESTS, AND FOR ANY HARM",
+  "1X SAYS NEO NOW RUNS ON ITS OWN BRAIN: THE PLAN FOR A PERSON TO STEER IT FROM AFAR HAS GONE",
+  "THE LAST DROP IN BRISBANE FELL IN APRIL 2014; THE NEXT IS THOUGHT TO BE A FEW YEARS AWAY",
+  "THE US FDA IS LOOKING INTO REPORTS OF EYE AND SKIN INJURIES FROM TWO SHARK LED FACE MASKS",
+  "A NEW CHINESE CT SCANNER COUNTS X-RAYS ONE BY ONE, AND COULD CUT THE DOSE BY UP TO 90%, ITS MAKER ESTIMATES",
+  "SPACEX WANTS 605 SATELLITES TO CONNECT THE MOON; IT HAS ASKED THE US REGULATOR",
+  "SINGING GROUPS FOR PEOPLE WITH PARKINSON'S HAVE MORE IN COMMON THAN THEIR SONGS, 11 OF THEIR LEADERS SAY",
+  "STRAWBERRY LEAVES, USUALLY THROWN AWAY, HELPED MICE WITH PARKINSON'S-LIKE SYMPTOMS MOVE BETTER",
+  "BRAIN SCANS OF 270 CHILDREN WITH ADHD FELL INTO TWO GROUPS WITH OPPOSITE PATTERNS",
+  "A JOB OF THE FUTURE: ONE RESEARCHER SPENT 84 SESSIONS TEACHING A COMPUTER TO TURN ONE MAN'S BRAIN SIGNALS INTO SPEECH",
+  "HOBBYISTS HAVE FITTED A TINY AI, 1,797 BYTES LONG, INTO THE MEMORY OF A 1985 VIDEO GAME",
+  "SPACEX LOST ACCESS TO CLAUDE AFTER USING IT TO HELP TRAIN GROK, THE NEW YORK TIMES REPORTS; ELON MUSK SAYS IT'S BACK",
+  "MICROSOFT'S AI CHIEF EXPECTS MORE THAN 100,000 HUMANOID ROBOTS TO SHIP IN 2027"
+ ],
+ "sources": [
+  "ABC News",
+  "Nature Medicine",
+  "University of Oslo",
+  "Forbes",
+  "PsyPost",
+  "Computers in Human Behavior",
+  "Xiaomi",
+  "Interesting Engineering",
+  "EV",
+  "ScienceAlert",
+  "Nature Communications",
+  "Psychological Science",
+  "Journal of Psychiatric Research",
+  "New Atlas",
+  "Gizmodo",
+  "arXiv",
+  "Longevity.Technology",
+  "IBTimes Japan",
+  "Eisai",
+  "FDA",
+  "Bioengineer.org",
+  "Nature Aging",
+  "StateScoop",
+  "The Washington Post",
+  "Associated Press",
+  "Gulf Daily News",
+  "Zawya",
+  "OpenAI Foundation",
+  "Financial Times",
+  "AI Weekly",
+  "1X",
+  "Unite.AI",
+  "University of Queensland",
+  "Jezebel",
+  "The New York Times",
+  "Los Angeles Times",
+  "Medical Xpress",
+  "ScienceDaily",
+  "MIT Technology Review",
+  "Gadget Review",
+  "Bloomberg",
+  "Seeking Alpha"
+ ],
+ "scanned": 1755,
+ "stories": [
+  {
+   "id": "old-age-ten-years-later",
+   "title": "One generation has put off old age by about ten years, a study of memory suggests",
+   "summary": "In five long-running studies of about 219,000 people in Europe and the US, those born later reached old age with better memories, then lost them more slowly. The study's leader says ageing has been postponed by roughly a decade. It came out in November and is in the news again today. Nobody has the same data for Australia.",
+   "pillar": "longevity",
+   "evidence": "Peer-reviewed study, about 219,000 people",
+   "chapter": "The head",
+   "badge": null,
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "url": "https://www.abc.net.au/news/health/2026-12-31/aging-retirement-memory-brain-better-than-previous-generations/107501056"
+    },
+    {
+     "outlet": "Nature Medicine",
+     "url": "https://www.nature.com/articles/s41591-026-04759-y"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "chatbots-that-argue",
+   "title": "AI chatbots that push back get more thinking out of us than ones that agree",
+   "summary": "438 US students each had a chat with an agreeable chatbot, a challenging one or a standard one. They enjoyed the agreeable one more, but wrote about 44% more words to the challenging one, and used more reasoning words. The standard chatbot was just as quick to agree. It was one short chat each, with one small AI model.",
+   "pillar": "intelligence",
+   "evidence": "Randomised experiment, 438 students",
+   "chapter": "The head",
+   "badge": null,
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "PsyPost",
+     "url": "https://www.psypost.org/the-ai-chatbots-people-enjoy-most-are-the-ones-that-ask-the-least-of-their-brains-study-finds/"
+    },
+    {
+     "outlet": "Computers in Human Behavior",
+     "url": "https://doi.org/10.1016/j.chb.2026.109222"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "xiaomi-robots-fold-boxes",
+   "title": "Two Xiaomi robots folded 3,294 factory boxes in 20 hours, the company says",
+   "summary": "The two humanoids worked by themselves at Xiaomi's electric car factory, folding a reusable crate about every 44 seconds each. Xiaomi gave no figure for how fast a person does the same job, or for how many tries failed. It was a test, not a rollout.",
+   "pillar": "frontier",
+   "evidence": "Company claim, from a test",
+   "chapter": "Arm and heart",
+   "badge": "COMPANY CLAIM",
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "EV",
+     "url": "https://eletric-vehicles.com/xiaomi/xiaomi-says-its-humanoid-robots-fold-3294-boxes-in-20-hour-run-at-ev-plant/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2026-3",
+     "key": "0bfb45572e",
+     "relation": "early",
+     "note": "Xiaomi says two humanoids folded crates by themselves for 20 hours at its car factory. That's a company test with two robots and one job, far short of thousands at work on live lines."
+    }
+   ]
+  },
+  {
+   "id": "silk-pacemaker-in-pigs",
+   "title": "A silk gel turned ordinary heart muscle into a natural pacemaker, in pigs",
+   "summary": "A team in Taiwan injected a gel of silk protein into pigs' hearts, and some muscle cells became pacemaker-like, with no genes, viruses or added cells. With the electronic pacemaker off, it kept three pigs' hearts going for 11 to 28 days, until the study stopped, and it slowed at night. It hasn't been tested in people.",
+   "pillar": "longevity",
+   "evidence": "Peer-reviewed study in pigs",
+   "chapter": "Arm and heart",
+   "badge": null,
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/scientists-have-created-a-biological-pacemaker-right-inside-a-beating-pig-heart"
+    },
+    {
+     "outlet": "Nature Communications",
+     "url": "https://www.nature.com/articles/s41467-026-79370-3"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "couples-and-their-neighbours",
+   "title": "How much happier people with partners are depends on how many neighbours have one",
+   "summary": "Among more than 380,000 adults in Great Britain, people with a partner were more satisfied with life on average. The gap was larger where more people had partners and smaller where fewer did, even between neighbourhoods in London. The difference between places was modest, and a study like this can't show the cause.",
+   "pillar": "wellbeing",
+   "evidence": "Peer-reviewed study, over 380,000 adults",
+   "chapter": "Arm and heart",
+   "badge": null,
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/one-factor-could-mean-having-a-romantic-partner-matters-less-to-your-life-satisfaction"
+    },
+    {
+     "outlet": "Psychological Science",
+     "url": "https://doi.org/10.1177/09567976261470394"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "mdma-therapy-nine-of-twelve",
+   "title": "Nine of twelve people with depression responded to MDMA with therapy",
+   "summary": "In a small trial in Norway, nine of 12 adults with moderate to severe depression saw their scores fall by at least half after two MDMA sessions and about 30 hours of therapy in all. There was no placebo and everybody knew what they had taken, so it's a hint, not proof. It isn't an approved treatment for depression.",
+   "pillar": "wellbeing",
+   "evidence": "Small trial, 12 people, no placebo",
+   "chapter": "The hands",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "PsyPost",
+     "url": "https://www.psypost.org/mdma-assisted-therapy-linked-to-gains-in-self-compassion-and-well-being-in-small-depression-trial/"
+    },
+    {
+     "outlet": "Journal of Psychiatric Research",
+     "url": "https://doi.org/10.1016/j.jpsychires.2026.11.014"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "eleven-lego-bricks",
+   "title": "There are more than eight quintillion ways to join eleven LEGO bricks",
+   "summary": "A University of Copenhagen mathematician who counted the ways to join six bricks in 2004 has now reached eleven: 8,364,925,094,730,088,313. The final run took a supercomputer under 24 hours, and the paper thanks AI models, above all Anthropic's Claude, for substantial input. It's a preprint.",
+   "pillar": "intelligence",
+   "evidence": "Preprint",
+   "chapter": "The hands",
+   "badge": "PREPRINT",
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "arXiv",
+     "url": "https://arxiv.org/abs/2611.06986"
+    },
+    {
+     "outlet": "New Atlas",
+     "url": "https://newatlas.com/science/lego-combinations-mathematics/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2037-0",
+     "key": "7413d2bddc",
+     "relation": "early",
+     "note": "A counting problem begun in 2004 moved on with what its paper calls substantial input from AI models. It's one result, in a preprint, and not a measured speedup."
+    }
+   ]
+  },
+  {
+   "id": "leqembi-weekly-at-home",
+   "title": "The Alzheimer's drug Leqembi can now be taken once a week at home in China",
+   "summary": "People with early Alzheimer's no longer need an infusion in hospital every two weeks. In its main trial of 1,795 people the drug slowed decline over 18 months; it doesn't stop the disease. It can cause swelling or bleeding in the brain, so MRI scans are still needed.",
+   "pillar": "longevity",
+   "evidence": "Approved drug, now for use at home",
+   "chapter": "The belly",
+   "badge": "THIS WEEK",
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "IBTimes Japan",
+     "url": "https://jp.ibtimes.com/eisai-brings-leqembi-autoinjector-china-early-alzheimers-105617"
+    },
+    {
+     "outlet": "Longevity.Technology",
+     "url": "https://longevity.technology/news/eisai-launches-weekly-injectable-leqembi-in-china/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "rich-food-and-old-mice",
+   "title": "Six months of fatty food made young mice's organs look old",
+   "summary": "After 26 weeks of food with 42% of its calories from fat, eight-month-old male mice had fattier livers, bigger air spaces in the lungs and weaker working memory, some of it like mice three times their age. It can't be separated from the weight they gained, and it doesn't show shorter lives, or the same in people.",
+   "pillar": "longevity",
+   "evidence": "Mouse study",
+   "chapter": "The belly",
+   "badge": "IN MICE",
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "Bioengineer.org",
+     "url": "https://bioengineer.org/high-fat-diet-linked-to-aging-like-changes-across-multiple-mouse-organs/"
+    },
+    {
+     "outlet": "Nature Aging",
+     "url": "https://doi.org/10.1038/s43587-026-01285-x"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "governors-and-the-ai-plug",
+   "title": "Five US governors want states to be able to shut down a dangerous AI",
+   "summary": "The Democratic governors of New Jersey, Pennsylvania, Delaware, Virginia and Maryland say states should be able to order that in an emergency, and that AI companies should disclose risks and pay for harm. It's a proposal, not a law. This month, attacks that appear to have used AI hit unemployment systems in at least 17 states.",
+   "pillar": "intelligence",
+   "evidence": "A proposal by five governors",
+   "chapter": "The catch",
+   "badge": null,
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "StateScoop",
+     "url": "https://statescoop.com/if-washington-wont-lead-states-must-five-governors-offer-framework-for-regulating-frontier-ai-development/"
+    },
+    {
+     "outlet": "StateScoop on the attacks",
+     "url": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2031-3",
+     "key": "e514b72403",
+     "relation": "early",
+     "note": "Five US governors propose that companies building frontier AI disclose their risks and allow independent tests. That's outside review as a rule, but so far it's a proposal, not a requirement."
+    }
+   ]
+  },
+  {
+   "id": "bahrain-four-day-week",
+   "title": "Bahrain's parliament has voted for a four-day week in government offices and schools",
+   "summary": "MPs approved a proposal for government offices and public schools to work from Monday to Thursday, with Friday to Sunday off. It now goes to the Cabinet for review, and private companies could choose for themselves. Its sponsor says it's about quality of life and family ties.",
+   "pillar": "wellbeing",
+   "evidence": "A proposal, not law yet",
+   "chapter": "The hips",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "Zawya",
+     "url": "https://www.zawya.com/en/world/parliament-approves-proposal-to-introduce-three-day-weekend-in-bahrain-3340111"
+    },
+    {
+     "outlet": "Gulf Daily News",
+     "url": "https://www.gdnonline.com/Details/1417152"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "openai-foundation-first-billion",
+   "title": "The OpenAI Foundation has signed its first US$1 billion of grants, three months early",
+   "summary": "It has signed agreements with more than 200 organisations, three months ahead of a target set in March. More than US$100 million of it is for Alzheimer's research with AI, at six institutions. About a third of the money has been paid out so far, the Financial Times reports.",
+   "pillar": "intelligence",
+   "evidence": "The foundation's own account",
+   "chapter": "The hips",
+   "badge": null,
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "OpenAI Foundation",
+     "url": "https://openaifoundation.org/news/openai-foundation-2026-in-review"
+    },
+    {
+     "outlet": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/openai-foundation-hits-1b-grant-goal-early-with-200-recipients"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "neo-moves-in",
+   "title": "1X says its first NEO home robots have moved in, with friends and family",
+   "summary": "On 29 December, two days before the end of the year it had promised them in, 1X said its first home robots were in people's homes in the San Francisco Bay Area. They went to friends and family of the company, and it hasn't said how many. Developers are next, in 2027, and there's no date yet for everybody else.",
+   "pillar": "frontier",
+   "evidence": "Company announcement",
+   "chapter": "The legs",
+   "badge": "COMPANY CLAIM",
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "1X",
+     "url": "https://www.1x.tech/discover/1x-2026-update"
+    },
+    {
+     "outlet": "Unite.AI",
+     "url": "https://www.unite.ai/1x-begins-neo-home-robot-deliveries-to-friends-and-family/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "pitch-drop-turns-a-hundred",
+   "title": "A Brisbane experiment that turns 100 next year is still waiting to be seen working",
+   "summary": "The University of Queensland's pitch drop experiment began in 1927. Nine drops have fallen since, the last in April 2014, and nobody there has ever seen one go. In 1988 its keeper stepped out for a drink and missed one by minutes. The next is thought to be a few years away.",
+   "pillar": "frontier",
+   "evidence": "A long-running experiment, no new result",
+   "chapter": "The legs",
+   "badge": null,
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "University of Queensland",
+     "url": "https://smp.uq.edu.au/pitch-drop-experiment"
+    },
+    {
+     "outlet": "Jezebel via Yahoo",
+     "url": "https://www.yahoo.com/lifestyle/family-relationships/articles/imagine-spending-52-years-trying-160831750.html"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 0.22,
+   "t": "Ten years. That's roughly how far one generation has put off old age."
+  },
+  {
+   "s": 4.79,
+   "t": "People now reach it with better memories than their parents had, and lose them more slowly."
+  },
+  {
+   "s": 10.68,
+   "t": "This is the Transhuman Daily."
+  },
+  {
+   "s": 12.62,
+   "t": "The last twenty-four hours, from head to toe."
+  },
+  {
+   "s": 16.37,
+   "t": "The AI chatbots we enjoy most are the ones that agree with us."
+  },
+  {
+   "s": 19.88,
+   "t": "The ones that argued got 44% more words out of people, and more thinking."
+  },
+  {
+   "s": 25.6,
+   "t": "Xiaomi says two of its robots folded 3,294 boxes in twenty hours, by themselves."
+  },
+  {
+   "s": 32.31,
+   "t": "Could a person do it faster? It isn't saying."
+  },
+  {
+   "s": 35.99,
+   "t": "A dab of silk gel turned ordinary heart muscle into a natural pacemaker, in pigs."
+  },
+  {
+   "s": 41.01,
+   "t": "No battery, no wires. It even slowed down at bedtime."
+  },
+  {
+   "s": 46.37,
+   "t": "People with a partner tend to be happier."
+  },
+  {
+   "s": 48.68,
+   "t": "How much happier depends on the neighbours."
+  },
+  {
+   "s": 50.99,
+   "t": "Where more Britons are single, the gap shrinks. So pick your party."
+  },
+  {
+   "s": 56.76,
+   "t": "Nine of twelve people with depression saw their scores at least halve, after MDMA and therapy."
+  },
+  {
+   "s": 62.16,
+   "t": "There was no placebo, so it's a hint. A hopeful one."
+  },
+  {
+   "s": 67.14,
+   "t": "Eight quintillion, and a bit: that's how many ways eleven LEGO bricks can fit together."
+  },
+  {
+   "s": 71.94,
+   "t": "A Danish mathematician has been counting since 2004. This time, an AI helped."
+  },
+  {
+   "s": 78.68,
+   "t": "Seven days between doses, at home: that's how people in China can now take Leqembi, for early Alzheimer's."
+  },
+  {
+   "s": 85.3,
+   "t": "It slows the disease. It doesn't stop it."
+  },
+  {
+   "s": 89.06,
+   "t": "Six months of rich food left young mice looking old on the inside."
+  },
+  {
+   "s": 92.74,
+   "t": "Their livers, lungs and memory had begun to resemble those of mice three times their age."
+  },
+  {
+   "s": 99.44,
+   "t": "Five American governors want the power to pull the plug on a dangerous AI."
+  },
+  {
+   "s": 103.45,
+   "t": "This month, attacks that seem to have used AI hit unemployment systems in at least seventeen states."
+  },
+  {
+   "s": 109.83,
+   "t": "Four days' work, then a long weekend: Bahrain's parliament has voted for it in schools and government offices."
+  },
+  {
+   "s": 115.5,
+   "t": "Now the cabinet decides. Not on a Friday, presumably."
+  },
+  {
+   "s": 120.22,
+   "t": "Three months early, the OpenAI Foundation has signed away its first billion dollars."
+  },
+  {
+   "s": 125.1,
+   "t": "About a tenth is for Alzheimer's. So far, about a third has been paid."
+  },
+  {
+   "s": 130.6,
+   "t": "Two days before the deadline, the first NEO home robots have moved in, says their maker."
+  },
+  {
+   "s": 135.41,
+   "t": "With friends and family, that is. Everybody else is in the queue."
+  },
+  {
+   "s": 140.98,
+   "t": "One drop: that's all they're waiting for at a Brisbane lab, in an experiment that turns a hundred next year."
+  },
+  {
+   "s": 146.56,
+   "t": "Nobody there has ever seen one fall."
+  },
+  {
+   "s": 148.96,
+   "t": "Its keeper once popped out for a drink, and missed it."
+  },
+  {
+   "s": 152.67,
+   "t": "Who's counting?"
+  },
+  {
+   "s": 153.74,
+   "t": "Ten to one, you were. Happy New Year."
+  },
+  {
+   "s": 159.6,
+   "t": "That's day 60."
+  },
+  {
+   "s": 161.24,
+   "t": "You don't look a day over 59."
+  },
+  {
+   "s": 165.42,
+   "t": "Bring the rest of you to North Sydney, on January 29."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-31/The-Transhuman-Daily_2026-12-31.mp4",
+  "mb": 25.2,
+  "bytes": 25183802,
+  "seconds": 171.93
+ },
+ "links": {}
+}
