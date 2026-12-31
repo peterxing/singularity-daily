@@ -1,0 +1,612 @@
+{
+ "date": "2027-01-01",
+ "ep": 89,
+ "hook": "Try again.",
+ "day": "Friday 1 January 2027",
+ "chapters": [
+  "Try, try again",
+  "Big and clever",
+  "The catch",
+  "In good hands"
+ ],
+ "window": "Window: the 24 hours to 07:26 AEDT, Fri 1 Jan 2027.",
+ "notes": [
+  "Told by one side: that nobody steered Tesla's robots is Tesla's claim. That Grok 5 beats every public rival on some engineering tests is Elon Musk's; he hasn't published the scores, and the tests are Tesla's and SpaceX's own. The hundred catches out of a hundred are the start-up Vesoma's own result.",
+  "Caveats: the robot that missed the ball was in Tesla's training room, not on the football pitch. The taxi that spoke Tamil comes from one couple's video. The maths was first announced in the autumn; what's new is what the experts say about it. The unicorns are TechCrunch's own count of US start-ups. The FCC's yes is for up to 88,000 satellites, and none of the big ones has flown yet. Safer replacements for the weak codes already exist. New York's ban covers making and selling certain toys, not owning one. The man in the scam centre had gone there willingly, to work; some of ChatGPT's advice to him was wrong, and it was police raids that opened the gates. The cancer treatment was in November, on one patient, and was presented on 29 December. What Meta's chatbot said is the family's account; hospital doctors found the infection and treated it, and they say no chatbot replaces a doctor. If a rash doesn't fade when you press it, get help at once.",
+  "One small thing: the very first line is a mistake, and so is the robot's."
+ ],
+ "post": {
+  "text": "Try again. 🔴\n\nThe last 24h in superintelligence, in miniature:\n- A robot misses, then doesn't\n- 183 unicorns turn up\n- A taxi has a go at Tamil\n- A dad asks a second time\n\nWhat are you trying again this year?",
+  "alt": "The last day in superintelligence (1 Jan 2027) as a cabinet of 16 tiny lit rooms, filmed in one move: a robot misses a red ball, then picks it up, while two others play football; another swings a ball on a string all night until it lands in a cup; a sleepy robotaxi chats to a couple; two rock stars make up over a laptop; three identical judges give a robot ten out of ten; a professor puzzles over a knot; 183 small unicorns pour in; tiny satellites swarm round a planet; four padlocks spring open; a robot lifts padlocks at the gym; a teddy gets tape over its mouth; a man walks out of a gate at night; a robot spots a crooked exit sign; a blue robot watches over a patient; a man in a cape dances with two dogs; and a father asks for help for his baby a second time. With captions and sources."
+ },
+ "ticker": [
+  "New York's AI safety law starts today, with fines of up to $3 million",
+  "The Edge tried to write a U2 song with AI. The results were 'so lame', he says",
+  "Virginia is the fifth US state in a month to declare an emergency over cyberattacks, says CBS News",
+  "Woolworths in Australia says December's cyberattacks cost it about A$1 billion in sales",
+  "Xcel Energy will spend $8 billion to power one tech giant's data centre for 20 years, Reuters reports",
+  "Nvidia plans to invest $6.8 billion in Samsung's chip-parts arm, says KED Global",
+  "Elon Musk says his companies and Anthropic have settled their row over Claude",
+  "Claude users are suing Anthropic over a hidden check in its desktop app",
+  "China is ready to answer America's new chip law, but not too loudly, Bloomberg reports",
+  "AI agents and two human supervisors designed a small working chip in three days, say researchers in China",
+  "River AI says it fitted out a data centre in 60 days. A new one can take two or three years",
+  "Epoch AI ranks SpaceX's Colossus 2 as the most powerful AI data centre. Elon Musk says the count is too low",
+  "OpenAI is aiming to list its shares in 2027, says Fox Business",
+  "Tencent promises to rebuild the whole company around AI this year",
+  "About a fifth of iTunes' top 100 is now made by AI, by Showbiz411's count",
+  "Six in ten new games on Steam in December used AI, one count finds",
+  "Waymo's robotaxis sat out New Year's Eve in San Francisco because of the storms",
+  "South Korea will put more than 1,400 AI robots on dangerous and dull public jobs in 2027",
+  "China's robot-rental boom is fading as prices drop, says Yicai",
+  "TechCrunch has opened an AI graveyard, for the start-ups that didn't make it",
+  "A video of robots fighting in a Samsung factory was made with AI, fact-checkers say",
+  "The UK's New Year Honours list has a good few AI researchers on it, says Computer Weekly"
+ ],
+ "sources": [
+  "Forbes",
+  "Tesla North",
+  "Inven Global",
+  "Interesting Engineering",
+  "Vesoma",
+  "NDTV",
+  "VICE",
+  "People",
+  "Cryptopolitan",
+  "Techgenyz",
+  "The New York Times",
+  "TechCrunch",
+  "GeekWire",
+  "Al Jazeera",
+  "Reuters",
+  "Engadget",
+  "CBC",
+  "ABC7 New York",
+  "ZDNET",
+  "AP",
+  "PBS Frontline",
+  "The Investor",
+  "China Daily",
+  "Health and Me",
+  "Futurism",
+  "VINnews",
+  "Israel Hayom"
+ ],
+ "scanned": 5060,
+ "stories": [
+  {
+   "id": "optimus-gen-3-second-try",
+   "title": "Tesla shows its newest robot playing football, and picking up a ball on the second try",
+   "summary": "Tesla showed Optimus Gen 3 for the first time on 31 December. Two robots play one-on-one football; in training, one misses a ball, resets and gets it. Tesla says nobody was steering. There's no price or date.",
+   "chapter": "Try, try again",
+   "badge": null,
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "Forbes",
+     "url": "https://sg.news.yahoo.com/tesla-finally-shows-optimus-gen-174811906.html"
+    },
+    {
+     "outlet": "Tesla North"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "robot-learns-ball-in-cup",
+   "title": "A humanoid robot taught itself to catch a ball in a cup in 22 hours, says the start-up behind it",
+   "summary": "Munich's Vesoma let a Unitree G1 learn by trial and error alone, with no human demonstration. It managed a swing after eight hours, reliable catches after 22, and then 100 catches in 100 tries. The results are the company's own.",
+   "chapter": "Try, try again",
+   "badge": "THIS WEEK",
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "Interesting Engineering",
+     "url": "https://interestingengineering.com/ai-robotics/unitree-g1-humanoid-learns-ball-in-cup-trick"
+    },
+    {
+     "outlet": "Vesoma"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "robotaxi-tries-tamil",
+   "title": "A couple in Miami asked their robotaxi if it spoke Tamil, and it had a go",
+   "summary": "It told them where they were, in Tamil. When they said it was fluent, it answered: \"I think I'm a little sleepy, but I'm trying.\" The exchange comes from the couple's own video.",
+   "chapter": "Try, try again",
+   "badge": null,
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "NDTV",
+     "url": "https://www.ndtv.com/travel/video-indian-couple-in-miami-stunned-as-robotaxi-responds-in-tamil-hilarious-conversation-follows-12534192"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "journey-asks-chatgpt",
+   "title": "Journey's feuding bandmates have made up, and now ask ChatGPT for business advice",
+   "summary": "Neal Schon and Jonathan Cain spent years suing each other before settling in 2024. Cain credits their wives, and says ChatGPT has been helping the pair make decisions \"without a lawyer\".",
+   "chapter": "Try, try again",
+   "badge": "THIS WEEK",
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "VICE",
+     "url": "https://www.vice.com/en/article/journey-bandmates-spent-years-suing-each-other-now-theyre-taking-business-advice-from-chatgpt/"
+    },
+    {
+     "outlet": "People"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2039-0",
+     "key": "4c1548b172",
+     "relation": "early",
+     "note": "Jonathan Cain says ChatGPT is helping two members of Journey make business decisions without a lawyer."
+    }
+   ]
+  },
+  {
+   "id": "grok-5-beta",
+   "title": "Elon Musk opens Grok 5 to a few testers and says it beats public rivals on some tests",
+   "summary": "He says the new model exceeds every publicly released frontier model on some engineering benchmarks from Tesla and SpaceX, his own companies. He hasn't published scores, a list of the tests or a public date.",
+   "chapter": "Big and clever",
+   "badge": null,
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "Cryptopolitan",
+     "url": "https://www.cryptopolitan.com/musk-opens-grok-5-beta-to-select-users/"
+    },
+    {
+     "outlet": "Techgenyz"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "ai-strange-maths",
+   "title": "AI has come up with a kind of maths that even top mathematicians find strange",
+   "summary": "OpenAI's agents mixed maths and computer science into an approach now called tensor geometry, and used it on the Riemann hypothesis. Fields medallist James Maynard says it looks totally strange to him. People still asked the questions.",
+   "chapter": "Big and clever",
+   "badge": null,
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+    },
+    {
+     "outlet": "The New York Times"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2037-0",
+     "key": "7413d2bddc",
+     "relation": "early",
+     "note": "An approach devised by AI agents, and used on the Riemann hypothesis, is so new that top mathematicians say they don't yet fully understand it."
+    }
+   ]
+  },
+  {
+   "id": "unicorns-183-in-2026",
+   "title": "America minted 183 new billion-dollar start-ups in 2026, one every two days",
+   "summary": "TechCrunch's list of venture-backed US companies newly worth $1 billion or more has new names in every month of the year, and most are tied to AI. The count draws on Crunchbase and PitchBook estimates.",
+   "chapter": "Big and clever",
+   "badge": null,
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "starcloud-88000-satellites",
+   "title": "America clears Starcloud to put up to 88,000 data-centre satellites in orbit",
+   "summary": "The FCC's approval follows one last month for up to a million from SpaceX. Starcloud's satellites would run on solar power, with a first big launch targeted for 2028. It has until 30 December 2040 to finish.",
+   "chapter": "Big and clever",
+   "badge": null,
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "GeekWire",
+     "url": "https://www.geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/"
+    },
+    {
+     "outlet": "Al Jazeera"
+    },
+    {
+     "outlet": "PCMag"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2039-4",
+     "key": "21db6eb9ed",
+     "relation": "early",
+     "note": "The FCC cleared one company to launch up to 88,000 solar-powered data-centre satellites; its first big launch is targeted for 2028."
+    }
+   ]
+  },
+  {
+   "id": "four-kinds-of-encryption",
+   "title": "US agencies list four kinds of encryption to replace first, after AI found weak spots",
+   "summary": "The NSA, CISA, NIST and two other bodies acted after mathematical discoveries by American AI labs. One of the four helps protect a large part of the web. Safer replacements already exist, and an official told Reuters it isn't a sign of panic.",
+   "chapter": "The catch",
+   "badge": null,
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "Engadget",
+     "url": "https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/"
+    },
+    {
+     "outlet": "Reuters"
+    },
+    {
+     "outlet": "NSA"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "anthropic-security-first",
+   "title": "Anthropic puts security first for 2027, even if it slows its AI down",
+   "summary": "Chief executive Dario Amodei says the company should greatly ramp up its investment in security. Hackers tried to get into Anthropic this week and failed, according to Reuters, around the time of Google's breach.",
+   "chapter": "The catch",
+   "badge": null,
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "CBC",
+     "url": "https://ca.news.yahoo.com/anthropics-years-resolution-slow-down-172618610.html"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "new-york-chatbot-toys",
+   "title": "New York bans toys with AI chatbots inside for five years, from 22 February",
+   "summary": "The ban covers making, distributing and selling certain toys with chatbots in them, including some talking dolls, stuffed animals and robots. It doesn't cover owning one.",
+   "chapter": "The catch",
+   "badge": null,
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "ABC7 New York",
+     "url": "https://abc7ny.com/post/new-york-laws-2027-rules-ai-health-care-costs-workers/20213230/"
+    },
+    {
+     "outlet": "ZDNET"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "scam-compound-chatgpt",
+   "title": "Held in a scam compound in Cambodia, a man asked ChatGPT how to get help",
+   "summary": "ChatGPT told him to stay alive and get out, and drafted his message to the AP, though some of its advice was wrong. He had gone there willingly to work. He walked out in January 2026, ahead of a police raid, and is home in China.",
+   "chapter": "The catch",
+   "badge": null,
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "PBS Frontline",
+     "url": "https://www.pbs.org/wgbh/frontline/article/scam-compound-cambodia-chatgpt/"
+    },
+    {
+     "outlet": "AP"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "hanoi-mall-robots",
+   "title": "Humanoid robots start work as guards at two shopping malls in Hanoi",
+   "summary": "Two robots at each mall patrol from 9am to 5pm, check safety signs, and alert staff when an exit sign is unlit or has moved by 10 degrees. Their maker plans to teach them to help find missing children in January.",
+   "chapter": "In good hands",
+   "badge": null,
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "The Investor",
+     "url": "https://theinvestor.vn/vingroups-vindynamics-deploys-humanoid-robots-at-two-vincom-malls-in-hanoi-d20833.html"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2032-1",
+     "key": "c133f89242",
+     "relation": "early",
+     "note": "Four humanoid robots now patrol two malls eight hours a day and alert staff to problems with safety signs, by the company's own account."
+    }
+   ]
+  },
+  {
+   "id": "chongqing-robot-cancer-mist",
+   "title": "A robot stayed with a cancer patient while the doctors had to wait outside",
+   "summary": "At Chongqing University Cancer Hospital, chemotherapy sprayed as a mist is harmful to staff, so a humanoid robot watched over one patient for about half an hour in November. The hospital presented the case on 29 December.",
+   "chapter": "In good hands",
+   "badge": "THIS WEEK",
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "Health and Me",
+     "url": "https://www.healthandme.com/health-news/china-hospital-deploys-humanoid-robot-to-monitor-cancer-treatment-what-this-means-for-future-of-healthcare-article-156744547"
+    },
+    {
+     "outlet": "China Daily"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2032-1",
+     "key": "c133f89242",
+     "relation": "early",
+     "note": "For about half an hour a humanoid robot watched one patient's vital signs and worked the sprayer, in a room whose air was harmful to hospital staff."
+    }
+   ]
+  },
+  {
+   "id": "superhero-stepdad-comic",
+   "title": "Among the mangled AI Christmas presents, one stepdad loved his superhero comic",
+   "summary": "Futurism collected posts from people given garbled AI-made gifts. One poster's stepdad got an AI comic about himself as a superhero running a landscaping company, with the dogs as his sidekicks. He \"squealed and danced\".",
+   "chapter": "In good hands",
+   "badge": null,
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "Futurism",
+     "url": "https://futurism.com/artificial-intelligence/christmas-holiday-mangled-ai-slop-gifts"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "meta-ai-baby-rash",
+   "title": "A father asked Meta's chatbot about his baby's rash twice, and it told him to get help",
+   "summary": "The family, in southern Israel, says it urged urgent care at about 3am, as the rash spread. Hospital doctors found a meningococcal infection and treated it at once, and the baby is recovering. The hospital says AI can't replace a doctor.",
+   "chapter": "In good hands",
+   "badge": null,
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "Israel Hayom",
+     "url": "https://www.israelhayom.com/2026/12/31/meta-ai-agent-muse-baby-meningococcus-assuta-ashdod/"
+    },
+    {
+     "outlet": "VINnews"
+    },
+    {
+     "outlet": "Ynet"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 0.28,
+   "t": "Ooh. Missed."
+  },
+  {
+   "s": 1.46,
+   "t": "Tesla's newest robot tries again. Got it."
+  },
+  {
+   "s": 4.37,
+   "t": "They play football too. Nobody's steering, says Tesla."
+  },
+  {
+   "s": 9.26,
+   "t": "This is the Singularity Daily."
+  },
+  {
+   "s": 11.29,
+   "t": "The last twenty-four hours, in miniature."
+  },
+  {
+   "s": 14.74,
+   "t": "This one spent twenty-two hours learning one trick."
+  },
+  {
+   "s": 17.62,
+   "t": "Nobody showed it how. It just kept missing."
+  },
+  {
+   "s": 20.41,
+   "t": "Now it's a hundred out of a hundred."
+  },
+  {
+   "s": 23.63,
+   "t": "In Miami, a couple asked their robotaxi if it spoke Tamil."
+  },
+  {
+   "s": 27.38,
+   "t": "It had a go. I'm a little sleepy, it said, but I'm trying."
+  },
+  {
+   "s": 32.52,
+   "t": "Two of the band Journey spent years suing each other."
+  },
+  {
+   "s": 35.18,
+   "t": "Their wives fixed that. Now they ask ChatGPT, not lawyers."
+  },
+  {
+   "s": 39.04,
+   "t": "Don't stop believing."
+  },
+  {
+   "s": 41.41,
+   "t": "A lucky few can now try Grok 5."
+  },
+  {
+   "s": 43.63,
+   "t": "Elon Musk says it beats every public rival at some engineering tests."
+  },
+  {
+   "s": 47.34,
+   "t": "They're his tests."
+  },
+  {
+   "s": 49.19,
+   "t": "AI has come up with a new kind of maths."
+  },
+  {
+   "s": 51.41,
+   "t": "It looks totally strange, says one of the world's top mathematicians."
+  },
+  {
+   "s": 55.06,
+   "t": "So it's not just us."
+  },
+  {
+   "s": 58.07,
+   "t": "A billion-dollar start-up is called a unicorn."
+  },
+  {
+   "s": 60.65,
+   "t": "Last year, America got 183. One every two days."
+  },
+  {
+   "s": 64.71,
+   "t": "They used to be rare."
+  },
+  {
+   "s": 66.97,
+   "t": "America's said yes to 88,000 more data centres in space."
+  },
+  {
+   "s": 70.67,
+   "t": "SpaceX already has the nod for a million."
+  },
+  {
+   "s": 73.26,
+   "t": "If you like stars, look now."
+  },
+  {
+   "s": 75.86,
+   "t": "The catch? AI's found weak spots in the codes that lock the internet."
+  },
+  {
+   "s": 79.98,
+   "t": "America's listed four to change first."
+  },
+  {
+   "s": 82.36,
+   "t": "No panic, says an official."
+  },
+  {
+   "s": 85.85,
+   "t": "Anthropic's New Year's resolution? Security first, even if it slows the AI down."
+  },
+  {
+   "s": 90.97,
+   "t": "Hackers tried its door this week. No luck."
+  },
+  {
+   "s": 94.73,
+   "t": "From late February, no more toys with chatbots inside, says New York."
+  },
+  {
+   "s": 99.14,
+   "t": "Teddy can stay. He just can't answer back."
+  },
+  {
+   "s": 103.62,
+   "t": "Trapped in a scam centre in Cambodia, a man asked ChatGPT what to do."
+  },
+  {
+   "s": 108.45,
+   "t": "Stay alive, it said, and helped him write to a reporter."
+  },
+  {
+   "s": 111.74,
+   "t": "He's out now."
+  },
+  {
+   "s": 113.64,
+   "t": "Hanoi's newest mall guards are robots."
+  },
+  {
+   "s": 116.0,
+   "t": "They'll spot an exit sign that's ten degrees off."
+  },
+  {
+   "s": 118.67,
+   "t": "Next, they'll learn to find lost children."
+  },
+  {
+   "s": 122.52,
+   "t": "This cancer treatment's a mist, so the doctors have to leave."
+  },
+  {
+   "s": 125.97,
+   "t": "In Chongqing, a robot stayed, for half an hour."
+  },
+  {
+   "s": 128.67,
+   "t": "The patient's home now."
+  },
+  {
+   "s": 131.41,
+   "t": "Lots of people got mangled AI presents this Christmas."
+  },
+  {
+   "s": 134.48,
+   "t": "One stepdad got a comic about himself, as a superhero gardener."
+  },
+  {
+   "s": 138.45,
+   "t": "He squealed, and danced."
+  },
+  {
+   "s": 141.41,
+   "t": "At ten at night, a dad asks Meta's chatbot about his baby's rash."
+  },
+  {
+   "s": 145.52,
+   "t": "By three, it's spreading. He asks again. Get help now, it says."
+  },
+  {
+   "s": 149.63,
+   "t": "It was deadly serious. He's getting better."
+  },
+  {
+   "s": 153.79,
+   "t": "So if your New Year's resolution's gone by lunchtime, try again."
+  },
+  {
+   "s": 160.46,
+   "t": "That's day 89."
+  },
+  {
+   "s": 162.37,
+   "t": "Tomorrow's is still empty."
+  },
+  {
+   "s": 166.05,
+   "t": "Until then, join us live in North Sydney, on January 29."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2027-01-01/Singularity-Daily_2027-01-01.mp4",
+  "mb": 31.2,
+  "bytes": 31165323,
+  "seconds": 173.33
+ },
+ "host": null
+}

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T22:21:10+00:00",
- "latest": "2026-12-31",
+ "updated": "2026-12-31T21:56:54+00:00",
+ "latest": "2027-01-01",
  "site": "https://peterxing.com/",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "repo": "https://github.com/peterxing/singularity-daily",
@@ -18,8 +18,36 @@
   "price": "Free",
   "url": "https://www.eventbrite.com.au/e/ai-singularity-syndicate-monthly-meetup-tickets-2004177233055"
  },
- "data": "2028aec1d671",
+ "data": "0a9e748050d1",
  "episodes": [
+  {
+   "date": "2027-01-01",
+   "ep": 89,
+   "hook": "Try again.",
+   "day": "Friday 1 January 2027",
+   "stories": 16,
+   "forecasts": 4,
+   "links": {
+    "supports": 0,
+    "early": 5,
+    "challenges": 0
+   },
+   "titles": [
+    "Tesla shows its newest robot playing football, and picking up a ball on the second try",
+    "A humanoid robot taught itself to catch a ball in a cup in 22 hours, says the start-up behind it",
+    "A couple in Miami asked their robotaxi if it spoke Tamil, and it had a go"
+   ],
+   "cover": "daily/media/2027-01-01/cover.webp",
+   "thumb": "daily/media/2027-01-01/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/media/2027-01-01/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2027-01-01/Singularity-Daily_2027-01-01.mp4",
+    "mb": 31.2,
+    "bytes": 31165323,
+    "seconds": 173.33
+   }
+  },
   {
    "date": "2026-12-31",
    "ep": 88,
@@ -208,7 +236,7 @@
    "cover": "daily/media/2026-12-25/cover.webp",
    "thumb": "daily/media/2026-12-25/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/media/2026-12-25/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2026-12-25/Singularity-Daily_2026-12-25.mp4",
     "mb": 52.1,

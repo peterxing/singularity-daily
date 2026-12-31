@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:59:38+00:00",
+ "updated": "2026-12-31T21:56:54+00:00",
  "base": "https://peterxing.com/daily/forecast/",
  "image_base": "https://peterxing.github.io/singularity-daily/daily/forecast/",
  "items": {
@@ -54,9 +54,9 @@
    "odds": "72%",
    "domain": "Technology",
    "state": "due",
-   "verdict": "open",
+   "verdict": "pending",
    "past": true,
-   "v": "fc9ad38693",
+   "v": "0e325613b6",
    "url": "https://peterxing.com/daily/forecast/2026-3"
   },
   "2026-4": {
@@ -82,9 +82,9 @@
    "odds": "68%",
    "domain": "Governance",
    "state": "due",
-   "verdict": "open",
+   "verdict": "pending",
    "past": true,
-   "v": "a683ac61bc",
+   "v": "a778b62dd7",
    "url": "https://peterxing.com/daily/forecast/2026-5"
   },
   "2026-6": {
@@ -95,10 +95,10 @@
    "window": "Oct 2026–Feb 2027",
    "odds": "55%",
    "domain": "Technology",
-   "state": "live",
-   "verdict": null,
-   "past": false,
-   "v": "8150e8b281",
+   "state": "due",
+   "verdict": "pending",
+   "past": true,
+   "v": "90645fb982",
    "url": "https://peterxing.com/daily/forecast/2026-6"
   },
   "2026-7": {
@@ -123,10 +123,10 @@
    "window": "Oct 2026–Feb 2027",
    "odds": "95%",
    "domain": "Technology",
-   "state": "live",
-   "verdict": null,
-   "past": false,
-   "v": "597c70a701",
+   "state": "due",
+   "verdict": "pending",
+   "past": true,
+   "v": "6754a487c7",
    "url": "https://peterxing.com/daily/forecast/2026-8"
   },
   "2027-0": {
