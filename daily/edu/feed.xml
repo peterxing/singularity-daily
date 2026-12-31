@@ -6,6 +6,14 @@
   <description>The latest Microsoft updates for schools, universities and TAFEs in three minutes, every morning, with who each update is for, its status and its sources. An independent recap, not an official Microsoft channel.</description>
   <language>en-au</language>
   <item>
+   <title>EP.066 · Just one thing.</title>
+   <link>https://peterxing.com/#/education/2026-12-31</link>
+   <guid isPermaLink="false">microsoft-for-education-daily-2026-12-31</guid>
+   <pubDate>Thu, 31 Dec 2026 07:00:00 +1100</pubDate>
+   <description>31 December is the last day to bring your old Copilot chats along, an actual judge will help judge a Minecraft final in California, and Windows asks what one thing you&#x27;d improve.</description>
+   <enclosure url="https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-31/Microsoft-for-Education-Daily_2026-12-31.mp4" length="23509349" type="video/mp4"/>
+  </item>
+  <item>
    <title>EP.065 · Spell it out.</title>
    <link>https://peterxing.com/#/education/2026-12-30</link>
    <guid isPermaLink="false">microsoft-for-education-daily-2026-12-30</guid>
@@ -476,14 +484,6 @@
    <pubDate>Mon, 02 Nov 2026 07:00:00 +1100</pubDate>
    <description>The week&#x27;s best for education: Elevate Showcase schools show their work, Edge PDF tools are on the way, and school IT gets new controls.</description>
    <enclosure url="https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-11-02/Microsoft-for-Education-Daily_2026-11-02.mp4" length="54046438" type="video/mp4"/>
-  </item>
-  <item>
-   <title>EP.006 · PLAN AHEAD.</title>
-   <link>https://peterxing.com/#/education/2026-11-01</link>
-   <guid isPermaLink="false">microsoft-for-education-daily-2026-11-01</guid>
-   <pubDate>Sun, 01 Nov 2026 07:00:00 +1100</pubDate>
-   <description>The week&#x27;s best for education: multi-week unit plans in Teach, previews to line up, and a January deadline for school IT.</description>
-   <enclosure url="https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-11-01/Microsoft-for-Education-Daily_2026-11-01.mp4" length="52717178" type="video/mp4"/>
   </item>
  </channel>
 </rss>

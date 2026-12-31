@@ -1,0 +1,541 @@
+{
+ "show": "Microsoft for Education Daily",
+ "name": "Microsoft for Education Daily",
+ "date": "2026-12-31",
+ "ep": 66,
+ "hook": "Just one thing.",
+ "day": "Thursday 31 December 2026",
+ "note": "",
+ "tldr": "31 December is the last day to bring your old Copilot chats along, an actual judge will help judge a Minecraft final in California, and Windows asks what one thing you'd improve.",
+ "chapters": [
+  "The classroom",
+  "The classroom next door",
+  "The school office",
+  "The lockers",
+  "The computing room",
+  "Sports day",
+  "The art room",
+  "The front desk",
+  "The caretaker's office",
+  "Moving day",
+  "The suggestion box",
+  "The library",
+  "School camp",
+  "The science lab",
+  "Home time"
+ ],
+ "window": "Window: the 24 hours to 13:05 AEDT, Thu 31 Dec 2026 (Wednesday 30 Dec in the US), plus one story from earlier in the week.",
+ "notes": [
+  "A quiet day for education news, so the general updates are the ones that schools and universities can use or need to act on. The teachers in Bali trained in July; their university wrote it up this week.",
+  "Not here yet: Edge's download pop-up is due in January, and Azure's move starts on 1 February. The spreadsheet race was one tester on one laptop, and the forecast about A.I. is one person's.",
+  "The judge, the burglar and his cat flap are our own pictures. Microsoft says chats left in the old Copilot can't be moved after today; it doesn't say they're deleted."
+ ],
+ "post": {
+  "text": "Just one thing. 🎆\n\nThe last 24h at Microsoft for education, one classroom at a time:\n- California's Minecraft final has an actual judge\n- Teachers go back to class in South Africa\n- Last day to move your old Copilot chats\n- One question from Windows",
+  "alt": "Microsoft news for education (31 Dec 2026) as a toy school with its front off, one tiny lit room for each story: a judge banging a gavel at a block-building contest, grown-up teachers squeezed into small desks, lockers full of old chats, a robot covered in gold stars, a masked cat coming through a cat flap, a suggestion box, and a child in a red cape, with a glitter ball that rolls from room to room and drops at midnight."
+ },
+ "ticker": [
+  "COPILOT, PERSONAL ACCOUNTS: SIGN IN AT COPILOT.COM BY 31 DECEMBER TO KEEP YOUR OLD CHATS",
+  "THAT COPILOT DEADLINE DOESN'T TOUCH SCHOOL OR WORK ACCOUNTS",
+  "MINECRAFT EDUCATION: CALIFORNIA'S STATE FINAL IS ON SATURDAY 9 JANUARY, AND IT'S FREE TO WATCH",
+  "THE CALIFORNIA TEAMS WILL ALSO REDESIGN PART OF A PRESIDENT'S LIBRARY, IN BLOCKS",
+  "LEARNING ZONE CLOSES ON 15 JANUARY: EXPORT YOUR LESSONS BEFORE THEN",
+  "FREE WEBINARS FOR SCHOOL STAFF ON COPILOT IN WORD, EXCEL AND POWERPOINT START AGAIN ON 5 JANUARY",
+  "TSHWANE UNIVERSITY OF TECHNOLOGY: TWO SCHOOLS, UP TO 92 TEACHERS, FRIDAYS FROM TWO TILL FOUR",
+  "RUNNING A MAIL MERGE COURSE? CHECK EVERYONE'S VERSION OF OFFICE BEFORE THE DAY, SAYS THE TEAM IN BALI",
+  "UNIVERSITY OF ARIZONA: SPRING CLASSES SHOULD START ON TIME, ON 13 JANUARY. MICROSOFT 365 WAS STILL OFF ON TUESDAY",
+  "UNIVERSITY OF VIRGINIA: CHATGPT EDU FOR ALL FROM 5 JANUARY, ALONGSIDE MICROSOFT COPILOT, SO NOBODY'S MARKED ON WHAT THEY CAN AFFORD",
+  "MICROSOFT CLASSROOM: A PREVIEW IS PLANNED FOR EARLY 2027. SCHOOL IT CAN SIGN UP AT AKA.MS/CLASSROOMPREVIEW",
+  "MACS AT SCHOOL: MICROSOFT AUTOUPDATE 4.87 BY 31 JANUARY. THE MAC APP STORE VERSIONS ARE FINE",
+  "IVANTI CUSTOMERS: MICROSOFT SAYS GO THROUGH THE ENTRA LOGS FROM 17 DECEMBER FOR KEYS NOBODY RECOGNISES",
+  "UW-MILWAUKEE'S HELP DESK SOFTWARE HAS BEEN DOWN SINCE 21 DECEMBER. PLEASE PHONE",
+  "NODE.JS 26 ON A SCHOOL SERVER? MICROSOFT SAYS MOVE TO 26.15.1 OR LATER",
+  "OLD ASUS LAPTOPS: 239 MODELS HAVE A TOUCHPAD FLAW THAT WON'T BE FIXED, AND ASUS SAYS STOP USING THEM",
+  "I.T. ON THE PHONE? ONE FAKE HELP DESK TOOK 43.8 GB OF FILES IN ABOUT 80 MINUTES. HANG UP, AND RING THEM BACK",
+  "COPILOT COWORK CAN USE STAFF BROWSERS BY DEFAULT FROM 21 JANUARY. ADMINS CAN SAY WHO, OR NOBODY",
+  "SIGN-IN CODES BY TEXT OR PHONE CALL RETIRE ON 1 FEBRUARY: MOVE TO THE APP OR A PASSKEY",
+  "WINDOWS SERVER 2016 LEAVES SUPPORT ON 12 JANUARY",
+  "SCHOOL WEBSITE ON PHP 8.2? ITS SECURITY FIXES STOP TODAY",
+  "AZURE SQL MANAGED INSTANCE: THE MOVE COVERS THE GENERAL PURPOSE TIER, NOT INSTANCE POOLS OR AZURE GOVERNMENT",
+  "MICROSOFT ACCESS: 17 FIXES IN VERSION 2612, AND F2 NOW LETS YOU COPY AN OPEN OBJECT'S NAME",
+  "WINDOWS KEY + F TAKES A PICTURE OF YOUR SCREEN TOO, SO CLOSE THE MARKBOOK FIRST",
+  "THE MOVABLE TASKBAR HAD 24,309 VOTES A YEAR AGO. IT'S BACK",
+  "GITHUB: THE TEN PROJECTS THAT WON THE MOST STARS IN 2026 ARE ALL ABOUT AI AGENTS",
+  "XBOX: EIGHT GAMES LEAVE GAME PASS TODAY, FINAL FANTASY INCLUDED"
+ ],
+ "sources": [
+  "Richard Nixon Foundation",
+  "Tshwane University of Technology",
+  "Kompasiana (INSTIKI)",
+  "Microsoft Support",
+  "Startup Fortune",
+  "The New Stack",
+  "Star History",
+  "How-To Geek",
+  "Microsoft 365 Message Center",
+  "Neowin",
+  "Microsoft 365 Roadmap",
+  "Windows Report",
+  "Microsoft Security Blog",
+  "University of Wisconsin-Milwaukee",
+  "Microsoft Azure SQL Blog",
+  "Windows Latest",
+  "Xbox Wire",
+  "Windows Central",
+  "GameRant",
+  "Mustafa Suleyman on X",
+  "Minecraft Help",
+  "University of Arizona",
+  "The Cavalier Daily",
+  "ASUS",
+  "Unit 42"
+ ],
+ "scanned": 1960,
+ "stories": [
+  {
+   "id": "california-minecraft-final",
+   "title": "California's first Minecraft Education state championship is on 9 January, with an actual judge",
+   "summary": "School teams study something their community really needs and design it in Minecraft Education. The final is at the Nixon Library in Yorba Linda and it's free to watch. The Chief Justice of California is one of the five main judges. The big gavel is our own joke.",
+   "for": "Students and teachers who use Minecraft Education",
+   "status": "On 9 January 2027",
+   "edu": true,
+   "chapter": "The classroom",
+   "badge": null,
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "Richard Nixon Foundation",
+     "url": "https://www.nixonfoundation.org/2026/12/nixon-library-to-host-californias-first-minecraft-state-championship/"
+    }
+   ]
+  },
+  {
+   "id": "tut-teacher-training",
+   "title": "A South African university is teaching Word, Excel and PowerPoint to teachers at two schools",
+   "summary": "Staff from Tshwane University of Technology go to Clapham High School and Bokamoso Secondary School on Fridays from two till four, once a quarter. Up to 92 teachers could take part. The whispering at the back is our own joke.",
+   "for": "Teachers, and universities that work with schools",
+   "status": "Under way",
+   "edu": true,
+   "chapter": "The classroom next door",
+   "badge": null,
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "Tshwane University of Technology",
+     "url": "https://www.tut.ac.za/newsroom/all-news/2026/tut-empowers-teachers-with-digital-skills-to-transform-the-classroom.php"
+    }
+   ]
+  },
+  {
+   "id": "bali-mail-merge",
+   "title": "Nine primary teachers in Bali have learned to turn Excel marks into Word letters",
+   "summary": "They work out the marks in Excel, and mail merge puts each child's name and marks into a Word letter, so nothing is typed twice. The course was in July and the write-up came out on 27 December. Its advice to other schools: check everyone's version of Office before the day.",
+   "for": "Primary teachers and school offices",
+   "status": "How-to",
+   "edu": true,
+   "chapter": "The school office",
+   "badge": "THIS WEEK",
+   "date": "2026-12-27",
+   "sources": [
+    {
+     "outlet": "Kompasiana (INSTIKI)",
+     "url": "https://www.kompasiana.com/anakagunggedebagusariana9351/6b30f713c925c43c1f6bad58/dari-daftar-nilai-ke-surat-guru-sd-di-badung-belajar-merangkai-excel-dan-w"
+    }
+   ]
+  },
+  {
+   "id": "copilot-chats-last-day",
+   "title": "31 December is the last day to bring old chats from a personal Copilot account to the new app",
+   "summary": "Sign in to the updated Copilot app by then and your eligible chats come too. After that, Microsoft says, they can't be moved. Group chats, podcasts and Deep Research don't come across. If you use Copilot with a school or work account, there are only minor changes.",
+   "for": "Anyone with a personal Copilot account",
+   "status": "Last day: 31 December",
+   "edu": false,
+   "chapter": "The lockers",
+   "badge": null,
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "Microsoft Support",
+     "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/learning/changes-microsoft-copilot-app"
+    },
+    {
+     "outlet": "Startup Fortune",
+     "url": "https://startupfortune.com/microsoft-copilot-users-have-until-december-31-to-rescue-old-chats/"
+    }
+   ]
+  },
+  {
+   "id": "github-most-starred-2026",
+   "title": "One of GitHub's most-starred projects of 2026 has about 244,000 stars and 28 commits",
+   "summary": "A commit is a saved change, and you can star a project without ever using it. This one is mostly written instructions, which partly explains the short history. The ten projects that won the most stars this year are all about AI agents. So read it before you use it.",
+   "for": "Computing students and their teachers",
+   "status": "The year in numbers",
+   "edu": false,
+   "chapter": "The computing room",
+   "badge": null,
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "The New Stack",
+     "url": "https://thenewstack.io/github-stars-ai-agents/"
+    }
+   ]
+  },
+  {
+   "id": "spreadsheet-race",
+   "title": "Excel beat LibreOffice and Google Sheets at most things on half a million rows",
+   "summary": "On one reviewer's laptop, Excel opened the file in 3.6 seconds, LibreOffice Calc took 5.9 and Google Sheets 20.3, upload included. Excel also led on sorting and filtering. Calc was the quickest at working out a million formulas again, and it's free.",
+   "for": "Students and data teams with big spreadsheets",
+   "status": "One test, on one laptop",
+   "edu": false,
+   "chapter": "Sports day",
+   "badge": null,
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "How-To Geek",
+     "url": "https://tech.yahoo.com/computing/articles/tested-excel-libreoffice-calc-google-120020384.html"
+    }
+   ]
+  },
+  {
+   "id": "mac-autoupdate-january",
+   "title": "Office on a Mac needs Microsoft AutoUpdate 4.87 by 31 January, or it will turn updates away",
+   "summary": "Apple is retiring the authority behind the old installer certificate on 1 February, so older versions of AutoUpdate will reject every update, security fixes included. Word and Excel still open, and installing 4.87 later puts it right. Apps from the Mac App Store are fine.",
+   "for": "School IT, and anyone with Office on a Mac",
+   "status": "By 31 January 2027",
+   "edu": false,
+   "chapter": "The art room",
+   "badge": null,
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Message Center",
+     "url": "https://mc.merill.net/message/MC1610553"
+    },
+    {
+     "outlet": "Neowin",
+     "url": "https://www.neowin.net/news/microsoft-issues-important-warning-for-office-users-on-macos-with-major-impact/"
+    }
+   ]
+  },
+  {
+   "id": "edge-download-popup",
+   "title": "Edge should pop up when a download finishes, and let you undo removing one from the list",
+   "summary": "It's on Microsoft's roadmap for January, on Windows and Mac: the Downloads menu should open for a moment when your file arrives. The undo brings back the entry in the list, not a file you've deleted. The parcel and the front desk are our own example.",
+   "for": "Anyone who has ever lost a download",
+   "status": "Due January 2027",
+   "edu": false,
+   "chapter": "The front desk",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582961"
+    },
+    {
+     "outlet": "Windows Report",
+     "url": "https://windowsreport.com/microsoft-edge-to-soon-get-download-completion-pop-ups-direct-save-as-and-an-undo-option/"
+    }
+   ]
+  },
+  {
+   "id": "ivanti-check-added-access",
+   "title": "After the Ivanti break-in, Microsoft says changing the stolen keys may not be enough",
+   "summary": "The intruders used them to add keys of their own to other apps, so go through your Entra audit logs from 17 December for any that nobody recognises. UW-Milwaukee's help desk runs on Ivanti and was still down on Wednesday; its notice says Ivanti found no impact on customer data.",
+   "for": "School and university IT that uses Ivanti",
+   "status": "Security advisory",
+   "edu": false,
+   "chapter": "The caretaker's office",
+   "badge": null,
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "Microsoft Security Blog",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/"
+    },
+    {
+     "outlet": "University of Wisconsin-Milwaukee",
+     "url": "https://uwm.edu/outages/list/ivanti-neurons-global-outage/"
+    }
+   ]
+  },
+  {
+   "id": "azure-sql-mi-next-gen",
+   "title": "Azure SQL Managed Instance's General Purpose tier is moving to a faster version at the same base price",
+   "summary": "From 1 February, new General Purpose instances made with the new API version start on Next-gen. Upgrade the old ones when it suits you, or Azure does it in your maintenance window, with a possible short break at the end. Extra memory or IOPS costs more. The house and the van are our own example.",
+   "for": "University database teams",
+   "status": "From 1 February 2027",
+   "edu": false,
+   "chapter": "Moving day",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "Microsoft Azure SQL Blog",
+     "url": "https://techcommunity.microsoft.com/blog/azuresqlblog/azure-sql-managed-instance-what-to-expect-as-general-purpose-moves-to-next-gen/4586378"
+    }
+   ]
+  },
+  {
+   "id": "windows-one-thing",
+   "title": "Microsoft asks its Windows testers: if you could improve only one thing, what would you pick?",
+   "summary": "The question is a new quest for Windows Insiders in the Feedback Hub, but anyone can send an idea with the Windows key and F. That takes a picture of whatever is on your screen, so close the markbook first. The movable taskbar had 24,309 votes there a year ago, and it's back.",
+   "for": "Everyone with a Windows PC",
+   "status": "Open now, for testers",
+   "edu": false,
+   "chapter": "The suggestion box",
+   "badge": null,
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "Windows Latest",
+     "url": "https://www.windowslatest.com/2026/12/31/if-you-could-improve-only-one-thing-what-would-you-pick-microsoft-asks-windows-11-users-after-bringing-back-the-movable-taskbar/"
+    }
+   ]
+  },
+  {
+   "id": "blizzard-historian-book",
+   "title": "He spelled a character's name wrong, started keeping a little book, and it got him the job",
+   "summary": "He was testing World of Warcraft when he made the mistake, so he began writing details down. He was failing the interview until he mentioned the book. Two decades on, he leads the people who keep the history of the game's world at Blizzard, an Xbox studio.",
+   "for": "Students who love games, stories or both",
+   "status": "Interview, out now",
+   "edu": false,
+   "chapter": "The library",
+   "badge": null,
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/30/blizzard-historian-interview-xbox/"
+    }
+   ]
+  },
+  {
+   "id": "warhounds-smaller",
+   "title": "Warhounds takes up about 18 GB on an Xbox now, down from about 100",
+   "summary": "One setting was wrong when the game was put together, and its developers have corrected it. If you have it on a full console, that's about 80 GB back. School camp and the overpacked bag are our own example.",
+   "for": "Students with a full Xbox",
+   "status": "Available now",
+   "edu": false,
+   "chapter": "School camp",
+   "badge": null,
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "Windows Central",
+     "url": "https://tech.yahoo.com/gaming/articles/warhounds-latest-xbox-frees-over-142121162.html"
+    },
+    {
+     "outlet": "GameRant",
+     "url": "https://gamerant.com/xbox-game-update-cuts-file-size-82-gb/"
+    }
+   ]
+  },
+  {
+   "id": "ai-forecast-2027",
+   "title": "Microsoft's AI chief predicts that AI will be far more capable than any human by the end of 2027",
+   "summary": "It's one of 15 predictions he has posted for next year. It's one person's forecast, so try it in science or ethics: write it down, put the date on it, and check in a year. The time capsule is our own example.",
+   "for": "Science and ethics classes",
+   "status": "One person's forecast",
+   "edu": false,
+   "chapter": "The science lab",
+   "badge": null,
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "Sulat",
+     "url": "https://news.sulat.com/2026/12/30/suleyman-ai-predictions/"
+    },
+    {
+     "outlet": "Mustafa Suleyman on X",
+     "url": "https://x.com/mustafasuleyman/status/2137942334503370810"
+    }
+   ]
+  },
+  {
+   "id": "minecraft-hero-cape",
+   "title": "31 December is the last day to earn Minecraft's Hero Cape",
+   "summary": "It's for anyone who has played Minecraft Dungeons and then plays Minecraft Dungeons II with the same Microsoft account. The cape then turns up in Minecraft Java and Bedrock too. You need both games, and Minecraft doesn't say what time of day the offer ends.",
+   "for": "Students who play Minecraft Dungeons",
+   "status": "Last day: 31 December",
+   "edu": false,
+   "chapter": "Home time",
+   "badge": null,
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "Minecraft Help",
+     "url": "https://help.minecraft.net/hc/en-us/articles/48745057275661"
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 0.2,
+   "t": "One of the judges at this Minecraft contest is an actual judge."
+  },
+  {
+   "s": 3.75,
+   "t": "It's California's first school championship, and teams build something their town really needs."
+  },
+  {
+   "s": 9.59,
+   "t": "This is Microsoft for Education Daily."
+  },
+  {
+   "s": 11.94,
+   "t": "What's new, one classroom at a time."
+  },
+  {
+   "s": 15.72,
+   "t": "At two schools in South Africa, the teachers are back in class."
+  },
+  {
+   "s": 19.51,
+   "t": "A university's teaching them Word, Excel and PowerPoint."
+  },
+  {
+   "s": 23.1,
+   "t": "No talking at the back."
+  },
+  {
+   "s": 26.06,
+   "t": "Nine primary teachers in Bali have learned to type the marks just once, in Excel."
+  },
+  {
+   "s": 30.55,
+   "t": "Then Word writes the letters, one for every child."
+  },
+  {
+   "s": 34.34,
+   "t": "Got old chats in your own Copilot? Today's the last day to move them."
+  },
+  {
+   "s": 38.18,
+   "t": "Sign in to the new app, and they come too. School accounts are fine."
+  },
+  {
+   "s": 43.65,
+   "t": "This GitHub project has 244,000 gold stars, and 28 changes."
+  },
+  {
+   "s": 49.11,
+   "t": "So it's popular. Read it before you use it."
+  },
+  {
+   "s": 52.96,
+   "t": "Sports day. Three spreadsheets, half a million rows, and Excel wins nearly every race."
+  },
+  {
+   "s": 58.52,
+   "t": "Not the sums, though. LibreOffice is quicker, and it's free."
+  },
+  {
+   "s": 63.31,
+   "t": "The Macs in the art room need one small update by the end of January."
+  },
+  {
+   "s": 67.01,
+   "t": "Miss it, and Word and Excel will turn the rest away."
+  },
+  {
+   "s": 71.58,
+   "t": "Where did that download go? In January, Edge should pop up and show you."
+  },
+  {
+   "s": 75.94,
+   "t": "Clear one by mistake, and you should get an undo."
+  },
+  {
+   "s": 79.86,
+   "t": "Burglars got into Ivanti, which runs help desks, including a university's in Milwaukee."
+  },
+  {
+   "s": 85.21,
+   "t": "Changing the locks isn't enough, says Microsoft. Check nobody's fitted a cat flap."
+  },
+  {
+   "s": 91.24,
+   "t": "University databases on Azure SQL Managed Instance may be moving to a faster house."
+  },
+  {
+   "s": 96.36,
+   "t": "Same rent. Pack when you like, or wait for the van."
+  },
+  {
+   "s": 100.55,
+   "t": "If you could improve only one thing about Windows, what would you pick?"
+  },
+  {
+   "s": 104.08,
+   "t": "Microsoft's asking testers, but anyone can answer. Press Windows and F."
+  },
+  {
+   "s": 109.86,
+   "t": "He spelled a character's name wrong once, so he started keeping a little book."
+  },
+  {
+   "s": 113.96,
+   "t": "Now he keeps the history of World of Warcraft. The book got him the job."
+  },
+  {
+   "s": 119.17,
+   "t": "Warhounds, on Xbox, took up about a hundred gigabytes. It only needed eighteen."
+  },
+  {
+   "s": 124.29,
+   "t": "The rest was packed by mistake."
+  },
+  {
+   "s": 127.44,
+   "t": "Microsoft's head of AI thinks it'll be smarter than any of us by the end of next year."
+  },
+  {
+   "s": 131.77,
+   "t": "Write it down, and check in a year. That's science."
+  },
+  {
+   "s": 135.72,
+   "t": "Played both Minecraft Dungeons games? There's a hero's cape with your name on it."
+  },
+  {
+   "s": 140.01,
+   "t": "But only till the end of today. Run."
+  },
+  {
+   "s": 144.15,
+   "t": "If you could improve just one thing next year, what would it be?"
+  },
+  {
+   "s": 147.32,
+   "t": "Three. Two. One."
+  },
+  {
+   "s": 152.43,
+   "t": "That's day 66."
+  },
+  {
+   "s": 154.32,
+   "t": "Class dismissed."
+  },
+  {
+   "s": 157.66,
+   "t": "Tonight's homework? Rescue your chats."
+  },
+  {
+   "s": 160.15,
+   "t": "See you in the morning."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-31/Microsoft-for-Education-Daily_2026-12-31.mp4",
+  "mb": 23.5,
+  "bytes": 23509349,
+  "seconds": 163.46
+ },
+ "links": {}
+}
