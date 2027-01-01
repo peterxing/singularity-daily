@@ -1,4 +1,5 @@
-/* The standalone pages (play, eacc-vs-ea, neural-clash, vector-raid, navigate, light-geometry, chiral-lattice, de-sitter-lab, ruliad-lab,
+/* The standalone pages (play, eacc-vs-ea, neural-clash, vector-raid, navigate, lifelong-loop, light-geometry, chiral-lattice, de-sitter-lab,
+   ruliad-lab,
    shape-of-now, afterlight, hypothesis-atlas, gravity-lab, speaking, support), on top of base.css. */
 
 /* ================================================================== an app that fills the first screen, and the way down from it */
@@ -151,6 +152,13 @@ html:has(.playing-page) { --top-h: 105px; }
 .shelf i { display: block; margin-top: 7px; font: 400 18px/1.32 var(--serif); color: var(--bone); text-wrap: balance; }
 .shelf small { display: block; margin-top: 7px; font-size: 14px; text-wrap: balance; color: var(--dim); }
 .shelf.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (min-width: 1081px) { .shelf.five { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+@media (min-width: 761px) and (max-width: 1080px) { /* two to a row: the fifth has its words beside its picture, and fills the last one */
+  .shelf.five a:last-child { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(14px, 1.7vw, 24px); }
+  .shelf.five a:last-child img { grid-row: 1 / span 3; margin: 0; }
+  .shelf.five a:last-child b { align-self: end; }
+  .shelf.five a:last-child small { align-self: start; }
+}
 
 /* the people in the arcade's games who have really said when: the date each has given, soonest first */
 .who { columns: 2; column-gap: var(--gap); margin: 0; padding: 0; list-style: none; border-top: 3px solid var(--white); }

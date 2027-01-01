@@ -214,11 +214,22 @@ in the two games that can open on a chosen fighter (`?hero=<name>`) a link to pl
 Online play goes through each game's own server, not between players' devices. The show's daily `engine/build/game.py check` reports a
 game that stops loading or can't be framed any more, and anything its page here says that the game no longer does.
 
-**The games that run at their own addresses** (those three and the first) are framed by `arcade` in `daily/page.js`. On a big screen the
+**Lifelong Loop** (since 2 January 2027, Peter's request: "add lifelong loop in the play section and promote it in the microsoft for
+education daily shows") is at **peterxing.com/lifelong-loop** (`lifelong-loop.html`): Peter's free, open-source game about learning in
+Singapore, in which you take four friends across the island by learning bus, MRT, bike or plane, from preschool to night class at 42, and
+design AI helpers that keep people in charge. It runs from peterxing.github.io/lifelong-loop (its own repository,
+[`peterxing/lifelong-loop`](https://github.com/peterxing/lifelong-loop), which publishes it) and is framed like the arcade. It isn't about
+the forecasts, so what its page sets out is what's real in it (the map and the family guide) and what isn't (the people, and any school's
+part in it), with the one forecast about education beside them. Safari forgets what a framed page has saved when it closes, and this is a
+long journey, so the page also links to the game's own address. Its picture (`daily/play/loop-key.webp`) and share card
+(`daily/play/loop-og.jpg`) are from the game. Microsoft for Education Daily's last scene sends its viewers here once the homework's done,
+and its section has a card for the game beside the player. The daily `game.py check` watches what the page says of it.
+
+**The games that run at their own addresses** (those three, the first and Lifelong Loop) are framed by `arcade` in `daily/page.js`. On a big screen the
 game fills the first screen. On a phone there's too little room for that between the bars, an iPhone can't put a framed game in full
 screen, and a page that two busy thumbs have zoomed can't be zoomed back, so the game waits behind its picture until *Play*, then has the
 whole window, with a thin bar for the way out: across the top, or beside the notch when the phone's on its side. *Close*, or going back,
-ends it. All five games share the row under the bar (each page has its own copy of it: add a game to all five), and the strip under a
+ends it. All six games share the row under the bar (each page has its own copy of it: add a game to all six), and the strip under a
 game drops out of the first screen before the game gets any smaller than it was without that row.
 
 **The labs** (since 13, 22, 24 and 25 December 2026 and 1 January 2027, Peter's requests) are interactive models of new physics
@@ -406,7 +417,7 @@ Older episodes stream from their release (or download).
 
 peterxing.com is served by the [`post-agi-planning`](https://github.com/peterxing/post-agi-planning) Vercel project. Its
 Routing Middleware (`middleware.ts`) serves this site at the bare domain, and `vercel.json` proxies `/daily` (an alias),
-`/daily/*`, `/support`, `/speaking`, `/play`, `/eacc-vs-ea`, `/neural-clash`, `/vector-raid`, `/navigate`, `/light-geometry`,
+`/daily/*`, `/support`, `/speaking`, `/play`, `/eacc-vs-ea`, `/neural-clash`, `/vector-raid`, `/lifelong-loop`, `/navigate`, `/light-geometry`,
 `/chiral-lattice`, `/de-sitter-lab`, `/ruliad-lab`, `/shape-of-now`, `/afterlight`, `/hypothesis-atlas`, `/gravity-lab` and `/2027` here. `/support` is
 `support.html`, the supporter page (US$5 a month or a tip,
 through Stripe Payment Links in Transhumanism Australia's account); `engine/build/support.js page` in the

@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Play Lifelong Loop · a free game about learning, on a map of the real Singapore</title>
+<meta name="description" content="A free game in your browser by Peter Xing. Cross the real Singapore by learning bus, MRT, bike or plane, from preschool to night class at 42, and design AI helpers that keep people in charge.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'self'; frame-src https://peterxing.github.io/lifelong-loop/; base-uri 'self'; form-action 'none'; object-src 'none'">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="canonical" href="https://peterxing.com/lifelong-loop">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Singularity Daily">
+<meta property="og:title" content="Lifelong Loop">
+<meta property="og:description" content="Cross Singapore by learning bus, MRT, bike or plane, from preschool to night class at 42, and design AI helpers that keep people in charge. Free in your browser.">
+<meta property="og:url" content="https://peterxing.com/lifelong-loop">
+<meta property="og:image" content="https://peterxing.github.io/singularity-daily/daily/play/loop-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Lifelong Loop. A smiling green and cream double-decker bus drives past the towers of Marina Bay Sands.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="daily/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://peterxing.github.io">
+<link rel="stylesheet" href="daily/base.css?v=20270102a">
+<link rel="stylesheet" href="daily/page.css?v=20270102a">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Lifelong Loop","url":"https://peterxing.com/lifelong-loop","sameAs":["https://peterxing.github.io/lifelong-loop/","https://github.com/peterxing/lifelong-loop"],"description":"A free, open-source browser game about learning for life, on a map of the real Singapore: cross the island by learning bus, MRT, bike or plane, from preschool to coming back as an adult, and design AI helpers that keep people in charge.","image":"https://peterxing.github.io/singularity-daily/daily/play/loop-og.jpg","author":{"@type":"Person","name":"Peter Xing","url":"https://peterxing.com/"},"gamePlatform":"Web browser","applicationCategory":"Game","genre":["Adventure","Educational","Simulation"],"playMode":["SinglePlayer"],"inLanguage":"en","isAccessibleForFree":true}</script>
+<script src="daily/look.js?v=20270102a"></script>
+<script src="daily/page.js?v=20270102a" defer></script>
+</head>
+<body class="playing-page">
+<a class="skip" href="#real">Skip past the game</a>
+<header class="top">
+  <div class="top-in wrap">
+    <a class="brand" href="./" aria-label="The Singularity Daily, front page"><span class="brand-the">The</span> Singularity Daily<span class="brand-dot" aria-hidden="true"></span></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h13v13.5a1.5 1.5 0 0 0 3 0V9h-3M7 9h7M7 12.5h7M7 16h4M4 5v13.5A1.5 1.5 0 0 0 5.5 20h13"/></svg><span>Today</span></a>
+      <a href="./#/forecasts"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18M3 20V4"/><circle cx="8" cy="14" r="1.6"/><circle cx="12.5" cy="9" r="1.6"/><circle cx="18.5" cy="6.5" r="1.6"/><circle cx="16" cy="15" r="1.6"/></svg><span>Forecasts</span></a>
+      <a href="./#/solved"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="1.6"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(120 12 12)"/></svg><span>Frontier</span></a>
+      <a href="./#/guide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 4.8 7 4.3 3.5 4.5v13.6c3.5-.2 6.5.3 8.5 1.9 2-1.6 5-2.1 8.5-1.9V4.5C17 4.3 14 4.8 12 6.5Zm0 0V20"/></svg><span>The Guide</span></a>
+      <a href="./#/episodes"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3Z"/></svg><span>Shows</span></a>
+      <a class="nav-play" href="play" aria-current="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 8h9a4.5 4.5 0 0 1 4.4 5.4l-.7 3.3a2.4 2.4 0 0 1-4.3.9L14.5 16h-5l-1.4 1.6a2.4 2.4 0 0 1-4.3-.9l-.7-3.3A4.5 4.5 0 0 1 7.5 8ZM8 10.5v3M6.5 12h3M15.5 11h.01M17.5 13h.01"/></svg><span>Play</span></a>
+    </nav>
+    <div class="top-side">
+      <a href="#share">Share the game</a>
+      <button type="button" class="edition" id="editionBtn" aria-pressed="false" aria-label="Day edition: a light page for reading" title="Day edition"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path class="half" d="M12 4a8 8 0 0 1 0 16Z"/></svg></button>
+    </div>
+  </div>
+  <nav class="subnav" aria-label="The games"><div class="wrap"><a href="play">Clash of Futures</a><a href="eacc-vs-ea">e/acc vs EA</a><a href="neural-clash">Neural Clash</a><a href="vector-raid">Vector Raid</a><a href="navigate">Navigate the Future</a><a href="lifelong-loop" aria-current="page">Lifelong Loop</a></div></nav>
+</header>
+<main>
+<section class="stage" id="stage" aria-label="Lifelong Loop, the game" style="background-image:linear-gradient(0deg,#070708 1%,rgba(7,7,8,0) 24%),url(daily/play/loop-key.webp);--tall:auto 84%;--tall-at:80% 0" data-app="https://peterxing.github.io/lifelong-loop/" data-name="Lifelong Loop" data-who="by bus, MRT, bike or plane" data-title="Lifelong Loop, a game about learning in Singapore">
+<noscript><a class="btn solid open" href="https://peterxing.github.io/lifelong-loop/">Open the game</a></noscript>
+</section>
+<a class="strip" href="#facts"><span class="long">The people are made up. <span class="way-down"><b>The map and the guide for families are real</b>: see what's what &darr;</span></span><span class="short">The people are made up. <span class="way-down"><b>The map is real</b> &darr;</span></span></a>
+<div class="pg wrap">
+<section id="real">
+<h1>Lifelong Loop</h1>
+<div class="two">
+<p class="kicker">A free game by Peter&nbsp;Xing</p>
+<div>
+<p class="lede">Take the wheel of a green and cream double-decker and cross the real Singapore. Four friends get on at age five, and you see them all the way to night class at 42. At each stop something about learning could go better: work out what, then design an AI helper that keeps people in charge.</p>
+</div>
+</div>
+<ul class="plays">
+<li><h3>Get across</h3><p>Drive the bus, ride any MRT or LRT line, cycle the island's real paths, or land a plane at Changi.</p></li>
+<li><h3>Find who's stuck</h3><p>Each stop has three or four moments to put right. There are no trick answers: the tempting ones are what sensible people really do.</p></li>
+<li><h3>Design the helper</h3><p>Choose what an AI agent may look at, what it does and who decides.</p></li>
+<li><h3>Run ten weeks</h3><p>Watch the group beside the same people without your helper. Half-way, you find out whether its dashboard was telling the truth.</p></li>
+</ul>
+</section>
+
+<section id="facts">
+<h2>What's real, and what isn't</h2>
+<p class="say">The people and their stories are made up, and no school, campus or agency took part in the game or endorses it. The island they cross is the real one.</p>
+<div class="ways flush">
+<a class="way" href="https://peterxing.github.io/lifelong-loop/#guide" target="_blank" rel="noopener"><span class="k">For parents and students</span><span class="t">The family guide &#8599;</span><span class="s">About 140 facts, from registering for preschool to studying here from overseas. Each links to its official page and is checked once a day.</span></a>
+<a class="way" href="https://github.com/peterxing/lifelong-loop#the-digital-twin" target="_blank" rel="noopener"><span class="k">Where the city comes from</span><span class="t">The map &#8599;</span><span class="s">Streets, stations, flats and cycling paths, from OpenStreetMap and Singapore's open data. Train times and many building heights are estimates.</span></a>
+<a class="way" href="https://github.com/peterxing/lifelong-loop/blob/main/docs/SIMULATION.md" target="_blank" rel="noopener"><span class="k">What happens in ten weeks</span><span class="t">The simulation &#8599;</span><span class="s">Nothing about the result is scripted. See which studies it leans on, and where it shouldn't be trusted.</span></a>
+<a class="way" href="./#/forecasts/2036-6"><span class="k">What the Guide expects</span><span class="t">Learning in 2036</span><span class="s">One of this site's forecasts is about what education is for when it's no longer about getting a job. See its odds and its test.</span></a>
+</div>
+</section>
+
+<section>
+<h2>More games</h2>
+<div class="shelf five">
+<a href="play"><img src="daily/play/arcade/clash-of-futures.webp" width="960" height="600" alt="" loading="lazy"><b>Clash of Futures</b><i>Every power is a real AI forecast, rolled at its real odds</i><small>1 to 8 players · alone, on one screen or online</small></a>
+<a href="eacc-vs-ea"><img src="daily/play/arcade/eacc-vs-ea.webp" width="1280" height="800" alt="" loading="lazy"><b><span class="lc">e/acc vs EA</span></b><i>Five a side over how fast AI should go</i><small>1 to 10 players · alone or online</small></a>
+<a href="neural-clash"><img src="daily/play/arcade/neural-clash.webp" width="1280" height="800" alt="" loading="lazy"><b>Neural Clash</b><i>One against one, first to two rounds</i><small>1 or 2 players · alone, on one keyboard or online</small></a>
+<a href="vector-raid"><img src="daily/play/arcade/vector-raid.webp" width="1280" height="800" alt="" loading="lazy"><b>Vector Raid</b><i>Run, gun and bring down the Overseer</i><small>1 or 2 players · alone, on one keyboard or online</small></a>
+<a href="navigate"><img src="daily/play/key.webp" width="960" height="540" alt="" loading="lazy"><b>Navigate the Future</b><i>Live through AI's possible futures, or take the wheel</i><small>A 3D story, or a drive</small></a>
+</div>
+</section>
+
+<section id="share">
+<h2>Share the game</h2>
+<div class="two">
+<p class="kicker">Know a parent, a student or a teacher?</p>
+<div>
+<p style="margin-bottom:18px">Send them to <b>peterxing.com/lifelong-loop</b>.</p>
+<div class="cta">
+<button class="btn solid" type="button" id="shareBtn" data-title="Lifelong Loop" data-text="Cross Singapore by learning bus, MRT, bike or plane, and design AI helpers that keep people in charge. A free game by Peter Xing." hidden>Copy link</button>
+<a class="btn" href="https://x.com/intent/post?text=Cross%20Singapore%20by%20learning%20bus%2C%20MRT%2C%20bike%20or%20plane%2C%20and%20design%20AI%20helpers%20that%20keep%20people%20in%20charge%3A%20Lifelong%20Loop%2C%20a%20free%20game%20by%20%40peterxing&amp;url=https%3A%2F%2Fpeterxing.com%2Flifelong-loop" target="_blank" rel="noopener">Post on X &#8599;</a>
+<a class="btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fpeterxing.com%2Flifelong-loop" target="_blank" rel="noopener">LinkedIn &#8599;</a>
+<a class="btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpeterxing.com%2Flifelong-loop" target="_blank" rel="noopener">Facebook &#8599;</a>
+</div>
+<span class="status" id="shareMsg" role="status"></span>
+</div>
+</div>
+</section>
+
+<section class="more">
+<h2>Around the game</h2>
+<div class="two">
+<p class="kicker">The code, and a show for schools</p>
+<div class="aside">
+<p>The code, the models and the music are open source, and there's a more detailed version for Windows: <a href="https://github.com/peterxing/lifelong-loop" target="_blank" rel="noopener">find both on GitHub &#8599;</a></p>
+<p>Work in a school or a university? <a href="./#/education">Microsoft for Education Daily</a> has what's new for campuses every morning.</p>
+<p><a href="speaking">Book Peter to speak</a></p>
+</div>
+</div>
+</section>
+
+<div class="fine">
+<p>Lifelong Loop is a game and a conversation starter, not advice, and its simulation can't predict a real class. Dates and fees change, so follow a fact's link before you decide.</p>
+<p>It has no accounts, cookies, tracking or adverts. Your progress stays in your own browser. Played here, it's kept apart from the game's own address, and Safari forgets it when it closes, so for the whole journey <a href="https://peterxing.github.io/lifelong-loop/" target="_blank" rel="noopener">open the game in its own tab &#8599;</a>. Do the same if it doesn't load here: it runs from peterxing.github.io. GitHub hosts it, so GitHub sees your internet address, as any website does.</p>
+<p>Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>, with government data under Singapore's Open Data Licence.</p>
+</div>
+</div>
+</main>
+<footer class="foot"><div class="wrap"><a class="brand" href="./"><span class="brand-the">The</span> Singularity Daily<span class="brand-dot" aria-hidden="true"></span></a><p><a href="./#/today">Today's episode</a> · <a href="./#/guide">The Guide</a> · <a href="support">Support the show</a> · <a href="speaking">Book Peter to speak</a></p></div></footer>
+</body>
+</html>

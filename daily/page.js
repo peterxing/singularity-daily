@@ -4,8 +4,8 @@
    production project); the words in the page are the fallback. Light Geometry also opens at one of its sections with ?view=<section>, the
    others at #<view> (The Shape of Now has no such addresses; the Hypothesis Atlas's are its studies' numbers, #01 and on). Singularity:
    Navigate the Future's page quotes the game's own words from daily/data/game.json, which the show's daily game check
-   (engine\build\game.py) refreshes from the live game. The games that run at an address of their own (that one and the three of the
-   arcade: a .stage with data-app) are framed by arcade() below, which on a phone gives them the whole window, and the arcade's pages list
+   (engine\build\game.py) refreshes from the live game. The games that run at an address of their own (that one, the three of the arcade
+   and Lifelong Loop: a .stage with data-app) are framed by arcade() below, which on a phone gives them the whole window, and the arcade's pages list
    the people in them who have really said when (cast). The share button opens the browser's share sheet, or copies the page's address. */
 (function () {
   var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];

@@ -308,6 +308,7 @@ a.fp-col:hover .t { color: var(--orange); }
 .fp-special:hover { color: var(--bone); }
 .fp-special:hover .t { color: var(--orange); }
 .fp-special:hover .go { background: var(--white); color: var(--ink); }
+@media (min-width: 761px) { #startLoop img { aspect-ratio: 1600 / 740; object-fit: cover; object-position: 50% 92%; } } /* as tall as the words beside it */
 .fp-game { position: relative; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; min-height: clamp(400px, 45vw, 620px); margin-top: clamp(48px, 6vw, 88px); padding: clamp(20px, 3vw, 44px); border-radius: var(--radius); overflow: hidden; background: linear-gradient(90deg, rgba(7, 7, 8, 0.95) 0, rgba(7, 7, 8, 0.87) 28%, rgba(7, 7, 8, 0.42) 41%, rgba(7, 7, 8, 0) 51%), url(play/clash-key.webp) 100% 50% / cover no-repeat, var(--screen); color: #f6f3ec; text-decoration: none; }
 .fp-game .k { margin-bottom: 12px; color: #ff8a5c; }
 .fp-game .t { font: 400 clamp(38px, 6.5vw, 96px)/0.93 var(--display); text-transform: uppercase; max-width: 7ch; text-wrap: initial; }
@@ -1162,6 +1163,13 @@ html.reading { overflow: hidden; }
 .edu-status { font-weight: 700; font-size: 14px; color: var(--dim); }
 .edu-status.ga { color: var(--green); } .edu-status.rolling { color: var(--orange); } .edu-status.preview { color: var(--cool); } .edu-status.alert { color: var(--rose); }
 .edu-card:not(:has(.links)) { grid-template-columns: minmax(0, 74ch); }
+.edu-playtime { display: grid; grid-template-columns: 148px minmax(0, 1fr); gap: 0 16px; align-content: center; margin-top: 30px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--white); text-decoration: none; } /* what the show ends on, once the homework's done */
+.edu-playtime img { grid-row: 1 / span 3; align-self: center; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 4px; box-shadow: 0 0 0 1px var(--line); transition: box-shadow 0.12s; }
+.edu-playtime .k { align-self: end; margin-bottom: 5px; font-weight: 600; font-size: 14.5px; color: var(--dim); }
+.edu-playtime b { font: 400 27px/1 var(--display); text-transform: uppercase; }
+.edu-playtime i { align-self: start; margin-top: 5px; font: 400 17px/1.3 var(--serif); text-wrap: balance; color: var(--bone); }
+.edu-playtime:hover { color: var(--white); }
+.edu-playtime:hover img { box-shadow: 0 0 0 2px var(--fill); }
 .about { padding-bottom: 10px; }
 .about h2 { margin: 0 0 22px; padding-top: 14px; border-top: 1px solid var(--line-2); font: 400 clamp(34px, 4.6vw, 66px)/0.95 var(--display); text-transform: uppercase; color: var(--white); }
 .about-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 var(--gap); font: 400 19px/1.52 var(--serif); }
