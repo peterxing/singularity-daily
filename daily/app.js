@@ -2056,17 +2056,26 @@
     }
   }
 
+  // The contents: a line for each chapter and, down the edge, the three routes (the key above the list is where they set off), each
+  // running from its name through its own chapters to the last of them.
+  const tie = s => s.replace(/ (?=[\u2013\u2014] )/g, '\u00a0'); // a dash stays with the word before it
   function renderBook() {
-    $('chapterList').replaceChildren(...guide.chapters.map((c, i) => h('li', null,
-      h('a', { class: `chap ${c.route}`, href: `#/guide/chapter-${c.idx}` },
-        h('span', { class: 'k' }, h('span', { text: i === 0 ? 'Start here' : c.kicker }), c.route ? h('span', { class: `route-word ${c.route}`, text: ROUTES[c.route] }) : null),
-        h('span', { class: 't', text: c.title }),
-        c.lede ? h('span', { class: 'l', text: c.lede }) : null,
-        h('span', { class: 'm mono', text: `${c.mins} min read` })))));
-    $('readerTocList').replaceChildren(...guide.chapters.map(c => h('li', null, h('a', { href: `#/guide/chapter-${c.idx}`, 'data-idx': String(c.idx), text: c.title }))));
-    $('startBook').href = `#/guide/chapter-${guide.chapters[0].idx}`;
-    $('startBookT').textContent = guide.chapters[0].title;
-    $('startBookN').textContent = `${guide.chapters.length} chapters`;
+    const all = guide.chapters, keys = Object.keys(ROUTES), ends = keys.map(r => all.map(c => c.route).lastIndexOf(r));
+    const lanes = (c, i) => h('span', { class: 'gr-l', 'aria-hidden': 'true' }, keys.map((r, k) =>
+      h('i', { class: `${c.route === r ? 'at ' : ''}${i > ends[k] ? 'off' : i === ends[k] ? 'end' : ''}`.trim() || null })));
+    const size = on => `${on.length} ${on.length === 1 ? 'chapter' : 'chapters'}, ${on.reduce((n, c) => n + c.mins, 0)} min`;
+    $('chapterList').replaceChildren(...all.map((c, i) => h('li', null,
+      h('a', { class: `chap ${c.route}`, href: `#/guide/chapter-${c.idx}` }, lanes(c, i),
+        h('span', { class: 'k' }, h('span', { text: i === 0 ? 'Start here' : c.kicker }), c.route ? h('span', { class: 'r', text: ROUTES[c.route] }) : null),
+        h('span', { class: 't', text: tie(c.title) }),
+        h('span', { class: 'l', text: tie(c.lede) }),
+        h('span', { class: 'm', text: `${c.mins} min read` })))));
+    $('guideSize').textContent = size(all);
+    $('guideRoutes').querySelectorAll('small').forEach((el, k) => { const on = all.filter(c => c.route === keys[k]); el.textContent = on.length ? size(on) : ''; });
+    $('readerTocList').replaceChildren(...all.map(c => h('li', null, h('a', { href: `#/guide/chapter-${c.idx}`, 'data-idx': String(c.idx), text: c.title }))));
+    $('startBook').href = $('guideStart').href = `#/guide/chapter-${all[0].idx}`;
+    $('startBookT').textContent = all[0].title;
+    $('startBookN').textContent = `${all.length} chapters`;
     if (front) front.book();
   }
 
@@ -2076,7 +2085,8 @@
     const roles = (Array.isArray(a.roles) ? a.roles : []).filter(r => r && r.org);
     const li = safeHttps(a.linkedin);
     $('authorBox').replaceChildren(
-      h('p', { class: 'author-name', text: dec(a.name || 'Peter Xing') }),
+      h('div', { class: 'author-id' }, h('p', { class: 'author-name', text: dec(a.name || 'Peter Xing') }),
+        h('img', { src: 'daily/speaking/peter-xing.webp', width: '900', height: '808', alt: 'Peter Xing', loading: 'lazy' })),
       h('p', { class: 'author-head', text: dec(a.headline) }),
       h('p', { class: 'author-book' }, 'Author of ', h('a', { href: KINDLE, target: '_blank', rel: 'noopener' },
         h('em', { text: "The Hitchhiker's Guide to the Singularity" }), ', out now on Kindle \u2197')),
@@ -2105,6 +2115,14 @@
       }
       if (el.localName === 'a' && /^https?:/i.test(el.getAttribute('href') || '')) { el.target = '_blank'; el.rel = 'noopener'; }
     });
+    // Its quotes and dashes are set like the rest of the site's, a block at a time: a mark and the word it opens can be in different nodes.
+    const w = document.createTreeWalker(frag, NodeFilter.SHOW_TEXT), blocks = new Map();
+    for (let n; (n = w.nextNode());) { const b = n.parentElement && n.parentElement.closest('p,li,h1,h2,h3,h4,td,th,figcaption,blockquote,div'); blocks.set(b, [...(blocks.get(b) || []), n]); }
+    for (const nodes of blocks.values()) {
+      const was = nodes.map(n => n.data).join(''), now = tie(curl(was));
+      let at = 0;
+      if (now !== was && now.length === was.length) for (const n of nodes) { const end = at + n.data.length; n.data = now.slice(at, end); at = end; }
+    }
     return frag;
   }
   function guideLink(v) {

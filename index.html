@@ -24,16 +24,16 @@
 <link rel="preload" href="daily/fonts/Anton-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="daily/fonts/SchibstedGrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="daily/fonts/Newsreader-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="daily/base.css?v=20261231a">
-<link rel="stylesheet" href="daily/site.css?v=20261231a">
-<script src="daily/look.js?v=20261231a"></script>
-<script src="daily/route.js?v=20261231a"></script>
-<script src="daily/members.js?v=20261231a" defer></script>
-<script src="daily/front.js?v=20261231a" defer></script>
-<script src="daily/atlas.js?v=20261231a" defer></script>
-<script src="daily/app.js?v=20261231a" defer></script>
-<script src="daily/th.js?v=20261231a" defer></script>
-<script src="daily/edu.js?v=20261231a" defer></script>
+<link rel="stylesheet" href="daily/base.css?v=20270101a">
+<link rel="stylesheet" href="daily/site.css?v=20270101a">
+<script src="daily/look.js?v=20270101a"></script>
+<script src="daily/route.js?v=20270101a"></script>
+<script src="daily/members.js?v=20270101a" defer></script>
+<script src="daily/front.js?v=20270101a" defer></script>
+<script src="daily/atlas.js?v=20270101a" defer></script>
+<script src="daily/app.js?v=20270101a" defer></script>
+<script src="daily/th.js?v=20270101a" defer></script>
+<script src="daily/edu.js?v=20270101a" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the page</a>
@@ -383,13 +383,13 @@
       <h2 id="guideTitle">The Hitchhiker's Guide to the Singularity</h2>
       <p class="guide-tag" id="guideTag">The future is still unwritten.</p>
       <p class="section-sub" id="guideDeck">A journey through artificial general intelligence, superintelligence, and the human choices in between.</p>
-      <p class="section-sub">It's where the forecasts the show checks every morning come from.</p>
-      <p class="guide-buy"><a class="btn btn-kindle solid" href="https://www.amazon.com.au/dp/B0HRRCXLRY" target="_blank" rel="noopener">Buy the Kindle edition ↗</a><span>Read it free right here, or take it with you: the book is out now on Kindle.</span></p>
-    </div>
-    <div class="guide-key" id="guideKey">
-      <p><b>AGI</b> Broad, human-level capability across tasks.</p>
-      <p><b>ASI</b> Intelligence beyond human capability.</p>
-      <p class="note">Neither a model launch nor a news headline establishes that a threshold has been crossed.</p>
+      <p class="section-sub">It's where <a href="#/forecasts">the forecasts</a> the show checks every morning come from.</p>
+      <p class="guide-buy"><a class="btn btn-primary" id="guideStart" href="#/guide/chapter-0">Read it free right here →</a><span>or take it with you: the book is out now on Kindle.</span><a class="btn btn-kindle solid" href="https://www.amazon.com.au/dp/B0HRRCXLRY" target="_blank" rel="noopener">Buy the Kindle edition ↗</a></p>
+      <div class="guide-key" id="guideKey">
+        <p><b>AGI</b> Broad, human-level capability across tasks.</p>
+        <p><b>ASI</b> Intelligence beyond human capability.</p>
+        <p class="note">Neither a model launch nor a news headline establishes that a threshold has been crossed.</p>
+      </div>
     </div>
     <nav class="guide-toc" aria-label="In the Guide">
       <a href="#/guide/read">Chapters</a>
@@ -401,7 +401,13 @@
 
     <div class="guide-part" id="guide-read" aria-labelledby="guideReadTitle">
       <div class="chapter"><span class="n">01</span><h3 id="guideReadTitle">Read the guide</h3></div>
-      <p class="section-sub">Peter's original chapters, from the capability frontier to the choices that remain ours. Three routes run through them: <span class="route-word capability">Capability</span> asks when, <span class="route-word abundance">Abundance</span> asks how to thrive, and <span class="route-word risk">Risk</span> asks what could go wrong.</p>
+      <p class="guide-size" id="guideSize"></p>
+      <p class="section-sub">Peter's original chapters, from the capability frontier to the choices that remain ours. Three routes run through them:</p>
+      <div class="gr-key" id="guideRoutes">
+        <p class="gr"><span class="gr-l" aria-hidden="true"><i class="from"></i></span><span><b>Capability</b> asks when, <small></small></span></p>
+        <p class="gr"><span class="gr-l" aria-hidden="true"><i></i><i class="from"></i></span><span><b>Abundance</b> asks how to thrive, and <small></small></span></p>
+        <p class="gr"><span class="gr-l" aria-hidden="true"><i></i><i></i><i class="from"></i></span><span><b>Risk</b> asks what could go wrong. <small></small></span></p>
+      </div>
       <p class="mono guide-status" id="guideStatus" role="status">The chapters load from the Guide as you get here.</p>
       <ol class="book" id="chapterList"></ol>
     </div>
@@ -409,7 +415,7 @@
     <div class="guide-part" id="guide-author" aria-labelledby="guideAuthorTitle">
       <div class="chapter"><span class="n">02</span><h3 id="guideAuthorTitle">About the author</h3></div>
       <div class="author" id="authorBox">
-        <p class="author-name">Peter Xing</p>
+        <div class="author-id"><p class="author-name">Peter Xing</p><img src="daily/speaking/peter-xing.webp" width="900" height="808" alt="Peter Xing" loading="lazy"></div>
         <p class="author-head">Futurist, keynote speaker and technologist.</p>
         <p class="author-book">Author of <a href="https://www.amazon.com.au/dp/B0HRRCXLRY" target="_blank" rel="noopener"><em>The Hitchhiker's Guide to the Singularity</em>, out now on Kindle ↗</a></p>
         <p><a href="https://www.linkedin.com/in/peter-xing/" rel="noopener">About Peter on LinkedIn ↗</a></p>

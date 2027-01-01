@@ -94,11 +94,11 @@ Every address below opens its own part.
   for the site sync to check. erdosproblems.com stopped showing statuses and solved counts in October 2026 so its problems
   read as questions rather than a scoreboard; the section reports the database's counts with that context and credits no one
   with a solution.
-- **The Guide** — *The Hitchhiker's Guide to the Singularity* (`#/guide`): its chapters, read in place
-  (`#/guide/chapter-N`), and the author. The chapters and author notes are read live from the Guide's published page and
-  data on the same origin (`/guide` and `/author.json`), so they never go stale. The site no longer links to the legacy
-  `/guide` page, but it is still the source of the chapter text, so it has to stay deployed. Elsewhere (the Pages copy)
-  the section points readers to peterxing.com. The book is also sold on Kindle
+- **The Guide** — *The Hitchhiker's Guide to the Singularity* (`#/guide`): its contents, with the three routes through it drawn
+  down the edge, its chapters, read in place (`#/guide/chapter-N`), and the author. The chapters and author notes are read live
+  from the Guide's published page and data on the same origin (`/guide` and `/author.json`), so they never go stale. The site no
+  longer links to the legacy `/guide` page, but it is still the source of the chapter text, so it has to stay deployed. Elsewhere
+  (the Pages copy) the section points readers to peterxing.com. The book is also sold on Kindle
   ([amazon.com.au/dp/B0HRRCXLRY](https://www.amazon.com.au/dp/B0HRRCXLRY)): the front page, the section's intro, the
   end of every chapter in the reader, the author note, About the show and the footer link to it.
 - **Every episode** — the archive. The page checks for a new episode, verdict or revision every ten minutes while it's open.
@@ -305,8 +305,16 @@ problems, which the site only counts, as a field of dots that fills from the lef
 computer-checked proof no one has digested yet, then the rest. Pointing at a number says which problem it is, and clicking goes to
 its place in the lists further down, opened; on a touch screen the first tap does the one and a second the other. The numbers are
 kept from the Tab key and from screen readers, because those lists say all of it in words. Before 31 December the tally had one thin
-bar, which hid that nearly every solved problem is one of Erdős's, and the lists it speaks of came five screens later, or seven on a
-phone, after the labs.
+bar, which hid that nearly every solved problem is one of Erdős's, and the lists it speaks of came nearly four screens later, or
+seven on a phone, after the labs.
+
+**The Guide's page** opens the book. Its first button is the way in to the first chapter (before 1 January the only one sold the
+Kindle edition, and "Read it free right here" was just words beside it), and its chapters are a contents page (`renderBook` in
+`daily/app.js`): a line each, with its number, its name, what it says and how long it takes. Down the edge run the three routes the
+Guide names, each a line from its name through its own chapters to the last of them; pointing at a route, or at a chapter on it,
+lights the whole route. They used to be told apart by blue, green and rose, which everywhere else here mean someone else's, right
+and wrong, so now it's their place that does it, and every chapter says which it's on. The minutes are the site's own count, at 230
+words a minute, and the totals add up the ones shown. What AGI and ASI mean is in the margin.
 
 **Benchmarks on a phone** are rows, as the forecasts are: the best score over the climb to it, the way odds sit over their gauge, then
 the test and who leads it. Tapping a row opens the rest of its card (`foldBench` in `daily/app.js`), and so does a link to that

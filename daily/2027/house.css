@@ -81,6 +81,7 @@
   .fcs li:first-child { border-top: 0; padding-top: 0; }
   .fcs li:last-child { padding-bottom: 0; }
   .fcs .od { font-size: 23px; }
+  .room .now { width: min-content; white-space: normal; } /* "now 61%" on two lines: on one it's wider than its column, and runs into the forecast */
   .fcs div > a, .ft { font-size: 18.5px; }
   .eve { grid-template-columns: minmax(0, 1fr); margin-top: 26px; padding-top: 22px; }
   .eve .fcs li:first-child { grid-template-columns: 86px minmax(0, 1fr); padding: 12px 0 14px; border-top: 1px solid var(--line); }
