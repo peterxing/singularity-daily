@@ -1435,7 +1435,7 @@
       `A problem on two lists counts on each (the Riemann hypothesis is on three), and ${prNum((P.lists.find(l => l.erdos) || {}).count || 0)} of the ${prNum(t.problems)} are Erdős problems. `,
       'Statuses are checked every day against Wikipedia, whose text is shared under CC BY-SA 4.0; the Erdős counts come from its database on GitHub (Apache-2.0). ',
       'Each science\u2019s open problems are the top-level entries on Wikipedia\u2019s list of unsolved problems in that field, some of which group several questions, so the counts are a guide, not a census. ',
-      'The labs are interactive models of new physics papers that haven\u2019t been peer reviewed (Light Geometry\u2019s is anonymous, and its physics unverified) and, in the Ruliad Lab, of an idea from an essay that hasn\u2019t been either. The Shape of Now starts from tested relativity and goes on to speculation, and Afterlight is a thought experiment with no evidence behind it. They\u2019re here as an example of where things are heading, not as solved problems. ',
+      'The labs are interactive models of new physics papers that haven\u2019t been peer reviewed (Light Geometry\u2019s is anonymous, and its physics unverified) and, in the Ruliad Lab, of an idea from an essay that hasn\u2019t been either. The Shape of Now tells a made-up day, with tested relativity and then some speculation behind it, and Afterlight is a thought experiment with no evidence behind it. They\u2019re here as an example of where things are heading, not as solved problems. ',
       A ? 'The Hypothesis Atlas is a collection of ideas that haven\u2019t been tested or peer reviewed, and everything it shows is simulated. ' : '',
       `Pulled ${[f.wikipedia, f.erdos].filter(Boolean).map(x => dayMonthYear(x.slice(0, 10)))[0] || 'daily'}.`);
   }
@@ -2050,6 +2050,7 @@
     const chapters = [...doc.querySelectorAll('#bookSource > article[data-idx]')].map(a => ({
       idx: Number(a.dataset.idx), kicker: txt(a.querySelector('.reader-eyebrow')), route: routeOf(txt(a.querySelector('.reader-route'))),
       title: txt(a.querySelector('h1')), lede: txt(a.querySelector('.lede')), mins: Math.max(1, Math.round(txt(a).split(' ').length / 230)), node: a,
+      revised: /^\d{4}-\d{2}-\d{2}$/.test(a.dataset.revised || '') ? a.dataset.revised : '', why: txt(a.querySelector('.reader-revised')).replace(/^Revised [^.]*\.\s*/, ''),
     })).filter(c => Number.isInteger(c.idx) && c.title).sort((a, b) => a.idx - b.idx);
     if (!chapters.length) throw new Error('no chapters in the Guide page');
     guide.chapters = chapters;
@@ -2081,6 +2082,11 @@
         h('span', { class: 'l', text: tie(c.lede) }),
         h('span', { class: 'm', text: `${c.mins} min read` })))));
     $('guideSize').textContent = size(all);
+    // The book is revised every day (engine\build\book.py): which chapter changed last, when and why.
+    const last = all.map(c => c.revised).sort().pop(), fresh = last ? all.filter(c => c.revised === last) : [];
+    $('guideLatest').replaceChildren(...(!last ? [] : fresh.length === 1
+      ? [`Latest, on ${dayMonthYear(last)}: `, h('a', { href: `#/guide/chapter-${fresh[0].idx}`, text: fresh[0].title }), `. ${curl(fresh[0].why)} `]
+      : [`${fresh.length === all.length ? 'All of them' : `${fresh.length} of them`} were revised on ${dayMonthYear(last)}. `]));
     $('guideRoutes').querySelectorAll('small').forEach((el, k) => { const on = all.filter(c => c.route === keys[k]); el.textContent = on.length ? size(on) : ''; });
     $('readerTocList').replaceChildren(...all.map(c => h('li', null, h('a', { href: `#/guide/chapter-${c.idx}`, 'data-idx': String(c.idx), text: c.title }))));
     $('startBook').href = $('guideStart').href = `#/guide/chapter-${all[0].idx}`;

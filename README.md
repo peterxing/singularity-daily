@@ -102,7 +102,10 @@ Every address below opens its own part.
   with a solution.
 - **The Guide** — *The Hitchhiker's Guide to the Singularity* (`#/guide`): its contents, with the three routes through it drawn
   down the edge, its chapters, read in place (`#/guide/chapter-N`), and the author. The chapters and author notes are read live
-  from the Guide's published page and data on the same origin (`/guide` and `/author.json`), so they never go stale. The site no
+  from the Guide's published page and data on the same origin (`/guide` and `/author.json`), so they never go stale. Since 1 January
+  2027 the chapters are a living edition, revised every day by the publisher's `book.py`: the odds, months, verdicts and counts in
+  them are filled in from this site's own data, each says under its title when it last changed and why, and the contents names the
+  latest. The Kindle and paperback editions are the long version, as it stood on 12 November 2026. The site no
   longer links to the legacy `/guide` page, but it is still the source of the chapter text, so it has to stay deployed. Elsewhere
   (the Pages copy) the section points readers to peterxing.com. The book is also sold on Kindle
   ([amazon.com.au/dp/B0HRRCXLRY](https://www.amazon.com.au/dp/B0HRRCXLRY)): the front page, the section's intro, the
@@ -226,8 +229,10 @@ the **de Sitter Lab** (**peterxing.com/de-sitter-lab**, from de-sitter-lab.peter
 December 2026 paper on an accelerating universe in M-theory), the **Ruliad Lab** (**peterxing.com/ruliad-lab**, from
 ruliad-lab.peterxing.chatgpt.site: a hands-on introduction to the ruliad, Stephen Wolfram's idea of every possible rule running at
 once, from his 2021 essay), **The Shape of Now** (**peterxing.com/shape-of-now**, from
-the-shape-of-now-multiverse.peterxing.chatgpt.site: why two people moving past each other don't share one "now", which is tested
-relativity, carried on into a hypothetical multiverse and Wolfram's observer theory, which aren't tested), **Afterlight**
+the-shape-of-now-multiverse.peterxing.chatgpt.site: since 26 December it opens on a made-up day in Singapore, one text message and
+six small choices that make 64 versions of it, and keeps the physics behind "Explore physics": why two people moving past each other
+don't share one "now", which is tested relativity, carried on into a hypothetical multiverse and Wolfram's observer theory, which
+aren't tested), **Afterlight**
 (**peterxing.com/afterlight**, from afterlight-vacuum.peterxing.chatgpt.site: a thought experiment in which empty space remembers the
 order of two flashes of light, with no evidence for it and no paper of its own, so the site names the nearest published physics
 instead) and **Light Geometry** (**peterxing.com/light-geometry**, from
