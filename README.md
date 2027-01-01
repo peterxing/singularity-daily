@@ -78,7 +78,7 @@ Every address below opens its own part.
 - **Problems solved** (`#/solved`, one list at `#/solved/<millennium|hilbert|smale|landau|erdos|strings2000>`, one of its problems
   at `#/solved/<list>/<problem>`, as in `#/solved/hilbert/riemann-and-primes`, AI's
   discoveries at `#/solved/ai`, one month's at `#/solved/ai/<yyyy-mm>`, a lab at
-  `#/solved/<chiral-lattice|de-sitter-lab|ruliad-lab|shape-of-now|afterlight|light>`, the Hypothesis Atlas at
+  `#/solved/<gravity-lab|chiral-lattice|de-sitter-lab|ruliad-lab|shape-of-now|afterlight|light>`, the Hypothesis Atlas at
   `#/solved/hypothesis-atlas` and one of its studies at `#/solved/hypothesis-atlas/<number>`;
   since 13 December 2026, Peter's request: "embed this Light
   Geometry solution ... as an example of the direction we're heading towards solving all maths and physics. also include all
@@ -221,9 +221,12 @@ whole window, with a thin bar for the way out: across the top, or beside the not
 ends it. All five games share the row under the bar (each page has its own copy of it: add a game to all five), and the strip under a
 game drops out of the first screen before the game gets any smaller than it was without that row.
 
-**The labs** (since 13, 22, 24 and 25 December 2026, Peter's requests) are interactive models of new physics papers, of big ideas
-about physics and of one thought experiment, each shown in Problems solved and at an address of its own, framed full screen like the
-first game: the **Chiral Lattice Lab** (**peterxing.com/chiral-lattice**, from chiral-lattice.peterxing.chatgpt.site: Nathaniel
+**The labs** (since 13, 22, 24 and 25 December 2026 and 1 January 2027, Peter's requests) are interactive models of new physics
+papers, of big ideas about physics and of one thought experiment, each shown in Problems solved and at an address of its own, framed
+full screen like the first game: the **Gravity Lab** (**peterxing.com/gravity-lab**, from gravity-computer-lab.peterxing.chatgpt.site:
+the first of six December 2026 papers on gravitational collapse written by an unreleased OpenAI model, in which waves of gravity run a
+program that keeps a collapse going with no black hole to hide it; OpenAI has checked its main results in Lean, and the site links that
+too), the **Chiral Lattice Lab** (**peterxing.com/chiral-lattice**, from chiral-lattice.peterxing.chatgpt.site: Nathaniel
 Craig's December 2026 paper putting theories like the Standard Model on a grid, written with extensive help from OpenAI's GPT-Ada),
 the **de Sitter Lab** (**peterxing.com/de-sitter-lab**, from de-sitter-lab.peterxing.chatgpt.site: De Luca, Silverstein and Torroba's
 December 2026 paper on an accelerating universe in M-theory), the **Ruliad Lab** (**peterxing.com/ruliad-lab**, from
@@ -237,14 +240,17 @@ aren't tested), **Afterlight**
 order of two flashes of light, with no evidence for it and no paper of its own, so the site names the nearest published physics
 instead) and **Light Geometry** (**peterxing.com/light-geometry**, from
 light-geometry.peterxing.chatgpt.site, with `?view=particles|gravity|matter|energy` for one of its sections: an interactive
-periodic table of Hopf fields that models an anonymous November 2026 preprint on Zenodo). None of the three papers is peer
+periodic table of Hopf fields that models an anonymous November 2026 preprint on Zenodo). None of the four papers is peer
 reviewed, nor are the essays or the thought experiment, and the site says so wherever a lab appears: they're examples of where maths
 and physics are heading, not solved problems, and they never count in the tallies. Each page quotes the app's own description, names
 its paper (or what it rests on instead: title, authors, date and any newer version) and shows the Solved section's numbers, all from
 `daily/data/problems.json` (`daily/page.js`), with buttons to share it. Share cards and posters are in `daily/labs/` and
 `daily/light/`, made from screenshots of the apps. The daily refresh also checks each app still allows framing; if one ever stops, its
-page and the section link to it directly. The layouts are set for six labs: the gallery's names stand in one column beside the lab
-that's open, three by two on a tablet and two by three on a phone, so all of them show at once.
+page and the section link to it directly. The labs stand in the board's order, Light Geometry last, and the first is the one that's
+open when the section loads, so the newest paper goes first. The layouts hold any number of them without a hole: the gallery's names
+stand in one column beside the lab that's open, three to a row on a tablet and two on a phone, where the first takes whatever room the
+last row would leave empty, so all of them show at once; and on the front page the Hypothesis Atlas takes what's left of the labs' last
+row (one place of four beside seven labs). The labs' own pages show the others seven to a row, four on a tablet.
 
 **The Hypothesis Atlas** (**peterxing.com/hypothesis-atlas**, from hypothesis-atlas-48.peterxing.chatgpt.site; since 26 December 2026,
 Peter's request) isn't one lab but many small untested ideas (72 when it arrived, eighteen in each of four subjects), each with a model
@@ -401,7 +407,7 @@ Older episodes stream from their release (or download).
 peterxing.com is served by the [`post-agi-planning`](https://github.com/peterxing/post-agi-planning) Vercel project. Its
 Routing Middleware (`middleware.ts`) serves this site at the bare domain, and `vercel.json` proxies `/daily` (an alias),
 `/daily/*`, `/support`, `/speaking`, `/play`, `/eacc-vs-ea`, `/neural-clash`, `/vector-raid`, `/navigate`, `/light-geometry`,
-`/chiral-lattice`, `/de-sitter-lab`, `/ruliad-lab`, `/shape-of-now`, `/afterlight`, `/hypothesis-atlas` and `/2027` here. `/support` is
+`/chiral-lattice`, `/de-sitter-lab`, `/ruliad-lab`, `/shape-of-now`, `/afterlight`, `/hypothesis-atlas`, `/gravity-lab` and `/2027` here. `/support` is
 `support.html`, the supporter page (US$5 a month or a tip,
 through Stripe Payment Links in Transhumanism Australia's account); `engine/build/support.js page` in the
 production project fills in its links and prices (`data-pay`, `data-price`) from Stripe. `/speaking` is `speaking.html`, Peter's speaking page (keynotes, the AI futures briefing and

@@ -1208,8 +1208,9 @@
     return svg;
   }
   // The labs: interactive models of new physics papers, a glimpse of where physics is heading (Light Geometry since 13 Dec 2026; the
-  // Chiral Lattice Lab and the de Sitter Lab since 22 Dec 2026), of big ideas about physics (the Ruliad Lab since 24 Dec 2026, The
-  // Shape of Now since 25 Dec 2026), and a thought experiment (Afterlight since 25 Dec 2026).
+  // Chiral Lattice Lab and the de Sitter Lab since 22 Dec 2026; the Gravity Lab since 1 Jan 2027, on a paper written by an AI), of big
+  // ideas about physics (the Ruliad Lab since 24 Dec 2026, The Shape of Now since 25 Dec 2026), and a thought experiment (Afterlight
+  // since 25 Dec 2026).
   // Each runs from its own address and loads in place only when a reader asks for it; each has a full-screen page here too.
   // #/solved/<id> opens one ('light' is Light Geometry). The Hypothesis Atlas (since 26 Dec 2026) is on the same list but isn't one
   // lab: its many studies have a map of their own under the labs (atlas.js).

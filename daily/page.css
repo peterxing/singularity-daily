@@ -1,5 +1,5 @@
 /* The standalone pages (play, eacc-vs-ea, neural-clash, vector-raid, navigate, light-geometry, chiral-lattice, de-sitter-lab, ruliad-lab,
-   shape-of-now, afterlight, hypothesis-atlas, speaking, support), on top of base.css. */
+   shape-of-now, afterlight, hypothesis-atlas, gravity-lab, speaking, support), on top of base.css. */
 
 /* ================================================================== an app that fills the first screen, and the way down from it */
 .stage { --bars: 60px; position: relative; height: calc(100vh - var(--bars) - 48px); height: calc(100svh - var(--bars) - 48px); min-height: 440px; background: var(--screen) center / cover no-repeat; }
@@ -68,12 +68,12 @@ html:has(.playing-page) { --top-h: 105px; }
 .fine p + p { margin-top: 8px; }
 .fine a { color: var(--dim); }
 
-/* the other labs: a row of pictures (on a phone, a list) */
-.pics { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 26px clamp(14px, 1.7vw, 24px); }
+/* the other labs: a row of pictures (on a tablet four to a row, the first one's words beside its picture when that fills the last row; on a phone, a list) */
+.pics { --pg: clamp(14px, 1.5vw, 20px); display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 26px var(--pg); }
 .pic { color: var(--white); text-decoration: none; }
 .pic img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; margin-bottom: 12px; border-radius: 4px; box-shadow: 0 0 0 1px var(--line); transition: box-shadow 0.12s; }
 .pic:hover img { box-shadow: 0 0 0 2px var(--fill); }
-.pic b { display: block; font: 400 clamp(19px, 1.5vw, 22px)/1 var(--display); text-transform: uppercase; }
+.pic b { display: block; font: 400 clamp(17px, 1.34vw, 19px)/1 var(--display); text-transform: uppercase; }
 .pic span { display: block; margin-top: 5px; font: 400 16.5px/1.3 var(--serif); text-wrap: balance; color: var(--dim); }
 .pic:hover { color: var(--white); }
 .also { margin-top: 26px !important; font-size: 16px; color: var(--dim); }
@@ -205,9 +205,16 @@ html:has(.playing-page) { --top-h: 105px; }
 .small p + p { margin-top: 9px; }
 .thanks { margin-top: 26px !important; }
 
+@media (max-width: 1180px) {
+  .pics { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .pic b { font-size: clamp(20px, 2.3vw, 24px); }
+}
+@media (min-width: 761px) and (max-width: 1180px) {
+  .pic:first-child:nth-last-child(4n + 3) { grid-column: span 2; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--pg); align-content: start; }
+  .pic:first-child:nth-last-child(4n + 3) img { grid-row: 1 / span 2; margin: 0; }
+  .pic:first-child:nth-last-child(4n + 3) b { align-self: end; }
+}
 @media (max-width: 1080px) {
-  .pics { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .pic b { font-size: 24px; }
   .plays, .cast, .bcards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .plays li:nth-child(3), .hc:nth-child(odd), .bcards section:nth-child(3) { padding-left: 0; border-left: 0; }
   .plays li:nth-child(n + 3), .bcards section:nth-child(n + 3) { margin-top: 24px; border-top: 1px solid var(--line); }
@@ -236,7 +243,7 @@ html:has(.playing-page) { --top-h: 105px; }
   .pic { display: grid; grid-template-columns: 116px minmax(0, 1fr); gap: 0 16px; align-content: center; padding: 11px 0; border-top: 1px solid var(--line); }
   .pic:first-child { border-top: 0; }
   .pic img { grid-row: 1 / span 2; margin: 0; }
-  .pic b { align-self: end; }
+  .pic b { align-self: end; font-size: 24px; }
   .plays, .cast, .bcards, .first-game { grid-template-columns: minmax(0, 1fr); }
   .plays li, .hc, .bcards section { padding: 0 !important; border-left: 0 !important; }
   .plays li { padding: 16px 0 !important; margin-top: 0 !important; }

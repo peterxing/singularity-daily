@@ -1,5 +1,5 @@
 /* The standalone pages' small jobs, after look.js. On a lab's page (body[data-lab]: "light", "chiral-lattice", "de-sitter-lab",
-   "ruliad-lab", "shape-of-now", "afterlight" or "hypothesis-atlas") it fills in the lab's words, its paper (or what it rests on instead)
+   "ruliad-lab", "shape-of-now", "afterlight", "gravity-lab" or "hypothesis-atlas") it fills in the lab's words, its paper (or what it rests on instead)
    and the "Solved" section's numbers from daily/data/problems.json, which the daily site sync refreshes (engine\build\problems.py in the
    production project); the words in the page are the fallback. Light Geometry also opens at one of its sections with ?view=<section>, the
    others at #<view> (The Shape of Now has no such addresses; the Hypothesis Atlas's are its studies' numbers, #01 and on). Singularity:

@@ -305,11 +305,15 @@ window.SDFront = x => {
     if (!P) return;
     $('fpSolvedBig').replaceChildren(prNum(P.totals.solved), h('small', { text: ` of ${prNum(P.totals.problems)} on the famous lists` }));
     $('fpSolvedBar').replaceChildren(prBar(P.totals));
-    const lab = (L, cls, pic, line) => h('a', { class: cls, href: `#/solved/${L.id}` }, pic, h('b', { text: L.name }), h('small', { text: line })), A = atlasLab();
-    $('fpLabs').replaceChildren(...labList().map(L => lab(L, 'fp-lab', h('img', { src: L.poster, alt: '', loading: 'lazy', width: '1280', height: '800' }), L.kicker)));
-    if (A) { // twice as wide as a lab, and it asks the day's question
-      $('fpLabs').append(lab(A, 'fp-lab fp-atlas', h('picture', null, h('source', { media: '(max-width: 760px)', srcset: `daily/labs/${A.id}.webp` }),
-        h('img', { src: `daily/labs/${A.id}-wide.webp`, alt: '', loading: 'lazy', width: '1184', height: '352' })), A.atlas.today.question));
+    const lab = (L, cls, pic, line) => h('a', { class: cls, href: `#/solved/${L.id}` }, pic, h('b', { text: L.name }), h('small', { text: line })), A = atlasLab(), labs = labList();
+    $('fpLabs').replaceChildren(...labs.map(L => lab(L, 'fp-lab', h('img', { src: L.poster, alt: '', loading: 'lazy', width: '1280', height: '800' }), L.kicker)));
+    if (A) { // it asks the day's question, in whatever room the labs leave in the last row: four to a row, three on a tablet (one place takes the small picture, more the wide one)
+      const four = 4 - labs.length % 4, three = 3 - labs.length % 3, pic = (media, room) => h('source', { media, srcset: `daily/labs/${A.id}${room > 1 ? '-wide' : ''}.webp` });
+      const a = lab(A, 'fp-lab fp-atlas', h('picture', null, pic('(min-width: 1181px)', four), pic('(min-width: 761px)', three),
+        h('img', { src: `daily/labs/${A.id}.webp`, alt: '', loading: 'lazy', width: '1280', height: '800' })), A.atlas.today.question);
+      a.style.setProperty('--four', four); a.style.setProperty('--three', three);
+      a.classList.toggle('one-of-four', four === 1); a.classList.toggle('one-of-three', three === 1);
+      $('fpLabs').append(a);
     }
   }
 

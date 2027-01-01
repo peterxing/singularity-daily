@@ -24,7 +24,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE_FILES = ["index.html", "404.html", "robots.txt", "support.html", "speaking.html", "play.html", "navigate.html",
               "eacc-vs-ea.html", "neural-clash.html", "vector-raid.html",
               "light-geometry.html", "chiral-lattice.html", "de-sitter-lab.html", "ruliad-lab.html", "shape-of-now.html", "afterlight.html",
-              "hypothesis-atlas.html", "2027.html"]
+              "hypothesis-atlas.html", "gravity-lab.html", "2027.html"]
 # the specials' films: a page of their own, not an episode, so no index lists them -> (where it's served, its release asset, its size)
 SPECIALS = [("daily/2027/video.mp4", "https://github.com/peterxing/singularity-daily/releases/download/special-2027/Forecast-2027.mp4", 59199375)]
 

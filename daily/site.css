@@ -295,9 +295,10 @@ a.fp-col:hover .t { color: var(--orange); }
 .fp-lab img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; margin-bottom: 9px; border-radius: 4px; box-shadow: 0 0 0 1px var(--line); transition: box-shadow 0.12s; }
 .fp-lab:hover img { box-shadow: 0 0 0 2px var(--fill); }
 .fp-lab small { display: block; margin-top: 2px; font-size: 13.5px; text-wrap: balance; color: var(--dim); }
-.fp-atlas { grid-column: span 2; } /* six labs and the atlas fill two rows of four */
+.fp-atlas { grid-column: span var(--four, 2); } /* it takes the room the labs leave in their last row of four (front.js) */
 .fp-atlas picture { display: block; }
-.fp-atlas img { aspect-ratio: 3.34; } /* as tall as the labs' pictures beside it */
+.fp-atlas img { aspect-ratio: 3.34; } /* two places wide, as tall as the labs' pictures beside it */
+.fp-atlas.one-of-four img { aspect-ratio: 16 / 10; }
 .fp-special { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); gap: 22px var(--gap); align-items: end; margin-top: clamp(40px, 5vw, 72px); padding-top: 22px; border-top: 1px solid var(--line-2); color: var(--bone); text-decoration: none; }
 .fp-special .k { margin-bottom: 12px; color: var(--orange); }
 .fp-special .t { display: block; font: 400 clamp(44px, 5.6vw, 86px)/0.92 var(--display); text-transform: uppercase; color: var(--white); text-wrap: balance; transition: color 0.12s; }
@@ -1177,6 +1178,8 @@ html.reading { overflow: hidden; }
   .labs-tabs button { border-left: 0; border-top: 3px solid var(--line); padding: 13px 14px 12px 0; align-content: start; }
   .labs-tabs button:last-child { border-bottom: 0; }
   .labs-tabs button[aria-selected="true"] { border-top-color: var(--fill); }
+  .labs-tabs button:first-child:nth-last-child(3n + 2) { grid-column: span 2; } /* three to a row, and the first lab takes the room that's left over, so no row has a hole in it */
+  .labs-tabs button:first-child:nth-last-child(3n + 1) { grid-column: 1 / -1; }
   .at-map { min-height: 450px; }
   .at-row { grid-template-columns: minmax(0, 1fr); gap: 6px; padding-top: 14px; }
   .pf-row { grid-template-columns: 190px minmax(0, 1fr); gap: 5px 24px; }
@@ -1184,7 +1187,9 @@ html.reading { overflow: hidden; }
   .pf-m { grid-area: 1 / 2 / span 2 / auto; }
   .pf-n { grid-area: 2 / 1; align-self: start; text-align: left; }
   .fp-labs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .fp-atlas { grid-column: 1 / -1; }
+  .fp-atlas { grid-column: span var(--three, 3); }
+  .fp-atlas.one-of-four img { aspect-ratio: 3.34; }
+  .fp-atlas.one-of-three img { aspect-ratio: 16 / 10; }
   .fp-week { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 0; }
   .fp-week > :nth-child(odd) { padding-left: 0; border-left: 0; }
   .chap { grid-template-columns: var(--lanes) calc((100% - var(--gap)) * 3 / 13 + var(--gap) - var(--lanes)) minmax(0, 1fr) 90px; }
@@ -1332,6 +1337,8 @@ html.reading { overflow: hidden; }
   .fc .sig { grid-column: 2; display: flex; align-items: center; justify-content: space-between; gap: 14px; }
   .strip i { width: 4px; }
   .labs-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 16px; } /* all of them at once, not a row that hides most */
+  .labs-tabs button:first-child:nth-last-child(n) { grid-column: auto; }
+  .labs-tabs button:first-child:nth-last-child(odd) { grid-column: 1 / -1; }
   .labs-tabs button { padding: 10px 0 12px; }
   .labs-tabs .nm { font-size: clamp(18px, 5.4vw, 21px); }
   .labs-tabs .kk { font-size: 16px; line-height: 1.22; }
@@ -1348,7 +1355,7 @@ html.reading { overflow: hidden; }
   .at-step button { width: 44px; height: 40px; }
   .fp-atlas { grid-column: auto; }
   .fp-atlas picture { grid-row: 1 / span 2; }
-  .fp-atlas img { aspect-ratio: 16 / 10; }
+  .fp-atlas.fp-atlas img { aspect-ratio: 16 / 10; }
   .pr-hero { grid-template-columns: minmax(0, 1fr); }
   .pr-hero > * { padding-inline: 0 !important; border-left: 0 !important; }
   .pr-hero .ai { border-top: 1px solid var(--line); }
