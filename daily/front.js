@@ -5,7 +5,7 @@
    arrive and shown(view) when the reader moves between pages. */
 window.SDFront = x => {
   const { state, h, $, MEDIA, MONTHS, REL, VERDICT, clip, short, pad3, longDay, daysBetween, when, odds, windowText, domainName, resolve, isDue, verdictOf, liveItems, trackerFor,
-    forecastHref, relPill, verdictPill, oddsMark, singularityForecast, bfmt, prBar, prNum, calm, guide, labList, atlasLab } = x;
+    forecastHref, relPill, verdictPill, oddsMark, singularityForecast, bfmt, benchVal, prBar, prNum, calm, guide, labList, atlasLab } = x;
   const NS = 'http://www.w3.org/2000/svg';
   const s = (tag, attrs, ...kids) => {
     const el = document.createElementNS(NS, tag);
@@ -289,15 +289,15 @@ window.SDFront = x => {
     const B = state.bench, box = $('fpBench');
     box.hidden = !B;
     if (B) {
-      const b = B.benchmarks[0], val = m => { const v = m.scores[b.id]; return v && !v.old ? v.v : null; };
+      const b = B.benchmarks[0], val = m => benchVal(m.scores[b.id]), held = m => (m.access ? h('small', { text: ` ${m.access.kind}` }) : null); // one not everyone can use yet
       const top = B.models.filter(m => val(m) != null).sort((a, c) => val(c) - val(a)).slice(0, 6), max = val(top[0]);
       box.replaceChildren(h('p', { class: 'k' }, h('a', { href: '#/benchmarks', text: 'Benchmarks' })),
-        h('p', { class: 'fp-big' }, bfmt(b, max), h('small', { text: ` ${top[0].name}` })),
+        h('p', { class: 'fp-big' }, bfmt(b, max), h('small', { text: ` ${top[0].name}${top[0].access ? ` (${top[0].access.kind})` : ''}` })),
         h('p', { class: 's', text: `The best score yet on the ${b.name}. The leaders:` }),
         h('ol', { class: 'fp-bars' }, top.map(m => {
           const bar = h('i');
           bar.style.width = `${val(m) / max * 100}%`;
-          return h('li', null, h('a', { href: `#/benchmarks/${m.id}` }, h('span', { class: 'n', text: m.name }), h('span', { class: 'v', text: bfmt(b, val(m)) }), h('span', { class: 'g', 'aria-hidden': 'true' }, bar)));
+          return h('li', null, h('a', { href: `#/benchmarks/${m.id}` }, h('span', { class: 'n' }, m.name, held(m)), h('span', { class: 'v', text: bfmt(b, val(m)) }), h('span', { class: 'g', 'aria-hidden': 'true' }, bar)));
         })),
         h('a', { class: 'more-link', href: '#/benchmarks', text: `${B.models.length} models on ${B.benchmarks.length} benchmarks` }));
     }

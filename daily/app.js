@@ -919,7 +919,11 @@
   // has stopped publishing (Artificial Analysis takes deprecated models off its leaderboard) is the last one it published, with that
   // date ("kept"; since 12 Dec 2026), and a model it no longer lists keeps the context window and price it last listed ("aa_seen").
   // Dune Bench (since 24 Dec 2026, a community benchmark) has run few of these models, so its card has its whole ranking beside it.
+  // Models not everyone can use are here too (since 1 Jan 2027): "access" says what kind (closed beta, preview, restricted, internal
+  // or public preview), who can use one, and the lab's page that says so. One no source has scored has its lab's own figures ("lab"),
+  // which are only ever shown: benchVal leaves them, and an index score from an earlier version ("old"), out of every ranking.
   const bench = { col: 'aa-index', dir: -1, open: new Set() }; // open: the benchmarks opened on a phone, where each is a row (site.css)
+  const benchVal = s => (s && !s.old && !s.lab ? s.v : null);
   const SRC_NAME = { aa: 'Artificial Analysis', epoch: 'Epoch AI', dune: 'DuneCity' };
   const EFFORT = { max: 'max', xhigh: 'extra-high', high: 'high', medium: 'medium', low: 'low', minimal: 'minimal' };
   function bfmt(b, v) {
@@ -976,7 +980,7 @@
       h('button', { type: 'button', class: 'sota-more', 'aria-label': `More about ${b.name}`, 'aria-expanded': 'false', onclick: () => foldBench(b.id, !bench.open.has(b.id)) }),
       h('div', { class: 'v', text: bfmt(b, s.value) }),
       ceil ? h('span', { class: 'ceil', text: s.value >= 0.995 ? 'At its ceiling' : 'Near its ceiling' }) : null,
-      h('p', { class: 'who' }, leader ? h('a', { href: `#/benchmarks/${leader.id}`, text: s.model }) : s.model, s.date ? ` \u00b7 ${bmonth(s.date).replace(' ', '\u00a0')}` : ''),
+      h('p', { class: 'who' }, leader ? h('a', { href: `#/benchmarks/${leader.id}`, text: s.model }) : s.model, s.date ? ` \u00b7 ${bmonth(s.date).replace(' ', '\u00a0')}` : '', leader && leader.access ? ` \u00b7 ${leader.access.kind.replace(' ', '\u00a0')}` : ''),
       spark(b),
       b.year_ago != null ? h('p', { class: 'ago', text: `A year ago the best was ${bfmt(b, b.year_ago)}` }) : h('p', { class: 'ago', text: `Scored on ${b.scored} models by ${SRC_NAME[b.src]} so far` }),
       h('p', { class: 'desc', text: b.desc }),
@@ -1004,7 +1008,7 @@
     // "Math 1-3"; an index score from an earlier version of Artificial Analysis's index ("old") is shown but never sorted or ranked
     // against today's
     const label = b.short.replace(/^(Frontier|Simple)(?=[A-Z])/, '$1\u200b').replace(/ (\d+)-(\d+)$/, '\u00a0$1\u2060-\u2060$2');
-    return { id: b.id, label, title: b.name, val: m => { const s = m.scores[b.id]; return s && !s.old ? s.v : null; }, b };
+    return { id: b.id, label, title: b.name, val: m => benchVal(m.scores[b.id]), b };
   }
   function renderBenchmarks() {
     const sec = $('benchmarks'), B = state.bench;
@@ -1060,18 +1064,22 @@
       if (c.id === 'price') return h('td', { class: cls, title: `US dollars per million input / output tokens (Artificial Analysis${m.aa_seen && m.price ? `, as it last listed them on ${dayMonthYear(m.aa_seen)}` : ''})` }, h('span', { class: 'num', text: bprice(m.price) }));
       const s = m.scores[c.id], b = c.b;
       if (!s) return h('td', { class: cls, title: `Not yet scored by ${SRC_NAME[b.src]}` }, h('span', { class: 'num', text: '\u2014' }));
-      const tip = [`${m.name}: ${bfmt(b, s.v)} on ${b.name}${s.old ? ` v${s.ver}` : ''}`, s.won ? `won ${s.won[0]} of ${s.won[1]} games` : '', s.set ? `at ${EFFORT[s.set] || s.set} reasoning effort` : '',
-        s.kept ? `${SRC_NAME[b.src]}, as of ${dayMonthYear(s.kept)}: the last score it listed for this model` : SRC_NAME[b.src],
+      const tip = [`${m.name}: ${bfmt(b, s.v)} on ${b.name}${s.ver ? ` v${s.ver}` : ''}`, s.won ? `won ${s.won[0]} of ${s.won[1]} games` : '', s.set ? `at ${EFFORT[s.set] || s.set} reasoning effort` : '',
+        s.lab ? `${m.lab}\u2019s own figure${s.by && s.by !== 'the lab' ? `, run by ${s.by}` : ''}: no independent evaluator has scored this model yet, so it isn\u2019t ranked against the others`
+          : s.kept ? `${SRC_NAME[b.src]}, as of ${dayMonthYear(s.kept)}: the last score it listed for this model` : SRC_NAME[b.src],
         s.old ? `The index is now ${b.version ? `v${b.version}` : 'on a newer version'}, which rescored every model, so this score isn\u2019t ranked against the others` : '',
         s.ci ? `90% interval ${s.ci[0].toFixed(1)}\u2013${s.ci[1].toFixed(1)}` : ''].filter(Boolean).join(' \u00b7 ');
       return h('td', { class: cls, title: tip }, h('span', { class: 'num', text: bfmt(b, s.v) }),
-        s.kept ? h('span', { class: 'sub' }, s.old ? [`v${s.ver}`, h('br'), short(s.kept)] : `as of ${short(s.kept)}`) : null);
+        s.lab ? h('span', { class: 'sub' }, s.ver ? [`v${s.ver}`, h('br'), 'lab\u2019s own'] : 'lab\u2019s own')
+          : s.kept ? h('span', { class: 'sub' }, s.old ? [`v${s.ver}`, h('br'), short(s.kept)] : `as of ${short(s.kept)}`) : null);
     };
     const rows = models.map(m => h('tr', { id: `bm-${m.id}` },
       h('th', { class: 'm', scope: 'row' },
         h('span', { class: 'mname', text: m.name }), m.open ? h('span', { class: 'chip', text: 'Open weights' }) : null,
+        m.access ? h('a', { class: 'held', href: m.access.url, target: '_blank', rel: 'noopener', title: `${m.lab}\u2019s page on who can use it, read on ${dayMonthYear(m.access.on)}`, text: `${m.access.kind.charAt(0).toUpperCase()}${m.access.kind.slice(1)} \u2197` }) : null,
         h('span', { class: 'mmeta facts' }, [m.lab, bmonth(m.released)].filter(Boolean).map(t => h('span', { text: t })),
           m.card ? h('span', null, h('a', { href: m.card.url, target: '_blank', rel: 'noopener', title: m.card.title, text: /model card/i.test(m.card.title) ? 'Model card \u2197' : /system card/i.test(m.card.title) ? 'System card \u2197' : 'Announcement \u2197' })) : null),
+        m.access ? h('span', { class: 'mnote', text: m.access.who }) : null,
         m.note ? h('span', { class: 'mnote', text: m.note }) : null,
         m.aa_seen ? h('span', { class: 'mnote', text: `Off Artificial Analysis\u2019s leaderboard since ${short(m.aa_seen)}` }) : null),
       cols.map(c => cell(c, m))));
@@ -1092,6 +1100,8 @@
           ? [`A greyed AA Index with a version under it is from an earlier version of the index: Artificial Analysis rescored every model when it moved to v${ii.version}${ii.version_since ? ` on ${dayMonthYear(ii.version_since)}` : ''}, so it isn\u2019t ranked against today\u2019s scores. `]
           : [];
       })(),
+      ...(B.models.some(m => m.access) ? ['Not everyone can use every model here yet: one that\u2019s in preview or a closed beta, restricted or internal is marked beside its name, with who can use it underneath. '] : []),
+      ...(B.models.some(m => Object.values(m.scores).some(s => s.lab)) ? ['Where no independent evaluator has scored one of those, the greyed figures are its lab\u2019s own, and they aren\u2019t ranked. '] : []),
       'Every day the scores are also checked against the figures each model\u2019s own card reports for these benchmarks. ',
       'Parameters are the lab\u2019s own figure where it gives one (\u201clab\u201d); otherwise they come from the ', outLink(B.sources.la.url, 'LifeArchitect.ai Models Table'),
       ' (\u201cLA\u201d), marked \u201cest.\u201d where they\u2019re its estimate: most labs don\u2019t disclose their models\u2019 size. Prices are from Artificial Analysis. ',
@@ -2541,7 +2551,7 @@
     if (window.SDAtlas) atlas = window.SDAtlas({ h, outLink, labCites, calm });
     if (window.SDFront) {
       front = window.SDFront({ state, h, $, MEDIA, MONTHS, REL, VERDICT, clip, short, pad3, shortDay, longDay, daysBetween, when, odds, windowText, domainName, resolve, isDue, verdictOf, liveItems,
-        trackerFor, forecastHref, itemEp, relPill, verdictPill, oddsMark, singularityForecast, bfmt, prBar, prNum, calm, guide, ensureGuide, labList, atlasLab });
+        trackerFor, forecastHref, itemEp, relPill, verdictPill, oddsMark, singularityForecast, bfmt, benchVal, prBar, prNum, calm, guide, ensureGuide, labList, atlasLab });
     }
     renderAll();
     watchGuide();

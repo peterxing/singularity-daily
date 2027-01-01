@@ -285,6 +285,7 @@ a.fp-col:hover .t { color: var(--orange); }
 .fp-bars { width: 100%; margin: 12px 0 18px; padding: 0; list-style: none; }
 .fp-bars a { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 5px 14px; padding: 9px 0; color: var(--white); text-decoration: none; font-weight: 600; font-size: 16px; line-height: 1.2; }
 .fp-bars .v { color: var(--dim); }
+.fp-bars .n small { margin-left: 5px; font-weight: 450; font-size: 14px; color: var(--dim); }
 .fp-bars .g { grid-column: 1 / -1; height: 4px; background: var(--tint-2); }
 .fp-bars .g i { display: block; height: 100%; background: var(--bone); }
 .fp-bars li:first-child .g i, .fp-bars a:hover .g i { background: var(--fill); }
@@ -792,8 +793,10 @@ a.fp-col:hover .t { color: var(--orange); }
 .btable tbody tr:hover td, .btable tbody tr:hover .m { background: var(--ink-2); }
 .btable tbody tr.flash td, .btable tbody tr.flash .m { background: var(--ink-3); }
 .btable .mname { font-weight: 700; font-size: 16px; color: var(--white); }
-.btable .mname:has(+ .chip) { margin-right: 8px; }
+.btable .mname:has(+ .chip, + .held) { margin-right: 8px; }
 .btable .chip { display: inline-block; font-size: 13px; color: var(--green); }
+.btable .chip:has(+ .held) { margin-right: 8px; }
+.btable .held { display: inline-block; font-weight: 600; font-size: 13px; } /* not everyone can use it yet: the link is its lab's page on who can */
 .btable .mmeta { margin-top: 3px; font-weight: 450; }
 .btable .mmeta a { white-space: nowrap; }
 .btable .mnote { display: block; margin-top: 3px; font-weight: 450; font-size: 13.5px; }
