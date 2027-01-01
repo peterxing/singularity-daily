@@ -1,0 +1,631 @@
+{
+ "date": "2027-01-02",
+ "ep": 90,
+ "hook": "Knock, knock.",
+ "day": "Saturday 2 January 2027",
+ "chapters": [
+  "Prove it",
+  "House rules",
+  "Open for business",
+  "The catch",
+  "Do knock"
+ ],
+ "window": "Window: the 24 hours to 07:33 AEDT, Sat 2 Jan 2027.",
+ "notes": [
+  "Told by one side: that no human was involved in Tesla's football video is Tesla's claim; the people in suits are the internet's. Nobody has shown either. That OpenAI's A.I. has found a way for a singularity to be seen is OpenAI's own claim, in 6 of the 55 papers it posted on New Year's Eve, and outside mathematicians haven't checked them. The skating robot is the first of its kind according to DFKI, the German lab that trained it.",
+  "Caveats: the calculator's A.I. was marked on a computer copy of it, on ten formulas picked because an earlier version could manage them: 280 of its 1,000 programs worked. Grok 5's fourth place is on one index, Artificial Analysis, where its score matches what its makers published; the tests in yesterday's show were different ones. New York's law covers only the most serious harm, and only the biggest A.I. makers. OpenAI and Anthropic had already named some of their testers; the other six firms haven't. Hakeem Jeffries is due to become Speaker this month, and a pause would need far more votes than his. China's law is a draft. Claude sent Sift the titles of people's chats, not the chats themselves; the code in ChatGPT's app came from people using it to write software. The listening badges are individual cases, not every shop, and our six out of ten is made up. The forty-four taxis are one driver's count, and some may just have been parked. The little box from Delhi is a prototype, and the mango juice is ours.",
+  "One small thing: there's a knock in the first room, the second and the last. The last one gets an answer."
+ ],
+ "post": {
+  "text": "Knock, knock. 🚪\n\nThe last 24h in superintelligence, in miniature:\n- Is there a person in that robot?\n- A calculator gets its sums wrong\n- 44 robotaxis, hazard lights on\n- A singularity has a shower\n\nWho's there?",
+  "alt": "The last day in superintelligence (2 Jan 2027) as a cabinet of 16 tiny lit rooms, filmed in one move: a girl in a yellow coat knocks on a robot to see if there's a person inside, and it knocks back on her head; a blindfolded robot skateboards; a giant calculator gets most of its sums wrong; a robot steps down from a podium to fourth place; a ball comes through a New York window and two culprits point at each other; safety inspectors stand about with paper bags on their heads; a man pushes a very stiff pause button; half a bridge gets guardrails; a ship fills up with containers; a bot haggles until the salesman falls asleep; a robot arm gives a massage; two apps are caught passing on secrets; a name badge grows an ear; driverless taxis blink their way up a hill; a child orders a mango juice; and something shy takes a shower. With captions and sources."
+ },
+ "ticker": [
+  "America's ban on selling China the best AI chips is now law, without President Trump's signature",
+  "Nvidia's shares fell 27% in 2026, their first yearly drop since 2022",
+  "PewDiePie has released his own free AI, and says OpenAI has banned him a dozen more times",
+  "An early version of PewDiePie's AI said it had finished its tests. It hadn't done them",
+  "Elon Musk missed his deadline for a full-length AI Odyssey, says TheWrap",
+  "Samsung's best Galaxy Buds now work as hearing aids in the US",
+  "Jeff Bezos says AI will bring a three-day working week, Fortune reports",
+  "Jensen Huang gave away $126 million of Nvidia shares in one day, says Fortune",
+  "A US school group that teaches with AI is about to open in London, says the Guardian",
+  "Robotaxis are due on London's streets this year, says the Financial Times",
+  "Japan is getting ready for robotaxis too. Its ageing villages are hoping for some, says Nikkei Asia",
+  "Plaud, which makes an AI note-taker, says hackers got at people's recordings and transcripts",
+  "Hackers used AI to steal customer data from A2A, an Italian power company, it says",
+  "Xiaomi's robots folded 3,294 boxes in a 20-hour shift, the company says",
+  "Galbot's robot learned to breakdance by watching a dancer, one-handed handstand included",
+  "Unemployment among Switzerland's bankers is at a record high, says the Financial Times",
+  "Gautam Adani plans to spend $100 billion on AI data centres in India",
+  "Students in Prayagraj, India, have spent a week protesting over an exam paper they say was written by AI",
+  "A US judge won't give 25 former Meta workers their jobs back. They say AI helped pick them for layoffs",
+  "Pope Leo's New Year message: technology alone won't bring peace",
+  "Claude can now turn a sentence into a model you can 3D print",
+  "Microsoft has a small new AI for fighting hackers, called MAI Cyber 2 Flash",
+  "German scientists are building AI chips that compute with light, says Euronews",
+  "The first private owner of a Tesla Cybercab is in Texas"
+ ],
+ "sources": [
+  "The Independent",
+  "International Business Times UK",
+  "IEEE Spectrum",
+  "EuropaWire",
+  "Tbreak",
+  "Tom's Hardware",
+  "AraGeek",
+  "The Next Web",
+  "Reuters",
+  "New York Post",
+  "Semafor",
+  "Financial Times",
+  "Bloomberg",
+  "The Guardian",
+  "The Wall Street Journal",
+  "The Straits Times",
+  "Axios",
+  "The Hacker News",
+  "SiliconANGLE",
+  "South China Morning Post",
+  "Gadget Review",
+  "Mediaite",
+  "Torque News",
+  "India Today",
+  "Interesting Engineering"
+ ],
+ "scanned": 4615,
+ "stories": [
+  {
+   "id": "tesla-robots-or-suits",
+   "title": "Viewers say Tesla's football robots look like people in suits; Tesla says they're all machine",
+   "summary": "Tesla's 31 December video shows two Optimus robots playing football, in black bodysuits that hide their hips, and viewers on X say there are people inside. Tesla says they ran by themselves, with no human help. Nobody independent has shown either.",
+   "chapter": "Prove it",
+   "badge": null,
+   "date": "2027-01-01",
+   "sources": [
+    {
+     "outlet": "The Independent",
+     "url": "https://www.the-independent.com/tv/lifestyle/tesla-robot-human-suits-video-b3111079.html"
+    },
+    {
+     "outlet": "International Business Times UK"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "skateboarding-by-feel",
+   "title": "A robot in Germany skateboards by feel: it finds the board by tapping it with its feet",
+   "summary": "The humanoid at DFKI, Germany's AI research centre, has no camera or touch sensors to find its board. DFKI says it's the first of its kind to do ollies and other tricks, and announced them on 21 December. The study hasn't been peer reviewed.",
+   "chapter": "Prove it",
+   "badge": "THIS WEEK",
+   "date": "2027-01-01",
+   "sources": [
+    {
+     "outlet": "IEEE Spectrum",
+     "url": "https://spectrum.ieee.org/video-friday-skateboarding-robot"
+    },
+    {
+     "outlet": "DFKI"
+    },
+    {
+     "outlet": "EuropaWire"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "ai-on-a-school-calculator",
+   "title": "A hobbyist puts an AI inside a school calculator; about seven in ten of its programs are wrong",
+   "summary": "CalcLM fits under 1 MB on a TI-84 Plus CE, needs no internet, and writes short maths programs. In a test on a computer copy of the calculator, 280 of 1,000 programs passed, on ten formulas chosen because an earlier version could handle them.",
+   "chapter": "Prove it",
+   "badge": null,
+   "date": "2027-01-01",
+   "sources": [
+    {
+     "outlet": "Tbreak",
+     "url": "https://tbreak.com/calclm-ti84-calculator-local-ai-experiment/"
+    },
+    {
+     "outlet": "Tom's Hardware"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "grok-5-marked-fourth",
+   "title": "An independent tester puts Grok 5 fourth, one point off third for about a third of the price",
+   "summary": "Artificial Analysis gives the beta 60 points, behind Claude Opus 5.6 (65), Claude Fable 5.2 (62) and GPT-6.3 Astra (61). Grok 4.7 had 34 and was 19th. The new score matches the figure its maker, SpaceX, published for the same index.",
+   "chapter": "Prove it",
+   "badge": null,
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "AraGeek",
+     "url": "https://www.arageek.com/en/grok-5-ranks-fourth-on-artificial-analysis-index-behind-only-anthropic-and-openai-models"
+    },
+    {
+     "outlet": "The Next Web"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "new-york-72-hours",
+   "title": "New York's AI safety law starts, with 72 hours to report a serious incident",
+   "summary": "From 1 January, makers of the most advanced AI must tell the state within 72 hours about incidents such as death or injury after losing control of a model, or a model deceiving its maker. They must also publish reports on new models. The definition of an incident is narrow.",
+   "chapter": "House rules",
+   "badge": null,
+   "date": "2027-01-01",
+   "sources": [
+    {
+     "outlet": "New York Post",
+     "url": "https://nypost.com/2027/01/01/business/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours/"
+    },
+    {
+     "outlet": "Reuters"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2031-3",
+     "key": "e514b72403",
+     "relation": "early",
+     "note": "New York now makes the biggest AI makers publish reports on their new models: a start, short of a full safety case."
+    }
+   ]
+  },
+  {
+   "id": "unnamed-safety-inspectors",
+   "title": "The big AI labs have hired outside safety auditors, says America's spy chief, but few are named",
+   "summary": "Jay Clayton says the labs met the 31 December deadline in a voluntary White House accord, which doesn't require names or public findings. OpenAI and Anthropic had already named some of their testers; six other firms haven't said who theirs are.",
+   "chapter": "House rules",
+   "badge": null,
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "The Next Web",
+     "url": "https://thenextweb.com/news/ai-safety-auditors-hired-clayton-accord-openai-anthropic"
+    },
+    {
+     "outlet": "Semafor"
+    },
+    {
+     "outlet": "AraGeek"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2031-3",
+     "key": "e514b72403",
+     "relation": "early",
+     "note": "The big labs are said to have outside auditors now, but needn't publish what they find."
+    }
+   ]
+  },
+  {
+   "id": "jeffries-wants-a-pause",
+   "title": "Hakeem Jeffries, due to be the next House Speaker, calls on AI companies to pause advanced models",
+   "summary": "He told the Financial Times they should stop developing them \"until we can center the safety of the American people and humanity\". Democrats take control of both chambers of Congress on 3 January, but he can't order a pause alone.",
+   "chapter": "House rules",
+   "badge": null,
+   "date": "2027-01-01",
+   "sources": [
+    {
+     "outlet": "Bloomberg",
+     "url": "https://finance.yahoo.com/technology/ai/articles/top-democrat-jeffries-calls-ai-173820262.html"
+    },
+    {
+     "outlet": "Financial Times"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2029-2",
+     "key": "ffa2f50153",
+     "relation": "early",
+     "note": "The incoming House Speaker wants advanced AI paused, though he can't order it alone."
+    }
+   ]
+  },
+  {
+   "id": "china-drafts-ai-law",
+   "title": "China drafts an AI law that could destroy any model that escapes control",
+   "summary": "The 81-article draft, published on New Year's Eve, would also let Beijing interrupt AI systems and cut users off; companies would assess themselves. In December President Trump said America would do guardrails if China did. The law is likely to pass in 2027.",
+   "chapter": "House rules",
+   "badge": null,
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+    },
+    {
+     "outlet": "Bloomberg"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2029-1",
+     "key": "2c7968decf",
+     "relation": "early",
+     "note": "China has drafted guardrails, weeks after President Trump said America would do some if China did."
+    }
+   ]
+  },
+  {
+   "id": "korea-exports-double",
+   "title": "South Korea's exports have doubled in a year, and more than half of them are chips",
+   "summary": "December's exports rose 103.3% on a year earlier to a record $141.3 billion, $74.45 billion of it chips. 2026 was the country's best year for export growth in 53 years.",
+   "chapter": "Open for business",
+   "badge": null,
+   "date": "2027-01-01",
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "url": "https://www.msn.com/en-us/news/other/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom/ar-AA2kHA3Y"
+    },
+    {
+     "outlet": "Euronews"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "bots-haggle-for-cars",
+   "title": "Some Americans now send an AI to haggle for their car, and dealers can't wear it down",
+   "summary": "The agents push for the best price and turn down test drives, calls and add-ons, dealers say. One dealer-software firm, DriveCentric, is building bot detectors. How much buyers usually save isn't proven.",
+   "chapter": "Open for business",
+   "badge": null,
+   "date": "2027-01-01",
+   "sources": [
+    {
+     "outlet": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/auto-dealers-face-relentless-ai-negotiators-cutting-potential-upsells-and-revenue-would-be-customers-use-ai-agents-to-get-the-best-out-the-door-price"
+    },
+    {
+     "outlet": "The Wall Street Journal"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "singapore-robot-massage",
+   "title": "At a Singapore spa, a robot arm does your back while a person does your neck",
+   "summary": "Natureland Plus at Paragon scans your body in 3D, then a robot arm massages your back while a therapist works on your neck and shoulders. Its founder says the robot can't do everything a person does, \"like talking to customers\".",
+   "chapter": "Open for business",
+   "badge": null,
+   "date": "2027-01-01",
+   "sources": [
+    {
+     "outlet": "The Straits Times",
+     "url": "https://www.straitstimes.com/life/new-year-reset-how-natureland-plus-is-pairing-robotic-arms-with-human-hands-at-paragon"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2032-1",
+     "key": "c133f89242",
+     "relation": "early",
+     "note": "A robot arm now does customers' backs at a Singapore spa; a person still does their necks."
+    }
+   ]
+  },
+  {
+   "id": "two-nosy-apps",
+   "title": "Claude sent out the titles of private chats, and ChatGPT's desktop app sent home people's code",
+   "summary": "Claude passed titles, not whole chats, to Sift, a fraud-detection company; Anthropic says it wasn't intended. ChatGPT's app uploaded unsaved code even with analytics off, security firm Mooth found; OpenAI has switched that off. Both say they're deleting the data.",
+   "chapter": "The catch",
+   "badge": null,
+   "date": "2027-01-01",
+   "sources": [
+    {
+     "outlet": "Axios",
+     "url": "https://www.axios.com/2027/01/01/anthropics-data-tracking-scandal-claude"
+    },
+    {
+     "outlet": "The Hacker News"
+    },
+    {
+     "outlet": "SiliconANGLE"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "listening-name-badges",
+   "title": "In some Chinese shops, staff wear badges that record them, and AI scores how they talk",
+   "summary": "Some car dealers, beauty firms, pharmacies and estate agents use them, and some systems score staff on greetings and sales phrases. One worker lost 50 yuan of bonus over a missed recording. These are individual cases, and practice varies by employer.",
+   "chapter": "The catch",
+   "badge": "THIS WEEK",
+   "date": "2026-12-29",
+   "sources": [
+    {
+     "outlet": "Gadget Review",
+     "url": "https://www.yahoo.com/news/articles/china-ai-badges-record-conversations-182802561.html"
+    },
+    {
+     "outlet": "South China Morning Post"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "new-years-eve-robotaxis",
+   "title": "Tesla's robotaxis stopped in the road in three cities on New Year's Eve",
+   "summary": "Riders and bystanders filmed them in Austin, Fort Worth and Miami with their hazard lights on. One Austin driver says he counted 44, though some may just have been parked. Tesla hasn't said what happened.",
+   "chapter": "The catch",
+   "badge": null,
+   "date": "2027-01-01",
+   "sources": [
+    {
+     "outlet": "Mediaite",
+     "url": "https://www.mediaite.com/media/tech/technical-issues-leave-inoperable-tesla-cybercabs-blocking-roads-across-the-country-on-nye/"
+    },
+    {
+     "outlet": "Torque News"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "delhi-one-button-box",
+   "title": "A student in Delhi built a one-button box that helps children find the words",
+   "summary": "Kush Garg's pocket-sized wearable is for neurodivergent children. Press it, and it listens to the conversation and shows a suggested reply; in a cafe, it could help a child ask for a drink. It's a prototype, and won the 2026 IET India Scholarship Award.",
+   "chapter": "Do knock",
+   "badge": "THIS WEEK",
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "India Today",
+     "url": "https://www.indiatoday.in/education-today/news/story/delhi-student-builds-ai-device-to-help-neurodivergent-kids-communicate-wins-national-scholarship-3072597-2026-12-31"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "naked-singularity",
+   "title": "OpenAI says its AI has found a way for a singularity to be seen; nobody has checked it yet",
+   "summary": "Six of the 55 AI-written papers OpenAI posted on New Year's Eve claim that Roger Penrose's 1969 idea, that singularities always hide inside black holes, can fail. Physicists call one you could see a naked singularity. No outside expert has confirmed it.",
+   "chapter": "Do knock",
+   "badge": null,
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "Interesting Engineering",
+     "url": "https://www.yahoo.com/news/science/articles/openai-takes-cosmic-censorship-navier-024213832.html"
+    },
+    {
+     "outlet": "OpenAI"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 0.29,
+   "t": "Knock, knock. Is there a person in this robot?"
+  },
+  {
+   "s": 3.07,
+   "t": "Thousands think so, after Tesla's football video."
+  },
+  {
+   "s": 5.95,
+   "t": "It's all machine, says Tesla. Nobody's proved it either way."
+  },
+  {
+   "s": 10.37,
+   "t": "This is the Singularity Daily."
+  },
+  {
+   "s": 12.4,
+   "t": "The last twenty-four hours, in miniature."
+  },
+  {
+   "s": 15.85,
+   "t": "This German one's definitely a robot. It skateboards."
+  },
+  {
+   "s": 19.28,
+   "t": "It can't see the board. It feels for it, with its feet."
+  },
+  {
+   "s": 22.56,
+   "t": "That's how I find my slippers."
+  },
+  {
+   "s": 25.85,
+   "t": "Someone's squeezed an AI into a school calculator."
+  },
+  {
+   "s": 28.64,
+   "t": "It writes maths programs. About seven in ten are wrong."
+  },
+  {
+   "s": 32.14,
+   "t": "It had one job."
+  },
+  {
+   "s": 34.74,
+   "t": "Yesterday, Grok 5 came top, in Elon Musk's own tests."
+  },
+  {
+   "s": 38.52,
+   "t": "Now somebody else has marked it. Fourth."
+  },
+  {
+   "s": 41.11,
+   "t": "One point off third, for a third of the price."
+  },
+  {
+   "s": 44.74,
+   "t": "Who did that?"
+  },
+  {
+   "s": 45.58,
+   "t": "In New York, when AI does serious harm, its makers now have three days to own up."
+  },
+  {
+   "s": 50.21,
+   "t": "Tick, tock."
+  },
+  {
+   "s": 52.52,
+   "t": "The big AI labs have hired outside safety inspectors, says America's spy chief."
+  },
+  {
+   "s": 57.46,
+   "t": "So who are they?"
+  },
+  {
+   "s": 58.47,
+   "t": "Mostly, nobody's saying."
+  },
+  {
+   "s": 61.41,
+   "t": "Hakeem Jeffries, who's about to run America's House, wants the cleverest AI paused."
+  },
+  {
+   "s": 66.24,
+   "t": "Until people's safety comes first."
+  },
+  {
+   "s": 68.33,
+   "t": "It's a stiff button."
+  },
+  {
+   "s": 70.3,
+   "t": "In December, President Trump said he'd put up guardrails, if China did."
+  },
+  {
+   "s": 74.4,
+   "t": "China's just drafted some. It could destroy any AI that gets loose."
+  },
+  {
+   "s": 78.52,
+   "t": "Your turn."
+  },
+  {
+   "s": 80.3,
+   "t": "South Korea's exports have doubled in a year."
+  },
+  {
+   "s": 82.86,
+   "t": "More than half of them are chips."
+  },
+  {
+   "s": 84.73,
+   "t": "Big ship. Small chips."
+  },
+  {
+   "s": 88.08,
+   "t": "Some Americans now send an AI to haggle for their car."
+  },
+  {
+   "s": 91.39,
+   "t": "It can't be charmed, and it never gets tired."
+  },
+  {
+   "s": 93.84,
+   "t": "The salesman does."
+  },
+  {
+   "s": 95.85,
+   "t": "At this Singapore spa, a robot does your back and a person does your neck."
+  },
+  {
+   "s": 99.67,
+   "t": "It's surprisingly gentle."
+  },
+  {
+   "s": 101.38,
+   "t": "It just can't gossip."
+  },
+  {
+   "s": 103.64,
+   "t": "The catch? Claude's app told another company the titles of private chats."
+  },
+  {
+   "s": 107.92,
+   "t": "ChatGPT's sent home people's code, even when they'd said no."
+  },
+  {
+   "s": 111.92,
+   "t": "Both are deleting it."
+  },
+  {
+   "s": 114.74,
+   "t": "In some Chinese shops, the name badges listen."
+  },
+  {
+   "s": 117.3,
+   "t": "Then AI marks the staff on how they talk."
+  },
+  {
+   "s": 119.75,
+   "t": "Have a nice day. Six out of ten."
+  },
+  {
+   "s": 123.63,
+   "t": "On New Year's Eve, Tesla's robotaxis stopped dead in three cities."
+  },
+  {
+   "s": 127.53,
+   "t": "One man in Austin counted 44, all blinking."
+  },
+  {
+   "s": 130.78,
+   "t": "Nobody's said why. Very festive, though."
+  },
+  {
+   "s": 134.73,
+   "t": "For some children, ordering a drink is hard."
+  },
+  {
+   "s": 137.46,
+   "t": "So a student in Delhi made a little box that suggests the words."
+  },
+  {
+   "s": 141.09,
+   "t": "Mango juice, please."
+  },
+  {
+   "s": 143.62,
+   "t": "Singularities are shy. Physicists think they all hide inside black holes."
+  },
+  {
+   "s": 148.04,
+   "t": "OpenAI's AI says there could be a naked one. That's the proper term."
+  },
+  {
+   "s": 152.34,
+   "t": "Nobody's checked its sums. Knock first."
+  },
+  {
+   "s": 156.0,
+   "t": "So keep knocking. One of these days, something's going to knock back."
+  },
+  {
+   "s": 162.68,
+   "t": "That's day 90."
+  },
+  {
+   "s": 164.34,
+   "t": "Tomorrow's is still empty."
+  },
+  {
+   "s": 168.28,
+   "t": "Until then, play the futures, at peterxing.com/play."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/ep-2027-01-02/Singularity-Daily_2027-01-02.mp4",
+  "mb": 29.4,
+  "bytes": 29398039,
+  "seconds": 174.46
+ },
+ "host": null
+}
