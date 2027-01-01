@@ -1,8 +1,36 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-31T01:25:55+00:00",
- "episodes": 53,
+ "updated": "2027-01-01T01:01:38+00:00",
+ "episodes": 54,
  "links": [
+  {
+   "fid": "2031-3",
+   "key": "e514b72403",
+   "relation": "early",
+   "note": "New York now makes the biggest AI developers publish safety frameworks and report serious incidents. It's one state's law, and a published framework isn't an externally reviewed safety case.",
+   "ep": 61,
+   "on": "2027-01-01",
+   "date": "2027-01-01",
+   "story": "new-york-ai-law-72-hours",
+   "title": "From today, makers of powerful AI in New York have 72 hours to report a serious incident",
+   "pillar": "intelligence",
+   "outlet": "New York State Department of Financial Services",
+   "url": "https://www.dfs.ny.gov/digit/Frontier-Developers"
+  },
+  {
+   "fid": "2037-0",
+   "key": "7413d2bddc",
+   "relation": "early",
+   "note": "AI agents devised an approach, used on the Riemann hypothesis, that top mathematicians say they don't yet fully understand. It's a new method in one field, not a measured speedup.",
+   "ep": 61,
+   "on": "2027-01-01",
+   "date": "2026-12-31",
+   "story": "ai-maths-even-experts-find-strange",
+   "title": "AI is doing maths so odd that top mathematicians say they don't fully understand it",
+   "pillar": "intelligence",
+   "outlet": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+  },
   {
    "fid": "2026-3",
    "key": "0bfb45572e",

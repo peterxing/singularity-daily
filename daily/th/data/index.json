@@ -1,13 +1,48 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2026-12-31T01:25:55+00:00",
- "latest": "2026-12-31",
+ "updated": "2027-01-01T01:01:38+00:00",
+ "latest": "2027-01-01",
  "site": "https://peterxing.com/",
  "section": "https://peterxing.com/#/transhuman",
  "share": "https://peterxing.com/daily/transhuman",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2027-01-01",
+   "ep": 61,
+   "hook": "New year, new you?",
+   "day": "Friday 1 January 2027",
+   "tldr": "New Year's resolutions from the news: a robot learned a party trick, an AI learned to drive very slowly, rats cut down on the drink, and AI makers in New York must own up within 72 hours.",
+   "stories": 14,
+   "forecasts": 2,
+   "links": {
+    "supports": 0,
+    "early": 2,
+    "challenges": 0
+   },
+   "pillars": {
+    "longevity": 4,
+    "wellbeing": 5,
+    "intelligence": 3,
+    "frontier": 2
+   },
+   "titles": [
+    "People who'd felt happier than usual were slightly more outgoing nine years later",
+    "AI is doing maths so odd that top mathematicians say they don't fully understand it",
+    "From today, makers of powerful AI in New York have 72 hours to report a serious incident"
+   ],
+   "cover": "daily/th/media/2027-01-01/cover.webp",
+   "thumb": "daily/th/media/2027-01-01/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/th/media/2027-01-01/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2027-01-01/The-Transhuman-Daily_2027-01-01.mp4",
+    "mb": 23.5,
+    "bytes": 23536534,
+    "seconds": 167.32
+   }
+  },
   {
    "date": "2026-12-31",
    "ep": 60,
@@ -105,7 +140,7 @@
    "cover": "daily/th/media/2026-12-29/cover.webp",
    "thumb": "daily/th/media/2026-12-29/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/th/media/2026-12-29/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-29/The-Transhuman-Daily_2026-12-29.mp4",
     "mb": 23.8,

@@ -1,0 +1,558 @@
+{
+ "show": "The Transhuman Daily",
+ "date": "2027-01-01",
+ "ep": 61,
+ "hook": "New year, new you?",
+ "day": "Friday 1 January 2027",
+ "note": "",
+ "tldr": "New Year's resolutions from the news: a robot learned a party trick, an AI learned to drive very slowly, rats cut down on the drink, and AI makers in New York must own up within 72 hours.",
+ "chapters": [
+  "The head",
+  "Arms and heart",
+  "The belly",
+  "Hand and hip",
+  "The catch",
+  "The legs"
+ ],
+ "window": "Window: the 24 hours to 10:30 AEDT, Fri 1 Jan 2027. From earlier this week: the AI that learned to drive (30 Dec).",
+ "notes": [
+  "Every room's title today is a New Year's resolution, and somebody (or something) has made a start on it.",
+  "Evidence: the rats and the fermented milk are animal studies; the personality, jet-lag and heart figures are observational, and the heart ones are US records from 1973 to 2001; the two stroke trials disagree. None of it is advice.",
+  "The cup-and-ball robot and the footballing robots are their makers' own accounts."
+ ],
+ "post": {
+  "text": "New year, new you?\n\nThe last 24h in transhumanism, from head to toe:\n- Nine years on, happier people were a bit less worried\n- AI makers in New York get 72 hours to own up\n- Rats on MDMA cut down on the drink\n- Tesla's robots took up football",
+  "alt": "The last day in transhumanism as a giant toy person, half human and half machine, with a tiny lit room for each story: a fitting room with a curtain, a blackboard of impossible maths, rats at a bar, a robot playing cup-and-ball, a smiling kidney with a birthday cake, two robots playing football and an alligator with a slipper. The woman in the red coat wears a different hat in every room."
+ },
+ "ticker": [
+  "THE \"NEW YOU\" STUDY FOLLOWED AMERICANS FROM 1995 TO 2014; THE CHANGES WERE MODEST, AND IT CAN'T SHOW WHAT CAUSED THEM",
+  "OPENAI'S AI USED THE SAME ODD MATHS ON COMPUTER CHIPS, THEN ON ALGEBRA, THEN ON THE RIEMANN HYPOTHESIS",
+  "NEW YORK'S AI LAW: FINES FOR THE BIGGEST DEVELOPERS RUN TO $1 MILLION, THEN $3 MILLION FOR EACH REPEAT",
+  "457 WORKERS SIGNED UP TO MEET NEW COLLEAGUES, AND STILL ASSUMED THE OTHER PERSON WOULD BE LESS KEEN",
+  "IN SWEDEN, HEART ATTACKS ARE 15% MORE COMMON OVER CHRISTMAS AND NEW YEAR",
+  "GOING EAST, EARLY BIRDS GOT OVER JET LAG BETTER; GOING WEST, NIGHT OWLS DID",
+  "ONLY ONE OF FOUR AI MODELS FINISHED THE FIRST DRIVING TEST, IN A TOYOTA COROLLA, AND ON ITS SECOND TRY",
+  "THE ROBOT THAT LEARNED CUP-AND-BALL CAN NOW DO IT WHILE IT WALKS, SAYS ITS MAKER",
+  "SIX PEOPLE HAVE HAD ONE US COMPANY'S PIG KIDNEYS SO FAR; ITS FIRST FULL TRIAL WILL HAVE 33",
+  "A US TRIAL OF PIG HEARTS HAS BEEN CLEARED TO START TOO",
+  "TESLA'S OPTIMUS ISN'T FOR SALE; ELON MUSK EXPECTS THE FIRST TO REACH OTHER COMPANIES AROUND THE END OF 2027",
+  "THE THIRD MOST COMMON HOUSEMATE IN THAT SURVEY: THE HOUSE CENTIPEDE, WHICH HARDLY ANYONE STUDIES",
+  "A WUHAN HOSPITAL SAYS A CAP OF ELECTRODES HAS EASED TINNITUS IN MORE THAN 75% OF 600 PATIENTS; THAT'S ITS OWN COUNT",
+  "MIT PHYSICISTS READ AN ATOM WITHOUT SHINING A LIGHT ON IT, OVER 100 TIMES FASTER THAN USUAL",
+  "PEOPLE WITH ALS WHO HAD MORE OF AN OVERLOOKED RNA IN THEIR SPINAL CORDS FELL ILL ABOUT NINE YEARS EARLIER",
+  "NOBODY CAN YET SAY THAT MICROPLASTICS AGE US FASTER, A REVIEW FINDS: MOST OF THE EVIDENCE IS FROM CELLS AND ANIMALS",
+  "CHINA HAS BUILT A FLOATING MOON CAR WITH NO WHEELS; ITS TOP SPEED OF 200 KM/H IS STILL ONLY A GOAL",
+  "SOCIALLY ANXIOUS PEOPLE KEPT DODGING A THREAT AFTER IT HAD GONE, IN A STUDY OF 88 YOUNG ADULTS",
+  "TEN WEEKS OF HARD INTERVAL TRAINING LIFTED YOUNG ADULTS' MOOD, A SPANISH PHD FINDS",
+  "AI CAN'T TELL YOU HOW LONG YOU'VE GOT, SAYS AN AUSTRALIAN RESEARCHER, ONLY HOW PEOPLE LIKE YOU HAVE FARED",
+  "DAYDREAMS MAY START WITH RIPPLES IN THE BRAIN, FIRST SEEN IN RATS",
+  "ANOTHER SELF-TAUGHT ROBOT GOT THREE TIMES FASTER AT PUTTING THINGS IN A BOX IN FOUR HOURS"
+ ],
+ "sources": [
+  "PsyPost",
+  "Journal of Research in Personality",
+  "TechCrunch",
+  "The New York Times",
+  "New York State Department of Financial Services",
+  "ZDNET",
+  "Legal Desire",
+  "Journal of Personality and Social Psychology",
+  "ScienceAlert",
+  "American Heart Association",
+  "Circulation",
+  "eClinicalMedicine",
+  "Google Research",
+  "Axios",
+  "Gadget Review",
+  "arXiv",
+  "Neuropharmacology",
+  "Science and Technology of Food Industry",
+  "Vesoma",
+  "Interesting Engineering",
+  "GSMDome",
+  "New Scientist",
+  "Mass General Brigham",
+  "Medical Xpress",
+  "JAMA",
+  "Tesla",
+  "Investing.com",
+  "NC State University",
+  "Ecology",
+  "China Daily",
+  "MIT News",
+  "Nature Neuroscience",
+  "Fight Aging!",
+  "New Atlas",
+  "The Conversation",
+  "Live Science"
+ ],
+ "scanned": 1740,
+ "stories": [
+  {
+   "id": "happier-then-more-outgoing",
+   "title": "People who'd felt happier than usual were slightly more outgoing nine years later",
+   "summary": "A US study checked on about 7,100 adults three times from 1995 to 2014, roughly nine years apart. When people had more good feelings than was usual for them, they were a little more open and outgoing, and a little less worried, at the next check. The changes were modest, and it can't show that happiness caused them.",
+   "pillar": "wellbeing",
+   "evidence": "Observational study, 7,108 adults at the start",
+   "chapter": "The head",
+   "badge": "OBSERVATIONAL",
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "PsyPost",
+     "url": "https://www.psypost.org/positive-emotions-and-personality-traits-appear-to-reinforce-one-another-over-time/"
+    },
+    {
+     "outlet": "Journal of Research in Personality",
+     "url": "https://doi.org/10.1016/j.jrp.2026.104779"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "ai-maths-even-experts-find-strange",
+   "title": "AI is doing maths so odd that top mathematicians say they don't fully understand it",
+   "summary": "OpenAI's agents blended maths with computer science, an approach now called tensor geometry, and used it on computer chips, then algebra, then the 167-year-old Riemann hypothesis. James Maynard, a number theorist at Oxford, says it looks totally strange to him. People still came up with the big questions.",
+   "pillar": "intelligence",
+   "evidence": "Reported by The New York Times",
+   "chapter": "The head",
+   "badge": null,
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+    },
+    {
+     "outlet": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2037-0",
+     "key": "7413d2bddc",
+     "relation": "early",
+     "note": "AI agents devised an approach, used on the Riemann hypothesis, that top mathematicians say they don't yet fully understand. It's a new method in one field, not a measured speedup."
+    }
+   ]
+  },
+  {
+   "id": "new-york-ai-law-72-hours",
+   "title": "From today, makers of powerful AI in New York have 72 hours to report a serious incident",
+   "summary": "New York's RAISE Act is in force. Developers of the most powerful AI have 72 hours to report a critical safety incident, or 24 if there's an imminent risk of death or serious injury. The biggest must also publish safety frameworks, and face fines of up to US$1 million, then US$3 million for each repeat. It's one state's law.",
+   "pillar": "intelligence",
+   "evidence": "State law, in force from 1 January 2027",
+   "chapter": "Arms and heart",
+   "badge": null,
+   "date": "2027-01-01",
+   "sources": [
+    {
+     "outlet": "New York State Department of Financial Services",
+     "url": "https://www.dfs.ny.gov/digit/Frontier-Developers"
+    },
+    {
+     "outlet": "Legal Desire",
+     "url": "https://legaldesire.com/new-york-raise-act-1-january-2027-frontier-ai-developers/"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2031-3",
+     "key": "e514b72403",
+     "relation": "early",
+     "note": "New York now makes the biggest AI developers publish safety frameworks and report serious incidents. It's one state's law, and a published framework isn't an externally reviewed safety case."
+    }
+   ]
+  },
+  {
+   "id": "the-unsent-dinner-invitation",
+   "title": "We guess that people unlike us are less keen to talk than they really are",
+   "summary": "It began when two psychologists, a married couple, kept putting off inviting an older couple to dinner, sure they wouldn't be interested. Six experiments with more than 3,800 people found the same gloomy guess. Most used imagined partners, and one had real answers from both sides. They never did send the invitation.",
+   "pillar": "wellbeing",
+   "evidence": "Six experiments, over 3,800 people",
+   "chapter": "Arms and heart",
+   "badge": null,
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "PsyPost",
+     "url": "https://www.psypost.org/new-psychology-research-indicates-dissimilarity-pessimism-is-widespread-and-prevents-people-from-connecting/"
+    },
+    {
+     "outlet": "Journal of Personality and Social Psychology",
+     "url": "https://doi.org/10.1037/pspa0000501"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "three-days-for-heart-deaths",
+   "title": "In US records, heart deaths were highest on Christmas Day, Boxing Day and New Year's Day",
+   "summary": "That's among Americans who died before they were admitted to hospital, from 1973 to 2001. Researchers suspect one reason is that people put off getting help so as not to interrupt the celebrations, but it isn't proven. It's an old study, in the news again for the holidays, from a country where it's winter.",
+   "pillar": "longevity",
+   "evidence": "US death records, 1973-2001",
+   "chapter": "Arms and heart",
+   "badge": null,
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/three-days-of-the-year-stand-out-for-heart-related-deaths-in-the-us-experts-warn"
+    },
+    {
+     "outlet": "American Heart Association",
+     "url": "https://newsroom.heart.org/local-news/heart-attack-deaths-spike-during-the-winter-holidays-6929569"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "dreaming-after-flying-east",
+   "title": "After flying east, dreaming sleep took up to two weeks to get back to normal",
+   "summary": "Google studied 68,229 people wearing its watches and trackers on more than 92,000 trips. Total sleep was back to normal in a day or two, but REM sleep, the stage linked with dreaming, took up to 14 days after flying east. After flying west it recovered quickly. It's Google's own data, and it can't show cause and effect.",
+   "pillar": "wellbeing",
+   "evidence": "Observational, 68,229 people, by Google",
+   "chapter": "Arms and heart",
+   "badge": null,
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/jet-lag-can-actually-impact-your-sleep-for-up-to-two-weeks-after-flying-east"
+    },
+    {
+     "outlet": "eClinicalMedicine",
+     "url": "https://doi.org/10.1016/j.eclinm.2026.104431"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "ai-models-drive-a-real-car",
+   "title": "AI models with no driving software got real cars round a cone course, very slowly",
+   "summary": "In a closed car park, general-purpose AI models steered from camera pictures. GPT-6 Astra was the only one of four to finish in a Toyota Corolla, on its second try. In a later round in a Tesla Model 3, Gemini 4 Carbon took 26 to 49 minutes a course; a person takes about three. It says nothing about road safety.",
+   "pillar": "intelligence",
+   "evidence": "Preprint, plus a later round of tests",
+   "chapter": "Arms and heart",
+   "badge": "THIS WEEK",
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "Gadget Review",
+     "url": "https://www.gadgetreview.com/ai-has-learned-to-get-behind-the-wheel-of-real-cars-and-thats-kind-of-terrifying"
+    },
+    {
+     "outlet": "arXiv",
+     "url": "https://arxiv.org/abs/2609.38948"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "mdma-and-rats-that-drink",
+   "title": "Rats bred to like alcohol drank less on MDMA, from the first day",
+   "summary": "Six male rats bred to prefer alcohol were given a high dose of MDMA for five days. They drank less from day one, with no more anxious behaviour or memory trouble. Put straight into a brain centre for emotion and stress, it also cut drinking, but less. It's a small study in rats, and people might differ. It isn't a treatment.",
+   "pillar": "wellbeing",
+   "evidence": "Rat study, males only",
+   "chapter": "The belly",
+   "badge": null,
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "PsyPost",
+     "url": "https://www.psypost.org/why-does-mdma-make-heavy-drinking-rats-cut-back-neuroscientists-point-to-the-amygdala/"
+    },
+    {
+     "outlet": "Neuropharmacology",
+     "url": "https://doi.org/10.1016/j.neuropharm.2026.111187"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "fermented-milk-in-mice",
+   "title": "Fermented milk with bacteria first found in breast milk eased constipation in mice",
+   "summary": "At Dalian Polytechnic University in China, A2 cow's milk fermented with yoghurt bacteria got constipated mice going again. Adding two strains first isolated from human breast milk worked best. It has only been tested in mice that had been given a drug to cause constipation, and how it works isn't proven.",
+   "pillar": "longevity",
+   "evidence": "Mouse study",
+   "chapter": "The belly",
+   "badge": "IN MICE",
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/fermented-a2-milk-with-probiotics-from-human-breast-milk-eased-constipation-in-mice"
+    },
+    {
+     "outlet": "Science and Technology of Food Industry",
+     "url": "https://doi.org/10.13386/j.issn1002-0306.2026020004"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "robot-teaches-itself-cup-and-ball",
+   "title": "A humanoid robot taught itself cup-and-ball in 22 hours, says the company behind it",
+   "summary": "Nobody showed it how: it practised, with a reward each time the ball landed in the cup. After an hour its arm moved more or less at random. After 22 hours it could catch the ball, and it then made 100 catches in 100 tries. These are the Munich company Vesoma's own results, not independently checked.",
+   "pillar": "frontier",
+   "evidence": "Company results, with video",
+   "chapter": "Hand and hip",
+   "badge": "COMPANY CLAIM",
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "Vesoma",
+     "url": "https://vesoma.com/news/a-glimpse-into-vesomas-lab-of-self-learning-humanoids"
+    },
+    {
+     "outlet": "GSMDome",
+     "url": "https://www.gsmdome.com/unitree-g1-humanoid-learns-ball-in-cup-trick-with-100-straight-catches"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "pig-kidney-trials-2027",
+   "title": "Three trials of pig kidneys for people are due to start or ramp up this year",
+   "summary": "In November, a 58-year-old American woman became the first person to live more than a year off dialysis with a pig's kidney, its genes edited. One of the trials plans to include 33 people with kidney failure. The kidneys aren't approved yet, and anyone with one still needs strong drugs to hold back the immune system.",
+   "pillar": "longevity",
+   "evidence": "Experimental, not approved yet",
+   "chapter": "Hand and hip",
+   "badge": null,
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "New Scientist",
+     "url": "https://www.newscientist.com/article/2601706-pig-organ-transplants-are-gaining-momentum-like-never-before/"
+    },
+    {
+     "outlet": "Mass General Brigham",
+     "url": "https://news.massgeneralbrigham.org/en/first-patient-to-surpass-one-year-of-dialysis-independence-following-porcine-kidney-transplant"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "cooling-the-brain-in-a-stroke",
+   "title": "Two trials of cooling the brain during stroke treatment came out differently",
+   "summary": "Both, in China, flushed cold salt water into the brain's arteries while the clot was removed. In one, 55% of patients were independent after 90 days, against 40% with room-temperature salt water. In the other it was 51% against 47% without cooling, no clear difference. A bigger trial is needed to settle it.",
+   "pillar": "longevity",
+   "evidence": "Two randomised trials, 520 patients",
+   "chapter": "The catch",
+   "badge": null,
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-brain-cooling-treatment-results-clinical.html"
+    },
+    {
+     "outlet": "JAMA",
+     "url": "https://jamanetwork.com/journals/jama/fullarticle/2858158"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "optimus-takes-up-football",
+   "title": "Tesla shows its newest robots playing football, with nobody steering, it says",
+   "summary": "In Tesla's video, two third-generation Optimus robots play one against one on grass, and sometimes one slips the ball between the other's legs. Tesla says there's no remote control. At an event in 2024, people were steering its robots from afar. It's the company's own edited video, and Optimus isn't for sale.",
+   "pillar": "frontier",
+   "evidence": "Company video",
+   "chapter": "The legs",
+   "badge": "COMPANY CLAIM",
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "Interesting Engineering",
+     "url": "https://interestingengineering.com/ai-robotics/tesla-optimus-gen-3-humanoid-robot-soccer"
+    },
+    {
+     "outlet": "Yahoo Finance",
+     "url": "https://au.finance.yahoo.com/news/tesla-gen-3-optimus-robot-214814354.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "two-thousand-housemates",
+   "title": "More than 2,000 species have been spotted indoors in the US and Canada, one an alligator",
+   "summary": "About 3,000 volunteers photographed nearly 2,100 species indoors between 1996 and 2024, for a project called Never Home Alone. The most common was a ladybird, the Asian lady beetle. One of its 23,782 records is an alligator that turned up in somebody's garage. It covers North America, not Australia.",
+   "pillar": "wellbeing",
+   "evidence": "Volunteer survey, 23,782 records",
+   "chapter": "The legs",
+   "badge": null,
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "ScienceAlert",
+     "url": "https://www.sciencealert.com/nightmare-inducing-study-reveals-we-share-our-homes-with-more-than-2000-species-of-creepy-crawlies"
+    },
+    {
+     "outlet": "NC State University",
+     "url": "https://news.ncsu.edu/2026/11/creatures-that-live-in-our-homes/"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 0.21,
+   "t": "New you? Allow nine years."
+  },
+  {
+   "s": 2.56,
+   "t": "When one study checked back, people who'd been happier than usual were a bit more outgoing, and a bit less worried."
+  },
+  {
+   "s": 9.52,
+   "t": "This is the Transhuman Daily."
+  },
+  {
+   "s": 11.47,
+   "t": "The last twenty-four hours, from head to toe."
+  },
+  {
+   "s": 15.18,
+   "t": "AI is now doing maths so odd that top mathematicians say they don't fully understand it."
+  },
+  {
+   "s": 19.96,
+   "t": "It looks totally strange, says one Oxford professor."
+  },
+  {
+   "s": 23.33,
+   "t": "It also helped crack a 167-year-old puzzle."
+  },
+  {
+   "s": 27.91,
+   "t": "From today in New York, if a powerful AI goes badly wrong, its makers have 72 hours to own up."
+  },
+  {
+   "s": 33.97,
+   "t": "If people are in danger, 24."
+  },
+  {
+   "s": 37.13,
+   "t": "Two psychologists put off a dinner invitation, sure the older couple wouldn't be keen."
+  },
+  {
+   "s": 41.83,
+   "t": "Then their own study found that people unlike us are keener than we guess."
+  },
+  {
+   "s": 45.56,
+   "t": "They never did send it."
+  },
+  {
+   "s": 48.68,
+   "t": "In US records, three days stand out for heart deaths: Christmas Day, Boxing Day and today."
+  },
+  {
+   "s": 54.39,
+   "t": "One reason may be that nobody likes to spoil the party."
+  },
+  {
+   "s": 59.06,
+   "t": "Fly east, and your dreams can take two weeks to catch you up."
+  },
+  {
+   "s": 62.6,
+   "t": "So say the watches on 68,000 wrists. Fly west, and they're soon back."
+  },
+  {
+   "s": 69.44,
+   "t": "An AI with no driving lessons got a real car round a cone course."
+  },
+  {
+   "s": 73.15,
+   "t": "It took up to 49 minutes. A person takes about three."
+  },
+  {
+   "s": 78.68,
+   "t": "These rats were bred to like a drink. On MDMA, they cut down from day one."
+  },
+  {
+   "s": 83.8,
+   "t": "Only six got it in that test, so hold the champagne."
+  },
+  {
+   "s": 87.91,
+   "t": "Fermented milk, with bacteria first found in breast milk, got constipated mice going again."
+  },
+  {
+   "s": 93.21,
+   "t": "That's mice. People will have to hold on."
+  },
+  {
+   "s": 97.14,
+   "t": "Nobody taught this robot cup-and-ball. After an hour, it was just waving its arm about."
+  },
+  {
+   "s": 102.48,
+   "t": "After 22, it made a hundred catches in a row."
+  },
+  {
+   "s": 106.37,
+   "t": "An American woman has now lived for over a year with a pig's kidney."
+  },
+  {
+   "s": 109.94,
+   "t": "This year, three trials will try it on many more."
+  },
+  {
+   "s": 114.44,
+   "t": "Two trials chilled the brain during stroke treatment. In one, more people recovered."
+  },
+  {
+   "s": 119.5,
+   "t": "In the other, no clear difference. It'll take another to settle it."
+  },
+  {
+   "s": 124.84,
+   "t": "Tesla's new robots have taken up football. One put the ball through the other's legs."
+  },
+  {
+   "s": 129.68,
+   "t": "Nobody was steering, says Tesla. In 2024, somebody was."
+  },
+  {
+   "s": 135.21,
+   "t": "You're never home alone: volunteers have found more than two thousand species living indoors."
+  },
+  {
+   "s": 140.11,
+   "t": "The most common was a ladybird. One, in somebody's garage, was an alligator."
+  },
+  {
+   "s": 146.91,
+   "t": "New year, new you?"
+  },
+  {
+   "s": 148.64,
+   "t": "No rush, you've got nine. Try a few on."
+  },
+  {
+   "s": 154.99,
+   "t": "That's day 61."
+  },
+  {
+   "s": 156.82,
+   "t": "You don't look a day over 60."
+  },
+  {
+   "s": 160.81,
+   "t": "Bring the rest of you to North Sydney, on January 29."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2027-01-01/The-Transhuman-Daily_2027-01-01.mp4",
+  "mb": 23.5,
+  "bytes": 23536534,
+  "seconds": 167.32
+ },
+ "links": {}
+}
