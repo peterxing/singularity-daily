@@ -1,0 +1,558 @@
+{
+ "show": "Microsoft for Education Daily",
+ "name": "Microsoft for Education Daily",
+ "date": "2027-01-01",
+ "ep": 67,
+ "hook": "Write the date.",
+ "day": "Friday 1 January 2027",
+ "note": "",
+ "tldr": "Tamil Nadu wants inspectors for 650,000 student laptops, Microsoft's swapped teacher and student prices should be right from today, and the free Office for schools has a year to go.",
+ "chapters": [
+  "The exam hall",
+  "The library",
+  "The business class",
+  "The reading corner",
+  "The register",
+  "The staff room",
+  "The head's office",
+  "The corridor",
+  "The coding club",
+  "The school office",
+  "The bursar's office",
+  "The chess club",
+  "The late desk",
+  "The science lab",
+  "Home time"
+ ],
+ "window": "Window: the 24 hours to 12:36 AEDT, Fri 1 Jan 2027 (Thursday 31 Dec in the US), plus two licensing dates: one that falls today, and one that's a year from today.",
+ "notes": [
+  "New Year's Day is a quiet one for news, so today's rooms lean on dates for the diary and on what the press noticed on New Year's Eve.",
+  "Not here yet: Tamil Nadu's laptops haven't been bought or tested, SharePoint's Knowledge Base is due in preview in February, and Edge's switches are only in a test version. A2's prices should be right from today, in volume licensing, where they'd been swapped.",
+  "The chess club, the shoebox and the late robot are our own pictures. If you're on an agreement that began before 2028, Office 365 A1 lasts until it ends."
+ ],
+ "post": {
+  "text": "Write the date. ✏️\n\nThe last 24h at Microsoft for education, one classroom at a time:\n- 650,000 student laptops have an exam to pass\n- Free Excel lessons at a library in Ohio\n- Swapped school prices, put right from today\n- Word on a PlayStation 2. It's homework",
+  "alt": "Microsoft news for education (1 Jan 2027) as a toy school with its front off, one tiny lit room for each story: laptops sitting an exam, a grandmother learning Excel in a library, a shoebox of receipts turning into a chart, empty desks A and B beside a robot at desk C, a fallen chess king, a robot who's late, and a little red aeroplane writing 2027 in the sky."
+ },
+ "ticker": [
+  "TAMIL NADU'S LAPTOPS: 590,000 STANDARD AND 60,000 FASTER ONES, WITH WINDOWS 11 AND BOSS LINUX. EXAMINERS HAVE UNTIL 19 JANUARY TO BID",
+  "TUSCARAWAS COUNTY LIBRARY, OHIO: PHONE BASICS ON 19 JANUARY, EXCEL ON THE 26TH, AND BOOKING OPENS ON THE 13TH",
+  "WEST COLLEGE SCOTLAND'S POWER BI DAY: 26 JANUARY, 9.30AM TO 4PM, ON TEAMS",
+  "FREE WEBINARS FOR SCHOOL STAFF ON COPILOT IN WORD, EXCEL AND POWERPOINT START AGAIN ON TUESDAY",
+  "MINECRAFT EDUCATION: CALIFORNIA'S STATE FINAL IS ON SATURDAY 9 JANUARY",
+  "LEARNING ZONE CLOSES ON 15 JANUARY: EXPORT YOUR LESSONS BEFORE THEN",
+  "MICROSOFT CLASSROOM: A PREVIEW IS PLANNED FOR EARLY 2027. SCHOOL IT CAN SIGN UP AT AKA.MS/CLASSROOMPREVIEW",
+  "MICROSOFT 365 A2, WITH TEAMS: ABOUT $3 A YEAR FOR A STUDENT AND $45 FOR STAFF, BEFORE A RESELLER'S OWN PRICING",
+  "OFFICE 365 A1: PARTNERS STOP SELLING IT ON 1 MAY. FREE EMAIL FOR ALUMNI RETIRES ON 1 JANUARY 2028 TOO",
+  "STILL FREE AFTER THAT: MICROSOFT 365 A0, FOR STUDENTS ON WINDOWS DEVICES, WHERE ALL THE STAFF HAVE A PAID PLAN",
+  "COPILOT CREDITS, FROM TODAY: $250 A PACK, UP FROM $200, AND NO EDUCATION DISCOUNT ON NEW ONES",
+  "IMAGINE CUP 2027: APPLICATIONS CLOSE ON 28 FEBRUARY, AND THERE'S A STUDENT CATEGORY",
+  "UNIVERSITY OF ARIZONA: IT REOPENS ON MONDAY AS PLANNED, WITHOUT ITS EMAIL FOR NOW",
+  "TEAMS, DUE IN JANUARY: SOMEBODY FIXES A SLIDE WHILE YOU'RE PRESENTING? PRESS REFRESH",
+  "TEAMS, DUE IN FEBRUARY: PAUSE THE SCREEN YOU'RE SHARING, TIDY IT UP, CARRY ON",
+  "SHAREPOINT'S KNOWLEDGE BASE: READING IT AND TYPING IN IT NEED NO COPILOT LICENCE. ASKING IT QUESTIONS DOES",
+  "LEAVING A TEAMS COMMUNITY? DOWNLOAD FIRST, AT TEAMS.LIVE.COM/DATAEXPORT. SCHOOL TEAMS ISN'T AFFECTED",
+  "NO SOUND ON A CALL? DON'T INSTALL A FIX SOMEBODY MESSAGES YOU. HANG UP, AND RING THEM BACK",
+  "GITHUB ACTIONS: PATCHED ON 30 DECEMBER. GITHUB HASN'T SAID WHETHER ANYONE GOT IN",
+  "IPHONES WITH MICROSOFT DEFENDER: KEEP CONNECTIVITY ASSIST OFF. THERE'S STILL NO FIX",
+  "MACS AT SCHOOL: MICROSOFT AUTOUPDATE 4.87 BY 31 JANUARY",
+  "SIGN-IN CODES BY TEXT OR PHONE CALL RETIRE ON 1 FEBRUARY: MOVE TO THE APP OR A PASSKEY",
+  "WINDOWS SERVER 2016 LEAVES SUPPORT ON 12 JANUARY",
+  "SCHOOL WEBSITE ON PHP 8.2? ITS SECURITY FIXES STOPPED LAST NIGHT",
+  "WINDOWS' CLOCKS: FOR BROWSING AND LOGGING IN, A TWENTIETH OF A SECOND MAKES ALMOST NO DIFFERENCE",
+  "THE LAPTOP TRICK WORKED WITH THE PHONE SWITCHED OFF: IT'S THE MAGNETS",
+  "WINDOWS ON A PLAYSTATION 2 NEEDS A MODIFIED CONSOLE. DOOM WORKS. THE DISC DRIVE DOESN'T",
+  "MINECRAFT'S SNOWBALL FIGHT ENDS TOMORROW"
+ ],
+ "sources": [
+  "Asianet News Tamil",
+  "ELCOT",
+  "Windows Forum",
+  "The Times-Reporter",
+  "Greenock Telegraph",
+  "West College Scotland",
+  "PiunikaWeb",
+  "How-To Geek",
+  "Microsoft 365 Message Center",
+  "UC Today",
+  "KBY Technologies",
+  "The Register",
+  "Microsoft 365 Roadmap",
+  "The Hacker News",
+  "Cyber Security News",
+  "GitHub Docs",
+  "Microsoft Partner Center",
+  "EdTechStuff",
+  "Microsoft Learn",
+  "Microsoft Support",
+  "Thurrott.com",
+  "Neowin",
+  "MakeUseOf",
+  "Tom's Hardware",
+  "Petri"
+ ],
+ "scanned": 1856,
+ "stories": [
+  {
+   "id": "tamil-nadu-laptop-exam",
+   "title": "Tamil Nadu is looking for independent inspectors to check 650,000 student laptops, batch by batch",
+   "summary": "The state plans to give them to students at government and government-aided colleges, and wants every batch inspected before it's sent out. They should come with Windows 11 and BOSS Linux, and have to reach minimum test scores. Inspectors have until 19 January to bid, so none has been tested yet. The exam hall is our own example.",
+   "for": "College students in Tamil Nadu, and campus laptop buyers",
+   "status": "Bids until 19 January",
+   "edu": true,
+   "chapter": "The exam hall",
+   "badge": null,
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "Windows Forum",
+     "url": "https://windowsforum.com/news/tamil-nadu-vetri-laptop-scheme-elcot-seeks-inspectors-for-650-000-student-pcs-bids-due-january-19.459255/"
+    },
+    {
+     "outlet": "Asianet News Tamil",
+     "url": "https://tamil.asianetnews.com/tamilnadu/rs-2000-crore-vetri-laptop-scheme-elcot-issues-quality-testing-tender-articleshow-zc91bc1"
+    }
+   ]
+  },
+  {
+   "id": "ohio-library-excel",
+   "title": "A library in Ohio has free classes on Excel and smartphones",
+   "summary": "Tuscarawas County Public Library teaches phone basics on 19 January and an introduction to Excel on 26 January. They're free, places are limited and booking opens on 13 January at 10am. Your own library may do something similar, so it's worth asking.",
+   "for": "Adults learning Excel or a new phone",
+   "status": "Booking opens 13 January",
+   "edu": true,
+   "chapter": "The library",
+   "badge": null,
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "The Times-Reporter",
+     "url": "https://www.timesreporter.com/story/news/local/2026/12/31/tuscarawas-county-public-library-free-technology-classes-new-philadelphia-bolivar-registration/93328302007/"
+    }
+   ]
+  },
+  {
+   "id": "scotland-power-bi-day",
+   "title": "West College Scotland has a day of Power BI for small businesses, online",
+   "summary": "It runs on Teams on 26 January, from 9.30am to 4pm: look into your data, make charts and reports, and build a dashboard. You don't need to have used Power BI before. The shoebox of receipts is our own example.",
+   "for": "Small businesses, and the colleges that teach them",
+   "status": "On 26 January 2027",
+   "edu": true,
+   "chapter": "The business class",
+   "badge": null,
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "West College Scotland",
+     "url": "https://www.westcollegescotland.ac.uk/courses/fwdf-courses/introduction-to-power-bi-for-smes/"
+    },
+    {
+     "outlet": "Greenock Telegraph",
+     "url": "https://www.greenocktelegraph.co.uk/news/26857988.west-college-scotland-launches-power-bi-course-smes/"
+    }
+   ]
+  },
+  {
+   "id": "edge-reading-mode-switches",
+   "title": "Edge is testing switches that take the pictures and links out of Reading Mode",
+   "summary": "Some test builds, called Canary, can now show a web page as just its words, which helps anyone who's easily distracted. Chrome's reading mode already does it. It isn't in the Edge most people have, and there's no date.",
+   "for": "Students and teachers who read on the web",
+   "status": "In testing",
+   "edu": false,
+   "chapter": "The reading corner",
+   "badge": null,
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "PiunikaWeb",
+     "url": "https://piunikaweb.com/2027/01/01/microsoft-edge-canary-now-lets-you-remove-images-links-from-reading-mode/"
+    }
+   ]
+  },
+  {
+   "id": "why-drive-c",
+   "title": "Why Windows still lives on drive C",
+   "summary": "DOS kept A and B for floppy disks, so when IBM's PC/XT came with a hard disk in 1983, it got the next letter. Windows inherited it, and Microsoft's advice is to leave it alone. It makes a good five minutes in a computing lesson.",
+   "for": "Computing teachers and curious students",
+   "status": "A bit of history",
+   "edu": false,
+   "chapter": "The register",
+   "badge": null,
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "How-To Geek",
+     "url": "https://tech.yahoo.com/computing/articles/windows-11-still-installs-drive-130020825.html"
+    }
+   ]
+  },
+  {
+   "id": "sharepoint-knowledge-base",
+   "title": "SharePoint's Knowledge Base is due in preview in February",
+   "summary": "It's a library of linked pages for the things people keep asking, written by hand or drafted by Copilot from your files. Reading it and editing it by hand need no Copilot licence. Asking it questions does. General release is planned for May.",
+   "for": "School offices, staff rooms and university departments",
+   "status": "Preview from February 2027",
+   "edu": false,
+   "chapter": "The staff room",
+   "badge": null,
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "UC Today",
+     "url": "https://www.uctoday.com/in-brief/sharepoint-knowledge-base-gets-2027-dates-and-license-rules"
+    },
+    {
+     "outlet": "KBY Technologies",
+     "url": "https://www.kbytechnologies.com/news-cloud/sharepoint-knowledge-base-mc1610559-copilot-licence-credits-frontier-preview-may-2027"
+    }
+   ]
+  },
+  {
+   "id": "silent-teams-call",
+   "title": "A silent Teams call with a familiar face turned out to be a trap",
+   "summary": "The people on the call were a recording. When the boss couldn't hear them, a message told him to install an audio fix, and it asked for his password. His team had to change 66 of them. Teams itself wasn't broken into. If somebody sends you a fix in the middle of a call, hang up and ring them on a number you know.",
+   "for": "Heads, office staff and anyone who takes calls",
+   "status": "One person's account",
+   "edu": false,
+   "chapter": "The head's office",
+   "badge": null,
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "The Register",
+     "url": "https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643"
+    }
+   ]
+  },
+  {
+   "id": "sharepoint-phone-app",
+   "title": "SharePoint's phone app has a new look on iPhone, and Android is due by the end of January",
+   "summary": "The new home screen brings your files, sites, people and news together, with better search and a dark mode. If your school puts its news on SharePoint, this is where you'd read it on a phone. That part is our own example.",
+   "for": "Staff and students who read school news on a phone",
+   "status": "Rolling out",
+   "edu": false,
+   "chapter": "The corridor",
+   "badge": null,
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "Microsoft 365 Roadmap",
+     "url": "https://www.microsoft.com/microsoft-365/roadmap?id=571200"
+    },
+    {
+     "outlet": "Daily SharePoint News (Message Center)",
+     "url": "https://daily.sharepoint.admin.news/message-center/MC1480870/"
+    }
+   ]
+  },
+  {
+   "id": "github-actions-fixed",
+   "title": "GitHub has fixed a security flaw in Actions, and there's nothing for you to do",
+   "summary": "Actions are automated jobs that test code, including students' work in GitHub Classroom. The flaw could have let attackers into some of them. GitHub cut the service back for a while on 30 December, patched it and says it's back to normal. It hasn't said whether anyone used the flaw.",
+   "for": "Computing departments that use GitHub",
+   "status": "Fixed",
+   "edu": false,
+   "chapter": "The coding club",
+   "badge": null,
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "Cyber Security News",
+     "url": "https://cybersecuritynews.com/github-actions-security-flaw/"
+    },
+    {
+     "outlet": "GitHub Docs",
+     "url": "https://docs.github.com/en/education/manage-coursework-with-github-classroom/teach-with-github-classroom/use-autograding"
+    }
+   ]
+  },
+  {
+   "id": "a2-prices-right-way-round",
+   "title": "Microsoft 365 A2's swapped teacher and student prices should be right from 1 January",
+   "summary": "In volume licensing, each licence had been listed at the other one's price. The 1 January price list should put that right: with Teams, about US$3 a year for a student and US$45 for staff, before your reseller's own pricing. Check any quote you were given in December.",
+   "for": "School business managers and licensing partners",
+   "status": "From 1 January 2027",
+   "edu": true,
+   "chapter": "The school office",
+   "badge": null,
+   "date": "2026-12-18",
+   "sources": [
+    {
+     "outlet": "Microsoft Partner Center",
+     "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#microsoft-365-a2-and-copilot-in-education-pricing-update"
+    },
+    {
+     "outlet": "EdTechStuff",
+     "url": "https://edtechstuff.co.uk/news-you-can-use/microsoft-365-a2-quote-back-to-front/"
+    }
+   ]
+  },
+  {
+   "id": "office-365-a1-one-year",
+   "title": "Office 365 A1, the free one for schools, retires a year from today",
+   "summary": "The date is 1 January 2028. If your agreement began before then, you can keep A1 until it ends, but you can't renew it. Microsoft 365 A0 is free for students on Windows devices, where all the staff have a paid plan. Partners stop selling A1 on 1 May this year.",
+   "for": "School leaders, bursars and IT",
+   "status": "On 1 January 2028",
+   "edu": true,
+   "chapter": "The bursar's office",
+   "badge": null,
+   "date": "2026-11-05",
+   "sources": [
+    {
+     "outlet": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/training/educator-center/instructor-materials/microsoft-365-education-portfolio"
+    }
+   ]
+  },
+  {
+   "id": "teams-communities-closing",
+   "title": "Communities in the free version of Teams are going away",
+   "summary": "You can't start new ones, and the ones you have carry on for now, with no closing date yet. Download your messages and photos at teams.live.com/dataexport before you leave or delete one. It's only for personal accounts: Teams for work and school isn't affected. The chess club is our own example.",
+   "for": "Clubs and parents' groups",
+   "status": "No closing date yet",
+   "edu": false,
+   "chapter": "The chess club",
+   "badge": null,
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "Microsoft Support",
+     "url": "https://support.microsoft.com/en-us/teams/free/communities/communities-deprecation"
+    },
+    {
+     "outlet": "Thurrott.com",
+     "url": "https://www.thurrott.com/cloud/345386/microsoft-teams-is-retiring-its-discord-like-communities"
+    }
+   ]
+  },
+  {
+   "id": "windows-clocks-study",
+   "title": "Three of Microsoft's internet clocks were out by up to a twentieth of a second, for hours",
+   "summary": "It's in a paper by eight European researchers. More than half of their test points were given just one Microsoft server to ask the time from, where engineers recommend at least four. For browsing and logging in, it makes almost no difference. The late robot is our own example.",
+   "for": "Computing and physics classes, and IT teams",
+   "status": "Research",
+   "edu": false,
+   "chapter": "The late desk",
+   "badge": null,
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "The Register",
+     "url": "https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847"
+    }
+   ]
+  },
+  {
+   "id": "laptop-phone-magnets",
+   "title": "If a laptop's screen goes dark, check for a phone beside it",
+   "summary": "Many laptops use a magnet to tell that the lid is shut, and some phones have magnets too. One writer's iPhone turned an HP laptop's screen off, even with the phone switched off. Save your work before you try it in science.",
+   "for": "Students, teachers and the IT desk",
+   "status": "A tip",
+   "edu": false,
+   "chapter": "The science lab",
+   "badge": null,
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "MakeUseOf",
+     "url": "https://www.makeuseof.com/placing-your-phone-near-your-laptop-can-turn-off-the-screen/"
+    }
+   ]
+  },
+  {
+   "id": "word-on-a-playstation-2",
+   "title": "Somebody has Windows NT, and Word, running on a PlayStation 2",
+   "summary": "A hobbyist's open-source firmware starts Windows NT 4.0 on the console, with a keyboard, a mouse and sound. It needs a modified PlayStation 2 and an original copy of Windows, and the disc drive doesn't work yet. It isn't the easiest way to do your homework.",
+   "for": "Computing clubs",
+   "status": "A hobby project",
+   "edu": false,
+   "chapter": "Home time",
+   "badge": null,
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "Tom's Hardware",
+     "url": "https://tech.yahoo.com/computing/articles/windows-nt-4-0-runs-164727289.html"
+    },
+    {
+     "outlet": "Neowin",
+     "url": "https://www.neowin.net/news/someone-got-windows-nt-running-on-the-playstation-2-check-it-out-here/"
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 0.2,
+   "t": "These Windows laptops have to pass an exam before they go to college."
+  },
+  {
+   "s": 4.04,
+   "t": "Tamil Nadu, in India, plans to give away 650,000."
+  },
+  {
+   "s": 8.36,
+   "t": "Examiners wanted."
+  },
+  {
+   "s": 10.63,
+   "t": "This is Microsoft for Education Daily."
+  },
+  {
+   "s": 12.97,
+   "t": "What's new, one classroom at a time."
+  },
+  {
+   "s": 16.76,
+   "t": "Not everyone grew up with Excel, so a library in Ohio's giving free lessons. Phones, too."
+  },
+  {
+   "s": 22.52,
+   "t": "Yours might do the same. Ask at the desk."
+  },
+  {
+   "s": 26.07,
+   "t": "Running a small shop from a shoebox of receipts?"
+  },
+  {
+   "s": 28.77,
+   "t": "A Scottish college has a day of Power BI, online, to turn them into charts. Beginners welcome."
+  },
+  {
+   "s": 36.41,
+   "t": "Try reading when the pictures keep waving at you."
+  },
+  {
+   "s": 38.82,
+   "t": "Edge is testing a switch that sends them home, links too. Now, where were we?"
+  },
+  {
+   "s": 44.68,
+   "t": "Why does Windows live on drive C? Let's take the register."
+  },
+  {
+   "s": 48.15,
+   "t": "Drives A and B were floppy disks. They haven't been in for years."
+  },
+  {
+   "s": 52.96,
+   "t": "Every school has one person who knows where everything is."
+  },
+  {
+   "s": 56.01,
+   "t": "SharePoint's Knowledge Base should have a go too, from February. Bring her a coffee anyway."
+  },
+  {
+   "s": 62.27,
+   "t": "A friend's on Teams, with no sound, and somebody sends you a fix."
+  },
+  {
+   "s": 66.34,
+   "t": "It's a trap. One boss had to change 66 passwords."
+  },
+  {
+   "s": 71.58,
+   "t": "SharePoint's phone app has a new look, if that's where you read the school news."
+  },
+  {
+   "s": 75.39,
+   "t": "iPhones have it, Android's due this month, and there's a dark mode."
+  },
+  {
+   "s": 79.22,
+   "t": "Hello?"
+  },
+  {
+   "s": 80.89,
+   "t": "The robots that check coding homework on GitHub had a hole in their fence."
+  },
+  {
+   "s": 84.83,
+   "t": "It's mended already. For once, I.T., there's nothing to do."
+  },
+  {
+   "s": 90.2,
+   "t": "Microsoft's new A2 price list had teachers and students the wrong way round."
+  },
+  {
+   "s": 94.83,
+   "t": "The advice was to wait till January. It's January. Check your quote."
+  },
+  {
+   "s": 100.55,
+   "t": "A year from today, the free Office for schools retires."
+  },
+  {
+   "s": 103.72,
+   "t": "That's A1. After that you can't renew it, so tell whoever does the budget."
+  },
+  {
+   "s": 109.85,
+   "t": "Does your chess club meet in the free version of Teams?"
+  },
+  {
+   "s": 112.46,
+   "t": "Its Communities are closing. No date yet, but save your messages now."
+  },
+  {
+   "s": 118.14,
+   "t": "Some of Microsoft's internet clocks were wrong for hours, say researchers."
+  },
+  {
+   "s": 122.42,
+   "t": "By a twentieth of a second. So no, you're still late."
+  },
+  {
+   "s": 127.44,
+   "t": "Laptop gone dark? Check for a phone."
+  },
+  {
+   "s": 130.07,
+   "t": "Some have magnets in, and the laptop thinks you've shut the lid."
+  },
+  {
+   "s": 133.51,
+   "t": "So, phones away, please."
+  },
+  {
+   "s": 136.76,
+   "t": "Somebody's got an old Windows running on a PlayStation 2, Word and all."
+  },
+  {
+   "s": 140.58,
+   "t": "So it isn't a games console. It's homework."
+  },
+  {
+   "s": 144.16,
+   "t": "Everyone writes the wrong year at least once."
+  },
+  {
+   "s": 146.66,
+   "t": "Never mind. Write the date."
+  },
+  {
+   "s": 151.39,
+   "t": "That's day 67."
+  },
+  {
+   "s": 153.16,
+   "t": "Class dismissed."
+  },
+  {
+   "s": 156.62,
+   "t": "Tonight's homework? Fill in your diary."
+  },
+  {
+   "s": 158.99,
+   "t": "See you in the morning."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2027-01-01/Microsoft-for-Education-Daily_2027-01-01.mp4",
+  "mb": 22.5,
+  "bytes": 22503328,
+  "seconds": 162.43
+ },
+ "links": {}
+}

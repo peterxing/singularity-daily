@@ -1,13 +1,37 @@
 {
  "show": "Microsoft for Education Daily",
- "updated": "2026-12-31T03:27:55+00:00",
- "latest": "2026-12-31",
+ "updated": "2027-01-01T02:53:40+00:00",
+ "latest": "2027-01-01",
  "site": "https://peterxing.com/",
  "section": "https://peterxing.com/#/education",
  "share": "https://peterxing.com/daily/education",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2027-01-01",
+   "ep": 67,
+   "hook": "Write the date.",
+   "day": "Friday 1 January 2027",
+   "name": "Microsoft for Education Daily",
+   "stories": 15,
+   "edu": 5,
+   "titles": [
+    "Tamil Nadu is looking for independent inspectors to check 650,000 student laptops, batch by batch",
+    "A library in Ohio has free classes on Excel and smartphones",
+    "West College Scotland has a day of Power BI for small businesses, online"
+   ],
+   "cover": "daily/edu/media/2027-01-01/cover.webp",
+   "thumb": "daily/edu/media/2027-01-01/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/edu/media/2027-01-01/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2027-01-01/Microsoft-for-Education-Daily_2027-01-01.mp4",
+    "mb": 22.5,
+    "bytes": 22503328,
+    "seconds": 162.43
+   }
+  },
   {
    "date": "2026-12-31",
    "ep": 66,
@@ -72,7 +96,7 @@
    "cover": "daily/edu/media/2026-12-29/cover.webp",
    "thumb": "daily/edu/media/2026-12-29/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/edu/media/2026-12-29/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-29/Microsoft-for-Education-Daily_2026-12-29.mp4",
     "mb": 22.6,
