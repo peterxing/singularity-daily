@@ -986,21 +986,23 @@
       h('p', { class: 'desc', text: b.desc }),
       h('p', { class: 'src' }, `${SRC_NAME[b.src]} \u00b7 `, outLink(b.url, 'About it \u2197')));
   }
-  // a benchmark's whole ranking: each track is all its games, each bar the share won, and the line what the game's own AI wins
+  // a benchmark's whole ranking: each track is its whole scale, each bar a model's score, and the line what the game's own AI gets.
+  // Its data says how it's scored ("note"); without that, it's the share of its games each model won
   function sotaRank(b, onBoard) {
     const R = b.ranking, own = { name: 'The game\u2019s own AI', v: R.own[0], won: R.own[1], own: true };
     const rows = [...R.models.map(([name, v, won]) => ({ name, v, won })), own].sort((x, y) => y.v - x.v);
+    const along = v => `${b.fmt === 'pct' ? v * 100 : v}%`;
     const fig = h('figure', { class: 'sota-rank' },
-      h('figcaption', { text: `The share of ${R.games} games each model won${R.set ? `, all at ${EFFORT[R.set] || R.set} reasoning effort` : ''}. The line marks what the game\u2019s own AI wins when it makes those choices itself.` }),
+      h('figcaption', { text: R.note || `The share of ${R.games} games each model won${R.set ? `, all at ${EFFORT[R.set] || R.set} reasoning effort` : ''}. The line marks what the game\u2019s own AI wins when it makes those choices itself.` }),
       h('ol', null, rows.map(r => {
         const m = onBoard.get(r.name), bar = h('i');
-        bar.style.width = `${r.v * 100}%`;
+        bar.style.width = along(r.v);
         return h('li', { class: r.own ? 'own' : null, title: `${r.name} won ${r.won} of ${R.games} games` },
           h('span', { class: 'n' }, m ? h('a', { href: `#/benchmarks/${m.id}`, text: r.name }) : r.name),
           h('span', { class: 'g', 'aria-hidden': 'true' }, bar),
           h('span', { class: 'v', text: bfmt(b, r.v) }));
       })));
-    fig.style.setProperty('--own', `${own.v * 100}%`);
+    fig.style.setProperty('--own', along(own.v));
     return fig;
   }
   function benchCol(b) {
@@ -1091,7 +1093,7 @@
       'Each score is the model\u2019s best across its reasoning-effort settings; hover over it for which one and where it\u2019s from. ',
       outLink(B.sources.aa.url, 'Artificial Analysis'), ' runs its evaluations the same way on every model, and ',
       outLink(B.sources.epoch.url, 'Epoch AI'), ' runs or compiles the rest (its data is shared under CC BY 4.0)',
-      ...(B.benchmarks.some(b => b.src === 'dune') ? [', except ', outLink(B.sources.dune.url, 'Dune Bench'), ', which the makers of the game it\u2019s played on run and report themselves'] : []),
+      ...(B.benchmarks.some(b => b.src === 'dune') ? [', except ', outLink(B.sources.dune.url, 'Dune Bench'), `, ${B.sources.dune.how || 'which the makers of the game it\u2019s played on run and report themselves'}`] : []),
       '; a dash means that source hasn\u2019t scored the model yet. ',
       'A date under a score means its source has stopped publishing it (Artificial Analysis takes models off its leaderboard once they\u2019re deprecated), so the board keeps the last score it published. ',
       ...(() => {

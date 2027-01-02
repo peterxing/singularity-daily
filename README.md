@@ -59,9 +59,12 @@ Every address below opens its own part.
   [Epoch AI](https://epoch.ai/benchmarks) (the Epoch Capabilities Index, GPQA Diamond, ARC-AGI-2, SimpleQA Verified,
   FrontierMath Tiers 1–3 and 4, FrontierSWE; data under CC BY 4.0), refreshed every day by the site sync, as is
   [Dune Bench](https://dunelegacy.com/dune-bench.html) (since 24 December 2026, Peter's request), a community benchmark from
-  the makers of DuneCity, an open-source strategy game: the share of 40 games each model wins when it decides what to build
-  and research and the game's own AI commands both armies. Few of its models are on the board, so its card (at
-  `#/benchmarks/dune-bench`) has its whole ranking beside it, with a line at what the game's own AI wins. The board keeps
+  the makers of DuneCity, an open-source strategy game: how many points out of 100 each model averages over nine games, more
+  the faster it wins them, when it decides what to build and research and the game's own AI commands its army. (Until
+  2 January 2027 it was the share of 40 games each model won; its makers then started again with a new test, whose results
+  players send in and nobody checks, so only models another source here lists are shown.) The ranking is the newest version
+  of the test that five or more models have finished. Few of its models are on the board, so its card (at
+  `#/benchmarks/dune-bench`) has its whole ranking beside it, with a line at what the game's own AI scores. The board keeps
   up with each lab's latest releases (since 12 December 2026): a new model joins as soon as Artificial Analysis scores it,
   and an older one comes off when its lab supersedes, deprecates or withdraws it, but never while it still has the best
   score among the board's models on any benchmark. A score its source stops publishing stays too (since 12 December 2026,
