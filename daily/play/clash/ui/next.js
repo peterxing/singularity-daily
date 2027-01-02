@@ -30,7 +30,8 @@ export class Next {
     this.answer = new Flaps(11, { label: false, stagger: 16, turns: 1, bare: true });
     this.what = h('p.nx-what');
     this.mine = h('b.nx-mine');
-    this.tile = h('div.nx-tile', { hidden: true }, h('div.nx-row', null, this.date, this.title, this.odds.el, this.judged, h('div.nx-calls', null, this.yes, this.no), this.gauge, h('span.nx-said', null, this.mark, this.answer.el)),
+    this.calls = h('div.nx-calls', null, this.yes, this.no);
+    this.tile = h('div.nx-tile', { hidden: true }, h('div.nx-row', null, this.date, this.title, this.odds.el, this.judged, this.calls, this.gauge, h('span.nx-said', null, this.mark, this.answer.el)),
       h('div.nx-after', null, this.what, this.mine));
     this.el = h('div.next', null, this.clock, this.track, this.tile);
     this.marks = new Map();
@@ -95,20 +96,23 @@ export class Next {
     this.lamps(w);
   }
 
-  /** Put the next forecast on the tile; when there are none left, what the end of the clock means. */
+  /** Put the next forecast on the tile; when there are none left, what the end of the clock means. One the site has already judged right or wrong is
+   *  news, not a question: it asks nobody for a call. */
   show(e, w) {
     this.at = e;
     this.shut = w.closing > 0;
-    this.tile.className = 'nx-tile' + (e ? '' : ' plain-words');
+    const book = (e && this.hud.game.odds[e.fid]) || {}, known = book.settled === 'right' || book.settled === 'wrong';
+    this.tile.className = 'nx-tile' + (e ? '' : ' plain-words') + (known ? ' known' : '');
     this.tile.hidden = !e && !this.shut;
     if (!e) return void write(this.title, CLOSING);
-    const [m, y] = shortDate(e.at), book = this.hud.game.odds[e.fid] || {}, judged = JUDGED[book.settled];
+    const [m, y] = shortDate(e.at), judged = JUDGED[book.settled];
     write(this.date, `${m} ${y}`);
     write(this.title, EVENTS[e.i].title);
     write(this.judged, judged || '');
+    this.calls.hidden = known;
     this.odds.el.hidden = !!judged;
     if (!judged) this.odds.set(percent(e.odds));
-    this.hud.game.say(`Next: ${EVENTS[e.i].title}, ${m} ${y}, ${judged || percent(e.odds)}. Will it happen?`);
+    this.hud.game.say(`Next: ${EVENTS[e.i].title}, ${m} ${y}, ${judged || percent(e.odds)}.${known ? '' : ' Will it happen?'}`);
     this.lit = -1;
   }
   /** Keep the player's own call lit. */

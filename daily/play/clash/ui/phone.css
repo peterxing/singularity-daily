@@ -6,6 +6,7 @@
 :is([data-shape='low'], [data-shape='tall']) .nx-clock { font-size: calc(var(--u) * 19); gap: calc(var(--u) * 5); }
 :is([data-shape='low'], [data-shape='tall']) .nx-line { width: calc(var(--u) * 250); height: calc(var(--u) * 9); }
 :is([data-shape='low'], [data-shape='tall']) .nx-row { height: calc(var(--u) * 31); gap: calc(var(--u) * 8); padding: 0 calc(var(--u) * 4) 0 calc(var(--u) * 9); }
+:is([data-shape='low'], [data-shape='tall']) :is(.known, .plain-words) .nx-row { padding-right: calc(var(--u) * 9); }
 :is([data-shape='low'], [data-shape='tall']) .nx-title { font-size: max(13px, calc(var(--u) * 15.5)); }
 :is([data-shape='low'], [data-shape='tall']) :is(.nx-date, .nx-judged, .nx-what) { font-size: 12px; }
 :is([data-shape='low'], [data-shape='tall']) .nx-row .flaps { font-size: calc(var(--u) * 15.5); }

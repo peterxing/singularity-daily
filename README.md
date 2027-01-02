@@ -167,6 +167,13 @@ pointer stays over your own (`Mark` in `ui/place.js`), warming with your percent
 the fight is under way, and again each time you're back on the stage; when several people share the screen it has their numbers. A hint points at
 you already, so while one is up the pointer isn't, and nothing is offered at your Core or on a pad until the word "Fight" has gone.
 
+**All four powers** (since 2 January 2027). A hero's file (`ui/file.js`) shows its four powers, each a forecast with its odds, all at once. On a big
+screen a power's name, its date and its odds share a line and what it does runs the full width under them, so the ultimate, the last of the four,
+isn't cut off by the bar below. On a phone they're four tabs, in the order of the buttons in a match, over what the one you've tapped does and its
+forecast; before that a phone had room for one power and the top of the next. In a match, the board asks for a call only on a forecast that's still
+open. One the site has judged right or wrong is announced and asks nothing (`show` in `ui/next.js`): since 1 January the first two on the clock,
+AGI and the grid, are both judged, so what used to come first was a question with its answer printed beside it.
+
 **Phones.** A match on a touch screen takes the whole window (`is-taking`), and `guard` and `fit` in `main.js` keep the page still under it:
 Safari takes two busy thumbs for a pinch or a double tap whatever `touch-action` says, so both are refused where they start, and if the page was
 zoomed before the match began the game is drawn to fit what can be seen (Peter's iPhone Duo got stuck zoomed in, 24 December 2026). In a match

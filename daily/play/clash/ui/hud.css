@@ -34,7 +34,7 @@
 .nx-call.is-on .key { background: var(--ink); color: var(--paper); border-color: #000; }
 .nx-tile.called .nx-call:not(.is-on) { opacity: 0.55; }
 .nx-gauge, .nx-said, .nx-after, .plain-words .nx-row > :not(.nx-title) { display: none; }
-.plain-words .nx-row { padding-right: calc(var(--u) * 14); }
+.plain-words .nx-row, .known .nx-row { padding-right: calc(var(--u) * 14); }
 
 /* the clock is there: the needle swings where the date and the buttons were, and the answer lands where the odds were */
 .swing .nx-date, .swing .nx-calls, .swing .nx-judged, .said .nx-date, .said .nx-calls, .said .nx-judged, .said .nx-row > .flaps { display: none; }

@@ -21,10 +21,9 @@ export class HeroFile {
   }
 
   entry(slot, i) {
-    const e = { slot, i, odds: new Flaps(3, { align: 'right', label: false, stagger: 18 }), icon: h('span.hf-icon'), title: h('b'), desc: h('span.hf-desc'), yes: h('span'), sure: h('b.hf-sure'), date: h('span.hf-date'), words: h('p.hf-words') };
-    e.top = h('button.hf-top', { 'aria-expanded': 'false', onclick: () => this.open(i), onfocus: () => this.open(i) }, e.icon,
-      h('span.hf-what', null, e.title, e.desc, h('span.hf-yes', null, h('i', null, 'If it comes true: '), e.yes)), h('span.hf-odds', null, e.odds.el, e.sure, e.date));
-    e.el = h('div.hf-entry', { onpointerenter: ev => ev.pointerType === 'mouse' && this.open(i) }, e.top, e.words);
+    const e = { slot, i, odds: new Flaps(3, { align: 'right', label: false, stagger: 18 }), icon: h('span.hf-icon'), title: h('b.hf-title'), desc: h('p.hf-desc'), yes: h('span'), sure: h('b.hf-sure'), date: h('span.hf-date'), words: h('p.hf-words') };
+    e.top = h('button.hf-top', { 'aria-expanded': 'false', onfocus: () => this.open(i) }, e.icon, e.title, e.date, h('span.hf-odds', null, e.odds.el, e.sure));
+    e.el = h('div.hf-entry', { onpointerenter: ev => ev.pointerType === 'mouse' && this.open(i), onclick: () => this.open(i) }, e.top, h('div.hf-more', null, e.desc, ' ', h('p.hf-yes', null, h('i', null, 'If it comes true: '), e.yes), e.words));
     return e;
   }
 
@@ -44,7 +43,8 @@ export class HeroFile {
       if (!known) e.odds.set(percent(o.p));
       write(e.sure, known ? sure(o.p) : '');
       write(e.date, o.settled ? JUDGE[o.settled] : o.when.replace('~', 'around '));
-      e.words.replaceChildren(h('span', null, o.text.replace(/\.?$/, '. ')), o.settled ? h('b', null, JUDGED[o.settled] + ' ') : '', h('a', { href: forecastUrl(a.fid), target: '_blank', rel: 'noopener' }, 'Read the forecast'));
+      e.top.setAttribute('aria-label', [a.name, sure(o.p), o.settled ? JUDGE[o.settled] : o.when.replace('~', 'around ')].filter(Boolean).join(', '));   // the flaps are a picture: say the odds
+      e.words.replaceChildren(o.settled || !o.when ? '' : h('b.hf-when', null, o.when.replace('~', 'Around ') + ': '), h('span', null, o.text.replace(/\.?$/, '. ')), o.settled ? h('b', null, JUDGED[o.settled] + ' ') : '', h('a', { href: forecastUrl(a.fid), target: '_blank', rel: 'noopener' }, 'Read the forecast'));
     }
     this.open(this.opened ?? 0);
   }
