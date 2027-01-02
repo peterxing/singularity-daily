@@ -1,8 +1,22 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2027-01-01T01:01:38+00:00",
- "episodes": 54,
+ "updated": "2027-01-02T01:17:03+00:00",
+ "episodes": 55,
  "links": [
+  {
+   "fid": "2029-1",
+   "key": "2c7968decf",
+   "relation": "early",
+   "note": "China's draft has site inspections and the power to cut AI systems off. It's one country's own draft law, not talks with the US, and companies would check themselves.",
+   "ep": 62,
+   "on": "2027-01-02",
+   "date": "2027-01-01",
+   "story": "china-drafts-ai-shutdown-law",
+   "title": "China's draft AI law would let officials inspect and cut off AI that slips out of control",
+   "pillar": "intelligence",
+   "outlet": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+  },
   {
    "fid": "2031-3",
    "key": "e514b72403",

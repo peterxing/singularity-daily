@@ -1,0 +1,570 @@
+{
+ "show": "The Transhuman Daily",
+ "date": "2027-01-02",
+ "ep": 62,
+ "hook": "Anybody home?",
+ "day": "Saturday 2 January 2027",
+ "note": "",
+ "tldr": "A robot sat a test adapted from one for toddlers, Britain's tobacco ban for a generation began, dead bacteria reset cells' clocks, and there's no sign of anybody inside Tesla's robots.",
+ "chapters": [
+  "The head",
+  "Arms and heart",
+  "The belly",
+  "Hand and hips",
+  "The catch",
+  "The feet"
+ ],
+ "window": "Window: the 24 hours to 10:45 AEDT, Sat 2 Jan 2027. From earlier this week: the AI haggler and the dancing robot (30 Dec) and the sweet fruit (31 Dec).",
+ "notes": [
+  "Somebody knocks on something in every room today, and something always answers. Each room's title says who.",
+  "Evidence: the vaccine race and the calmer pancreas are in mice; the bacteria story is in cells in a dish; the robot's test was in simulation and is a preprint; the loneliness and workplace studies rest on what people said about themselves. None of it is advice.",
+  "The dancing robot, the rocket count and the football robots are their makers' own accounts. China's AI law is still a draft."
+ ],
+ "post": {
+  "text": "Anybody home?\n\nThe last 24h in transhumanism, from head to toe:\n- A robot got 54% in a test adapted from one for toddlers\n- In Britain, nobody born after 2008 can be sold tobacco\n- Dead bacteria reset cells' body clocks\n- No sign of anybody inside Tesla's robots",
+  "alt": "The last day in transhumanism as a giant toy person, half human and half machine, with a tiny lit room for each story: a robot in a baby's high chair, a front door with nobody behind it, a robot doing a one-handed handstand, a tortoise and a hare, a fruit hugging a little pink house and a rocket landing next to somebody's porch. A small red front door has opened in the giant's face, and the woman in the red coat is waving from it."
+ },
+ "ticker": [
+  "THE ROBOT'S TEST IS ADAPTED FROM ONE USED WITH CHILDREN FROM 16 DAYS TO 42 MONTHS OLD; A SMALLER AI SCORED 13.7%",
+  "NOBODY HAS SHOWN YET THAT AI HAGGLERS GET BETTER CAR PRICES THAN PEOPLE DO",
+  "THE DANCING ROBOT STARTS AT ABOUT US$11,800; THE VERSION THAT LEARNS BY WATCHING COSTS ABOUT US$20,800",
+  "OF THE TWO AMAZON PEOPLES, THE LESS MODERN ONE WAS THE LONELIER; IN 19 RICHER COUNTRIES IT RUNS FROM ABOUT 5% TO 25% OF OLDER PEOPLE",
+  "BRITAIN IS THE SECOND COUNTRY TO STOP TOBACCO SALES TO A WHOLE GENERATION, AFTER THE MALDIVES; SMOKING ITSELF ISN'T BANNED",
+  "IN ONE MOUSE CANCER, 44% WERE TUMOUR-FREE AT THE END WITH THE SLOW VACCINE, AND 30% WITH THE FAST ONE",
+  "DEAD BACTERIA SHIFTED THE CLOCKS OF PLANTS AND ALGAE, TOO",
+  "THE SWEET FRUIT PROTEIN IS CALLED THAUMATIN; IT'S MORE THAN 60 TIMES BIGGER THAN A SUGAR MOLECULE",
+  "CHINA'S DRAFT AI LAW HAS 81 ARTICLES AND COULD PASS THIS YEAR",
+  "SPACEX FLEW 136 FALCON MISSIONS AND FIVE STARSHIPS IN 2026",
+  "A CHINESE RIVAL, XPENG, ONCE CUT OPEN ITS ROBOT'S LEG ON STAGE TO SHOW THERE WAS NOBODY IN IT",
+  "OPENAI POSTED 55 AI-WRITTEN PAPERS ON NEW YEAR'S EVE, TAKING ON SOME FAMOUS MATHS PROBLEMS; WE FOUND NO OUTSIDE CHECK OF THEM YET",
+  "US DIABETES GUIDELINES NOW RECOGNISE A FIFTH KIND OF DIABETES, LINKED TO MALNUTRITION",
+  "ANTHROPIC SAYS IT SENT CLAUDE CHAT TITLES, AND SOME PHONE LOCATIONS, TO A FRAUD-DETECTION COMPANY BY MISTAKE",
+  "WITH A CAP OF SENSORS, HEALTHY VOLUNTEERS STEERED A CURSOR, A VEHICLE AND A DRONE",
+  "AN AI AT MIT FOUND DESIGNS FOR SUPERCONDUCTING MAGNETS THAT CARRY 15 TIMES THE CURRENT OF RANDOM ONES, IN SIMULATION",
+  "SIX PEOPLE DROVE ROUND A PRETEND CITY INSIDE A BRAIN SCANNER, AND LIT UP 11 BRAIN AREAS",
+  "FOUR PIECES OF SWISS WOOD ARE GETTING SIX MONTHS OUTSIDE THE SPACE STATION, TO SEE IF SATELLITES COULD BE WOODEN",
+  "THE AVERAGE STUDENT NOW FEARS MISTAKES MORE THAN 79% OF STUDENTS DID IN 1988, A REVIEW OF 82,939 OF THEM SUGGESTS",
+  "A MADE-TO-MEASURE CANCER VACCINE CUT MELANOMA'S RETURN, OR DEATH, BY 42% IN A TRIAL; THE US IS DUE TO DECIDE ON IT EARLY THIS YEAR",
+  "THE FIRST CHICK IN A NEW WEST AUSTRALIAN BLACK COCKATOO PROJECT WEARS LEG BAND 3535, FOR ITS SANCTUARY'S 35TH BIRTHDAY",
+  "A SECOND PILL OF A NEW KIND FOR STUBBORN HIGH BLOOD PRESSURE WAS APPROVED IN THE US IN DECEMBER"
+ ],
+ "sources": [
+  "arXiv",
+  "AI Weekly",
+  "The Wall Street Journal",
+  "Startup Fortune",
+  "Tom's Hardware",
+  "PYMNTS",
+  "Interesting Engineering",
+  "Gadget Review",
+  "Galbot",
+  "Science Advances",
+  "Earth.com",
+  "AAAS",
+  "AFP",
+  "Medical Xpress",
+  "The Straits Times",
+  "Northwestern University",
+  "UC Santa Cruz",
+  "Vanderbilt University",
+  "Cell",
+  "Columbia University",
+  "The Guardian",
+  "The Hill",
+  "University of Illinois",
+  "SpaceX",
+  "Space Coast Daily",
+  "Stanford University",
+  "International Business Times UK",
+  "Humanoids Daily",
+  "HotHardware",
+  "Mirage News",
+  "Engadget",
+  "Quartz",
+  "The Hacker News",
+  "MIT News",
+  "UC Berkeley",
+  "ETH Zurich",
+  "New Atlas",
+  "The West Australian"
+ ],
+ "scanned": 1560,
+ "stories": [
+  {
+   "id": "robot-takes-a-toddlers-test",
+   "title": "A robot run by a top AI scored 54% on tasks adapted from a test for toddlers",
+   "summary": "Researchers turned a well-known check of young children's development into 150 tasks for humanoid robots, such as puzzles, a high five and taking turns with a ball. In simulation, one of the best AIs got 54%, at more than five minutes a try on average. No children took part, and the score isn't a child's age.",
+   "pillar": "intelligence",
+   "evidence": "Preprint, in simulation",
+   "chapter": "The head",
+   "badge": "PREPRINT",
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "arXiv",
+     "url": "https://arxiv.org/abs/2612.50307"
+    },
+    {
+     "outlet": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/robometrics-finds-frontier-humanoid-agents-score-only-54-on-150-tasks"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "ai-haggles-as-marcus-kelley",
+   "title": "AI agents are haggling with car dealers for buyers, under made-up names",
+   "summary": "An AI calling itself Marcus Kelley sent dozens of emails to five car dealers around Detroit for one buyer, who got a three-year lease about $1,000 cheaper. One firm charges $49.99 for such an agent in a beta test, and a dealer-software company is building tools to spot them. Nobody has shown that they get better prices than people do.",
+   "pillar": "intelligence",
+   "evidence": "Reported by The Wall Street Journal",
+   "chapter": "The head",
+   "badge": "THIS WEEK",
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "Startup Fortune",
+     "url": "https://startupfortune.com/ai-agents-are-now-haggling-with-car-dealers-for-buyers-under-made-up-names/"
+    },
+    {
+     "outlet": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/auto-dealers-face-relentless-ai-negotiators-cutting-potential-upsells-and-revenue-would-be-customers-use-ai-agents-to-get-the-best-out-the-door-price"
+    },
+    {
+     "outlet": "The Wall Street Journal"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "robot-copies-a-breakdance",
+   "title": "A humanoid robot watched a dancer, then did the breakdance itself, its maker's video shows",
+   "summary": "In a video from the Chinese company Galbot, its ET1 robot watches a routine, then does the footwork and a one-handed handstand. Galbot says the dancer needed no motion-capture gear, but the robot's movement model had trained on 100,000 hours of human movement. It doesn't say how long this took or how many tries.",
+   "pillar": "frontier",
+   "evidence": "Company video",
+   "chapter": "Arms and heart",
+   "badge": "COMPANY CLAIM",
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "Interesting Engineering",
+     "url": "https://interestingengineering.com/ai-robotics/galbots-humanoid-robot-learns-breakdance"
+    },
+    {
+     "outlet": "Gadget Review",
+     "url": "https://tech.yahoo.com/articles/galbot-et1-humanoid-copies-breakdance-165556041.html"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "loneliness-in-the-amazon",
+   "title": "Loneliness is about as common among elders of two Amazon peoples as in rich countries",
+   "summary": "Researchers interviewed 691 Tsimane and Moseten adults aged 55 and over, who farm, fish and hunt in the Bolivian Amazon. About 12% and 9% counted as lonely; in 19 rich countries it runs from 5% to 25%. Those who more often felt needed, and that life had a purpose, were less lonely. It's a snapshot, so it can't say what caused what.",
+   "pillar": "wellbeing",
+   "evidence": "Survey of 691 older adults",
+   "chapter": "Arms and heart",
+   "badge": null,
+   "date": "2027-01-01",
+   "sources": [
+    {
+     "outlet": "Earth.com",
+     "url": "https://www.earth.com/lifestyle/loneliness-in-later-life-is-about-as-common-among-two-amazon-peoples-as-in-wealthy-countries/"
+    },
+    {
+     "outlet": "Science Advances",
+     "url": "https://doi.org/10.1126/sciadv.aeh6527"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "britain-smoke-free-generation",
+   "title": "In Britain, nobody born after 2008 can ever be sold tobacco",
+   "summary": "Since 1 January, shops across the UK can't sell tobacco to anyone born on or after 1 January 2009, for the rest of their lives. Smoking itself isn't banned. Smoking-related illness kills about 75,000 people a year there, and only the Maldives has done this before. It's a law, not yet a result.",
+   "pillar": "longevity",
+   "evidence": "UK law, in force from 1 January 2027",
+   "chapter": "Arms and heart",
+   "badge": null,
+   "date": "2027-01-01",
+   "sources": [
+    {
+     "outlet": "AFP, Medical Xpress",
+     "url": "https://medicalxpress.com/news/2027-01-law-free-generation-uk.html"
+    },
+    {
+     "outlet": "The Straits Times",
+     "url": "https://www.straitstimes.com/world/europe/law-creating-smoke-free-generation-enters-force-in-britain"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "slow-vaccine-beats-fast",
+   "title": "A slow-release cancer vaccine beat a fast one in mice, in three kinds of cancer",
+   "summary": "Northwestern University compared two versions of a nanoparticle vaccine in mice with lymphoma, colon cancer or melanoma. The one that released its target slowly did better in all three: with lymphoma, 44% of mice ended tumour-free, against 30%. The team thinks pushing immune cells too hard tires them out. Human tissue comes next.",
+   "pillar": "longevity",
+   "evidence": "Mouse study",
+   "chapter": "Arms and heart",
+   "badge": "IN MICE",
+   "date": "2027-01-01",
+   "sources": [
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-cancer-vaccine.html"
+    },
+    {
+     "outlet": "Northwestern University",
+     "url": "https://www.miragenews.com/timing-key-to-new-cancer-vaccine-design-1801382/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "dead-bacteria-shift-body-clocks",
+   "title": "Dead bacteria can shift the daily clocks inside cells by up to 12 hours",
+   "summary": "At UC Santa Cruz, boiled E. coli meant as a do-nothing check left mouse cells' clocks as much as 12 hours off, the gap between noon and midnight. Every species they tried did it, and it worked in human cells too. It's only been seen in cells and slices of tissue, so nobody knows whether our own bacteria change when we sleep.",
+   "pillar": "wellbeing",
+   "evidence": "Cell study",
+   "chapter": "Arms and heart",
+   "badge": "IN CELLS",
+   "date": "2027-01-01",
+   "sources": [
+    {
+     "outlet": "Earth.com",
+     "url": "https://www.earth.com/science/even-dead-bacteria-can-reset-the-daily-clocks-of-mouse-and-human-cells-in-a-dish/"
+    },
+    {
+     "outlet": "UC Santa Cruz",
+     "url": "https://www.miragenews.com/common-bacteria-can-disrupt-biological-clock-1801394/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "eating-less-calms-old-pancreas",
+   "title": "Eating a fifth less for two months calmed ageing pancreas cells in older mice",
+   "summary": "In tissue from human donors, older alpha cells, which raise our blood sugar, had switched on a programme of inflammation. Older mice fed 20% fewer calories for two months had less of it. The change may help explain why type 2 diabetes gets more common with age. The calming has only been seen in mice, and it isn't diet advice.",
+   "pillar": "longevity",
+   "evidence": "Mouse study, plus human donor tissue",
+   "chapter": "The belly",
+   "badge": "IN MICE",
+   "date": "2027-01-01",
+   "sources": [
+    {
+     "outlet": "Vanderbilt University",
+     "url": "https://www.miragenews.com/research-finds-inflammatory-changes-in-aging-1801378/"
+    },
+    {
+     "outlet": "Science Advances",
+     "url": "https://doi.org/10.1126/sciadv.aeh7290"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "how-the-sweetest-fruit-works",
+   "title": "How a fruit protein 100,000 times sweeter than sugar sets off our sweet sensor",
+   "summary": "Thaumatin, from a West African fruit, is too big for the pocket where sugar fits. Instead it grips our sweet taste receptor from outside and forces it shut, frozen snapshots from a powerful microscope show. Molecule for molecule it's more than 100,000 times sweeter than table sugar, and this could help people design new sweeteners.",
+   "pillar": "wellbeing",
+   "evidence": "Lab study of the human receptor",
+   "chapter": "The belly",
+   "badge": "THIS WEEK",
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "Columbia University",
+     "url": "https://www.miragenews.com/fruit-protein-much-sweeter-than-sugar-reveals-1801246/"
+    },
+    {
+     "outlet": "Cell",
+     "url": "https://doi.org/10.1016/j.cell.2026.12.019"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "china-drafts-ai-shutdown-law",
+   "title": "China's draft AI law would let officials inspect and cut off AI that slips out of control",
+   "summary": "The 81-article draft, published on New Year's Eve, covers AI models that escape human control, manipulate people or launch cyber-attacks. Officials could inspect sites and interrupt systems in a major safety incident. But it relies on companies' own word that their safeguards work, not on independent tests. It could pass in 2027.",
+   "pillar": "intelligence",
+   "evidence": "Draft law",
+   "chapter": "Hand and hips",
+   "badge": null,
+   "date": "2027-01-01",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+    },
+    {
+     "outlet": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2027-01-01/china-stresses-safety-vows-to-counter-foreign-curbs-in-ai-bill"
+    }
+   ],
+   "predictions": [
+    {
+     "id": "2029-1",
+     "key": "2c7968decf",
+     "relation": "early",
+     "note": "China's draft has site inspections and the power to cut AI systems off. It's one country's own draft law, not talks with the US, and companies would check themselves."
+    }
+   ]
+  },
+  {
+   "id": "how-body-stones-begin",
+   "title": "Kidney stones, stiff heart valves and breast calcium deposits all start as tiny droplets",
+   "summary": "A team led by Bruce Fouke, an earth scientist at the University of Illinois, looked at patient samples with a custom microscope. All three begin as tiny round droplets of calcium phosphate that join up, then turn into crystals. The team wants to test ways to stop them joining. There's no treatment yet.",
+   "pillar": "longevity",
+   "evidence": "Study of human tissue samples",
+   "chapter": "Hand and hips",
+   "badge": null,
+   "date": "2027-01-01",
+   "sources": [
+    {
+     "outlet": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-calcifications-body-tissues-driven-universal.html"
+    },
+    {
+     "outlet": "University of Illinois",
+     "url": "https://www.miragenews.com/calcifications-in-body-tissues-driven-by-1801392/"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "rocket-booster-37-flights",
+   "title": "One SpaceX rocket booster has now flown and landed 37 times, by the company's count",
+   "summary": "A Falcon 9 first stage became the first to launch and land 37 times, SpaceX says in its summary of 2026, a year with 136 Falcon missions and five Starship flights. It's the bottom part of the rocket that comes back, not the whole thing.",
+   "pillar": "frontier",
+   "evidence": "Company count",
+   "chapter": "Hand and hips",
+   "badge": "COMPANY CLAIM",
+   "date": "2027-01-01",
+   "sources": [
+    {
+     "outlet": "Space Coast Daily",
+     "url": "https://spacecoastdaily.com/2027/01/spacex-completes-136-falcon-missions-five-starship-flights-in-historic-2026-campaign/"
+    },
+    {
+     "outlet": "SpaceX"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "a-wider-path-for-women",
+   "title": "Women who work mostly among men feel more watched and more harshly judged",
+   "summary": "In four studies with 4,492 working adults, women reported more of what Stanford's researchers call lived tightness: feeling watched, judged harshly and afraid of being punished too much. The gap grew with the share of men at work. They say workplaces should change, with clear norms and fairer scrutiny, rather than leave women to cope.",
+   "pillar": "wellbeing",
+   "evidence": "Four studies, 4,492 working adults",
+   "chapter": "The catch",
+   "badge": null,
+   "date": "2027-01-01",
+   "sources": [
+    {
+     "outlet": "Stanford University",
+     "url": "https://www.miragenews.com/women-in-stem-face-mental-health-strain-under-1801390/"
+    },
+    {
+     "outlet": "Science Advances",
+     "url": "https://doi.org/10.1126/sciadv.aei8598"
+    }
+   ],
+   "predictions": []
+  },
+  {
+   "id": "nobody-inside-teslas-robots",
+   "title": "Thousands think there are people inside Tesla's football robots; there's no evidence of it",
+   "summary": "After Tesla's New Year's Eve videos of two Optimus robots playing football, thousands of people online said they were humans in suits. A review by Humanoids Daily found no evidence of that. Tesla says the robots ran by themselves, which hasn't been independently checked, and it hasn't offered a public inspection.",
+   "pillar": "frontier",
+   "evidence": "Reported, not independently checked",
+   "chapter": "The feet",
+   "badge": null,
+   "date": "2027-01-01",
+   "sources": [
+    {
+     "outlet": "International Business Times UK",
+     "url": "https://www.ibtimes.co.uk/tesla-optimus-football-video-robot-autonomy-debate-1842365"
+    },
+    {
+     "outlet": "HotHardware",
+     "url": "https://hothardware.com/news/tesla-defends-optimus-soccer-demo-after-viewers-call-it-fake"
+    },
+    {
+     "outlet": "Humanoids Daily"
+    }
+   ],
+   "predictions": []
+  }
+ ],
+ "transcript": [
+  {
+   "s": 0.21,
+   "t": "Anybody home? A robot's just scored 54% in a test adapted from one for toddlers."
+  },
+  {
+   "s": 5.99,
+   "t": "Only in simulation, at over five minutes a go."
+  },
+  {
+   "s": 10.68,
+   "t": "This is the Transhuman Daily."
+  },
+  {
+   "s": 12.62,
+   "t": "The last twenty-four hours, from head to toe."
+  },
+  {
+   "s": 16.36,
+   "t": "Marcus Kelley sent five car dealers dozens of emails, and got a lease about $1,000 cheaper."
+  },
+  {
+   "s": 21.74,
+   "t": "There is no Marcus. He's an AI with a made-up name."
+  },
+  {
+   "s": 26.75,
+   "t": "This robot watched a dancer, then did the routine itself, one-handed handstand and all."
+  },
+  {
+   "s": 31.82,
+   "t": "It had studied 100,000 hours of people moving, so it wasn't a total beginner."
+  },
+  {
+   "s": 37.14,
+   "t": "Loneliness isn't just modern."
+  },
+  {
+   "s": 39.17,
+   "t": "In two farming peoples deep in the Amazon, about one elder in ten feels it too."
+  },
+  {
+   "s": 43.82,
+   "t": "Those who feel needed feel it less."
+  },
+  {
+   "s": 47.53,
+   "t": "Since New Year's Day, nobody in Britain born after 2008 can ever be sold a cigarette."
+  },
+  {
+   "s": 52.77,
+   "t": "In 2099, a ninety-year-old will still be too young."
+  },
+  {
+   "s": 57.91,
+   "t": "Two cancer vaccines had a race, in mice. The slow one won, in all three cancers."
+  },
+  {
+   "s": 63.41,
+   "t": "Rush the immune system, it seems, and it tires itself out."
+  },
+  {
+   "s": 68.3,
+   "t": "Scientists gave cells in a dish some dead bacteria, expecting nothing."
+  },
+  {
+   "s": 72.81,
+   "t": "Their body clocks jumped by up to twelve hours."
+  },
+  {
+   "s": 75.41,
+   "t": "Not bad, for the dead."
+  },
+  {
+   "s": 78.67,
+   "t": "With age, cells that raise our blood sugar get inflamed."
+  },
+  {
+   "s": 82.18,
+   "t": "In older mice, two months of eating a fifth less calmed them."
+  },
+  {
+   "s": 85.66,
+   "t": "Somebody else can have the last slice."
+  },
+  {
+   "s": 89.02,
+   "t": "Molecule for molecule, one fruit protein is 100,000 times sweeter than sugar."
+  },
+  {
+   "s": 94.01,
+   "t": "But it's too big for your taste buds' door."
+  },
+  {
+   "s": 96.3,
+   "t": "So it squeezes the house until the bell rings."
+  },
+  {
+   "s": 100.6,
+   "t": "China's drafting a law for AI that slips out of control."
+  },
+  {
+   "s": 104.11,
+   "t": "Inspectors could come knocking, and switch it off."
+  },
+  {
+   "s": 106.89,
+   "t": "But companies would mark their own homework."
+  },
+  {
+   "s": 109.83,
+   "t": "Kidney stones, stiff heart valves and some breast lumps all begin the same way, as tiny round droplets."
+  },
+  {
+   "s": 115.53,
+   "t": "It took a team led by a geologist to crack it."
+  },
+  {
+   "s": 119.07,
+   "t": "A single rocket booster has now flown, and come home, 37 times, says SpaceX."
+  },
+  {
+   "s": 124.57,
+   "t": "Most coffee cups manage it once."
+  },
+  {
+   "s": 128.28,
+   "t": "Women who work mostly among men feel more watched and more harshly judged, four studies find."
+  },
+  {
+   "s": 133.46,
+   "t": "The fix, they say, isn't better balance. It's a wider path."
+  },
+  {
+   "s": 138.68,
+   "t": "Thousands of people are sure there's somebody inside Tesla's football robots."
+  },
+  {
+   "s": 142.69,
+   "t": "There's no sign of it. But Tesla hasn't opened one up to prove it."
+  },
+  {
+   "s": 148.07,
+   "t": "So, anybody home?"
+  },
+  {
+   "s": 149.84,
+   "t": "The lights are on. And somebody's home."
+  },
+  {
+   "s": 154.99,
+   "t": "That's day 62."
+  },
+  {
+   "s": 156.85,
+   "t": "You don't look a day over 61."
+  },
+  {
+   "s": 160.81,
+   "t": "Bring the rest of you to North Sydney, on January 29."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2027-01-02/The-Transhuman-Daily_2027-01-02.mp4",
+  "mb": 22.6,
+  "bytes": 22605064,
+  "seconds": 167.32
+ },
+ "links": {}
+}

@@ -1,13 +1,48 @@
 {
  "show": "The Transhuman Daily",
- "updated": "2027-01-01T01:01:38+00:00",
- "latest": "2027-01-01",
+ "updated": "2027-01-02T01:17:03+00:00",
+ "latest": "2027-01-02",
  "site": "https://peterxing.com/",
  "section": "https://peterxing.com/#/transhuman",
  "share": "https://peterxing.com/daily/transhuman",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2027-01-02",
+   "ep": 62,
+   "hook": "Anybody home?",
+   "day": "Saturday 2 January 2027",
+   "tldr": "A robot sat a test adapted from one for toddlers, Britain's tobacco ban for a generation began, dead bacteria reset cells' clocks, and there's no sign of anybody inside Tesla's robots.",
+   "stories": 14,
+   "forecasts": 1,
+   "links": {
+    "supports": 0,
+    "early": 1,
+    "challenges": 0
+   },
+   "pillars": {
+    "longevity": 4,
+    "wellbeing": 4,
+    "intelligence": 3,
+    "frontier": 3
+   },
+   "titles": [
+    "A robot run by a top AI scored 54% on tasks adapted from a test for toddlers",
+    "AI agents are haggling with car dealers for buyers, under made-up names",
+    "A humanoid robot watched a dancer, then did the breakdance itself, its maker's video shows"
+   ],
+   "cover": "daily/th/media/2027-01-02/cover.webp",
+   "thumb": "daily/th/media/2027-01-02/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/th/media/2027-01-02/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2027-01-02/The-Transhuman-Daily_2027-01-02.mp4",
+    "mb": 22.6,
+    "bytes": 22605064,
+    "seconds": 167.32
+   }
+  },
   {
    "date": "2027-01-01",
    "ep": 61,
@@ -105,7 +140,7 @@
    "cover": "daily/th/media/2026-12-30/cover.webp",
    "thumb": "daily/th/media/2026-12-30/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/th/media/2026-12-30/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/th-ep-2026-12-30/The-Transhuman-Daily_2026-12-30.mp4",
     "mb": 22.4,
