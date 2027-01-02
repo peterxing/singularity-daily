@@ -6,6 +6,14 @@
   <description>The latest Microsoft updates for schools, universities and TAFEs in three minutes, every morning, with who each update is for, its status and its sources. An independent recap, not an official Microsoft channel.</description>
   <language>en-au</language>
   <item>
+   <title>EP.068 · Show your working.</title>
+   <link>https://peterxing.com/#/education/2027-01-02</link>
+   <guid isPermaLink="false">microsoft-for-education-daily-2027-01-02</guid>
+   <pubDate>Sat, 02 Jan 2027 07:00:00 +1100</pubDate>
+   <description>Indonesia&#x27;s deputy education minister wants students to explain what AI wrote, GitHub&#x27;s free tools come to $4,591 by one count, and Microsoft&#x27;s cheaper security AI scored 85. Microsoft marked it.</description>
+   <enclosure url="https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2027-01-02/Microsoft-for-Education-Daily_2027-01-02.mp4" length="24116889" type="video/mp4"/>
+  </item>
+  <item>
    <title>EP.067 · Write the date.</title>
    <link>https://peterxing.com/#/education/2027-01-01</link>
    <guid isPermaLink="false">microsoft-for-education-daily-2027-01-01</guid>
@@ -476,14 +484,6 @@
    <pubDate>Wed, 04 Nov 2026 07:00:00 +1100</pubDate>
    <description>Room to learn: Windows gets snappier on 8 GB PCs, an Ontario board opens Copilot&#x27;s Study and Learn to Grades 9-12, and Imagine Cup keeps a category for students.</description>
    <enclosure url="https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-11-04/Microsoft-for-Education-Daily_2026-11-04.mp4" length="51554902" type="video/mp4"/>
-  </item>
-  <item>
-   <title>EP.008 · SAFE TO LEARN.</title>
-   <link>https://peterxing.com/#/education/2026-11-03</link>
-   <guid isPermaLink="false">microsoft-for-education-daily-2026-11-03</guid>
-   <pubDate>Tue, 03 Nov 2026 07:00:00 +1100</pubDate>
-   <description>Safe to learn: US districts can add Microsoft&#x27;s AI privacy standard, Study and Learn&#x27;s locked mode is coming, and campus IT has time zones and fixes to check.</description>
-   <enclosure url="https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-11-03/Microsoft-for-Education-Daily_2026-11-03.mp4" length="52511247" type="video/mp4"/>
   </item>
  </channel>
 </rss>

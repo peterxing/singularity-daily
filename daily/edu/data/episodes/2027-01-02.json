@@ -1,0 +1,588 @@
+{
+ "show": "Microsoft for Education Daily",
+ "name": "Microsoft for Education Daily",
+ "date": "2027-01-02",
+ "ep": 68,
+ "hook": "Show your working.",
+ "day": "Saturday 2 January 2027",
+ "note": "",
+ "tldr": "Indonesia's deputy education minister wants students to explain what AI wrote, GitHub's free tools come to $4,591 by one count, and Microsoft's cheaper security AI scored 85. Microsoft marked it.",
+ "chapters": [
+  "The classroom",
+  "The maths room",
+  "The sports hall",
+  "The training day",
+  "The canteen",
+  "The marking room",
+  "The IT desk",
+  "The boiler room",
+  "The school play",
+  "The nap room",
+  "The school office",
+  "The bike shed",
+  "The computer club",
+  "The science lab",
+  "Home time"
+ ],
+ "window": "Window: the 24 hours to 12:45 AEDT, Sat 2 Jan 2027 (Friday 1 Jan, a public holiday, in the US), plus two stories from earlier in the week and two dates for the diary.",
+ "notes": [
+  "Two stories are from earlier this week (GitHub's student pack, 28 December; Punjab's agreement, 30 December), and three rooms look ahead: Outlook's new button is due this month, tougher locks are planned for new PCs in 2028, and Witchbrook is out on 28 January.",
+  "Whose sums are whose: GitHub's $4,591 was added up by FourWeekMBA from the prices on GitHub's page, the marks of 85 and 91 are from Microsoft's own test, and the 817 days are one laptop owner's account.",
+  "The essay, the ice cream counter and the school play are our own pictures, and universities are our own example of who could use Microsoft's security AI: it's for its security customers, in some regions. Second Seat isn't made by Microsoft, so a school should check its Windows licence before using it in class."
+ ],
+ "post": {
+  "text": "Show your working. ✅\n\nThe last 24h at Microsoft for education, one classroom at a time:\n- The essay's perfect. Now explain it\n- GitHub's free student tools, added up\n- Microsoft's new AI scores 85. Microsoft did the marking\n- A college for witches. Yes, there are exams",
+  "alt": "Microsoft news for education (2 Jan 2027) as a toy school with its front off, one tiny lit room for each story: a robot's perfect essay and a child who has to explain it, a tower of free student tools with one huge block at the bottom, an Excel championship, browser tabs having a nap, an underwater robot driven from a sofa, and a child in a witch's hat riding a giant red pencil and ticking every room."
+ },
+ "ticker": [
+  "INDONESIA: 53% OF 15-YEAR-OLDS STUDY WITH AN AI CHATBOT AT LEAST ONCE A WEEK, AGAINST AN AVERAGE OF 46% (PISA 2025)",
+  "GITHUB STUDENT PACK: FREE FROM AGE 13, WITH PROOF YOU'RE ENROLLED. THE AZURE CREDIT STARTS AT 18",
+  "NIGERIA EXCEL CHAMPIONSHIP: ROUND ONE IS ONLINE, 14 TO 17 JANUARY. MISS IT, AND THERE ARE FOUR MORE",
+  "FROM SOMEWHERE ELSE? MANY COUNTRIES HAVE THEIR OWN EXCEL CHAMPIONSHIP: EXCEL-ESPORTS.COM",
+  "STUDENT PRICE, US: MICROSOFT 365 PERSONAL WITH COPILOT IS $4.99 A MONTH, HALF PRICE. ASK YOUR COLLEGE FIRST: IT MAY ALREADY PAY",
+  "FREE WEBINARS FOR SCHOOL STAFF ON COPILOT IN WORD, EXCEL AND POWERPOINT START AGAIN ON TUESDAY",
+  "MINECRAFT EDUCATION: CALIFORNIA'S STATE FINAL IS A WEEK TODAY",
+  "LEARNING ZONE CLOSES ON 15 JANUARY: EXPORT YOUR LESSONS BEFORE THEN",
+  "MICROSOFT CLASSROOM: A PREVIEW IS PLANNED FOR EARLY 2027. SCHOOL IT CAN SIGN UP AT AKA.MS/CLASSROOMPREVIEW",
+  "IMAGINE CUP 2027: APPLICATIONS CLOSE ON 28 FEBRUARY, AND THERE'S A STUDENT CATEGORY",
+  "UNIVERSITY OF ARIZONA: STAFF GO BACK ON MONDAY, STILL WITHOUT EMAIL. SPRING CLASSES ARE DUE TO START ON 13 JANUARY",
+  "SEOUL NATIONAL UNIVERSITY: 1,974 STUDENTS' DETAILS WERE OPEN ON GITHUB FOR NEARLY TWO YEARS, UNTIL A STUDENT FOUND THEM",
+  "FOXIT: DELETING THE KEY STOPS NEW NAMES SYNCING. STAFF CAN STILL SIGN IN",
+  "FOXIT: ON NEW YEAR'S EVE ONE ADDRESS USED STOLEN KEYS ON 100 ORGANISATIONS IN 16 MINUTES. CHECK YOUR SIGN-IN LOGS",
+  "HOT LAPTOP, NOBODY USING IT? IN TASK SCHEDULER, LOOK FOR A 'WINDOWS SERVICE TASK' THAT RUNS WINDOWSSERVICE.EXE FROM A FOLDER CALLED UPDATES",
+  "MAI CYBER 2 FLASH: IN SELECT REGIONS, AND HALF PRICE THROUGH MICROSOFT FOUNDRY TILL 31 MAY",
+  "OLD OUTLOOK: SUPPORTED UNTIL AT LEAST 2035, AND NOBODY'S SWITCHED AUTOMATICALLY IN MARCH. YOUR SCHOOL CAN STILL DECIDE TO MOVE YOU",
+  "EDGE, SLEEPING TABS: SETTINGS, SYSTEM AND PERFORMANCE, PERFORMANCE. 30 SECONDS TO 12 HOURS",
+  "THE 'NO AI' WINDOWS HILL: NEARLY 5 MILLION VIEWS ON ONE POST, AND PLENTY STILL DON'T BELIEVE IT",
+  "SIGN-IN CODES BY TEXT OR PHONE CALL RETIRE ON 1 FEBRUARY: MOVE TO THE APP OR A PASSKEY",
+  "WINDOWS SERVER 2016 LEAVES SUPPORT IN TEN DAYS, ON 12 JANUARY",
+  "MACS AT SCHOOL: MICROSOFT AUTOUPDATE 4.87 BY 31 JANUARY",
+  "AN XBOX CONTROLLER CAN ALSO RUN A TELEPROMPTER, OR EDIT A VIDEO",
+  "WITCHBROOK, 28 JANUARY: ON GAME PASS FROM THE FIRST DAY, WITH ULTIMATE OR PC GAME PASS"
+ ],
+ "sources": [
+  "ANTARA",
+  "Gulf News",
+  "India Today",
+  "FourWeekMBA",
+  "GitHub Education",
+  "TheRadar",
+  "Excel Esports",
+  "UrduPoint",
+  "SAMAA TV",
+  "Microsoft",
+  "Microsoft Security Blog",
+  "The Hacker News",
+  "Foxit",
+  "Gridinsoft",
+  "Windows Forum",
+  "MakeUseOf",
+  "PCMag",
+  "Windows Latest",
+  "Microsoft 365 Message Center",
+  "Microsoft Learn",
+  "gHacks",
+  "Windows Central",
+  "9to5Windows",
+  "How-To Geek",
+  "Blue Robotics",
+  "Chucklefish",
+  "The Korea Herald"
+ ],
+ "scanned": 1708,
+ "stories": [
+  {
+   "id": "explain-what-ai-wrote",
+   "title": "Pupils should be able to explain what AI wrote, says Indonesia's deputy education minister",
+   "summary": "He was writing after Microsoft's AI chief predicted that AI will be able to do most desk work, and named August 2027. The easier it is to get an answer, he says, the more it matters how students reason.    53% of 15-year-olds in Indonesia study with an AI chatbot at least once a week, against an OECD average of 46%.",
+   "for": "Teachers, and anyone who sets essays",
+   "status": "A deputy minister's view",
+   "edu": true,
+   "chapter": "The classroom",
+   "badge": null,
+   "date": "2027-01-01",
+   "sources": [
+    {
+     "outlet": "ANTARA",
+     "url": "https://en.antaranews.com/news/452295/deputy-minister-stresses-independent-thinking-for-students-in-ai-era"
+    },
+    {
+     "outlet": "Gulf News",
+     "url": "https://gulfnews.com/business/will-ai-get-smarter-than-you-by-2027-microsoft-ai-boss-makes-15-bold-predictions-1.500800749"
+    }
+   ]
+  },
+  {
+   "id": "github-student-pack-sum",
+   "title": "GitHub's free tools for students add up to $4,591 in their first year, by one count",
+   "summary": "FourWeekMBA added up the prices on GitHub's page for its Student Developer Pack. One tool, New Relic, is $3,600 of it, and without that the rest come to $991. GitHub Pro and a student version of Copilot come free too. It's for enrolled students aged 13 or over, and the Azure credit in it is for those aged 18 or over.",
+   "for": "Students learning to code",
+   "status": "Free for enrolled students",
+   "edu": true,
+   "chapter": "The maths room",
+   "badge": "THIS WEEK",
+   "date": "2026-12-28",
+   "sources": [
+    {
+     "outlet": "GitHub Education",
+     "url": "https://education.github.com/pack"
+    },
+    {
+     "outlet": "FourWeekMBA",
+     "url": "https://fourweekmba.com/github-student-developer-pack-free-worth-4591-dollars-first-year/"
+    }
+   ]
+  },
+  {
+   "id": "nigeria-excel-championship",
+   "title": "Nigeria's Excel championship opens its first round on 14 January, free for over-18s",
+   "summary": "Round one is online from 14 to 17 January: one case, half an hour, one attempt. Entrants send in their workbook as well as their answers, without AI, TheRadar reports.    There are four more rounds, and the winner gets a place at the Microsoft Excel World Championship in Las Vegas, travel not included. Other countries have championships of their own.",
+   "for": "Anyone in Nigeria over 18, students included",
+   "status": "From 14 January 2027",
+   "edu": false,
+   "chapter": "The sports hall",
+   "badge": null,
+   "date": "2027-01-01",
+   "sources": [
+    {
+     "outlet": "Excel Esports",
+     "url": "https://excel-esports.com/nigeria/"
+    },
+    {
+     "outlet": "TheRadar",
+     "url": "https://theradar.ng/tech/nigeria-excel-championship-2027-entry-is-free-and-round-1-runs-from-14-to-17-january"
+    }
+   ]
+  },
+  {
+   "id": "punjab-microsoft-partners",
+   "title": "Punjab, Pakistan, signs up two Microsoft partners to teach AI and digital skills",
+   "summary": "The province's Office of AI announced the agreement on 30 December, with Meridian EdTech Global and Jaffer Business Systems. Nobody has said yet when the training starts or who can join. It comes as more than 160,000 of Punjab's primary teachers learn about AI, in stages, in the province's own programme.",
+   "for": "Teachers and learners in Punjab, Pakistan",
+   "status": "Agreement signed, no dates yet",
+   "edu": true,
+   "chapter": "The training day",
+   "badge": "THIS WEEK",
+   "date": "2026-12-30",
+   "sources": [
+    {
+     "outlet": "UrduPoint",
+     "url": "https://www.urdupoint.com/technology/en/detail/pakistan-tech/punjab-signs-ai-education-and-skills-agreement-with-microsoft-partners-8510.html"
+    },
+    {
+     "outlet": "SAMAA TV",
+     "url": "https://www.samaa.tv/2087363158-punjab-signs-mou-with-microsoft-partners-to-promote-ai-education"
+    }
+   ]
+  },
+  {
+   "id": "ai-student-prices-january",
+   "title": "Three of six big AI services have a student price this January, and Microsoft's is one of them",
+   "summary": "Microsoft 365 Personal, with Copilot, is half price for US college students: $4.99 a month, with proof such as a school email address. FourWeekMBA found student offers at Google and Perplexity too, and none for new students at ChatGPT, Claude or Grok. All six have a free version. Check first whether your college already gives you Microsoft 365.",
+   "for": "College students, and whoever pays",
+   "status": "US prices on 1 January 2027",
+   "edu": true,
+   "chapter": "The canteen",
+   "badge": null,
+   "date": "2027-01-01",
+   "sources": [
+    {
+     "outlet": "Microsoft",
+     "url": "https://www.microsoft.com/en-us/microsoft-365/college-student-pricing"
+    },
+    {
+     "outlet": "FourWeekMBA",
+     "url": "https://fourweekmba.com/student-discounts-chatgpt-claude-gemini-copilot-january-2027/"
+    }
+   ]
+  },
+  {
+   "id": "mai-cyber-2-flash",
+   "title": "Microsoft's cheaper security AI can now hunt for flaws in software",
+   "summary": "MAI Cyber 2 Flash is now in MDASH, Microsoft's tool for finding holes in code, in some regions. In Microsoft's own test it found 85.14% of known flaws, against 90.70% for GPT-6 Cyber, at about 11% of the model cost. A university that writes its own software is our own example.",
+   "for": "Security teams, and universities that write software",
+   "status": "Available in select regions",
+   "edu": false,
+   "chapter": "The marking room",
+   "badge": null,
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "Microsoft Security Blog",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/"
+    }
+   ]
+  },
+  {
+   "id": "foxit-stolen-keys",
+   "title": "Foxit says attackers took customers' keys, including ones that link to Microsoft Entra",
+   "summary": "If your school linked Foxit's admin console to Microsoft Entra to sync names, delete the client secret it uses, and don't make a new one until Foxit says it's safe. Staff can still sign in. Foxit has fixed the flaw, but that doesn't cancel keys that were already taken. Microsoft itself wasn't broken into.",
+   "for": "School and university IT",
+   "status": "Security advisory",
+   "edu": false,
+   "chapter": "The IT desk",
+   "badge": null,
+   "date": "2027-01-01",
+   "sources": [
+    {
+     "outlet": "The Hacker News",
+     "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+    },
+    {
+     "outlet": "Foxit, on Business Wire",
+     "url": "https://www.businesswire.com/news/home/20270101193880/en/Foxit-Provides-Update-on-Cybersecurity-Incident-Investigation-Identifies-Additional-Affected-Services"
+    }
+   ]
+  },
+  {
+   "id": "laptop-coin-miner",
+   "title": "A hidden coin miner was found on a hot Windows 11 laptop, 817 days after it arrived",
+   "summary": "That's its owner's account, and Gridinsoft says it matches a known miner. If a laptop runs hot when nobody's using it, open Task Scheduler and look for a Windows Service Task that runs WindowsService.exe from a folder called Updates, then scan the whole PC. Nobody knows how this one got in.",
+   "for": "Anyone with a laptop that runs hot, and school IT",
+   "status": "Reported by one owner",
+   "edu": false,
+   "chapter": "The boiler room",
+   "badge": "REPORTED",
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "outlet": "Gridinsoft",
+     "url": "https://blog.gridinsoft.com/windowsservice-exe/"
+    },
+    {
+     "outlet": "Windows Forum",
+     "url": "https://windowsforum.com/news/hidden-windows-11-cryptominer-reportedly-ran-for-817-days-how-to-check-for-persistence.459449/"
+    }
+   ]
+  },
+  {
+   "id": "windows-reserved-storage",
+   "title": "Windows keeps about 7 GB free for its updates, and it's best left that way",
+   "summary": "It's called reserved storage, and a command can switch it off. MakeUseOf's writer tried that on a 256 GB laptop. With plenty of room, nothing went wrong. On a nearly full one, you may have to clear space before the next big update will go in. The writer's advice is to leave it alone.",
+   "for": "Anyone with a small or nearly full laptop",
+   "status": "A tip",
+   "edu": false,
+   "chapter": "The school play",
+   "badge": null,
+   "date": "2027-01-01",
+   "sources": [
+    {
+     "outlet": "MakeUseOf",
+     "url": "https://www.makeuseof.com/i-turned-off-windows-reserved-storage-on-a-256gb-laptop-then-let-the-next-big-update-install/"
+    }
+   ]
+  },
+  {
+   "id": "edge-sleeping-tabs",
+   "title": "Slow laptop? Edge can put the tabs you aren't using to sleep",
+   "summary": "In Edge, open Settings, then System and performance, then Performance, and turn on 'Automatically put tabs to sleep'. You choose how long it waits, from 30 seconds to 12 hours, and which sites it leaves awake. It isn't new, but it helps when a laptop is short of memory.",
+   "for": "Students and staff on older laptops",
+   "status": "How-to",
+   "edu": false,
+   "chapter": "The nap room",
+   "badge": null,
+   "date": "2027-01-01",
+   "sources": [
+    {
+     "outlet": "PCMag",
+     "url": "https://uk.pcmag.com/browsers/169220/microsoft-edge-has-built-in-speed-boosters-heres-how-to-use-them"
+    },
+    {
+     "outlet": "Microsoft Edge",
+     "url": "https://www.microsoft.com/en-us/edge/learning-center/helpful-guide-to-microsoft-edge-efficiency-mode"
+    }
+   ]
+  },
+  {
+   "id": "outlook-side-by-side-button",
+   "title": "A new button in classic Outlook should open new Outlook and keep the old one running",
+   "summary": "It's due this month, and only appears if your IT team switches it on. Trying new Outlook won't change what opens next time. Classic Outlook is supported until at least 2035, and Microsoft has dropped its plan to switch people automatically in March 2027, but your school can still decide to move you.",
+   "for": "School IT, and anyone fond of classic Outlook",
+   "status": "Due January 2027",
+   "edu": false,
+   "chapter": "The school office",
+   "badge": null,
+   "date": "2027-01-02",
+   "sources": [
+    {
+     "outlet": "Windows Latest",
+     "url": "https://www.windowslatest.com/2027/01/02/microsoft-confirms-outlook-classic-wont-disappear-when-you-click-try-the-new-outlook-in-2027-and-itll-run-side-by-side-with-the-web-based-new-outlook/"
+    },
+    {
+     "outlet": "Microsoft 365 Message Center",
+     "url": "https://mc.merill.net/message/MC1594989"
+    }
+   ]
+  },
+  {
+   "id": "quantum-resistant-secure-boot",
+   "title": "New PCs should get a start-up check that's harder for quantum computers to fool, in 2028",
+   "summary": "Secure Boot checks that what starts your PC is genuine. A powerful enough quantum computer could fake that one day, though none can now. Microsoft plans a tougher version as standard on qualifying new PCs in 2028. In 2027 it's up to the PC maker, so if your school is buying now, ask.",
+   "for": "Whoever buys the school's PCs, and IT",
+   "status": "Planned for 2028",
+   "edu": false,
+   "chapter": "The bike shed",
+   "badge": null,
+   "date": "2026-12-09",
+   "sources": [
+    {
+     "outlet": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/pqc-uefi-secure-boot-requirements-windows-devices?view=windows-11"
+    },
+    {
+     "outlet": "Windows Latest",
+     "url": "https://www.windowslatest.com/2027/01/01/windows-11-27h2-adds-a-new-system-requirement-for-quantum-resistant-security-but-its-optional-for-now-and-planned-as-default-on-new-pcs-in-2028/"
+    }
+   ]
+  },
+  {
+   "id": "second-seat-two-people-one-pc",
+   "title": "Second Seat, a free tool, lets two people use one Windows 11 PC at once",
+   "summary": "Each person has their own screen, keyboard, mouse, sound and Windows account, and you bring the extra screen, keyboard and mouse. It's one developer's hobby project, at version 0.1.3, and not made by Microsoft. A school should check its Windows licence before using it in class.",
+   "for": "Computer clubs, and friends with one PC",
+   "status": "Early version",
+   "edu": false,
+   "chapter": "The computer club",
+   "badge": null,
+   "date": "2027-01-01",
+   "sources": [
+    {
+     "outlet": "gHacks",
+     "url": "https://www.ghacks.net/2027/01/01/second-seat-windows-11-two-users-one-pc/"
+    },
+    {
+     "outlet": "9to5Windows",
+     "url": "https://9to5windows.com/second-seat-windows-11-multiseat-tool/"
+    }
+   ]
+  },
+  {
+   "id": "sea-robot-xbox-controller",
+   "title": "The makers of an underwater robot say to drive it with an Xbox controller",
+   "summary": "The BlueROV2 explores and inspects under water, and helps with research. Any gamepad will do, but Blue Robotics says the Xbox Wireless Controller is the one it uses and recommends. It's in How-To Geek's round-up of things the controller can do besides play games.",
+   "for": "Science departments and robotics clubs",
+   "status": "A bit of fun",
+   "edu": false,
+   "chapter": "The science lab",
+   "badge": null,
+   "date": "2027-01-01",
+   "sources": [
+    {
+     "outlet": "How-To Geek",
+     "url": "https://www.howtogeek.com/cool-things-you-can-do-with-an-xbox-controller-that-isnt-playing-games/"
+    },
+    {
+     "outlet": "Blue Robotics",
+     "url": "https://bluerobotics.com/store/rov/bluerov2-accessories/xbox-controller/"
+    }
+   ]
+  },
+  {
+   "id": "witchbrook-28-january",
+   "title": "Witchbrook, a game about a college for witches, is out on Xbox and PC on 28 January",
+   "summary": "You enrol at Witchbrook College, go to classes, hand in assignments and sit exams to move up a year. You start on a moped, and get a broom once you've earned your licence. It's on Game Pass from the first day, with Ultimate or PC Game Pass, and on PlayStation 5 and Nintendo Switch too. Its date was announced in October.",
+   "for": "Students, after hours",
+   "status": "Out 28 January 2027",
+   "edu": false,
+   "chapter": "Home time",
+   "badge": null,
+   "date": "2027-01-01",
+   "sources": [
+    {
+     "outlet": "Chucklefish",
+     "url": "https://www.witchbrook.com/release-date/"
+    },
+    {
+     "outlet": "Windows Forum",
+     "url": "https://windowsforum.com/news/witchbrook-tropico-7-and-metroid-ravenous-launch-january-28-2027-two-join-game-pass.459384/"
+    },
+    {
+     "outlet": "Chucklefish's dev blog",
+     "url": "https://www.witchbrook.com/dev-blog-life-at-witchbrook/"
+    }
+   ]
+  }
+ ],
+ "transcript": [
+  {
+   "s": 0.2,
+   "t": "This essay's perfect. Can you explain it?"
+  },
+  {
+   "s": 2.91,
+   "t": "The easier AI makes the answers, the more that matters, says Indonesia's deputy education minister."
+  },
+  {
+   "s": 8.78,
+   "t": "He'd been reading Microsoft's predictions."
+  },
+  {
+   "s": 12.7,
+   "t": "This is Microsoft for Education Daily."
+  },
+  {
+   "s": 15.04,
+   "t": "What's new, one classroom at a time."
+  },
+  {
+   "s": 18.83,
+   "t": "Somebody's added up GitHub's free tools for students: nearly $4,600."
+  },
+  {
+   "s": 24.16,
+   "t": "Take away the biggest, and it's under a thousand. Still free."
+  },
+  {
+   "s": 29.17,
+   "t": "Nigeria's Excel championship is free, if you're over eighteen."
+  },
+  {
+   "s": 32.96,
+   "t": "Half an hour, no AI, and they want the spreadsheet, not just the answers."
+  },
+  {
+   "s": 38.47,
+   "t": "Over 160,000 primary teachers in Punjab, Pakistan, are learning about AI."
+  },
+  {
+   "s": 44.43,
+   "t": "Now two Microsoft partners have signed up to teach everyone else. No dates yet."
+  },
+  {
+   "s": 49.86,
+   "t": "Three of the six big AI firms have a student price. Microsoft's one of them."
+  },
+  {
+   "s": 54.38,
+   "t": "All six have a free version. Ask for a taste first."
+  },
+  {
+   "s": 59.17,
+   "t": "Universities can get a cheaper Microsoft AI that hunts for holes in software."
+  },
+  {
+   "s": 63.62,
+   "t": "It scored 85, the pricey one 91. Mind you, Microsoft did the marking."
+  },
+  {
+   "s": 69.51,
+   "t": "Foxit makes PDF software, and somebody's been at its key cupboard."
+  },
+  {
+   "s": 73.64,
+   "t": "Linked to your Microsoft logins? Delete the key, I.T., and don't cut a new one."
+  },
+  {
+   "s": 79.86,
+   "t": "This laptop's hot, and nobody's using it."
+  },
+  {
+   "s": 82.51,
+   "t": "Its owner found a lodger in there, mining digital coins."
+  },
+  {
+   "s": 85.95,
+   "t": "It moved in 817 days ago. No rent."
+  },
+  {
+   "s": 90.21,
+   "t": "Windows saves a seat for its next big update: seven gigabytes."
+  },
+  {
+   "s": 94.13,
+   "t": "Give that away on a full laptop, and it may be left standing."
+  },
+  {
+   "s": 98.47,
+   "t": "Slow laptop? Edge can put the tabs you're not using down for a nap."
+  },
+  {
+   "s": 102.43,
+   "t": "Thirty seconds, if you like. No story needed."
+  },
+  {
+   "s": 106.75,
+   "t": "Fond of the old Outlook, but curious about the new one?"
+  },
+  {
+   "s": 109.7,
+   "t": "This month, I.T. should get a button that opens one and keeps the other."
+  },
+  {
+   "s": 115.03,
+   "t": "One day, a quantum computer could pick your PC's lock."
+  },
+  {
+   "s": 118.51,
+   "t": "New ones should get a tougher lock in 2028. Buying now? Ask."
+  },
+  {
+   "s": 124.34,
+   "t": "Two friends, one Windows PC."
+  },
+  {
+   "s": 126.79,
+   "t": "A free new tool lets them each have a screen, a mouse and a login."
+  },
+  {
+   "s": 130.5,
+   "t": "Now they only fight over biscuits."
+  },
+  {
+   "s": 133.65,
+   "t": "This robot explores the sea, and its makers say drive it with an Xbox controller."
+  },
+  {
+   "s": 138.58,
+   "t": "So all those hours on the sofa? Training."
+  },
+  {
+   "s": 141.92,
+   "t": "A new college opens on the 28th of January. You'll need a broom."
+  },
+  {
+   "s": 145.93,
+   "t": "It's Witchbrook, on Xbox and PC, and there are still exams."
+  },
+  {
+   "s": 151.39,
+   "t": "So if anyone asks whether AI did it, don't panic."
+  },
+  {
+   "s": 154.4,
+   "t": "Show your working."
+  },
+  {
+   "s": 158.63,
+   "t": "That's day 68."
+  },
+  {
+   "s": 160.32,
+   "t": "Class dismissed."
+  },
+  {
+   "s": 163.87,
+   "t": "Tonight's homework? Check for Foxit."
+  },
+  {
+   "s": 166.16,
+   "t": "Playtime? Drive a bus across Singapore."
+  },
+  {
+   "s": 168.88,
+   "t": "That's Lifelong Loop, a free game at peterxing.com."
+  },
+  {
+   "s": 172.5,
+   "t": "See you in the morning."
+  }
+ ],
+ "captions": true,
+ "video": {
+  "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2027-01-02/Microsoft-for-Education-Daily_2027-01-02.mp4",
+  "mb": 24.1,
+  "bytes": 24116889,
+  "seconds": 175.88
+ },
+ "links": {}
+}

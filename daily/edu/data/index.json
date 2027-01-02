@@ -1,13 +1,37 @@
 {
  "show": "Microsoft for Education Daily",
- "updated": "2027-01-01T02:53:40+00:00",
- "latest": "2027-01-01",
+ "updated": "2027-01-02T03:49:07+00:00",
+ "latest": "2027-01-02",
  "site": "https://peterxing.com/",
  "section": "https://peterxing.com/#/education",
  "share": "https://peterxing.com/daily/education",
  "pages": "https://peterxing.github.io/singularity-daily/",
  "videosOnPages": 3,
  "episodes": [
+  {
+   "date": "2027-01-02",
+   "ep": 68,
+   "hook": "Show your working.",
+   "day": "Saturday 2 January 2027",
+   "name": "Microsoft for Education Daily",
+   "stories": 15,
+   "edu": 4,
+   "titles": [
+    "Pupils should be able to explain what AI wrote, says Indonesia's deputy education minister",
+    "GitHub's free tools for students add up to $4,591 in their first year, by one count",
+    "Nigeria's Excel championship opens its first round on 14 January, free for over-18s"
+   ],
+   "cover": "daily/edu/media/2027-01-02/cover.webp",
+   "thumb": "daily/edu/media/2027-01-02/thumb.webp",
+   "video": {
+    "pages": true,
+    "file": "daily/edu/media/2027-01-02/video.mp4",
+    "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2027-01-02/Microsoft-for-Education-Daily_2027-01-02.mp4",
+    "mb": 24.1,
+    "bytes": 24116889,
+    "seconds": 175.88
+   }
+  },
   {
    "date": "2027-01-01",
    "ep": 67,
@@ -72,7 +96,7 @@
    "cover": "daily/edu/media/2026-12-30/cover.webp",
    "thumb": "daily/edu/media/2026-12-30/thumb.webp",
    "video": {
-    "pages": true,
+    "pages": false,
     "file": "daily/edu/media/2026-12-30/video.mp4",
     "release": "https://github.com/peterxing/singularity-daily/releases/download/edu-ep-2026-12-30/Microsoft-for-Education-Daily_2026-12-30.mp4",
     "mb": 23.3,
